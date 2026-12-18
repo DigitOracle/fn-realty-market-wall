@@ -1,0 +1,80 @@
+{
+ "_about": "MARKETS ticker prices for markets.py. Edit items to add, drop, relabel or reorder symbols. Items are shown in group_order, then in the order listed here. source is yahoo unless set to currency-api. format names a key in formats; decimals on an item overrides the format. change: pct (default) or bp (basis points, for yields). fallback_currency: currency-api code used when the Yahoo symbol fails or is stale. Set \"enabled\": false on an item to hide it.",
+ "timeout": 12,
+ "workers": 8,
+ "deadline": 75,
+ "lookback_days": 7,
+ "stale_days": 5,
+ "change_decimals": 1,
+ "yahoo": {
+  "hosts": ["query1.finance.yahoo.com", "query2.finance.yahoo.com"],
+  "url": "https://{host}/v8/finance/chart/{symbol}?range={range}&interval={interval}",
+  "interval": "1d",
+  "range": "1mo",
+  "fallback_range": "3mo",
+  "min_closes": 8,
+  "intraday": {"_about": "Last resort when the daily series is short: some symbols return only today's daily bar but a month of hourly bars. The last bar of each day is taken as its close.", "range": "1mo", "interval": "60m"}
+ },
+ "currency_api": {
+  "_about": "AED-based rates (units of currency per 1 AED); inverted to AED per unit. GitHub project fawazahmed0/exchange-api, served by jsDelivr, with a Cloudflare mirror. open.er-api.com is latest-only.",
+  "latest": [
+   "https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@latest/v1/currencies/aed.json",
+   "https://latest.currency-api.pages.dev/v1/currencies/aed.json"
+  ],
+  "dated": [
+   "https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@{date}/v1/currencies/aed.json",
+   "https://{date}.currency-api.pages.dev/v1/currencies/aed.json"
+  ],
+  "latest_only": "https://open.er-api.com/v6/latest/AED",
+  "dated_tries": 3
+ },
+ "group_order": ["gulf_index", "uae_share", "oil", "metal", "fx", "world_index", "yield"],
+ "formats": {
+  "index": {"prefix": "", "suffix": "", "decimals": 0},
+  "aed": {"prefix": "AED ", "suffix": "", "decimals": 2},
+  "usd": {"prefix": "$", "suffix": "", "decimals": 2},
+  "usd0": {"prefix": "$", "suffix": "", "decimals": 0},
+  "pct": {"prefix": "", "suffix": "%", "decimals": 2},
+  "fx3": {"prefix": "", "suffix": "", "decimals": 3},
+  "fx4": {"prefix": "", "suffix": "", "decimals": 4},
+  "num2": {"prefix": "", "suffix": "", "decimals": 2}
+ },
+ "items": [
+  {"symbol": "DFMGI.AE", "label": "DFM INDEX", "group": "gulf_index", "tier": 3, "format": "index"},
+  {"symbol": "FADGI.FGI", "label": "ADX INDEX", "group": "gulf_index", "tier": 3, "format": "index"},
+  {"symbol": "^TASI.SR", "label": "TADAWUL", "group": "gulf_index", "tier": 3, "format": "index"},
+
+  {"symbol": "EMAAR.AE", "label": "EMAAR", "group": "uae_share", "tier": 3, "format": "aed"},
+  {"symbol": "EMAARDEV.AE", "label": "EMAAR DEV", "group": "uae_share", "tier": 3, "format": "aed"},
+  {"symbol": "DEYAAR.AE", "label": "DEYAAR", "group": "uae_share", "tier": 3, "format": "aed"},
+  {"symbol": "UPP.AE", "label": "UNION PROPERTIES", "group": "uae_share", "tier": 3, "format": "aed"},
+  {"symbol": "EMIRATESNBD.AE", "label": "EMIRATES NBD", "group": "uae_share", "tier": 3, "format": "aed"},
+  {"symbol": "DIB.AE", "label": "DIB", "group": "uae_share", "tier": 3, "format": "aed"},
+  {"symbol": "SALIK.AE", "label": "SALIK", "group": "uae_share", "tier": 3, "format": "aed"},
+  {"symbol": "DEWA.AE", "label": "DEWA", "group": "uae_share", "tier": 3, "format": "aed"},
+  {"symbol": "DFM.AE", "label": "DFM PJSC", "group": "uae_share", "tier": 3, "format": "aed"},
+
+  {"symbol": "BZ=F", "label": "BRENT", "group": "oil", "tier": 4, "format": "usd"},
+  {"symbol": "CL=F", "label": "WTI", "group": "oil", "tier": 4, "format": "usd"},
+  {"symbol": "NG=F", "label": "NATURAL GAS", "group": "oil", "tier": 4, "format": "usd"},
+
+  {"symbol": "GC=F", "label": "GOLD", "group": "metal", "tier": 4, "format": "usd0"},
+  {"symbol": "SI=F", "label": "SILVER", "group": "metal", "tier": 4, "format": "usd"},
+  {"symbol": "HG=F", "label": "COPPER", "group": "metal", "tier": 4, "format": "usd"},
+
+  {"symbol": "DX-Y.NYB", "label": "DOLLAR INDEX", "group": "fx", "tier": 4, "format": "num2"},
+  {"symbol": "AED=X", "label": "USD/AED", "group": "fx", "tier": 4, "format": "fx4", "fallback_currency": "usd", "change_decimals": 2},
+  {"symbol": "GBPAED=X", "label": "GBP/AED", "group": "fx", "tier": 4, "format": "fx3", "fallback_currency": "gbp", "change_decimals": 2},
+  {"symbol": "EURAED=X", "label": "EUR/AED", "group": "fx", "tier": 4, "format": "fx3", "fallback_currency": "eur", "change_decimals": 2},
+  {"symbol": "INRAED=X", "label": "INR/AED", "group": "fx", "tier": 4, "format": "fx4", "fallback_currency": "inr", "change_decimals": 2},
+  {"source": "currency-api", "currency": "cny", "label": "CNY/AED", "group": "fx", "tier": 4, "format": "fx4", "change_decimals": 2},
+  {"source": "currency-api", "currency": "rub", "label": "RUB/AED", "group": "fx", "tier": 4, "format": "fx4", "change_decimals": 2},
+
+  {"symbol": "^GSPC", "label": "S&P 500", "group": "world_index", "tier": 4, "format": "index"},
+  {"symbol": "^FTSE", "label": "FTSE 100", "group": "world_index", "tier": 4, "format": "index"},
+  {"symbol": "^NSEI", "label": "NIFTY 50", "group": "world_index", "tier": 4, "format": "index"},
+  {"symbol": "^HSI", "label": "HANG SENG", "group": "world_index", "tier": 4, "format": "index"},
+
+  {"symbol": "^TNX", "label": "US 10-YEAR", "group": "yield", "tier": 4, "format": "pct", "change": "bp"}
+ ]
+}
