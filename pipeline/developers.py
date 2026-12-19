@@ -764,10 +764,10 @@ def collect() -> dict:
                 continue
             if GUIDE.search(text) or not _relevant(text, it["url"], d):
                 continue
-            pool.append({"tag": d["tag"], "text": text, "source": name, "via": "site", "url": it["url"],
+            pool.append({"tag": d["tag"], "text": text, "source": name, "dev": name, "via": "site", "url": it["url"],
                          "date": iso(it["date"]), "kind": kind_of(text), "_ts": it["date"].timestamp()})
         for it in tube.get(name, {}).get("items", []) + news.get(name, {}).get("items", []):
-            pool.append({"tag": d["tag"], "text": it["title"], "source": name, "via": it["via"], "url": it["url"],
+            pool.append({"tag": d["tag"], "text": it["title"], "source": name, "dev": name, "via": it["via"], "url": it["url"],
                          "date": iso(it["date"]), "kind": kind_of(it["title"]), "_ts": it["date"].timestamp()})
 
     kept = _dedupe(pool, by_name)

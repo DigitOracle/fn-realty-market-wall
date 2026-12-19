@@ -370,11 +370,11 @@ def new_projects(con, limit: int = 6) -> list[dict]:
         if community:
             txt += f" in {nice_case(community)}"
         out.append({"tag": "NEW PROJECT", "text": txt + f", registered with DLD {seen:%d %b}",
-                    "date": f"{seen}T12:00+04:00", "kind": "project", "source": "DLD"})
+                    "date": f"{seen}T12:00+04:00", "kind": "project", "source": "DLD", "dev": dev_name})
     for proj, dev, when, units in con.execute("""
         SELECT project_name, developer, launch_date, planned_units FROM announced.launch_truth
         WHERE status='coming_soon' AND launch_date >= current_date ORDER BY launch_date LIMIT 4""").fetchall():
         txt = nice_case(proj) + ("" if " by " in proj.lower() else f" by {brand_name(dev)}") + (f", {units:,} units" if units else "")
         out.append({"tag": "COMING SOON", "text": txt + f", expected {when:%b %Y}", "date": None, "kind": "project",
-                    "source": "Launch radar"})
+                    "source": "Launch radar", "dev": brand_name(dev)})
     return out

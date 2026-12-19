@@ -1,5 +1,5 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-19",
  "as_of": "2026-12-15",
  "hours": [
   "lead-al-jaddaf-off-plan-2026-12-13",
@@ -11,18 +11,18 @@
   "lead-al-jaddaf-off-plan-2026-12-13",
   "lead-al-jaddaf-off-plan-2026-12-13",
   "lead-al-jaddaf-off-plan-2026-12-13",
-  "lead-al-jaddaf-off-plan-2026-12-13",
-  "lead-al-jaddaf-off-plan-2026-12-13",
-  "lead-al-jaddaf-off-plan-2026-12-13",
-  "lead-al-jaddaf-off-plan-2026-12-13",
-  "lead-al-jaddaf-off-plan-2026-12-13",
-  "lead-al-jaddaf-off-plan-2026-12-13",
-  "lead-al-jaddaf-off-plan-2026-12-13",
-  "lead-al-jaddaf-off-plan-2026-12-13",
-  "lead-al-jaddaf-off-plan-2026-12-13",
-  "lead-al-jaddaf-off-plan-2026-12-13",
-  "lead-al-jaddaf-off-plan-2026-12-13",
-  "news-e934846370",
+  "news-60b315d267",
+  "mover-al-rowaiyah-off-plan-2026-12-13",
+  "life-3d81162571",
+  "rents-creek-harbour-2026-12-13",
+  "news-7fa8286ef7",
+  "rents-al-murqabat-2026-12-13",
+  "news-1e4a494fc5",
+  "life-a47ca2891c",
+  "dev-33dc7d43ab",
+  "mover-production-city-off-plan-2026-12-13",
+  "life-56c783ffdf",
+  "citywide-price-per-sq-ft-2026-12-13",
   "lead-al-jaddaf-off-plan-2026-12-13",
   "lead-al-jaddaf-off-plan-2026-12-13",
   "lead-al-jaddaf-off-plan-2026-12-13",
@@ -39,11 +39,11 @@
   "mover-al-rowaiyah-off-plan-2026-12-13",
   "life-3d81162571",
   "rents-creek-harbour-2026-12-13",
-  "news-4fb3b92822",
+  "news-7fa8286ef7",
   "rents-al-murqabat-2026-12-13",
   "news-1e4a494fc5",
   "life-a47ca2891c",
-  "news-67ae5e5e69",
+  "dev-33dc7d43ab",
   "mover-production-city-off-plan-2026-12-13",
   "life-56c783ffdf",
   "citywide-price-per-sq-ft-2026-12-13",
@@ -116,7 +116,7 @@
    "icon": "d-buildings",
    "area": null,
    "photo_topic": "skyline",
-   "score": 88.2,
+   "score": 86.1,
    "photo": {
     "file": "img/topics/skyline.jpg",
     "credit": "Photo: Qsync via Google Maps"
@@ -186,7 +186,7 @@
    "icon": "d-sun-horizon",
    "area": null,
    "photo_topic": "skyline",
-   "score": 64.5,
+   "score": 64.2,
    "youtube": null,
    "developer": "Curly Tales",
    "photo": {
@@ -229,36 +229,36 @@
     "credit": "Photo: Ni ko via Google Maps"
    }
   },
-  "news-4fb3b92822": {
-   "id": "news-4fb3b92822",
+  "news-7fa8286ef7": {
+   "id": "news-7fa8286ef7",
    "kind": "news",
    "topic": "shipping",
    "group": "energy",
-   "headline": "Eight nations call for end to attacks on commercial shipping after talks in Berlin",
+   "headline": "Yemen's Houthis say they targeted energy facilities across Saudi Arabia",
    "source": "Reuters",
-   "published": "2026-12-18T21:33+04:00",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPd0tkWDgwcWFjV29qMDIyclZCM0RhQWt4MEZuV2lRZGxrOUp5YmlwYndPVWswaV9lUGl3Njc2U3NCTUZENTVvdXdad1FkQzYtZ1BITWhuLUZHd01FOWx6VFZTQ1BxYjkxSVlQazA4VERORExLNE01T0t6M0NhSnVCcUtVQ0I4a1BVYW5KS2tZSFNRWElreGhKRnoyeU1tV21RTjlhWDRR?oc=5",
-   "dek": "Brent crude is at $87.76, down 2.1% in the latest session and up 3.5% over the past week. In Dubai, the DFM index is unchanged on the day and Emaar shares are up 0.8%.",
+   "published": "2026-12-19T01:33+04:00",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUW5wRElJS0ZhZ2RVMjVEdThDZVhKY2JybUxoTjBnRUZXcVFYYWRsSlB2YTZCay10TW0zaVZHN08zUlZxcDYzRVdoYnpRNGRzR3RxT2dFaFJnRlpKc1A5ZjdjLU9xZWRBNXo0alUxNll1MjRmZVRkaVVDV1lkTjlkcjVIcjFwcVdzcWtpb1hvcVZjZGJJSWJmOHZhNDlhSkxqRndfVXZ6Y2pPSlJ1aE43OS1WT0xnbVVxVUswOUc4c0Nudw?oc=5",
+   "dek": "Brent crude is at $88.23, down 1.6% in the latest session and up 4.1% over the past week. In Dubai, the DFM index is unchanged on the day and Emaar shares are up 0.8%.",
    "figs": [
     {
-     "value": "$87.76",
+     "value": "$88.23",
      "label": "Brent crude"
     },
     {
-     "value": "−2.1%",
+     "value": "−1.6%",
      "label": "Brent, latest session"
     },
     {
-     "value": "+3.5%",
+     "value": "+4.1%",
      "label": "Brent, past week"
     }
    ],
    "place_title": "Brent crude",
-   "place_sub": "$87.76 · +3.5% THIS WEEK",
+   "place_sub": "$88.23 · +4.1% THIS WEEK",
    "icon": "d-drop",
    "area": null,
    "photo_topic": "port",
-   "score": 76.1,
+   "score": 75.7,
    "photo": {
     "file": "img/topics/port.jpg",
     "credit": "Photo: Shabeer Hydrod via Google Maps"
@@ -325,7 +325,7 @@
    "icon": "d-map-pin",
    "area": "Dubai South",
    "photo_topic": null,
-   "score": 72.5,
+   "score": 70.5,
    "photo": {
     "file": "img/areas/dubai-south.jpg",
     "credit": "Photo: Amir Maljai via Google Maps"
@@ -360,7 +360,7 @@
    "icon": "d-sun-horizon",
    "area": null,
    "photo_topic": "tourism",
-   "score": 61.6,
+   "score": 61.4,
    "youtube": null,
    "developer": "FIVB",
    "photo": {
@@ -368,39 +368,37 @@
     "credit": "Photo: Sieber Christoph via Google Maps"
    }
   },
-  "news-67ae5e5e69": {
-   "id": "news-67ae5e5e69",
+  "dev-33dc7d43ab": {
+   "id": "dev-33dc7d43ab",
    "kind": "news",
-   "topic": "rates",
-   "group": "rates",
-   "headline": "UAE residents face higher loan costs as Fed rate hikes loom in January",
-   "source": "Khaleej Times",
-   "published": "2026-12-17T16:23+04:00",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQc3NCRHlTZERXVWM3OURFTlNfelhEWlhlNDhVV2ctQnhIUXNzUWRzWlVWbmpVREpyRHp0dmNyTGN5dmtpNS0xY05veFc3T3NDQXRpeW1IQXBXWlBZZTdzR2ktc3dUMzNBb2paRWhWYUotQXRRLU1CaktuVWNKNWhQY3o4c0g0cEg0NWw3TGU2ZTdoMS1ObEJzU2lqc2RSaFZNZUtkZGExaEc5WHpK0gG0AUFVX3lxTE9icEcySUN2OUloc092dW40YU1JeUdobkJkNDk3NUhETmc1eXlVWkg5ajFENW5RaDg2blBlSjJIdXpmRkZPMWIxTmloLVk3RWVBSXYyMFFzM3JGWC1NUmMzdGhCd0xiLWhMRmpfbmxockhmX2pRVzUtRXdLQkVfdk1IdEphVUJxNGZTbkh1QjBMU3NLcVJtNmVvZkk2UHhST3hvNkZ5Zi1jSW9mZHNvQmIzdnVzbw?oc=5",
-   "dek": "Dubai buyers registered 869 mortgages in the week to 13 Dec, down 11.3% on the week of 23 Nov. The US 10-year Treasury yield is 4.98%, up 10 bp over the past week.",
+   "topic": "launch",
+   "group": "dev:imtiaz",
+   "headline": "Unveiling Our Latest Waterfront Development in Meydan – Chavelle by Imtiaz",
+   "source": "Imtiaz on YouTube",
+   "published": "2026-12-18T17:00+04:00",
+   "url": "https://www.youtube.com/watch?v=nNOAkaLhonY",
+   "dek": "Imtiaz sold AED 44.3M of property across 23 DLD-registered deals in the week to 13 Dec.",
    "figs": [
     {
-     "value": "869",
-     "label": "Mortgages"
+     "value": "44.3M",
+     "label": "AED sold by Imtiaz"
     },
     {
-     "value": "−11.3%",
-     "label": "Change vs wk of 23 Nov"
-    },
-    {
-     "value": "4.98%",
-     "label": "US 10-year yield"
+     "value": "23",
+     "label": "Imtiaz sales"
     }
    ],
-   "place_title": "Mortgages",
-   "place_sub": "869 · −11.3% ON THE WEEK",
-   "icon": "d-bank",
+   "place_title": "Imtiaz",
+   "place_sub": "NEW LAUNCH",
+   "icon": "d-crane",
    "area": null,
-   "photo_topic": "rates",
-   "score": 70.9,
+   "photo_topic": "construction",
+   "score": 70.0,
+   "youtube": "https://www.youtube.com/watch?v=nNOAkaLhonY",
+   "developer": "Imtiaz",
    "photo": {
-    "file": "img/topics/rates.jpg",
-    "credit": "Photo: Jonny CH via Google Maps"
+    "file": "img/launches/nNOAkaLhonY.jpg",
+    "credit": "Image: Imtiaz on YouTube"
    }
   },
   "mover-production-city-off-plan-2026-12-13": {
@@ -467,7 +465,7 @@
    "icon": "d-sun-horizon",
    "area": null,
    "photo_topic": "creek",
-   "score": 61.2,
+   "score": 60.9,
    "youtube": null,
    "developer": "What's On",
    "photo": {
@@ -505,41 +503,6 @@
    "photo_topic": "skyline",
    "score": 39.0,
    "date": "2026-12-13",
-   "photo": {
-    "file": "img/topics/skyline.jpg",
-    "credit": "Photo: Qsync via Google Maps"
-   }
-  },
-  "news-e934846370": {
-   "id": "news-e934846370",
-   "kind": "news",
-   "topic": "property",
-   "group": "city",
-   "headline": "Dubai luxury villa resale prices hold steady at Dh16 million despite fall in transactions",
-   "source": "Khaleej Times",
-   "published": "2026-12-18T10:54+04:00",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOcmcwaTlSSFRKTG9zR1YtQXl1ZHFUNG01NUMxcXhJYTJoUzR4OVVMMG1jVXFRanRyeWRjRVJIQ3lkWWN1WVlJX2pFMFdGblIwaDNvclBSRGxOVzlCcnRjT1FPLTN6VHhPMXdobFVldVozYWNlZS1mVGRPcEJaVDU3b3l0dzB0emU3eUk4X1NQTWJnYVdtZ3JrQjVQaDd3TzkxR1pEa1l1bWZVSmFibUhKVHpxLTJsVFNkLTZUUWUxeDlJbU1HeHfSAc4BQVVfeXFMUFZXMjJDUTdMSUhoMXVsbGJNc1JpUkZRSTVnWmtUQ0wwcXhma1pTQWVvUVhVdFRkYmh1ZTVfRkhsby1ZV1NEMjdFR0pQcVFiMWY3V3lhempBOFNnS0NaWFY1Q0RmcWRDWnEwbm9vb0FvNTRUbGgyWVp4Qk5DVURfOWlzLUU5eHVXNGtMbGF1anR1UHJsTmRubmp6WDRac0ktc3F5SFU4Q1VMMUw2U3lzWXF4NEdiZzhrWFRJWGdtMzZvTHNabEI5LVhfbFdaQlE?oc=5",
-   "dek": "Dubai recorded 237 villa sales in the week to 13 Dec, up 8.7% on the week of 23 Nov, at a typical AED 2,019 per sq ft. Across all homes, 2,697 sales were registered.",
-   "figs": [
-    {
-     "value": "237",
-     "label": "Villa sales"
-    },
-    {
-     "value": "+8.7%",
-     "label": "Change vs wk of 23 Nov"
-    },
-    {
-     "value": "2,019",
-     "label": "AED per sq ft"
-    }
-   ],
-   "place_title": "Dubai",
-   "place_sub": "237 VILLA SALES · +8.7%",
-   "icon": "d-buildings",
-   "area": null,
-   "photo_topic": "skyline",
-   "score": 84.7,
    "photo": {
     "file": "img/topics/skyline.jpg",
     "credit": "Photo: Qsync via Google Maps"

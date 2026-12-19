@@ -123,7 +123,7 @@ def latest_band(news: list, devs: list, projects: list, tier: int, life: list | 
         seen.add(key)
         out.append({"tag": (item.get("tag") or item.get("source") or "").upper()[:22], "text": item["text"],
                     "kind": item.get("kind") or item.get("topic") or "news", "date": item.get("date"),
-                    "via": item.get("via"), "theme": item.get("theme"),
+                    "via": item.get("via"), "theme": item.get("theme"), "dev": item.get("dev"),
                     "url": item.get("url") if str(item.get("url", "")).startswith("https://") else None})
     return out[:60]
 
@@ -200,6 +200,11 @@ def build(tier: int = 4) -> dict:
     }
     snap["status"]["top"] = {"ok": bool(top), "error": top_error or prop.get("story_candidates_error"),
                              "stories": (top or {}).get("pool", 0)}
+    try:                             # developer logos, from public/img/logos (fetched on this PC by pipeline/logos.py)
+        import logos
+        logos.attach(snap)
+    except Exception as e:           # no logos: the page shows initials
+        print("  logos FAILED:", f"{type(e).__name__}: {e}", flush=True)
     # Keep each collector's last good output so a failed run can fall back to it.
     save_json(RAW, {**prev, **{name: r["data"] for name, r in res.items() if r["ok"]}})
     save_json(SNAPSHOT, snap)

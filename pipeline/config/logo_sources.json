@@ -1,0 +1,38 @@
+{
+  "_note": "Read by pipeline/logos.py. urls: a logo for a brand DLD has none for (its own website). skip: brands whose DLD image is a photo or a typed name, not a logo (checked by eye on the contact sheet, 18 Dec 2026). alias: a ticker name -> the brand name the logo is filed under. Dubai Holding is filed under Jumeirah Hills because DLD gives that entity the Dubai Holding logo.",
+  "urls": {
+    "Sobha": "https://www.sobharealty.com/themes/sobha_uplift/images/footer-logo-v2.svg",
+    "Binghatti": "https://binghattiweb.imgix.net/logo.svg",
+    "Reportage": "https://reportagegroup.com/wp-content/themes/reportage/src/img/footer-logo.svg",
+    "Arada": "https://www.arada.com/wp-content/themes/arada-2022/assets/images/arada-logo.svg",
+    "H&H": "https://cdn.prod.website-files.com/659fbf11b07c7a18d54a6cf9/659fce73d6013e316bdd7e36_HH-logo.svg",
+    "Tiger Properties": "https://www.tigergroup.ae/img/tigergroup-logo.png"
+  },
+  "skip": [
+    "SRG Real Estate Developer",
+    "Swiss Tower",
+    "Emirates PV Dubai",
+    "Al Aseel Investments",
+    "Dubai Sports City",
+    "Park 1",
+    "JAG",
+    "Gulf Land Property Developers",
+    "B N H Real Estate Developer",
+    "Al Helal Al Zahaby",
+    "Time Properties"
+  ],
+  "alias": {
+    "International City": "Nakheel",
+    "JGE Real Estate": "Jumeirah Golf Estates",
+    "Dubai Holding": "Jumeirah Hills",
+    "Samana": "Samana International",
+    "Dubai South Properties": "Dubai South",
+    "Iman Developers": "Iman",
+    "Palma Holding": "Palma",
+    "Peninsula": "H&H",
+    "Eden Hills": "H&H",
+    "Al Habtoor": "Al Habtoor City Br. of Dubai National Investment",
+    "Bloom Holding": "Bloom Heights Properties",
+    "JGE": "Jumeirah Golf Estates"
+  }
+}
