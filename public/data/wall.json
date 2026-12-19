@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T04:42+04:00",
+ "generated_at": "2026-12-19T06:40+04:00",
  "tier": 4,
  "as_of": "2026-12-15",
  "weekday": "Tuesday",
@@ -144,7 +144,7 @@
    },
    {
     "start": "2026-12-19T13:00+04:00",
-    "id": "news-7fa8286ef7"
+    "id": "news-4fb3b92822"
    },
    {
     "start": "2026-12-19T14:00+04:00",
@@ -152,7 +152,7 @@
    },
    {
     "start": "2026-12-19T15:00+04:00",
-    "id": "news-1e4a494fc5"
+    "id": "dev-33dc7d43ab"
    },
    {
     "start": "2026-12-19T16:00+04:00",
@@ -160,7 +160,7 @@
    },
    {
     "start": "2026-12-19T17:00+04:00",
-    "id": "dev-33dc7d43ab"
+    "id": "news-1e4a494fc5"
    },
    {
     "start": "2026-12-19T18:00+04:00",
@@ -196,7 +196,7 @@
    },
    {
     "start": "2026-12-20T13:00+04:00",
-    "id": "news-7fa8286ef7"
+    "id": "news-4fb3b92822"
    },
    {
     "start": "2026-12-20T14:00+04:00",
@@ -204,7 +204,7 @@
    },
    {
     "start": "2026-12-20T15:00+04:00",
-    "id": "news-1e4a494fc5"
+    "id": "dev-33dc7d43ab"
    },
    {
     "start": "2026-12-20T16:00+04:00",
@@ -212,7 +212,7 @@
    },
    {
     "start": "2026-12-20T17:00+04:00",
-    "id": "dev-33dc7d43ab"
+    "id": "news-1e4a494fc5"
    },
    {
     "start": "2026-12-20T18:00+04:00",
@@ -296,7 +296,7 @@
     "icon": "d-buildings",
     "area": null,
     "photo_topic": "skyline",
-    "score": 86.1,
+    "score": 85.3,
     "photo": {
      "file": "img/topics/skyline.jpg",
      "credit": "Photo: Qsync via Google Maps"
@@ -366,7 +366,7 @@
     "icon": "d-sun-horizon",
     "area": null,
     "photo_topic": "skyline",
-    "score": 64.2,
+    "score": 64.1,
     "youtube": null,
     "developer": "Curly Tales",
     "photo": {
@@ -409,15 +409,15 @@
      "credit": "Photo: Ni ko via Google Maps"
     }
    },
-   "news-7fa8286ef7": {
-    "id": "news-7fa8286ef7",
+   "news-4fb3b92822": {
+    "id": "news-4fb3b92822",
     "kind": "news",
     "topic": "shipping",
     "group": "energy",
-    "headline": "Yemen's Houthis say they targeted energy facilities across Saudi Arabia",
+    "headline": "Eight nations call for end to attacks on commercial shipping after talks in Berlin",
     "source": "Reuters",
-    "published": "2026-12-19T01:33+04:00",
-    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUW5wRElJS0ZhZ2RVMjVEdThDZVhKY2JybUxoTjBnRUZXcVFYYWRsSlB2YTZCay10TW0zaVZHN08zUlZxcDYzRVdoYnpRNGRzR3RxT2dFaFJnRlpKc1A5ZjdjLU9xZWRBNXo0alUxNll1MjRmZVRkaVVDV1lkTjlkcjVIcjFwcVdzcWtpb1hvcVZjZGJJSWJmOHZhNDlhSkxqRndfVXZ6Y2pPSlJ1aE43OS1WT0xnbVVxVUswOUc4c0Nudw?oc=5",
+    "published": "2026-12-18T21:33+04:00",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPd0tkWDgwcWFjV29qMDIyclZCM0RhQWt4MEZuV2lRZGxrOUp5YmlwYndPVWswaV9lUGl3Njc2U3NCTUZENTVvdXdad1FkQzYtZ1BITWhuLUZHd01FOWx6VFZTQ1BxYjkxSVlQazA4VERORExLNE01T0t6M0NhSnVCcUtVQ0I4a1BVYW5KS2tZSFNRWElreGhKRnoyeU1tV21RTjlhWDRR?oc=5",
     "dek": "Brent crude is at $88.23, down 1.6% in the latest session and up 4.1% over the past week. In Dubai, the DFM index is unchanged on the day and Emaar shares are up 0.8%.",
     "figs": [
      {
@@ -438,7 +438,7 @@
     "icon": "d-drop",
     "area": null,
     "photo_topic": "port",
-    "score": 75.7,
+    "score": 73.2,
     "photo": {
      "file": "img/topics/port.jpg",
      "credit": "Photo: Shabeer Hydrod via Google Maps"
@@ -476,39 +476,37 @@
     "date": "2026-12-13",
     "photo": null
    },
-   "news-1e4a494fc5": {
-    "id": "news-1e4a494fc5",
+   "dev-33dc7d43ab": {
+    "id": "dev-33dc7d43ab",
     "kind": "news",
-    "topic": "projects",
-    "group": "area:Dubai South",
-    "headline": "ZāZEN Signs Construction Letter Of Intent For Dubai South Project",
-    "source": "Construction Business News ME",
-    "published": "2026-12-18T10:38+04:00",
-    "url": "https://www.cbnme.com/news/zazen-signs-construction-letter-of-intent-for-dubai-south-project/",
-    "dek": "Dubai South recorded 87 property sales in the week to 13 Dec, 93% of them off-plan, down 29.8% on the week of 23 Nov. Homes there sold for a typical AED 1,665 per sq ft.",
+    "topic": "launch",
+    "group": "dev:imtiaz",
+    "headline": "Unveiling Our Latest Waterfront Development in Meydan – Chavelle by Imtiaz",
+    "source": "Imtiaz on YouTube",
+    "published": "2026-12-18T17:00+04:00",
+    "url": "https://www.youtube.com/watch?v=nNOAkaLhonY",
+    "dek": "Imtiaz sold AED 44.3M of property across 23 DLD-registered deals in the week to 13 Dec.",
     "figs": [
      {
-      "value": "87",
-      "label": "Sales"
+      "value": "44.3M",
+      "label": "AED sold by Imtiaz"
      },
      {
-      "value": "93%",
-      "label": "Bought off-plan"
-     },
-     {
-      "value": "−29.8%",
-      "label": "Change vs wk of 23 Nov"
+      "value": "23",
+      "label": "Imtiaz sales"
      }
     ],
-    "place_title": "Dubai South",
-    "place_sub": "87 SALES · 93% OFF-PLAN",
-    "icon": "d-map-pin",
-    "area": "Dubai South",
-    "photo_topic": null,
-    "score": 70.5,
+    "place_title": "Imtiaz",
+    "place_sub": "NEW LAUNCH",
+    "icon": "d-crane",
+    "area": null,
+    "photo_topic": "construction",
+    "score": 69.8,
+    "youtube": "https://www.youtube.com/watch?v=nNOAkaLhonY",
+    "developer": "Imtiaz",
     "photo": {
-     "file": "img/areas/dubai-south.jpg",
-     "credit": "Photo: Amir Maljai via Google Maps"
+     "file": "img/launches/nNOAkaLhonY.jpg",
+     "credit": "Image: Imtiaz on YouTube"
     }
    },
    "life-a47ca2891c": {
@@ -540,7 +538,7 @@
     "icon": "d-sun-horizon",
     "area": null,
     "photo_topic": "tourism",
-    "score": 61.4,
+    "score": 61.2,
     "youtube": null,
     "developer": "FIVB",
     "photo": {
@@ -548,37 +546,39 @@
      "credit": "Photo: Sieber Christoph via Google Maps"
     }
    },
-   "dev-33dc7d43ab": {
-    "id": "dev-33dc7d43ab",
+   "news-1e4a494fc5": {
+    "id": "news-1e4a494fc5",
     "kind": "news",
-    "topic": "launch",
-    "group": "dev:imtiaz",
-    "headline": "Unveiling Our Latest Waterfront Development in Meydan – Chavelle by Imtiaz",
-    "source": "Imtiaz on YouTube",
-    "published": "2026-12-18T17:00+04:00",
-    "url": "https://www.youtube.com/watch?v=nNOAkaLhonY",
-    "dek": "Imtiaz sold AED 44.3M of property across 23 DLD-registered deals in the week to 13 Dec.",
+    "topic": "projects",
+    "group": "area:Dubai South",
+    "headline": "ZāZEN Signs Construction Letter Of Intent For Dubai South Project",
+    "source": "Construction Business News ME",
+    "published": "2026-12-18T10:38+04:00",
+    "url": "https://www.cbnme.com/news/zazen-signs-construction-letter-of-intent-for-dubai-south-project/",
+    "dek": "Dubai South recorded 87 property sales in the week to 13 Dec, 93% of them off-plan, down 29.8% on the week of 23 Nov. Homes there sold for a typical AED 1,665 per sq ft.",
     "figs": [
      {
-      "value": "44.3M",
-      "label": "AED sold by Imtiaz"
+      "value": "87",
+      "label": "Sales"
      },
      {
-      "value": "23",
-      "label": "Imtiaz sales"
+      "value": "93%",
+      "label": "Bought off-plan"
+     },
+     {
+      "value": "−29.8%",
+      "label": "Change vs wk of 23 Nov"
      }
     ],
-    "place_title": "Imtiaz",
-    "place_sub": "NEW LAUNCH",
-    "icon": "d-crane",
-    "area": null,
-    "photo_topic": "construction",
-    "score": 70.0,
-    "youtube": "https://www.youtube.com/watch?v=nNOAkaLhonY",
-    "developer": "Imtiaz",
+    "place_title": "Dubai South",
+    "place_sub": "87 SALES · 93% OFF-PLAN",
+    "icon": "d-map-pin",
+    "area": "Dubai South",
+    "photo_topic": null,
+    "score": 69.6,
     "photo": {
-     "file": "img/launches/nNOAkaLhonY.jpg",
-     "credit": "Image: Imtiaz on YouTube"
+     "file": "img/areas/dubai-south.jpg",
+     "credit": "Photo: Amir Maljai via Google Maps"
     }
    },
    "mover-production-city-off-plan-2026-12-13": {
@@ -645,7 +645,7 @@
     "icon": "d-sun-horizon",
     "area": null,
     "photo_topic": "creek",
-    "score": 60.9,
+    "score": 60.8,
     "youtube": null,
     "developer": "What's On",
     "photo": {
@@ -829,14 +829,14 @@
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOUt2Wk9OeW54dkpPeklRa2RoSFhCZlFEUW94MllRSk9PblJScnBGOERoN1pncjZ6bUhpX29YdEctVllqelU4bVR5VmxJZHdpMGVheVpUSzE3OFNZa0MzV1dLUWMxb1MzR1o0NmJlOXNJNmd1X19ua1J2b0ZfZHhWa3A4cnRmaVpQRTdXZ0lqUU9GaVk0N0lZdzFpT1FGWGZHVXBaeVBRVzVOazDSAbABQVVfeXFMTkFwZzVYRDhZQXB3a3JCcFlDaXVwcHJoWUE1MlVpcm1WeHQ4WDZBYXdQWU9hby1jRHRtXzZJSXl5WGdYUVpZZXctOVBTUGgwbTE3U2Vrak5qMzdZRlFCdlA1THZYQW5sRVNPTmtFZ3Y5NGsya1VIRkxTWUVOTC03ZER3YW1nOHNZYzJnOGZqMW9KeHdzMno2VEIyUFlrYURoTFVYbDh6UlZuWFRMSmcyWVI?oc=5"
   },
   {
-   "tag": "REUTERS",
-   "text": "Yemen's Houthis say they targeted energy facilities across Saudi Arabia",
-   "kind": "shipping",
-   "date": "2026-12-19T01:33+04:00",
+   "tag": "GULF TODAY",
+   "text": "Luxury apartment in Dubai's La Mer sold for Dhs90 million",
+   "kind": "property",
+   "date": "2026-12-19T00:45+04:00",
    "via": null,
    "theme": null,
    "dev": null,
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUW5wRElJS0ZhZ2RVMjVEdThDZVhKY2JybUxoTjBnRUZXcVFYYWRsSlB2YTZCay10TW0zaVZHN08zUlZxcDYzRVdoYnpRNGRzR3RxT2dFaFJnRlpKc1A5ZjdjLU9xZWRBNXo0alUxNll1MjRmZVRkaVVDV1lkTjlkcjVIcjFwcVdzcWtpb1hvcVZjZGJJSWJmOHZhNDlhSkxqRndfVXZ6Y2pPSlJ1aE43OS1WT0xnbVVxVUswOUc4c0Nudw?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOLVBDOTB4YTllOG53VHMyeUhiYmttamExb1dDb1UzZUttRXAzUHFJRUU1VmZwcmRVTkZCVVVqWldLR2FpTWl4VTdvWnhGbVRWcm5kNnNMQ0NTMHhQRDZXSFZmNG13M3kxalJUenNNMGJ4TEhKQk56WHJ1UzR3RWt0ZXduMUs3TFBJWkMta0h1OVg1QlZYbkhtYlREUlYzUQ?oc=5"
   },
   {
    "tag": "IMTIAZ",
@@ -877,14 +877,14 @@
    }
   },
   {
-   "tag": "GULF TODAY",
-   "text": "Luxury apartment in Dubai's La Mer sold for Dhs90 million",
+   "tag": "ZAWYA",
+   "text": "UAE-based master developer Al Zorah approves $136mln budget for 2027",
    "kind": "property",
-   "date": "2026-12-19T00:45+04:00",
+   "date": "2026-12-18T21:59+04:00",
    "via": null,
    "theme": null,
    "dev": null,
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOLVBDOTB4YTllOG53VHMyeUhiYmttamExb1dDb1UzZUttRXAzUHFJRUU1VmZwcmRVTkZCVVVqWldLR2FpTWl4VTdvWnhGbVRWcm5kNnNMQ0NTMHhQRDZXSFZmNG13M3kxalJUenNNMGJ4TEhKQk56WHJ1UzR3RWt0ZXduMUs3TFBJWkMta0h1OVg1QlZYbkhtYlREUlYzUQ?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVVJqTk9xSmpNN1l6NGpENnJLUEdnc2JLdkVwaXpOaF9DMjhQTjBNNHQ3ME1UQ3lkTlpYanVrYmZNQzZ1ZlBnNHVBbzRIWVlENElZaGZKV2pBUzdocWxCXzhEQ2wyWVpQV0VuZUQ5TkxobEg3VlVlbHkweHNWZDJWaS1tQ1hVWUdSUW1qbDNBbTZ3NDRJWWNjbEhIS0pldDZtYmNBNlIycENYbllIZE4xVzZTNm5WRkl3aGtN?oc=5"
   },
   {
    "tag": "LOGISTICS MIDDLE EAST",
@@ -897,14 +897,14 @@
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeUNvcUtPSkRSSVQ4TDlKaV9QN3QxaHVSbDhfUEtXX21HcmR2bF9RZzNVNTEzQUE4WElUV3ZjaTQ4cHlqa0VtYV9RQnJMRzN1bk95cG9aYVdySzZBVzVlZ1pRRFBlV29QemRxRUt6YjJDMVZ6eUZ1djRaejBsLTRHeUpLV29sWmZqRV9PNXF5WGZSSUI4Y2RnT0VNYnhfcEhuMDJid1NMZzJOczJQ?oc=5"
   },
   {
-   "tag": "ZAWYA",
-   "text": "UAE-based master developer Al Zorah approves $136mln budget for 2027",
-   "kind": "property",
-   "date": "2026-12-18T21:59+04:00",
+   "tag": "MEED",
+   "text": "Dubai begins prequalification for Warsan treatment plant",
+   "kind": "projects",
+   "date": "2026-12-18T17:05+04:00",
    "via": null,
    "theme": null,
    "dev": null,
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVVJqTk9xSmpNN1l6NGpENnJLUEdnc2JLdkVwaXpOaF9DMjhQTjBNNHQ3ME1UQ3lkTlpYanVrYmZNQzZ1ZlBnNHVBbzRIWVlENElZaGZKV2pBUzdocWxCXzhEQ2wyWVpQV0VuZUQ5TkxobEg3VlVlbHkweHNWZDJWaS1tQ1hVWUdSUW1qbDNBbTZ3NDRJWWNjbEhIS0pldDZtYmNBNlIycENYbllIZE4xVzZTNm5WRkl3aGtN?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeTRvc0RucmZUSmZ3YkZ5eE1sbXVSNUxvMmlNT1d6Y3VGQVZiNE9wV1VCenRPall3Q2JxT05XeG1vemdYQVVjVEdNQWM1enNpdzl4YmlpMzVDMlBRUFVkSnN6cFJ3ZkdiSzF2cC05SkV1a29tQ3lqcXdXZkVNWldUU2tRSQ?oc=5"
   },
   {
    "tag": "EMAAR",
@@ -946,13 +946,13 @@
   },
   {
    "tag": "ZAWYA",
-   "text": "Dubai Municipality launches contractor prequalification for 500,000 m3/day wastewater treatment project",
-   "kind": "projects",
-   "date": "2026-12-18T21:37+04:00",
+   "text": "Mideast Stocks: UAE stocks slide as Iran strikes oil tankers and denies serious US talks",
+   "kind": "shipping",
+   "date": "2026-12-18T16:58+04:00",
    "via": null,
    "theme": null,
    "dev": null,
-   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQSWtVbXZIdmpMaDgtZWpZcmJDY2g0dmphQkllSFFFTTdVUUhLOEVoc3JoTzNwaDZab2Y0TEItMmlvS2trU2c5NTM5VFVPcDNWY2hrbjlQVXl2Rk5OSnR2Q1Z6WEpPQ2hwYmJkdWZQVERMX1Nhd2NjN0pBdmhlZmUyYUtRRHBRc0VoUXc1YzI1S2xoTDZCdk16TlBUTFFEYmtybTlYWE5pRVdPUFYwZW1oU2dMbEpwNTdoVExZVC1HRGJnUHdZUkh2MnpIeE10MUFPaXpxZFVXVnl1ZGpFT0h6c1NZbnVNcl9y?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOWjV0eE9Id0h6QW5aeHZVVTlicDhMQ1JwbGJvbGlHMjY1UXYwRC1QMlpEbkU2TTJPTzRhUEZBdlFWLU0wLWtBdTk2X3JaWFpUSC1ZRUdyUTRLdFpxc2xGSGQxYkRTbjMxU2V4UWl6VEM3Tm9CbmZNNXFGcUw5UXhRMkpRb1I0T3pSdUt5OWZRNF9NdVlwN05EUlBfYmJyNkowOVNhVkUxOWZsNHE4TExsMlhnWDVSekFPQXJJcUc4LTZWQnZ6RnVROGlmZ3V4T1Z4R0E?oc=5"
   },
   {
    "tag": "KHALEEJ TIMES",
@@ -965,14 +965,14 @@
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdzZEZWhLWDBneVpucVNkRTZNRTJldUdtRWRJOU9FZXJoWEhHLTZoMkhYWUxXaElyQ25NQW9SczFhbG9SU3ZxM0lVeWJBc1JLUjdnWF9HdWE2UVBaNDBJTFU3MU1QaEV5MWNDWldtX1Fod2huVUc5QzlDR00tejJNOTBTSVpRMDlENjVZc3RGUnJMbWh4NUHSAZ4BQVVfeXFMTXNaWlFYRHlUUExNa2RHOS1ublNpOUxlOTl2ZzN5V1B6eGtsZjRJc01OR2RxcnN2VkVmRmhtRDVKTWtzZzZadXBBRjlmY3FkeXVUc2ttRFZvbG1yelNDYU1XOTN6dmkxb1p5aUtHSlMwdjU3UHZycU4yNVQ2eVJfMzBCelRNOFNxR1VBZUZXMmlVZkhUQnlZVEY0aDZMU0E?oc=5"
   },
   {
-   "tag": "MEED",
-   "text": "Dubai begins prequalification for Warsan treatment plant",
-   "kind": "projects",
-   "date": "2026-12-18T17:05+04:00",
+   "tag": "CBNME",
+   "text": "ADNOC Signs Long-Term Agreement to Boost Financing Access for UAE SMEs",
+   "kind": "economy",
+   "date": "2026-12-18T14:14+04:00",
    "via": null,
    "theme": null,
    "dev": null,
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeTRvc0RucmZUSmZ3YkZ5eE1sbXVSNUxvMmlNT1d6Y3VGQVZiNE9wV1VCenRPall3Q2JxT05XeG1vemdYQVVjVEdNQWM1enNpdzl4YmlpMzVDMlBRUFVkSnN6cFJ3ZkdiSzF2cC05SkV1a29tQ3lqcXdXZkVNWldUU2tRSQ?oc=5"
+   "url": "https://www.cbnme.com/logistics-news/adnoc-signs-long-term-agreement-to-boost-financing-access-for-uae-smes/"
   },
   {
    "tag": "DAMAC",
@@ -1009,14 +1009,14 @@
    "url": null
   },
   {
-   "tag": "CBNME",
-   "text": "ADNOC Signs Long-Term Agreement to Boost Financing Access for UAE SMEs",
-   "kind": "economy",
-   "date": "2026-12-18T14:14+04:00",
+   "tag": "MEED",
+   "text": "Royal Development awards AED1bn Al-Reem Island contracts",
+   "kind": "projects",
+   "date": "2026-12-18T14:00+04:00",
    "via": null,
    "theme": null,
    "dev": null,
-   "url": "https://www.cbnme.com/logistics-news/adnoc-signs-long-term-agreement-to-boost-financing-access-for-uae-smes/"
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMkhOa3U2UWNtTkNYNGkwSlg1LXVzLTFlOGowUGx2ZExfVDhla2NPbjN2cURLb1ZUeG15YXJHYVB5bjFuSk5nSkc5QVFJNTAxc3ppdUJwV2ZNZGdaRUw3end0d1c2VEZKY0I0V0tsTzlyOVlRZUlKRy00M3NRSlpQVXpsSQ?oc=5"
   },
   {
    "tag": "TIME OUT DUBAI",
@@ -1141,14 +1141,14 @@
    }
   },
   {
-   "tag": "BLOOMBERG",
-   "text": "Abu Dhabi Royal's Firm Eyes 'Untapped Potential' in Venezuela Gold Mines",
-   "kind": "economy",
-   "date": "2026-12-18T22:20+04:00",
+   "tag": "THE NATIONAL",
+   "text": "'Should I invest in a studio or one-bedroom property unit in Dubai?'",
+   "kind": "property",
+   "date": "2026-12-18T21:47+04:00",
    "via": null,
    "theme": null,
    "dev": null,
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOc25Vc3NxUU5lZkRKYVRkTzdYaVhrRTdORVFCRWp1VWRLS2RtN21EV01qWF9ad2lwS0hMTDl1QlRnUGlCV093R0ZZOFU2UmJLcEdxbHN6b3RuUzlQTWlHcUNCdnFxQzZJRWluTGQyNHVNeG40b1dqZ3JnUHVUcVFvYWFrZE0ycjdza25XbW5HS2ZYUmlvWTBZd1gyVTVWVWkxVHZwSlJYSzZDSjBBN2R2aDQxdGpMYS1WdjMxWW93?oc=5"
+   "url": "https://www.thenationalnews.com/business/money/2026/12/18/dubai-property-buy-studio-one-bedroom/"
   },
   {
    "tag": "THE FILIPINO TIMES",
@@ -1162,13 +1162,13 @@
   },
   {
    "tag": "REUTERS",
-   "text": "US issues Iran-related sanctions targeting petroleum and petrochemical products trade",
-   "kind": "region",
-   "date": "2026-12-18T22:11+04:00",
+   "text": "Eight nations call for end to attacks on commercial shipping after talks in Berlin",
+   "kind": "shipping",
+   "date": "2026-12-18T21:33+04:00",
    "via": null,
    "theme": null,
    "dev": null,
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbmJPTjIxWmU2dDI3VzJOV2JURGM1TzZmdWJJVnZPZ1NMWWwxaGYzZm9sb3dDbHNHdTZHTWhhbXpYZmpFVHRMN0lsMXZxTWNRYUQ5NTYwNjdnSlNlOVo0cHBFMjNrNkt5bnQxZDZIbl9JUzFwSjE5NU1lWkJaSWJ1VE9sdmZ1aGZYVUtJNUFHaElrenFITDE1Y0VaeWE3UlBWb0F4Uncta2FXSkQ3RlNDYjdSRTl2MV9ScEQ1WVg2eVJSQ1R3ZjMwUA?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPd0tkWDgwcWFjV29qMDIyclZCM0RhQWt4MEZuV2lRZGxrOUp5YmlwYndPVWswaV9lUGl3Njc2U3NCTUZENTVvdXdad1FkQzYtZ1BITWhuLUZHd01FOWx6VFZTQ1BxYjkxSVlQazA4VERORExLNE01T0t6M0NhSnVCcUtVQ0I4a1BVYW5KS2tZSFNRWElreGhKRnoyeU1tV21RTjlhWDRR?oc=5"
   },
   {
    "tag": "AZIZI",
@@ -1205,14 +1205,14 @@
    "url": null
   },
   {
-   "tag": "THE NATIONAL",
-   "text": "'Should I invest in a studio or one-bedroom property unit in Dubai?'",
-   "kind": "property",
-   "date": "2026-12-18T21:47+04:00",
+   "tag": "NDTV PROFIT",
+   "text": "Brent Is Suddenly Eyeing $90 Again: What Drove Crude Oil's 5% Weekly Jump From Four-Month Low?",
+   "kind": "oil",
+   "date": "2026-12-18T17:57+04:00",
    "via": null,
    "theme": null,
    "dev": null,
-   "url": "https://www.thenationalnews.com/business/money/2026/12/18/dubai-property-buy-studio-one-bedroom/"
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOYVRlcENyNnVJMV82WV8zbW9fTHFQZmVYRExla3ZETWh2aWZMNlktenlqY0cyWENtdlp0ZTlqS1V0NTdlOVd6a1BaYnZGamdVa1VZTi1Oa1dNWkszYTZ1bUF0Wk5GU1dTd2ZMQkFIYkRmZ25Lem40bTBEVUwzcmppdXZMMjJ4STBEMzNxck0zUHo1RWlXMm9DbzVYdWtRNkpqX2g3dm1tX1lfcFZ3TFpxdk04V2hrOFBnZjRvQU9HaDh0YW9FaU81OWhJVDZhNU3SAdcBQVVfeXFMTlNtS3BJVV94Z0pBMzRRNW1VRWJMZFlVTWc4MTVMdlRnMFIxcUp1RTNTemFXWWljUmZLcDBmLVB1OW56TENIeDRudHNCNlV5cVJzal9OT01zcmlLTURHaGdXTThnR2ppNXhuOWlvRGdLUzZjWUxhZGpaTGNvMWJjTzZ0cm9BWjEyOGVjZjJkRUtlNHB2WVh0LWhvTGJwM2QxQU11dkJPM3M4cDQ1UzZ5V091dGxJd0tJZkQ3dnliMUtBQWxlM052RFJsbGFPZ3Rrdkx3TEUwOHc?oc=5"
   },
   {
    "tag": "FIVB",
@@ -1225,14 +1225,14 @@
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSGFQeVNjekNybklXeVA1UGNSSkhoUHpNbVg5QTB4OXljb2JPRGo5WHNMZU1BTzBZUU5IRmU4dVpobFJjRjNkelU0Q3VGVTNPVHNKS0FKaENiVnpKTU5BVV80azhWLU5Xa3VBcTcwc1JMYktMdFpzQlV5OEttMHJrZm00R0tabXFUQXZRNm1nVUg1NUE2TlUwX0VkRE5fLWtfWFFwejRyRlpJVFpoWHRPZWhEMkc2U2pQ?oc=5"
   },
   {
-   "tag": "REUTERS",
-   "text": "Eight nations call for end to attacks on commercial shipping after talks in Berlin",
-   "kind": "shipping",
-   "date": "2026-12-18T21:33+04:00",
+   "tag": "AL JAZEERA",
+   "text": "Why Iran is demanding compensation from five Arab countries over Iran war",
+   "kind": "region",
+   "date": "2026-12-18T17:42+04:00",
    "via": null,
    "theme": null,
    "dev": null,
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPd0tkWDgwcWFjV29qMDIyclZCM0RhQWt4MEZuV2lRZGxrOUp5YmlwYndPVWswaV9lUGl3Njc2U3NCTUZENTVvdXdad1FkQzYtZ1BITWhuLUZHd01FOWx6VFZTQ1BxYjkxSVlQazA4VERORExLNE01T0t6M0NhSnVCcUtVQ0I4a1BVYW5KS2tZSFNRWElreGhKRnoyeU1tV21RTjlhWDRR?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOT1czVC1fZ0VwSzZ0akFpb3o2Sno4ek16UWk2ZkVUVEVSd0V0VjV3V0dHZV9Xa1A2YXpGWTF4bEJlTUg0SV9SQ05PSTJ6c0FGMmNWdzA1VFpSX1o1SW1JNmlLdkJJM1AyZC1UbnBqaG9SY1dEZVZPcnRMZmFaTmRZNTFOckRFYXVXcHozZHVva0hDUWpaWFNrTFE2SnpHeFJiMnp4dEJ6NGt2SzhYaFRMYVJzYWFmZ9IBuwFBVV95cUxPQUU2WnNPcEh5UURVMDJDSlI4bjAwZWFYQldwOU9lenI2a0pRM1VHS3hYazZjdXltYnNBVDBpaHZtMDlsSjBFVTFPQk9kdHpBTE1DWmhRRF9CWDY0cEJWZlk4aEVpbm1hNnIxSUtUVE5KMERMWGhYZllXaE1aMEM4WVRVMUNhc3M5Z2FkY2pFOE9DNHg0WUN4c2ZLNlBNeGVJamZBYVhYTmJ6SFBGYlhkZV9JM0VMbWhCaVN3?oc=5"
   },
   {
    "tag": "MAF",
@@ -1273,14 +1273,14 @@
    }
   },
   {
-   "tag": "REUTERS",
-   "text": "Thai refiner Tipco seeks supply deal to import Venezuelan crude, sources say",
-   "kind": "oil",
-   "date": "2026-12-18T20:33+04:00",
+   "tag": "ZAWYA",
+   "text": "Saudi Alandalus Property secures $35mln Islamic facility from SAB",
+   "kind": "property",
+   "date": "2026-12-18T15:39+04:00",
    "via": null,
    "theme": null,
    "dev": null,
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQnlYLWFMOWctUXJQZzEtLXNSalUxNjF3TTBEY3lzbWZ3Ri1BQTU3akRCYkxkTko5dTNJbGJ3aUZyVVRTdjhkb0FLSzlUTkRieFctMV9YRnI1WXNYVExTUk9GN2F0dHNQR3RWclNpZzFyMTlOdHMxRld3NXJSUzk0ZlY1emMzMWctQnJlcTF1T29kTWpubjh3RkViTW1QRDR3cGlSY0s3bVR3ZUVtODF5WVpHbjctOFR1OHkwdkdFdmxXQQ?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdjBRQmVBVFBFcFpPM2xLRTBqaGpfMUx0Vm11d1pWYXMyN2VvdXAtRS0zYXBMN0VSa3REa3dram1IV1lBcndKdFFNMXE2VnJ3N1FtclVzZGtUMV9EcUFOU2pzdXFXRXVQUWhYNGYwQjhLT0gwaWJNWWdyV2ZmbnFBZWNXdDNrRnFhWXo3dzNBMndSVl9JVFR5a21YbDdJMWNaZS1YNHQtdXM?oc=5"
   },
   {
    "tag": "TIME OUT DUBAI",
@@ -1294,13 +1294,13 @@
   },
   {
    "tag": "ZAWYA",
-   "text": "Saudi Alandalus Property secures $35mln Islamic facility from SAB",
-   "kind": "property",
-   "date": "2026-12-18T15:39+04:00",
+   "text": "UAE's ADIB's rights shares to start trading on ADX from today",
+   "kind": "economy",
+   "date": "2026-12-18T13:51+04:00",
    "via": null,
    "theme": null,
    "dev": null,
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdjBRQmVBVFBFcFpPM2xLRTBqaGpfMUx0Vm11d1pWYXMyN2VvdXAtRS0zYXBMN0VSa3REa3dram1IV1lBcndKdFFNMXE2VnJ3N1FtclVzZGtUMV9EcUFOU2pzdXFXRXVQUWhYNGYwQjhLT0gwaWJNWWdyV2ZmbnFBZWNXdDNrRnFhWXo3dzNBMndSVl9JVFR5a21YbDdJMWNaZS1YNHQtdXM?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbFBMaWNUaDdNUGdLUFZLRXh6NFNYcTdOV0p1RV9GWlh0cnhYQjV1YjJOUjV0eEcwZjc4ak8wSUxGRkhmNzVvclpRbUpjOWNTRURJZGZuaEdZa1ZhQ0pwRmxGUzRCdGFfX1NrenFmSVo2LUgzeWx2X3ZVQmQ5LVRWN3AyUnNvbGxPZDJ6cVpKRWZnZjJMajB6SW1WSlk5Mklic0FYcE9WSkJsNmtB?oc=5"
   },
   {
    "tag": "OBJECT 1",
@@ -1310,7 +1310,11 @@
    "via": "youtube",
    "theme": null,
    "dev": "Object 1",
-   "url": "https://www.youtube.com/watch?v=Gx2FETtSRG8"
+   "url": "https://www.youtube.com/watch?v=Gx2FETtSRG8",
+   "logo": {
+    "file": "img/logos/object-one.png",
+    "ar": 3.84
+   }
   },
   {
    "tag": "COMING SOON",
@@ -1324,16 +1328,6 @@
   },
   {
    "tag": "MEED",
-   "text": "Royal Development awards AED1bn Al-Reem Island contracts",
-   "kind": "projects",
-   "date": "2026-12-18T14:00+04:00",
-   "via": null,
-   "theme": null,
-   "dev": null,
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMkhOa3U2UWNtTkNYNGkwSlg1LXVzLTFlOGowUGx2ZExfVDhla2NPbjN2cURLb1ZUeG15YXJHYVB5bjFuSk5nSkc5QVFJNTAxc3ppdUJwV2ZNZGdaRUw3end0d1c2VEZKY0I0V0tsTzlyOVlRZUlKRy00M3NRSlpQVXpsSQ?oc=5"
-  },
-  {
-   "tag": "MEED",
    "text": "Dubai tenders Gold Line metro",
    "kind": "projects",
    "date": "2026-12-18T12:59+04:00",
@@ -1341,6 +1335,16 @@
    "theme": null,
    "dev": null,
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9EUDdreWlIMGNzY2ltNWdTOExCa1NRNU9mZEJfcG1iRUNpUWNSRVhvUm8xWmRiamgtLV8ycmF2MFRUWUxLTTdGVkJxSG5sVlFOYmRrMEVJOU5rR2RKRURF?oc=5"
+  },
+  {
+   "tag": "CBNME",
+   "text": "ZāZEN Signs Construction Letter Of Intent For Dubai South Project",
+   "kind": "projects",
+   "date": "2026-12-18T10:38+04:00",
+   "via": null,
+   "theme": null,
+   "dev": null,
+   "url": "https://www.cbnme.com/news/zazen-signs-construction-letter-of-intent-for-dubai-south-project/"
   },
   {
    "tag": "MERAAS",
@@ -1367,16 +1371,6 @@
    "url": null
   },
   {
-   "tag": "REUTERS",
-   "text": "Gold rises from two-week low as dollar eases, Fed outlook caps gains",
-   "kind": "rates",
-   "date": "2026-12-17T23:08+04:00",
-   "via": null,
-   "theme": null,
-   "dev": null,
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbGVXb0VYbm9NejRFdkpmZ3BJN0pIU2JOcmtISS1xZVQtRkdMUmtBU2QzTWQtbjRHS3J3U25tNTc5Yk1yNXF4SVE3c1BzMjNVck9jTjBzTTE2LWJQYVA4RU9hbXZxMzE4YnlqYW9pS2FaUWJ5X3p6dUFQV1VFbkNEYmRMMGx3cjlUZ09xTUZzSUlfS3RKMmFNQWlvT080bmRBLWRzS1RZNVFuUQ?oc=5"
-  },
-  {
    "tag": "ARABIAN BUSINESS",
    "text": "Dubai airport launches first-ever festive market for travellers",
    "kind": "travel",
@@ -1387,6 +1381,16 @@
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdl94a19WN1BNU2E3UDRBZWVRa3BZSFI0blZXVGUwWWpPZEJ3UDB3VGR0TGJKTlUzSWlabm4zemJuRXU5SHNyYmFxbm03SWpHSVlKYnh2WmNBbWhvWDhRUUdHcmpUVWstM1ltRHgwZDc0cVRFWHYyaDhlSEhBWUhFXzBZY0FyVUZY?oc=5"
   },
   {
+   "tag": "KHALEEJ TIMES",
+   "text": "UAE interest rates: What it means for homebuyers and property owners",
+   "kind": "rates",
+   "date": "2026-12-15T12:03+04:00",
+   "via": null,
+   "theme": null,
+   "dev": null,
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcHdKc3JrYmZHRWxLdDBULV9xYzFRU08zdHMyVl9WUzYtUGdrX3IwSFpndWhOZTlwYWd0TmZxWXVOajZQbkZ1T1JqRG5HSWgtNUp6MjZwM2QzV1k0YzF1b1dKeXIyV3loUkg4eDc2eTYyWkZ3dGcwQUpKQmtqaWZBcktndXpOeDExaFhDSm5sajQtZEJ2T0R3VGNycElkRFc2aXljTHRWVDDSAbABQVVfeXFMTUpxb3JaU0xFSVVWN0JLX3RZSDJrTFB6NzVwUTRXTFpjZ0duSHY0U28yRkJqLU85NjlIWlE2ZzJOeFloV1FVU2puLTBBd1pJdTFvZ3JPY1dRVVdVbWlESXhpWnI0NGgtLW5mRnBCZUExal9FMkpJLU8wbTgwLXBHSjEtODAxbGZMZ1l5UUJZU1VNa21PcXRVVVlqckY2aEpITllIS0E5MWFzMTQtOUoxZUI?oc=5"
+  },
+  {
    "tag": "ALDAR",
    "text": "Aldar Launches The Grounds Marking Its Largest Dubai Masterplan",
    "kind": "launch",
@@ -1394,7 +1398,11 @@
    "via": "site",
    "theme": null,
    "dev": "Aldar",
-   "url": "https://www.aldar.com/en/news-and-media/aldar-launches-the-grounds-marking-its-largest-dubai-masterplan"
+   "url": "https://www.aldar.com/en/news-and-media/aldar-launches-the-grounds-marking-its-largest-dubai-masterplan",
+   "logo": {
+    "file": "img/logos/aurora-spv-1.png",
+    "ar": 1.0
+   }
   },
   {
    "tag": "COMING SOON",
@@ -1417,14 +1425,14 @@
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRE1XT0xjOGlIMTNTOWd1anNFaV9FSHo0a0VrR2hHblkxUkIwRWNZczRUQVloZ1k1NDFIM1ZkSXpmNExZRTViNGJMZDZwS2NDQ25hc0lWQThVamZyU0lKQzZaNnpSUVBZd29yMXlnLXZlbUJGUmUyN2tERDVRR3VnYU9temcwa1dLdVE?oc=5"
   },
   {
-   "tag": "EMIRATES 24|7",
-   "text": "Dubai traffic diversion: RTA closes Sheikh Mohammed Bin Zayed Road exit to Al Khail Road until Monday",
-   "kind": "property",
-   "date": "2026-12-18T19:40+04:00",
+   "tag": "ZAWYA",
+   "text": "India's Delhi Metro signs MoU to pursue rail and infrastructure projects in UAE",
+   "kind": "projects",
+   "date": "2026-12-18T16:35+04:00",
    "via": null,
    "theme": null,
    "dev": null,
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPQ1lBMzNGT3E1OFkyc3JJVkFDZHV2V1YzVlNubUc4RGRSZUV6cXN2YWh2Y19HZmNVb0lJVEdOSmFrOEQ2MWZuS29BUlY2T29ucHF3YV9CNzNYZHNtU1paLVBIbTdjbWlkUVREcXlRM1lhVkdSdXZqSTZzbVktMjlQcy1SUlRmQmFEZDd3cFlJTTFveUxlQm04cFBkNXNCYXpoLW9xSVZXM3JKVGxlZ0dWSnB4VVJfd3I0czlXYjRYYXBZcGFlY0hybTdsR19acm0xc2F30gHuAUFVX3lxTE9JUDNMc3RGOHlBRk9rWk9WMXAzNjZzdG9xd0lsV2U0WGsxb01Fam1BVDkxenl2cklTMmNIeXRTcDdwR0M5Wk1IX2JGbnViNnY1T2ZJN1NvX2l4N1dtWWh6dTV2amdPYjJ5UmFpUmNHTXoybnB5aldQWVdTd3hudkdlWS0wR0tvNnFQQVg4UjVBb3hxQlB0SEtiZkRUTnlaX3gyZE5paVZtQy14MGdSeDZUb3RzNzdNT0dsNllSMjFzVkRWVzNIM2U2c1BrZnNMX3l0RTBGbnUwZGt3M3g2a0JoVU53UU5CNzlQUU5jYmc?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPczdzTFVDek9ES3ZOSjI4dDNmMTMzb3N4VTJlbGNtOEhSZHdkZ3NMa21tbVRQVVZxeG0wTk5NdEc0Wkh5ak5XaFVLNm5nTDc5NmMwSURBcTdSVWRXQU85b1FHajZIcDJQdDZlNDB3UWdjZXdybXFqVXJpdVRPbUtNZ2htN2ZBODhNS0xsNjc1OFFfRVpIZ2M4STc3RkpkQWVWUERsbXBHbkh3ZVEzaWEybVY0RFRSdmFuVm5pN2pobEZFNjBiS0E4UA?oc=5"
   },
   {
    "tag": "EMAAR",
@@ -1441,24 +1449,24 @@
    }
   },
   {
-   "tag": "AL JAZEERA",
-   "text": "Why Iran is demanding compensation from five Arab countries over Iran war",
+   "tag": "BLOOMBERG",
+   "text": "Israel Approves Work on UAE-Funded Zone for Displaced Gazans",
    "kind": "region",
-   "date": "2026-12-18T17:42+04:00",
+   "date": "2026-12-18T13:57+04:00",
    "via": null,
    "theme": null,
    "dev": null,
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOT1czVC1fZ0VwSzZ0akFpb3o2Sno4ek16UWk2ZkVUVEVSd0V0VjV3V0dHZV9Xa1A2YXpGWTF4bEJlTUg0SV9SQ05PSTJ6c0FGMmNWdzA1VFpSX1o1SW1JNmlLdkJJM1AyZC1UbnBqaG9SY1dEZVZPcnRMZmFaTmRZNTFOckRFYXVXcHozZHVva0hDUWpaWFNrTFE2SnpHeFJiMnp4dEJ6NGt2SzhYaFRMYVJzYWFmZ9IBuwFBVV95cUxPQUU2WnNPcEh5UURVMDJDSlI4bjAwZWFYQldwOU9lenI2a0pRM1VHS3hYazZjdXltYnNBVDBpaHZtMDlsSjBFVTFPQk9kdHpBTE1DWmhRRF9CWDY0cEJWZlk4aEVpbm1hNnIxSUtUVE5KMERMWGhYZllXaE1aMEM4WVRVMUNhc3M5Z2FkY2pFOE9DNHg0WUN4c2ZLNlBNeGVJamZBYVhYTmJ6SFBGYlhkZV9JM0VMbWhCaVN3?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNGZxZUhmYTBDWUlMY0l3eUpaYUVUYVBEV01pY1dyRHFMYm1DMThMR3Q0NDV5R3VBMm03SVUzb1N2c3AxRWxTakFWczNDOWtqZXNSeF9ZR3RPREh4eUZ2OUY2XzIxcXlwX2xFU19qMHM3Mm9IMUhEYlNNc0JyQkZIakdrS0hiMnM3MEV4Smd1S2ZfNWNNMzRIR05OSEFJdmY4eEZ1YW5QZVdoWGlDZmUyXw?oc=5"
   },
   {
-   "tag": "REUTERS",
-   "text": "EXCLUSIVE: Chinese, Indian refiners seek to loosen terms in Gulf oil contracts",
+   "tag": "CNBC",
+   "text": "Oil gains more than 5% this week as Iranian tanker attacks spread beyond Strait of Hormuz",
    "kind": "oil",
-   "date": "2026-12-18T14:06+04:00",
+   "date": "2026-12-18T13:54+04:00",
    "via": null,
    "theme": null,
    "dev": null,
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRFVsSEs4N1hmS3hrbE02QTJISm8tR2lYX3c3TmpENDEwNkN1b2t6UnFNMm0tMFh0NElXT0RRRU56alVxNjZlNTJPUERuVWpXYzF2RGxaeTdXTXhjVl9aNVFEZVNTSFJmX3NMeTVqT2t1ZVhtWmVrQlhycGhEVGJCb2NVS3dwMjFDckZwSkhBdy1EekJUNFRTcG16TlZJbWU2NXhJVmx3RFI1SGRHZGtIcWdR?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBrdGcxRGszQmVzWG1EQ1MtMml5TVNsNzZOd3dDQ1YwalkzREtNTDhVeDhsZUVZcVhiUm5xNzZRbnZyZU9kdThmZWhQemdnb3FQSndOUmN0dGtOWU8tdDRUXzF0MjFkb0x6OW82OHJidWlvNF9vUzhqUG0xZVTSAYIBQVVfeXFMUFVTeHdfazNlRFZGUmoyWVczLVViSWJic2JlNUZVNF9yZF92Wl8teE15WkNOcWM5d190OFZ5ckt0Z0gzRThGRFFqbjg4MDZVR29BZUJZdXAwcFcyR0NMT0F6SVItWk5kN1FYSElZbVZNUTlvbEVyOUVHLUZWMG1scTBkZw?oc=5"
   }
  ],
  "markets": [
@@ -2049,9 +2057,9 @@
    "kind": "property"
   },
   {
-   "label": "RENTS · DUBAILAND RESIDENCE COMPLEX",
+   "label": "RENTS · SPORTS CITY",
    "value": null,
-   "change": 0.7,
+   "change": -2.6,
    "unit": "%",
    "tier": 1,
    "kind": "rent"
@@ -2070,17 +2078,17 @@
    "day_change": 0.4
   },
   {
-   "label": "OFF-PLAN · BUSINESS BAY",
+   "label": "READY · MADINAT HIND 4",
    "value": "27 deals",
-   "change": -57.1,
+   "change": 12.5,
    "unit": "%",
    "tier": 1,
    "kind": "property"
   },
   {
-   "label": "RENTS · SPORTS CITY",
+   "label": "RENTS · DUBAILAND RESIDENCE COMPLEX",
    "value": null,
-   "change": -2.6,
+   "change": 0.7,
    "unit": "%",
    "tier": 1,
    "kind": "rent"
@@ -2095,13 +2103,13 @@
    "symbol": "AED=X",
    "last": 3.6727,
    "week_ago": 3.6715,
-   "as_of": "2026-12-19T04:39+04:00",
+   "as_of": "2026-12-19T05:13+04:00",
    "day_change": -0.01
   },
   {
-   "label": "READY · MADINAT HIND 4",
+   "label": "OFF-PLAN · BUSINESS BAY",
    "value": "27 deals",
-   "change": 12.5,
+   "change": -57.1,
    "unit": "%",
    "tier": 1,
    "kind": "property"
@@ -2182,7 +2190,7 @@
    "symbol": "INRAED=X",
    "last": 0.0397,
    "week_ago": 0.039729,
-   "as_of": "2026-12-19T04:45+04:00",
+   "as_of": "2026-12-19T05:40+04:00",
    "day_change": -0.09
   },
   {
@@ -2270,7 +2278,7 @@
    "kind": "market",
    "tier": 4,
    "symbol": "^FTSE",
-   "last": 10684.84,
+   "last": 10684.8,
    "week_ago": 10790.9,
    "as_of": "2026-12-18T20:35+04:00",
    "day_change": 0.8
@@ -2318,31 +2326,31 @@
  "status": {
   "markets": {
    "ok": true,
-   "seconds": 2.4,
+   "seconds": 2.0,
    "error": null,
    "from_previous": false
   },
   "news": {
    "ok": true,
-   "seconds": 5.0,
+   "seconds": 5.3,
    "error": null,
    "from_previous": false
   },
   "lifestyle": {
    "ok": true,
-   "seconds": 9.2,
+   "seconds": 11.1,
    "error": null,
    "from_previous": false
   },
   "property": {
    "ok": true,
-   "seconds": 11.3,
+   "seconds": 11.4,
    "error": null,
    "from_previous": false
   },
   "developers": {
    "ok": true,
-   "seconds": 32.8,
+   "seconds": 18.5,
    "error": null,
    "from_previous": false
   },
@@ -2352,5 +2360,5 @@
    "stories": 17
   }
  },
- "build_seconds": 32.9
+ "build_seconds": 18.6
 }
