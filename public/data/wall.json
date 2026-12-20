@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T19:58+04:00",
+ "generated_at": "2026-12-20T23:50+04:00",
  "tier": 4,
  "as_of": "2026-12-18",
  "weekday": "Friday",
@@ -172,7 +172,7 @@
    },
    {
     "start": "2026-12-21T10:00+04:00",
-    "id": "news-3152169a21"
+    "id": "news-afb1dc421c"
    },
    {
     "start": "2026-12-21T11:00+04:00",
@@ -284,7 +284,7 @@
     "icon": "d-buildings",
     "area": null,
     "photo_topic": "skyline",
-    "score": 90.6,
+    "score": 89.0,
     "photo": {
      "file": "img/topics/skyline.jpg",
      "credit": "Photo: Qsync via Google Maps"
@@ -334,19 +334,19 @@
     "source": "Lovin Dubai on YouTube",
     "published": "2026-12-20T11:43+04:00",
     "url": "https://www.youtube.com/shorts/RU4CmqyAQrY",
-    "dek": "7,107 Dubai tenants renewed their leases in the week to 13 Dec, and 5,855 new tenancies were signed.",
+    "dek": "Buyers spent AED 7.16bn on 2,697 Dubai properties in the week to 13 Dec, 59% of them off-plan.",
     "figs": [
      {
-      "value": "7,107",
-      "label": "Tenancies renewed"
+      "value": "7.16bn",
+      "label": "AED of homes bought"
      },
      {
-      "value": "5,855",
-      "label": "New tenancies"
+      "value": "2,697",
+      "label": "Sales"
      },
      {
-      "value": "55%",
-      "label": "Tenants who renewed"
+      "value": "59%",
+      "label": "Bought off-plan"
      }
     ],
     "place_title": "Dubai life",
@@ -354,7 +354,7 @@
     "icon": "d-sun-horizon",
     "area": null,
     "photo_topic": "skyline",
-    "score": 63.5,
+    "score": 63.3,
     "youtube": "https://www.youtube.com/shorts/RU4CmqyAQrY",
     "developer": "Lovin Dubai",
     "photo": {
@@ -426,7 +426,7 @@
     "icon": "d-bank",
     "area": null,
     "photo_topic": "rates",
-    "score": 88.3,
+    "score": 86.7,
     "photo": {
      "file": "img/topics/rates.jpg",
      "credit": "Photo: Jonny CH via Google Maps"
@@ -467,15 +467,15 @@
      "credit": "Photo: Anna Khomenko via Google Maps"
     }
    },
-   "news-3152169a21": {
-    "id": "news-3152169a21",
+   "news-afb1dc421c": {
+    "id": "news-afb1dc421c",
     "kind": "news",
     "topic": "shipping",
     "group": "energy",
-    "headline": "UAE residents' update: Regional tensions, Hormuz shipping and flight updates",
-    "source": "Gulf News",
-    "published": "2026-12-20T19:05+04:00",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbGZMY0R5dHlEWHJmczc2ZTVWSXc1c0ZFbUhKdVd2bXFSOXJoT2tYYzZITnNjNTBTVHg2Y3FsMy1yTGxKQVhsZzhtRjBHa0RxcThQaE1pcGdYZzAtdHR5dFYyUTZMNTFNMGlhbmltSzlUNTZrWU9CVEQ2ei1NYnVLQjlDLTA4a0xuN2RjanlXaktpRWNzOEd5RXBqR1AzQnl4UC1HY0lpSE1jcHdET0E40gG_AUFVX3lxTFA1SFc4NUFUUHRpZ3dhUlVWSDNwbklDcHp4NEpWZjdtbm81NkRxRmZOXzQ5S214RU8zNHEwQTJnVkY2bzV0OHU5VFMtWGl2UUFtMGFwT1NFSG5tWjVWbFJreWdIcUhUR21KaVZSWkpHdFhlX2Q1YzRWUDdxNzBkaEpIOHRoUHpQZlFBQUxZUm1INGc3a09YWEZtYjJGdlE3Wk52eTB1Z0RiVm5wOVZSb2RkSlVxdl9BeWZwcV9rTjlR?oc=5",
+    "headline": "Why have the Houthis turned their weapons towards Saudi power plants?",
+    "source": "The National",
+    "published": "2026-12-20T20:34+04:00",
+    "url": "https://www.thenationalnews.com/business/energy/2026/12/20/why-have-the-houthis-turned-their-weapons-towards-saudi-power-plants/",
     "dek": "Brent crude is at $87.80, down 2.1% in the latest session and up 3.6% over the past week. In Dubai, the DFM index is unchanged on the day and Emaar shares are up 0.8%.",
     "figs": [
      {
@@ -496,7 +496,7 @@
     "icon": "d-drop",
     "area": null,
     "photo_topic": "port",
-    "score": 76.6,
+    "score": 75.6,
     "photo": {
      "file": "img/topics/port.jpg",
      "credit": "Photo: Shabeer Hydrod via Google Maps"
@@ -531,7 +531,7 @@
     "icon": "d-sun-horizon",
     "area": null,
     "photo_topic": "creek",
-    "score": 62.9,
+    "score": 62.7,
     "youtube": null,
     "developer": "Travels Dubai",
     "photo": {
@@ -564,7 +564,7 @@
     "icon": "d-crane",
     "area": null,
     "photo_topic": "construction",
-    "score": 69.3,
+    "score": 68.9,
     "youtube": "https://www.youtube.com/shorts/jLVtLbNEjd0",
     "developer": "Prestige One",
     "photo": {
@@ -613,8 +613,8 @@
     "topic": "life",
     "group": "life:openings",
     "headline": "Dubai opens seven new community parks in Al Khawaneej",
-    "source": "thenationalnews.com",
-    "published": "2026-12-20T19:05+04:00",
+    "source": "The National",
+    "published": "2026-12-20T21:37+04:00",
     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOTJxRGVOVDFXMi1ocnJxd2gzTkMzb3haQ0otb1otcjZsNG9vdTZJcHRvTVk2alFMZXpWMzVReUlPRWl4QTVrSkRuWmlxX1gxc1FqZy1UaUVfU0RpT1ZadU43VXhMaGM0SDNsU1NucDZTb1FQSmpON29CM2hWNnd4dXFYdDluYzNyTXpybTRodlNVMEJaTUdSNWNHXy1aNU9DU2MzalJJUnRsdw?oc=5",
     "dek": "Dubai registered 5,855 new tenancies and 2,697 property sales in the week to 13 Dec.",
     "figs": [
@@ -638,7 +638,7 @@
     "photo_topic": "skyline",
     "score": 61.9,
     "youtube": null,
-    "developer": "thenationalnews.com",
+    "developer": "The National",
     "photo": {
      "file": "img/topics/skyline.jpg",
      "credit": "Photo: Qsync via Google Maps"
@@ -701,7 +701,7 @@
     "icon": "d-crane",
     "area": null,
     "photo_topic": "construction",
-    "score": 66.4,
+    "score": 66.1,
     "youtube": "https://www.youtube.com/watch?v=nNOAkaLhonY",
     "developer": "Imtiaz",
     "photo": {
@@ -769,7 +769,7 @@
     "icon": "d-crane",
     "area": null,
     "photo_topic": "construction",
-    "score": 62.3,
+    "score": 62.0,
     "youtube": "https://www.youtube.com/shorts/omGODFUhKqM",
     "developer": "DAMAC",
     "photo": {
@@ -837,7 +837,7 @@
     "icon": "d-crane",
     "area": null,
     "photo_topic": "construction",
-    "score": 61.7,
+    "score": 61.4,
     "youtube": null,
     "developer": "Azizi",
     "photo": {
@@ -1108,14 +1108,14 @@
  },
  "latest": [
   {
-   "tag": "AL JAZEERA",
-   "text": "Trump's Iran dilemma: Is 'no war, no peace' working?",
-   "kind": "region",
-   "date": "2026-12-20T19:16+04:00",
+   "tag": "REUTERS",
+   "text": "Yemen's Houthis hit Saudi gas company with drone",
+   "kind": "shipping",
+   "date": "2026-12-20T22:20+04:00",
    "via": null,
    "theme": null,
    "dev": null,
-   "url": "https://www.aljazeera.com/video/the-bottom-line/2026/12/20/trumps-iran-dilemma-is-no-war-no-peace-working?traffic_source=rss"
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWFN0V21fMG9ITE55eXQ5MEZGSWgwU19ERHFMT3dlVFdQSWFEZVlPMDBPT2dsYnV4MFpGQmhacVpZMFE0X1FESXJwbG9kd1NRZlZlMlZrS0lUSHVwNnoxamNRdGIta2J0akFfMnB3WHk4anBkNkJCSGJYdkRiUDBBVW5ET0Q2bkFPVVFEVURmWTJpeERGVUhlWEQtS3RNTXdaRkwxSmlGUm1oZFJjWWh6ZU5OSTVZSXYz?oc=5"
   },
   {
    "tag": "TRAVELS DUBAI",
@@ -1128,14 +1128,14 @@
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTFFyd1g0UVVFOG1oWmVxM2hua0ZvQmllUVVrQVhsZHZkXzhrdU1LUk45dnA0RlNraERYQ3hkdUtMY3dnZDhBVFhVZjZOa3pRVTE0STVuNkFyLVpMYlItR2V2QmMtdGhIZHplWWdzb1VrNVY2bVZqalFsekVZSGRITjgxZ2l5c1lIN3Z5UFp2ZjV5ZndGbzdqdE5pU2pBd3FoOFYzRFpidHJtNm8?oc=5"
   },
   {
-   "tag": "GULF NEWS",
-   "text": "UAE residents' update: Regional tensions, Hormuz shipping and flight updates",
-   "kind": "shipping",
-   "date": "2026-12-20T19:05+04:00",
+   "tag": "ZAWYA",
+   "text": "Acwa consortium secures $500mln financing for UAE desalination PPP project",
+   "kind": "projects",
+   "date": "2026-12-20T22:19+04:00",
    "via": null,
    "theme": null,
    "dev": null,
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbGZMY0R5dHlEWHJmczc2ZTVWSXc1c0ZFbUhKdVd2bXFSOXJoT2tYYzZITnNjNTBTVHg2Y3FsMy1yTGxKQVhsZzhtRjBHa0RxcThQaE1pcGdYZzAtdHR5dFYyUTZMNTFNMGlhbmltSzlUNTZrWU9CVEQ2ei1NYnVLQjlDLTA4a0xuN2RjanlXaktpRWNzOEd5RXBqR1AzQnl4UC1HY0lpSE1jcHdET0E40gG_AUFVX3lxTFA1SFc4NUFUUHRpZ3dhUlVWSDNwbklDcHp4NEpWZjdtbm81NkRxRmZOXzQ5S214RU8zNHEwQTJnVkY2bzV0OHU5VFMtWGl2UUFtMGFwT1NFSG5tWjVWbFJreWdIcUhUR21KaVZSWkpHdFhlX2Q1YzRWUDdxNzBkaEpIOHRoUHpQZlFBQUxZUm1INGc3a09YWEZtYjJGdlE3Wk52eTB1Z0RiVm5wOVZSb2RkSlVxdl9BeWZwcV9rTjlR?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPM0RoUHJMVG5LWlZIcHFaQlpTZGZPYV9DcTZTNmNpTExLbzZJdFdVOGtmNlhhODhYTHdSSWYzbjgxWkJsTmtadXI2UjBQV2pvRXJXRXM1S3Z6UkhQbHN4VDgxWENldGdfRmpzS18zYVpUR0pyTEJ3UF9GSGFSQXlwS2lwZTNTNHRsVUFJZDJzdmY4M3Q4OC1saDBQLWZ1ajhFYnEtb3JNOG45M0taTGpKeUtaZzRvejNpem0wMGN4T2xCU21LNDFFeVd4ZkhVcUt1WVR3M3M0RnpkMnc?oc=5"
   },
   {
    "tag": "PRESTIGE ONE",
@@ -1172,14 +1172,14 @@
    "url": null
   },
   {
-   "tag": "ZAWYA",
-   "text": "Flow Doubles Down on Granada with new residential community, furthering its long-term investment in Riyadh",
-   "kind": "property",
-   "date": "2026-12-20T18:06+04:00",
+   "tag": "AL JAZEERA",
+   "text": "US Senate scraps Trump's Colombia ambassador pick, stalls Saudi nomination",
+   "kind": "region",
+   "date": "2026-12-20T19:55+04:00",
    "via": null,
    "theme": null,
    "dev": null,
-   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQV1E4SE9YMkZzY3NST245emdKTFRIdEtUR2xBeUNDMlplLTlTMEs0SXNLZzVGVEt1bldza2l4bGxwUTR1Y1RCanpmWkQwM1lwMGExMEY0VXZFaERySWJibFRGQnpxV3N5V2M2NWxLQ0M1a0VxQnN2TUd3TUdQVkxXX2Z4Q0RfRUtqVTlTZnBmTmJVNHNNa3JncWdDX3NWZzNGbnBCcFBtTHBiaDl6TjdfckU1NDFaLUdJdnFObFRTcmV2eE9KRjVUT2VxTFRsMXE5bFUzQ3cwNzZuVnkzc2c4TFowY1VYVVFjQ0JqU2QwV3JBamdmcTVqYnRWSQ?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbG1VNk9Dc3lrVVVJM2NISzdJd01jbmNLU2NpVG5LcUFrVEhPTjY5QllndFZRbFdQTWFUdFp0ZTN6NEV4YjFhSzdPZW9UUk5zTnpfWW42VE5DMWRHdVR1SDNkZjgwLVB3VHhMeE9BVXcyRHQ4VldZUE03dmpvUU1YNWEwendESThHOGtfd09qbXB1Y3MtRExBN1ltbUNkQWdZM1pmeXJMVVlmSFRkTTJIQ1MwUTjSAboBQVVfeXFMTU1yUFhVQXo0R1JzOG43enhLdW9ZbXVrOXNqdGIxLUozVlZPa3k5T2cwOW10azhVUU1lcHVBVzFPbHJTbTRycTFha2RBS1BINVBqdjRWd1dUdkxKUUwzNzNUZ2xnYU1odjlBNnFKZ1NRODFqVDV1aFhhd05rRV9UdEtaOFRxN0pfd200QVhfaWI2RjVWdVpoN1V2bzdmTDQzMDhoN1ZHdFkzaDZuUW4zdUs5eTcxaldlOWl3?oc=5"
   },
   {
    "tag": "CURLY TALES",
@@ -1192,14 +1192,14 @@
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOUt2Wk9OeW54dkpPeklRa2RoSFhCZlFEUW94MllRSk9PblJScnBGOERoN1pncjZ6bUhpX29YdEctVllqelU4bVR5VmxJZHdpMGVheVpUSzE3OFNZa0MzV1dLUWMxb1MzR1o0NmJlOXNJNmd1X19ua1J2b0ZfZHhWa3A4cnRmaVpQRTdXZ0lqUU9GaVk0N0lZdzFpT1FGWGZHVXBaeVBRVzVOazDSAbABQVVfeXFMTkFwZzVYRDhZQXB3a3JCcFlDaXVwcHJoWUE1MlVpcm1WeHQ4WDZBYXdQWU9hby1jRHRtXzZJSXl5WGdYUVpZZXctOVBTUGgwbTE3U2Vrak5qMzdZRlFCdlA1THZYQW5sRVNPTmtFZ3Y5NGsya1VIRkxTWUVOTC03ZER3YW1nOHNZYzJnOGZqMW9KeHdzMno2VEIyUFlrYURoTFVYbDh6UlZuWFRMSmcyWVI?oc=5"
   },
   {
-   "tag": "THE NATIONAL",
-   "text": "Financing complete for $500m seawater desalination plant in Sharjah",
-   "kind": "projects",
-   "date": "2026-12-20T17:32+04:00",
+   "tag": "ZAWYA",
+   "text": "Flow Doubles Down on Granada with new residential community, furthering its long-term investment in Riyadh",
+   "kind": "property",
+   "date": "2026-12-20T18:06+04:00",
    "via": null,
    "theme": null,
    "dev": null,
-   "url": "https://www.thenationalnews.com/business/energy/2026/12/20/financing-complete-for-500m-seawater-desalination-plant-in-sharjah/"
+   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQV1E4SE9YMkZzY3NST245emdKTFRIdEtUR2xBeUNDMlplLTlTMEs0SXNLZzVGVEt1bldza2l4bGxwUTR1Y1RCanpmWkQwM1lwMGExMEY0VXZFaERySWJibFRGQnpxV3N5V2M2NWxLQ0M1a0VxQnN2TUd3TUdQVkxXX2Z4Q0RfRUtqVTlTZnBmTmJVNHNNa3JncWdDX3NWZzNGbnBCcFBtTHBiaDl6TjdfckU1NDFaLUdJdnFObFRTcmV2eE9KRjVUT2VxTFRsMXE5bFUzQ3cwNzZuVnkzc2c4TFowY1VYVVFjQ0JqU2QwV3JBamdmcTVqYnRWSQ?oc=5"
   },
   {
    "tag": "IMTIAZ",
@@ -1240,14 +1240,14 @@
    }
   },
   {
-   "tag": "REUTERS",
-   "text": "Most Gulf stocks close higher, Saudi shares extend rebound",
-   "kind": "economy",
-   "date": "2026-12-20T17:26+04:00",
+   "tag": "THE NATIONAL",
+   "text": "Financing complete for $500m seawater desalination plant in Sharjah",
+   "kind": "projects",
+   "date": "2026-12-20T17:32+04:00",
    "via": null,
    "theme": null,
    "dev": null,
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPOV90NFBfMTIzak9XcGJnLVREaXgwUXNWajhVZTBRbGVzMmhMcGQ3cml1S1M4VmdEblVnckVhOTRBRENWZVdMRVlsb0JERHVKMkZ1UGxYbUpwUFNocFVGcTRldnM4aWx1Z3lpVUJZQkVLVl9DWEI5S2E5SkxkWVRfWkRZWHZUd3pxRVJ6R2JVb01HSmFUNXdsNENVVWFNMDhWY0Y4UUVoOFRKemthcy1abw?oc=5"
+   "url": "https://www.thenationalnews.com/business/energy/2026/12/20/financing-complete-for-500m-seawater-desalination-plant-in-sharjah/"
   },
   {
    "tag": "LOGISTICS MIDDLE EAST",
@@ -1260,14 +1260,14 @@
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeUNvcUtPSkRSSVQ4TDlKaV9QN3QxaHVSbDhfUEtXX21HcmR2bF9RZzNVNTEzQUE4WElUV3ZjaTQ4cHlqa0VtYV9RQnJMRzN1bk95cG9aYVdySzZBVzVlZ1pRRFBlV29QemRxRUt6YjJDMVZ6eUZ1djRaejBsLTRHeUpLV29sWmZqRV9PNXF5WGZSSUI4Y2RnT0VNYnhfcEhuMDJid1NMZzJOczJQ?oc=5"
   },
   {
-   "tag": "GULF NEWS",
-   "text": "How AI is transforming Dubai's residential property sector",
-   "kind": "property",
-   "date": "2026-12-20T14:10+04:00",
+   "tag": "REUTERS",
+   "text": "Most Gulf stocks close higher, Saudi shares extend rebound",
+   "kind": "economy",
+   "date": "2026-12-20T17:26+04:00",
    "via": null,
    "theme": null,
    "dev": null,
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPb041QmVpZ2JyX00wNWNmM082V2RCMXB6MGI2VWhWNkVaTUctdE9OLS1OWWlFbHNzcktLaS1BRFRBODdnS0pDeV9GS2hYTDhFa1JEY0g3UzROM3kwRktia3k2ZkxiZVFTTGpCUUU2OWxBVTROb3FPT0NCWWFGR2EtMlA2REdMX1lLSDhPeThRM0JOa2Q2cmN4TkZWT2dUUTJrVmfSAbQBQVVfeXFMUHdSNXB3UExQUktGbktQcEJ5NTM5VW5PbDVpNFBiSkFORmtYVUoyR3F4R2htWDVSdTgxQkJrWVdIYmI1Ym1mSHRWTmEwakhnT3dib1g0WWtEMkI0TVRTbWI5RWhhNjJBbkdGN3hiaDk3VzFHaG5EOUh6UnN3RVZ0YUVsUHpNQldXT3R5QlJqcTdfXzhZNVlHZzFRYnhEdjJ3ZEx5M2tna0swVDE4VGtrN2pmRVU5?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPOV90NFBfMTIzak9XcGJnLVREaXgwUXNWajhVZTBRbGVzMmhMcGQ3cml1S1M4VmdEblVnckVhOTRBRENWZVdMRVlsb0JERHVKMkZ1UGxYbUpwUFNocFVGcTRldnM4aWx1Z3lpVUJZQkVLVl9DWEI5S2E5SkxkWVRfWkRZWHZUd3pxRVJ6R2JVb01HSmFUNXdsNENVVWFNMDhWY0Y4UUVoOFRKemthcy1abw?oc=5"
   },
   {
    "tag": "EMAAR",
@@ -1304,14 +1304,14 @@
    "url": null
   },
   {
-   "tag": "TIME OUT DUBAI",
-   "text": "Dubai Airport to start moving services to Al Maktoum from next year",
-   "kind": "travel",
-   "date": "2026-12-18T15:30+04:00",
+   "tag": "GULF NEWS",
+   "text": "How AI is transforming Dubai's residential property sector",
+   "kind": "property",
+   "date": "2026-12-20T14:10+04:00",
    "via": null,
    "theme": null,
    "dev": null,
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9hWmtCZDlEcE1fWmtheGgybXdDcmpHZ1loX1pubExVMFdoOHExN0h6WEVTQVE3Qy1BTjdPTG5WTU9DSzJiNEdDdEpoaVI5bGw2Z0l4ZEFMSV9KN0IwOHN5ZVJBaFoybHhGSHg4aXVrVWZkZw?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPb041QmVpZ2JyX00wNWNmM082V2RCMXB6MGI2VWhWNkVaTUctdE9OLS1OWWlFbHNzcktLaS1BRFRBODdnS0pDeV9GS2hYTDhFa1JEY0g3UzROM3kwRktia3k2ZkxiZVFTTGpCUUU2OWxBVTROb3FPT0NCWWFGR2EtMlA2REdMX1lLSDhPeThRM0JOa2Q2cmN4TkZWT2dUUTJrVmfSAbQBQVVfeXFMUHdSNXB3UExQUktGbktQcEJ5NTM5VW5PbDVpNFBiSkFORmtYVUoyR3F4R2htWDVSdTgxQkJrWVdIYmI1Ym1mSHRWTmEwakhnT3dib1g0WWtEMkI0TVRTbWI5RWhhNjJBbkdGN3hiaDk3VzFHaG5EOUh6UnN3RVZ0YUVsUHpNQldXT3R5QlJqcTdfXzhZNVlHZzFRYnhEdjJ3ZEx5M2tna0swVDE4VGtrN2pmRVU5?oc=5"
   },
   {
    "tag": "GULF BUSINESS",
@@ -1324,14 +1324,14 @@
    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQeG9td1ExNGhPeTV6UFNNQlVpbG16UWtnU25Kc3c0LWdDVzlvLXhxN2NSYnUzRWVhclRBZjFGQ2dEcWJxRHByNzhRaG9GRWlHTG1Cc3dhWEhvampnRVNQMmM2aFZEQzFFTDViNjR6d0h3TUV5S2hoRGtVd0l6Tl9LbkwxYkpDbGVZS1hKSkJtQ3dDQ01ONi10Z1hoTW5YUzQxeXhpR1lTdDU4Vlh6cmJlZ29IY0xfdnlULUpzd25SQVVhcHFOTXZ2cDZEQXExVDlmUUVZNHM4OA?oc=5"
   },
   {
-   "tag": "MEED",
-   "text": "Royal Development awards AED1bn Al-Reem Island contracts",
-   "kind": "projects",
-   "date": "2026-12-18T14:00+04:00",
+   "tag": "TIME OUT DUBAI",
+   "text": "Dubai Airport to start moving services to Al Maktoum from next year",
+   "kind": "travel",
+   "date": "2026-12-18T15:30+04:00",
    "via": null,
    "theme": null,
    "dev": null,
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMkhOa3U2UWNtTkNYNGkwSlg1LXVzLTFlOGowUGx2ZExfVDhla2NPbjN2cURLb1ZUeG15YXJHYVB5bjFuSk5nSkc5QVFJNTAxc3ppdUJwV2ZNZGdaRUw3end0d1c2VEZKY0I0V0tsTzlyOVlRZUlKRy00M3NRSlpQVXpsSQ?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9hWmtCZDlEcE1fWmtheGgybXdDcmpHZ1loX1pubExVMFdoOHExN0h6WEVTQVE3Qy1BTjdPTG5WTU9DSzJiNEdDdEpoaVI5bGw2Z0l4ZEFMSV9KN0IwOHN5ZVJBaFoybHhGSHg4aXVrVWZkZw?oc=5"
   },
   {
    "tag": "DAMAC",
@@ -1432,14 +1432,14 @@
    }
   },
   {
-   "tag": "AL JAZEERA",
-   "text": "How severe is Iran's energy crisis as winter sets in?",
-   "kind": "region",
-   "date": "2026-12-20T16:09+04:00",
+   "tag": "THE NATIONAL",
+   "text": "Why have the Houthis turned their weapons towards Saudi power plants?",
+   "kind": "shipping",
+   "date": "2026-12-20T20:34+04:00",
    "via": null,
    "theme": null,
    "dev": null,
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNjNET3gzbkZ4QVVuQlVlWGZXQnFBR3JxSHBBXzhaeF96U1VEa0R1aERtTDkxR2hpZm5pZjdKU0hSb3Vqc3V2N2xYU0FRNnlfNTh4d2V5dWc5bTE4OW56TmQtRjRLSGM4M3hGb3VmY2Z2dzllSndYOFMzckFCN3dPZDk3LS1sX290VlJwam00b0lQUGhXZDg0OdIBngFBVV95cUxOeUl2V0p4YVkzWi16RGNDblZRMkNJZjVzVkZzaEh5TmNVMlptN1ZmT2NYejl5Qkljcmhid3E2WTVvcjVjeERwaml2QUlBOUFNalMyRVN1T1hXeVNuT09CcktyUDU5ZU5ER0t2YU9LdEZ3UTN2d1MyRHBrTmI0S1NGNDRiOG4yendjMXpmVHpnQ0o5czA4WFVxOHJCNVN0QQ?oc=5"
+   "url": "https://www.thenationalnews.com/business/energy/2026/12/20/why-have-the-houthis-turned-their-weapons-towards-saudi-power-plants/"
   },
   {
    "tag": "3D ADEPT",
@@ -1452,14 +1452,14 @@
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1GU2RlUlBaQ0lwLUlveHhidmhTVlJQeU02Qmo5UjRXWUktUjBFTnNXZy1ZYjJfLV82XzNUQ2ZOUHFpcUlVaVhqaGQwTzlCbU12NVVuZjVBSkhjbDlLQk15aFJqcVRsNnFHVXhlUDNteGZuekk?oc=5"
   },
   {
-   "tag": "GULF NEWS",
-   "text": "Dubai's residential property market gains momentum",
-   "kind": "property",
-   "date": "2026-12-20T13:53+04:00",
+   "tag": "AL JAZEERA",
+   "text": "Trump's Iran dilemma: Is 'no war, no peace' working?",
+   "kind": "region",
+   "date": "2026-12-20T19:16+04:00",
    "via": null,
    "theme": null,
    "dev": null,
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNnNBOTVEMzh6R2NhTHFIRzV6WHphMmwwaFhsb2xtLVM1Q3BhN2tPel93V1BheVMxYl9ZX3hSS05QOXdIbXNPS3N3MzhubGIwMER5ekdqQXBxejBGczhTU1JCRXJTOWZycTNHVkNEMzdKZjNnU2ZZTlZxV0hfY0pQQVM5aTZ5RWhjM1dCdDlfYXNaT0JST2d3MjJCTXJsU1NCUXfSAbQBQVVfeXFMTnVuZE1SVUxMNFRzdGpheTVxNXYwVWI0dm5YWk9DTVduRmQtWEFBOFpTSlF6dXVUcHI3eV8wM0ZldVdMb1ktcVBfaUY3LXNvcGJ3YlRfMjhrWXFXZ3VpbzR5am9iQ3hjZ05lYmJiVHUzd3BkVDN2TWplRUdnNmdOY0MwMFl4SjJGVkloWHBqN2ExemQyOEF4djUtWjNmZ2RvQi02Y3FjZEdYcU1WeFFNOGZ0ZC1K?oc=5"
+   "url": "https://www.aljazeera.com/video/the-bottom-line/2026/12/20/trumps-iran-dilemma-is-no-war-no-peace-working?traffic_source=rss"
   },
   {
    "tag": "MEYDAN",
@@ -1496,6 +1496,26 @@
    "url": null
   },
   {
+   "tag": "GULF NEWS",
+   "text": "Dubai's residential property market gains momentum",
+   "kind": "property",
+   "date": "2026-12-20T13:53+04:00",
+   "via": null,
+   "theme": null,
+   "dev": null,
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNnNBOTVEMzh6R2NhTHFIRzV6WHphMmwwaFhsb2xtLVM1Q3BhN2tPel93V1BheVMxYl9ZX3hSS05QOXdIbXNPS3N3MzhubGIwMER5ekdqQXBxejBGczhTU1JCRXJTOWZycTNHVkNEMzdKZjNnU2ZZTlZxV0hfY0pQQVM5aTZ5RWhjM1dCdDlfYXNaT0JST2d3MjJCTXJsU1NCUXfSAbQBQVVfeXFMTnVuZE1SVUxMNFRzdGpheTVxNXYwVWI0dm5YWk9DTVduRmQtWEFBOFpTSlF6dXVUcHI3eV8wM0ZldVdMb1ktcVBfaUY3LXNvcGJ3YlRfMjhrWXFXZ3VpbzR5am9iQ3hjZ05lYmJiVHUzd3BkVDN2TWplRUdnNmdOY0MwMFl4SjJGVkloWHBqN2ExemQyOEF4djUtWjNmZ2RvQi02Y3FjZEdYcU1WeFFNOGZ0ZC1K?oc=5"
+  },
+  {
+   "tag": "THE NATIONAL",
+   "text": "Dubai opens seven new community parks in Al Khawaneej",
+   "kind": "life",
+   "date": "2026-12-20T21:37+04:00",
+   "via": "google_news:The National",
+   "theme": "openings",
+   "dev": null,
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOTJxRGVOVDFXMi1ocnJxd2gzTkMzb3haQ0otb1otcjZsNG9vdTZJcHRvTVk2alFMZXpWMzVReUlPRWl4QTVrSkRuWmlxX1gxc1FqZy1UaUVfU0RpT1ZadU43VXhMaGM0SDNsU1NucDZTb1FQSmpON29CM2hWNnd4dXFYdDluYzNyTXpybTRodlNVMEJaTUdSNWNHXy1aNU9DU2MzalJJUnRsdw?oc=5"
+  },
+  {
    "tag": "ARABIAN BUSINESS",
    "text": "UAE property: Abu Dhabi branded residence sales surge 316% as Dubai market slows",
    "kind": "property",
@@ -1504,26 +1524,6 @@
    "theme": null,
    "dev": null,
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSXc5M0J5cEVnblYtUC03OGhOYkJUWWcybTJ1dFlHbDdOYkc2UXhMMXM1ZzFPcTYzODhWd1BzZFlhc00tcFBmT2dBdlRGRDFaRUlmeGVIbG5aR3ZxdUoyVDlYR3hqZ0RGOHdBV2YzLXY5S0NrTVN4RG0wR3kwX3lqaHNIWE9wU2RhdFducFQzMUdDcUNWQlQ3WndWNkNGTEV3NUgxdmlDLXd0QTZnaThZODducW5qaFpKVjFVeWFzZw?oc=5"
-  },
-  {
-   "tag": "THE NATIONAL",
-   "text": "Dubai opens seven new community parks in Al Khawaneej",
-   "kind": "life",
-   "date": "2026-12-20T19:05+04:00",
-   "via": "google_news:thenationalnews.com",
-   "theme": "openings",
-   "dev": null,
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOTJxRGVOVDFXMi1ocnJxd2gzTkMzb3haQ0otb1otcjZsNG9vdTZJcHRvTVk2alFMZXpWMzVReUlPRWl4QTVrSkRuWmlxX1gxc1FqZy1UaUVfU0RpT1ZadU43VXhMaGM0SDNsU1NucDZTb1FQSmpON29CM2hWNnd4dXFYdDluYzNyTXpybTRodlNVMEJaTUdSNWNHXy1aNU9DU2MzalJJUnRsdw?oc=5"
-  },
-  {
-   "tag": "REUTERS",
-   "text": "Iran's parliament approves Hamid Bovard as oil minister",
-   "kind": "oil",
-   "date": "2026-12-20T12:41+04:00",
-   "via": null,
-   "theme": null,
-   "dev": null,
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUWxSTTZXWjJkcER5ajhqMl80eUhlcV9vWHNvUVNaM3gzeDRDMEVPZk1MZ0FVaVdENDZVMnVLaUNNNGd1LURCYmlkQ2J2aUIzRTBsb3NKdllzWlY5QkVEWGRjbk1TaXFJR2o5VzVzc1ZLd3djYUkwNkZCSWRPS2lMMTYwb1NKSEUxU1hEdVRDdERHeERzM2dDbmVzSHgtVjRoU3hnZzln?oc=5"
   },
   {
    "tag": "BINGHATTI",
@@ -1561,13 +1561,13 @@
   },
   {
    "tag": "REUTERS",
-   "text": "Saudi-led coalition says Houthi drone struck gas company in Jeddah",
-   "kind": "shipping",
-   "date": "2026-12-20T12:14+04:00",
+   "text": "Iran's parliament approves Hamid Bovard as oil minister",
+   "kind": "oil",
+   "date": "2026-12-20T12:41+04:00",
    "via": null,
    "theme": null,
    "dev": null,
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWFN0V21fMG9ITE55eXQ5MEZGSWgwU19ERHFMT3dlVFdQSWFEZVlPMDBPT2dsYnV4MFpGQmhacVpZMFE0X1FESXJwbG9kd1NRZlZlMlZrS0lUSHVwNnoxamNRdGIta2J0akFfMnB3WHk4anBkNkJCSGJYdkRiUDBBVW5ET0Q2bkFPVVFEVURmWTJpeERGVUhlWEQtS3RNTXdaRkwxSmlGUm1oZFJjWWh6ZU5OSTVZSXYz?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUWxSTTZXWjJkcER5ajhqMl80eUhlcV9vWHNvUVNaM3gzeDRDMEVPZk1MZ0FVaVdENDZVMnVLaUNNNGd1LURCYmlkQ2J2aUIzRTBsb3NKdllzWlY5QkVEWGRjbk1TaXFJR2o5VzVzc1ZLd3djYUkwNkZCSWRPS2lMMTYwb1NKSEUxU1hEdVRDdERHeERzM2dDbmVzSHgtVjRoU3hnZzln?oc=5"
   },
   {
    "tag": "TIME OUT DUBAI",
@@ -1615,23 +1615,23 @@
   },
   {
    "tag": "MEED",
-   "text": "Dubai tenders Gold Line metro",
+   "text": "Contractors prepare Dammam water park and hotel commercial bids",
    "kind": "projects",
-   "date": "2026-12-18T12:59+04:00",
+   "date": "2026-12-18T14:00+04:00",
    "via": null,
    "theme": null,
    "dev": null,
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9EUDdreWlIMGNzY2ltNWdTOExCa1NRNU9mZEJfcG1iRUNpUWNSRVhvUm8xWmRiamgtLV8ycmF2MFRUWUxLTTdGVkJxSG5sVlFOYmRrMEVJOU5rR2RKRURF?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQjhzTkhwTHRvRFFXMTdmVE5jUFdFanhaYUtrRDJ4cGpRNFBtZlVxUVJjRjYtemNEVzZZcXNFdUdndXBCVm0tSGVzOUVZcnBQUUZiQms2U1RKeTlsdTk1QXRoVXR3OUJwUzhZQURUYmpOaGR4c2d1MXV0eVg0VzZKWFUycmp4aHN4aXliaQ?oc=5"
   },
   {
-   "tag": "CBNME",
-   "text": "ZāZEN Signs Construction Letter Of Intent For Dubai South Project",
+   "tag": "MEED",
+   "text": "Royal Development awards AED1bn Al-Reem Island contracts",
    "kind": "projects",
-   "date": "2026-12-18T10:38+04:00",
+   "date": "2026-12-18T14:00+04:00",
    "via": null,
    "theme": null,
    "dev": null,
-   "url": "https://www.cbnme.com/news/zazen-signs-construction-letter-of-intent-for-dubai-south-project/"
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMkhOa3U2UWNtTkNYNGkwSlg1LXVzLTFlOGowUGx2ZExfVDhla2NPbjN2cURLb1ZUeG15YXJHYVB5bjFuSk5nSkc5QVFJNTAxc3ppdUJwV2ZNZGdaRUw3end0d1c2VEZKY0I0V0tsTzlyOVlRZUlKRy00M3NRSlpQVXpsSQ?oc=5"
   },
   {
    "tag": "MAF",
@@ -1702,24 +1702,24 @@
    "url": null
   },
   {
-   "tag": "BLOOMBERG",
-   "text": "Goldman, JPMorgan and UBS Deepen UAE Wealth Push Despite War",
-   "kind": "region",
-   "date": "2026-12-20T15:30+04:00",
+   "tag": "GULF NEWS",
+   "text": "UAE residents' update: Regional tensions, Hormuz shipping and flight updates",
+   "kind": "shipping",
+   "date": "2026-12-20T19:05+04:00",
    "via": null,
    "theme": null,
    "dev": null,
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPaXl3NFhMTHA3RjBSc0w1RUFLNUZodVM4TVU0Z0Z4VzVYR2dHdTFsOHFJclNDVTRNQUxnOGQzSEZUbG9DUzJ2b1FCTk1UNjFBSjRVUXJyWFpkZXA1WUN1dlpPb0VrdzhkbjVMYnc4WmJZODVJX0xsT2c3bXZkSy1vUFRpSGZ5MTBqZ0VkWjhLNjZMWG5RMmxXblZIX2tvRHhqOTF5a2VEREJwWkRiamhieklWczBEWUs4U3dodXV0NndpQ2s?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbGZMY0R5dHlEWHJmczc2ZTVWSXc1c0ZFbUhKdVd2bXFSOXJoT2tYYzZITnNjNTBTVHg2Y3FsMy1yTGxKQVhsZzhtRjBHa0RxcThQaE1pcGdYZzAtdHR5dFYyUTZMNTFNMGlhbmltSzlUNTZrWU9CVEQ2ei1NYnVLQjlDLTA4a0xuN2RjanlXaktpRWNzOEd5RXBqR1AzQnl4UC1HY0lpSE1jcHdET0E40gG_AUFVX3lxTFA1SFc4NUFUUHRpZ3dhUlVWSDNwbklDcHp4NEpWZjdtbm81NkRxRmZOXzQ5S214RU8zNHEwQTJnVkY2bzV0OHU5VFMtWGl2UUFtMGFwT1NFSG5tWjVWbFJreWdIcUhUR21KaVZSWkpHdFhlX2Q1YzRWUDdxNzBkaEpIOHRoUHpQZlFBQUxZUm1INGc3a09YWEZtYjJGdlE3Wk52eTB1Z0RiVm5wOVZSb2RkSlVxdl9BeWZwcV9rTjlR?oc=5"
   },
   {
-   "tag": "ARABIAN BUSINESS",
-   "text": "Dubai real estate sector recorded $4.5bn of transactions last week, including $1.7bn of gifts",
-   "kind": "property",
-   "date": "2026-12-20T12:46+04:00",
+   "tag": "AL JAZEERA",
+   "text": "How severe is Iran's energy crisis as winter sets in?",
+   "kind": "region",
+   "date": "2026-12-20T16:09+04:00",
    "via": null,
    "theme": null,
    "dev": null,
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQUW40eDBDeXVhZC0zN1RHMWFUN2l2LVBTWUZIazNlckNIcy05V0h4NXBQenNnTTd2RkNWUTJSNWxJVUFKQTBjRk5JODZONzluSlpUZG9GUHN4YnVtX0Y2cUxaOGdneE1wTzhvdzl3cV9LYktqb09ueFJMZHpCdTY0MV92MzdHbXZweFE0b3MxbnpEUlVvUGd1QkxJMDVhRjFDVVB3eUlZS0tvTXExUFlJRVZzUllmekNjMWhrT3phQ0x5Nk1QaVZ1ag?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNjNET3gzbkZ4QVVuQlVlWGZXQnFBR3JxSHBBXzhaeF96U1VEa0R1aERtTDkxR2hpZm5pZjdKU0hSb3Vqc3V2N2xYU0FRNnlfNTh4d2V5dWc5bTE4OW56TmQtRjRLSGM4M3hGb3VmY2Z2dzllSndYOFMzckFCN3dPZDk3LS1sX290VlJwam00b0lQUGhXZDg0OdIBngFBVV95cUxOeUl2V0p4YVkzWi16RGNDblZRMkNJZjVzVkZzaEh5TmNVMlptN1ZmT2NYejl5Qkljcmhid3E2WTVvcjVjeERwaml2QUlBOUFNalMyRVN1T1hXeVNuT09CcktyUDU5ZU5ER0t2YU9LdEZ3UTN2d1MyRHBrTmI0S1NGNDRiOG4yendjMXpmVHpnQ0o5czA4WFVxOHJCNVN0QQ?oc=5"
   },
   {
    "tag": "OBJECT 1",
@@ -1736,14 +1736,14 @@
    }
   },
   {
-   "tag": "THE NATIONAL",
-   "text": "Iran issues threat over ship-to-ship oil transfers in Strait of Hormuz escalation",
-   "kind": "shipping",
-   "date": "2026-12-20T12:06+04:00",
+   "tag": "ARABIAN BUSINESS",
+   "text": "Dubai real estate sector recorded $4.5bn of transactions last week, including $1.7bn of gifts",
+   "kind": "property",
+   "date": "2026-12-20T12:46+04:00",
    "via": null,
    "theme": null,
    "dev": null,
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxORVJxOHlyOGpLcTZpcS1iRUJkei11SXdpNTZPWDZLS0wxTExtcFpfbmpQRnNqWjNyR25yS2JDckdsTDIyRU9ra3g0aHg0UVVic2pTN2ZuQlFRODdVZzB2cUJVS2tfWFJSUV9DbFBoM3R6YUlvbHQ4MmNvOHdad2lpLU1iZWNlSkw1akdSQVJEZ1gyMUxuT1FxcTJZNDNYaldvOER1ZmtVR3p1MURiamVNUFZkUm4wam5sVm9wMjQ1bWw3OW9oS0tBb244d3N4MGNy?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQUW40eDBDeXVhZC0zN1RHMWFUN2l2LVBTWUZIazNlckNIcy05V0h4NXBQenNnTTd2RkNWUTJSNWxJVUFKQTBjRk5JODZONzluSlpUZG9GUHN4YnVtX0Y2cUxaOGdneE1wTzhvdzl3cV9LYktqb09ueFJMZHpCdTY0MV92MzdHbXZweFE0b3MxbnpEUlVvUGd1QkxJMDVhRjFDVVB3eUlZS0tvTXExUFlJRVZzUllmekNjMWhrT3phQ0x5Nk1QaVZ1ag?oc=5"
   },
   {
    "tag": "KHALEEJ TIMES",
@@ -2382,16 +2382,16 @@
   },
   {
    "label": "USD/AED",
-   "value": "3.6727",
-   "change": 0.03,
+   "value": "3.6730",
+   "change": 0.04,
    "unit": "%",
    "kind": "market",
    "tier": 4,
    "symbol": "AED=X",
-   "last": 3.6727,
+   "last": 3.673,
    "week_ago": 3.6715,
-   "as_of": "2026-12-19T05:13+04:00",
-   "day_change": -0.01
+   "as_of": "2026-12-20T23:40+04:00",
+   "day_change": 0.0
   },
   {
    "label": "OFF-PLAN · BUSINESS BAY",
@@ -2477,7 +2477,7 @@
    "symbol": "INRAED=X",
    "last": 0.0397,
    "week_ago": 0.039729,
-   "as_of": "2026-12-19T05:43+04:00",
+   "as_of": "2026-12-20T20:48+04:00",
    "day_change": -0.09
   },
   {
@@ -2613,31 +2613,31 @@
  "status": {
   "markets": {
    "ok": true,
-   "seconds": 0.8,
+   "seconds": 1.2,
    "error": null,
    "from_previous": false
   },
   "news": {
    "ok": true,
-   "seconds": 2.6,
+   "seconds": 2.1,
    "error": null,
    "from_previous": false
   },
   "lifestyle": {
    "ok": true,
-   "seconds": 4.3,
+   "seconds": 4.5,
    "error": null,
    "from_previous": false
   },
   "property": {
    "ok": true,
-   "seconds": 7.2,
+   "seconds": 6.4,
    "error": null,
    "from_previous": false
   },
   "developers": {
    "ok": true,
-   "seconds": 20.6,
+   "seconds": 20.1,
    "error": null,
    "from_previous": false
   },
@@ -2647,5 +2647,5 @@
    "stories": 21
   }
  },
- "build_seconds": 20.6
+ "build_seconds": 20.1
 }
