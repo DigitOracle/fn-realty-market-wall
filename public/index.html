@@ -52,6 +52,7 @@ h1{margin:0;font-size:32px;font-weight:700;color:var(--navy)}
 .stamp.late{background:var(--peach);color:var(--navy);font-weight:800;padding:3px 10px;border-radius:4px}
 .stamp.late::before{content:"!";width:auto;height:auto;border-radius:0;background:none;font-weight:800}
 .card{position:relative}
+.card .mini{align-self:flex-end;margin-bottom:-4px;font:600 13px Manrope,system-ui,sans-serif}
 .card>.stamp{position:absolute;top:15px;right:28px}
 .deal .stamp{color:var(--navy30)}.deal .stamp.late{color:var(--navy)}
 .deal .day{background:var(--navy90);color:var(--peach)}
@@ -231,12 +232,12 @@ h2.head.s{font-size:33px;line-height:1.15}
     <div class="card">
       <div class="txt"><div class="label cond"><svg class="ico"><use href="#d-coins"/></svg>AED SOLD<span id="aedDay" class="day"></span></div><div id="aed" class="big cond">–</div><div id="aedSub" class="sub"></div></div>
       <span id="aedStamp" class="stamp"></span>
-      <svg id="aedChart" viewBox="0 0 200 110" width="200" height="110" aria-hidden="true"></svg>
+      <svg id="aedChart" class="mini" viewBox="0 0 230 130" width="230" height="130" aria-hidden="true"></svg>
     </div>
     <div class="card">
       <div class="txt"><div class="label cond"><svg class="ico"><use href="#d-handshake"/></svg>DEALS SIGNED<span id="dealsDay" class="day"></span></div><div id="deals" class="big cond">–</div><div id="dealsSub" class="sub"></div></div>
       <span id="dealsStamp" class="stamp"></span>
-      <svg id="dealsChart" viewBox="0 0 200 110" width="200" height="110" aria-hidden="true"></svg>
+      <svg id="dealsChart" class="mini" viewBox="0 0 230 130" width="230" height="130" aria-hidden="true"></svg>
     </div>
     <div class="card">
       <div class="txt"><div class="label cond"><svg class="ico"><use href="#d-crane"/></svg>BOUGHT OFF-PLAN<span id="offplanDay" class="day"></span></div><div id="offplan" class="big cond">–</div><div id="offplanSub" class="sub"></div></div>
@@ -371,12 +372,12 @@ h2.head.s{font-size:33px;line-height:1.15}
       const v = c.aed.value || 0;
       $('aed').replaceChildren(v >= 1e9 ? (v / 1e9).toFixed(2) : n0(v / 1e6), node('small', null, v >= 1e9 ? ' bn' : ' M'));
       text('aedSub', vsNormal(c.aed.vs_normal_pct, wd));
-      line($('aedChart'), (c.aed.series || []).map(p => p.v));
+      line($('aedChart'), c.aed.series || [], v => v >= 1e9 ? (v / 1e9).toFixed(2) + ' bn' : n0(v / 1e6) + ' M');
     }
     if (c.deals) {
       text('deals', n0(c.deals.value || 0));
       text('dealsSub', c.deals.seconds_per_deal ? `One every ${c.deals.seconds_per_deal} seconds over 8 hours` : vsNormal(c.deals.vs_normal_pct, wd));
-      bars($('dealsChart'), (c.deals.series || []).map(p => p.v));
+      bars($('dealsChart'), c.deals.series || [], n0);
     }
     if (c.offplan) {
       const sh = c.offplan.share || 0;
@@ -385,26 +386,43 @@ h2.head.s{font-size:33px;line-height:1.15}
       $('donutArc').setAttribute('stroke-dasharray', `${(sh / 100 * 289).toFixed(1)} 289`);
     }
   }
-  function line(el, vals) {
-    el.replaceChildren();
-    if (vals.length < 2) return;
-    const lo = 0, hi = Math.max(...vals);
-    const pts = vals.map((v, i) => [i * 200 / (vals.length - 1), 104 - (v - lo) / ((hi - lo) || 1) * 92]);
-    const p = pts.map(q => q.map(x => x.toFixed(1)).join(',')).join(' ');
-    el.append(svg('polygon', {points: `0,110 ${p} 200,110`, fill: '#C9A97A', 'fill-opacity': '.22'}),
-              svg('polyline', {points: p, fill: 'none', stroke: '#C9A97A', 'stroke-width': 4, 'stroke-linejoin': 'round'}));
-    const last = pts[pts.length - 1];
-    el.append(svg('circle', {cx: Math.min(last[0], 194), cy: last[1], r: 6, fill: '#1F2B44'}));
+  // Both small charts: one mark per working day, a letter under each, a dashed average, and a caption with the dates.
+  const PLOT = {w: 230, top: 8, base: 90};
+  function dates(a, b) {             // '7–18 Dec', or '27 Nov–10 Dec' across two months
+    const x = dayLabel(a), y = dayLabel(b);
+    return x.split(' ')[1] === y.split(' ')[1] ? `${x.split(' ')[0]}–${y}` : `${x}–${y}`;
   }
-  function bars(el, vals) {
-    el.replaceChildren();
-    if (!vals.length) return;
-    const hi = Math.max(...vals), w = 200 / vals.length;
-    vals.forEach((v, i) => {
-      const h = Math.max(6, v / hi * 102);
-      el.append(svg('rect', {x: (i * w + 4).toFixed(1), y: (110 - h).toFixed(1), width: (w - 8).toFixed(1), height: h.toFixed(1),
-                             rx: 3, fill: i === vals.length - 1 ? '#C9A97A' : '#BCBFC7'}));
+  function frame(el, series, xs, y, fmt) {
+    const avg = series.reduce((t, p) => t + p.v, 0) / series.length, last = series.length - 1;
+    el.append(svg('line', {x1: 0, x2: PLOT.w, y1: y(avg), y2: y(avg), stroke: '#626B7C', 'stroke-width': 1.5, 'stroke-dasharray': '4 4'}));
+    series.forEach((p, i) => {
+      const t = svg('text', {x: xs[i], y: 106, 'text-anchor': 'middle', fill: i === last ? '#1F2B44' : '#626B7C', 'font-weight': i === last ? 800 : 600});
+      t.textContent = 'SMTWTFS'[new Date(p.d).getUTCDay()];
+      el.append(t);
     });
+    const cap = svg('text', {x: 0, y: 126, fill: '#626B7C'}), key = svg('text', {x: PLOT.w, y: 126, 'text-anchor': 'end', fill: '#626B7C'});
+    cap.textContent = dates(series[0].d, series[last].d);
+    key.textContent = `- - average ${fmt(avg)}`;
+    el.append(cap, key);
+  }
+  function line(el, series, fmt) {
+    el.replaceChildren();
+    if (series.length < 2) return;
+    const hi = Math.max(...series.map(p => p.v)) || 1, y = v => PLOT.base - v / hi * (PLOT.base - PLOT.top);
+    const xs = series.map((p, i) => 7 + i * (PLOT.w - 14) / (series.length - 1));
+    const p = series.map((q, i) => `${xs[i].toFixed(1)},${y(q.v).toFixed(1)}`).join(' ');
+    el.append(svg('polygon', {points: `${xs[0]},${PLOT.base} ${p} ${xs[xs.length - 1]},${PLOT.base}`, fill: '#C9A97A', 'fill-opacity': '.22'}));
+    frame(el, series, xs, y, fmt);
+    el.append(svg('polyline', {points: p, fill: 'none', stroke: '#C9A97A', 'stroke-width': 4, 'stroke-linejoin': 'round'}));
+    series.forEach((q, i) => el.append(svg('circle', {cx: xs[i], cy: y(q.v), r: i === series.length - 1 ? 6.5 : 3.5, fill: i === series.length - 1 ? '#1F2B44' : '#C9A97A'})));
+  }
+  function bars(el, series, fmt) {
+    el.replaceChildren();
+    if (!series.length) return;
+    const hi = Math.max(...series.map(p => p.v)) || 1, y = v => PLOT.base - v / hi * (PLOT.base - PLOT.top), w = PLOT.w / series.length;
+    series.forEach((p, i) => el.append(svg('rect', {x: (i * w + 4).toFixed(1), y: y(p.v).toFixed(1), width: (w - 8).toFixed(1),
+      height: (PLOT.base - y(p.v)).toFixed(1), rx: 3, fill: i === series.length - 1 ? '#C9A97A' : '#BCBFC7'})));
+    frame(el, series, series.map((p, i) => (i + .5) * w), y, fmt);
   }
 
   // ---- top story: a new one every hour, from the schedule in the data; the page needs no new data to change ----
@@ -686,7 +704,7 @@ h2.head.s{font-size:33px;line-height:1.15}
   function render(s) {
     if (!s || !s.cards) return;
     shown = s;
-    text('asof', s.as_of ? `DLD · ${(DAYS[s.weekday] || '').toUpperCase()} ${dayLabel(s.as_of).toUpperCase()}` : 'DLD');
+    text('asof', s.as_of ? `DLD SALES · LAST FULL WORKING DAY: ${dayTag(s).toUpperCase()}` : 'DLD');
     for (const part of [cards, story, deal, developers, latest, markets, stamps]) {
       try { part(s); } catch (e) { console.error(part.name, e); }
     }
