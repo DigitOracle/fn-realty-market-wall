@@ -64,10 +64,10 @@ h1{margin:0;font-size:32px;font-weight:700;color:var(--navy)}
 
 main{flex:1;min-height:0;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:16px;padding:16px 32px}
 .col{display:flex;flex-direction:column;gap:16px;min-height:0}
-.story{flex:1;min-height:0;border-radius:14px;overflow:hidden;display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1fr)}
+.story{position:relative;flex:1;min-height:0;border-radius:14px;overflow:hidden;display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1fr)}
 .pic{position:relative;min-height:0;background:var(--navy90)}
 .pic>svg,.pic img{position:absolute;inset:0;width:100%;height:100%}
-.pic img{object-fit:cover;opacity:0;transition:opacity 1.2s ease}
+.pic img{object-fit:cover;opacity:0;transition:opacity .8s ease}
 .pic img.on{opacity:1}
 .pic .shade{position:absolute;inset:0;background:linear-gradient(to top,rgba(31,43,68,.92) 0%,rgba(31,43,68,.5) 30%,rgba(31,43,68,0) 58%)}
 .credit{position:absolute;right:12px;top:16px;font-size:13px;color:var(--white);background:rgba(31,43,68,.55);padding:3px 8px;border-radius:3px;max-width:60%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -77,6 +77,11 @@ main{flex:1;min-height:0;display:grid;grid-template-columns:minmax(0,1.2fr) minm
 .place b{display:block;font-size:46px;line-height:1.05;font-weight:700;text-shadow:0 2px 14px rgba(31,43,68,.7)}
 .place span{font-size:22px;font-weight:700;color:var(--peach);letter-spacing:.04em;display:flex;align-items:center;gap:8px}
 .place span .ico{font-size:24px}
+.wide{position:absolute;inset:-1px;z-index:2;opacity:0;transition:opacity .8s ease}
+.wide.on{opacity:1}
+.wide.cut img{transition:none}
+.wide .place b{font-size:50px}
+.wide.swap .place{animation:rise .8s ease both}
 .storytxt{padding:26px 30px;display:flex;flex-direction:column;gap:14px;min-height:0}
 .kicker{font-size:17px;font-weight:700;letter-spacing:.1em;color:var(--navy70);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .kickrow{display:flex;align-items:center;justify-content:space-between;gap:10px}
@@ -84,7 +89,7 @@ main{flex:1;min-height:0;display:grid;grid-template-columns:minmax(0,1.2fr) minm
 h2.head{margin:0;font-size:44px;font-weight:700;line-height:1.1;color:var(--navy)}
 h2.head.m{font-size:38px;line-height:1.12}
 h2.head.s{font-size:33px;line-height:1.15}
-.story.swap .storytxt>*,.story.swap .place{animation:rise .8s ease both}
+.story.swap .storytxt>*,.story.swap .pic:not(.wide) .place{animation:rise .8s ease both}
 .story.swap .storytxt>:nth-child(2){animation-delay:.08s}
 .story.swap .storytxt>:nth-child(3){animation-delay:.16s}
 .story.swap .storytxt>:nth-child(4){animation-delay:.24s}
@@ -151,7 +156,7 @@ h2.head.s{font-size:33px;line-height:1.15}
 
 @keyframes tape{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 @keyframes blink{50%{opacity:.5}}
-@media (prefers-reduced-motion: reduce){.strip,.live{animation:none}.bar{transition:none}.story.swap *{animation:none!important}.pic img{transition:none}}
+@media (prefers-reduced-motion: reduce){.strip,.live{animation:none}.bar{transition:none}.story.swap *,.wide.swap .place{animation:none!important}.pic img,.wide{transition:none}}
 </style>
 </head>
 <body>
@@ -265,6 +270,12 @@ h2.head.s{font-size:33px;line-height:1.15}
           <h2 id="headline" class="head serif">Dubai property sales</h2>
           <p id="dek" class="dek"></p>
           <div id="figs" class="figs"></div>
+        </div>
+        <div id="wide" class="pic wide">
+          <img id="wide1" alt=""><img id="wide2" alt="">
+          <div class="shade"></div>
+          <div id="wideChip" class="chip cond"></div>
+          <div class="place"><b id="wideHead" class="serif"></b><span id="wideSub" class="cond"></span></div>
         </div>
       </section>
       <section class="deal">
@@ -453,10 +464,35 @@ h2.head.s{font-size:33px;line-height:1.15}
     const d = Math.round(h / 24);
     return `${d} DAY${d === 1 ? '' : 'S'} AGO`;
   }
-  // FN Realty's own slides (data/features.json) take turns with the hourly story: story, slide 1, slide 2, ... every few seconds
-  let slides = [], slot = 0, turn = null, onAir = null, slidesSig = '';
+  // The hourly story plus companions of the other kinds, so the mix is market news, DLD sales, and Dubai life or a developer.
+  // A companion is the latest one shown before this hour, else the next one due; never the same photo twice.
+  const kindOf = id => /^news-/.test(id) ? 'news' : /^(life|dev)-/.test(id) ? 'city' : 'dld';
+  function companions(s, main, count) {
+    const t = s.top, picked = [main];
+    if (!main || !t || !Array.isArray(t.schedule) || !t.stories) return picked.filter(Boolean);
+    const now = Date.now(), due = t.schedule.filter(e => Date.parse(e.start) <= now).reverse(), later = t.schedule.filter(e => Date.parse(e.start) > now);
+    for (const e of [...due, ...later]) {
+      if (picked.length >= count) break;
+      const x = t.stories[e.id], pic = x && x.photo && x.photo.file;
+      if (pic && !picked.some(y => kindOf(y.id) === kindOf(x.id) || (y.photo || {}).file === pic)) picked.push(x);
+    }
+    return picked;
+  }
+  // FN Realty's own slides (data/features.json) take turns with the stories, shared out evenly: story, slides, story, slides, ...
+  let slides = [], storyCount = 1, slot = 0, turn = null, onAir = null, slidesSig = '';
+  function rotation(s) {
+    const main = scheduled(s) || legacy(s);
+    if (!slides.length) return [main].filter(Boolean);
+    const stories = companions(s, main, storyCount), k = stories.length || 1, base = Math.floor(slides.length / k), extra = slides.length % k;
+    const all = [];
+    for (let i = 0, at = 0; i < k; i++) {
+      const n = base + (i >= k - extra ? 1 : 0);
+      all.push(stories[i], ...slides.slice(at, at += n));
+    }
+    return all.filter(Boolean);
+  }
   function current(s) {
-    const all = [scheduled(s) || legacy(s), ...slides].filter(Boolean);
+    const all = rotation(s);
     return all[slot % all.length];
   }
   async function features() {
@@ -467,6 +503,7 @@ h2.head.s{font-size:33px;line-height:1.15}
       if (sig === slidesSig) return;           // unchanged: keep the rhythm
       slidesSig = sig;
       slides = (f.slides || []).filter(x => x && x.id && x.headline);
+      storyCount = Math.min(3, Math.max(1, f.stories || 1));
       for (const x of slides) if (x.photo) new Image().src = x.photo.file;      // ready before its turn
       clearInterval(turn);
       if (slides.length) turn = setInterval(() => {
@@ -482,6 +519,8 @@ h2.head.s{font-size:33px;line-height:1.15}
   function story(s) {
     const st = onAir = current(s);
     if (!st) return;
+    wide(st);
+    if (st.wide) return;             // it covers the panel; the last split slide stays as it was underneath
     text('chip', st.chip || 'TOP STORY');
     const key = [st.id, st.headline, st.dek, (st.photo || {}).file].join('|');
     const kick = st.source ? [st.source.toUpperCase(), st.published ? ago(st.published) : ''].filter(Boolean).join(' · ')
@@ -513,6 +552,30 @@ h2.head.s{font-size:33px;line-height:1.15}
     }
   }
   setInterval(() => { if (shown) try { story(shown); } catch (e) { console.error('story', e); } }, 30 * 1000);
+  // a slide with "wide": true: the picture fills the panel, with its headline over the foot of it (group photos lose people in the split layout)
+  let wideId = null, wideFront = 0;
+  function wide(st) {
+    const box = $('wide');
+    if (!st.wide) { wideId = null; box.classList.remove('on'); return; }
+    if (wideId === st.id) return;
+    wideId = st.id;
+    const imgs = [$('wide1'), $('wide2')], old = imgs[wideFront], next = imgs[wideFront ^= 1];
+    next.onload = () => {            // a picture that will not load leaves the last slide up
+      if (wideId !== st.id) return;
+      box.classList.toggle('cut', !box.classList.contains('on'));      // coming from a split slide: only the panel fades, not the picture before
+      next.classList.add('on');
+      old.classList.remove('on');
+      text('wideChip', st.chip || 'FN REALTY');
+      text('wideHead', st.headline);
+      $('wideSub').replaceChildren(...(st.place_sub ? [icon(/^d-[a-z-]+$/.test(st.icon || '') ? st.icon : 'd-star'), st.place_sub] : []));
+      box.classList.remove('swap');
+      void box.offsetWidth;
+      box.classList.remove('cut');
+      box.classList.add('swap', 'on');
+    };
+    next.src = st.photo && FN_PIC.test(st.photo.file) ? st.photo.file : '';
+  }
+  const FN_PIC = /^img\/fn\/[A-Za-z0-9_-]+\.jpg$/;
   let front = 0, want = null;
   function photo(p) {                // a real photo (area, topic, launch still or FN Realty's own); the drawn skyline otherwise
     const imgs = [$('photo'), $('photo2')], old = imgs[front];

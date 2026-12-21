@@ -1,6 +1,7 @@
 {
-  "note": "FN Realty's own slides in the TOP STORY panel. The panel changes every `seconds`: the hourly top story first, then these in order. Delete a slide to drop it, or empty the list to turn the rotation off. Pictures live in img/fn, 922 x 988.",
-  "seconds": 10,
+  "note": "FN Realty's own slides in the TOP STORY panel. The panel changes every `seconds` (5 is the shortest): the hourly top story, then these in order, with `stories` top stories in all (1 to 3) spread between them. Delete a slide to drop it, or empty the list to turn the rotation off. Pictures live in img/fn: 922 x 988 beside the text, or 1280 x 629 for a slide with \"wide\": true, where the picture fills the panel and only headline and place_sub show.",
+  "seconds": 5,
+  "stories": 3,
   "slides": [
     {
       "id": "fn-anniversary-cake",
@@ -15,16 +16,34 @@
       "photo": {"file": "img/fn/anniversary-cake.jpg", "credit": ""}
     },
     {
-      "id": "fn-anniversary-team",
+      "id": "fn-anniversary-everyone",
+      "wide": true,
+      "chip": "FN REALTY",
+      "headline": "One year on, together in the desert",
+      "place_sub": "FIRST ANNIVERSARY · SUN 20 DEC",
+      "icon": "d-confetti",
+      "photo": {"file": "img/fn/anniversary-everyone.jpg", "credit": ""}
+    },
+    {
+      "id": "fn-ali-kalhor-cake",
       "chip": "FN REALTY",
       "kicker": "FN REALTY · SUN 20 DEC",
-      "headline": "Year one done. On to year two",
-      "dek": "The group photo from the First Anniversary Celebration. FN Realty works as advisors first and brokers second, for buyers and investors in Dubai.",
-      "figs": [{"value": "Year 2", "label": "Starts now"}, {"value": "Business Bay", "label": "Our office"}],
-      "place_title": "FN Realty",
-      "place_sub": "FIRST ANNIVERSARY CELEBRATION",
+      "headline": "Ali Kalhor marks year one",
+      "dek": "Our Executive Director with the cake at the First Anniversary Celebration.",
+      "figs": [{"value": "1st", "label": "Anniversary"}, {"value": "20 Dec", "label": "Sunday"}],
+      "place_title": "Ali Kalhor",
+      "place_sub": "EXECUTIVE DIRECTOR · FN REALTY",
+      "icon": "d-confetti",
+      "photo": {"file": "img/fn/ali-kalhor-cake.jpg", "credit": ""}
+    },
+    {
+      "id": "fn-anniversary-leaders",
+      "wide": true,
+      "chip": "FN REALTY",
+      "headline": "Standing behind year one",
+      "place_sub": "FIRST ANNIVERSARY · SUN 20 DEC",
       "icon": "d-star",
-      "photo": {"file": "img/fn/anniversary-team.jpg", "credit": ""}
+      "photo": {"file": "img/fn/anniversary-leaders.jpg", "credit": ""}
     },
     {
       "id": "fn-ali-kalhor-impactpreneur",
@@ -37,6 +56,27 @@
       "place_sub": "EXECUTIVE DIRECTOR · FN REALTY",
       "icon": "d-newspaper",
       "photo": {"file": "img/fn/ali-kalhor.jpg", "credit": "Photo: Impactpreneur Magazine"}
+    },
+    {
+      "id": "fn-anniversary-cheer",
+      "wide": true,
+      "chip": "FN REALTY",
+      "headline": "Loud, proud and one year old",
+      "place_sub": "FIRST ANNIVERSARY · SUN 20 DEC",
+      "icon": "d-confetti",
+      "photo": {"file": "img/fn/anniversary-cheer.jpg", "credit": ""}
+    },
+    {
+      "id": "fn-anniversary-team",
+      "chip": "FN REALTY",
+      "kicker": "FN REALTY · SUN 20 DEC",
+      "headline": "Year one done. On to year two",
+      "dek": "The group photo from the First Anniversary Celebration. FN Realty works as advisors first and brokers second, for buyers and investors in Dubai.",
+      "figs": [{"value": "Year 2", "label": "Starts now"}, {"value": "Business Bay", "label": "Our office"}],
+      "place_title": "FN Realty",
+      "place_sub": "FIRST ANNIVERSARY CELEBRATION",
+      "icon": "d-star",
+      "photo": {"file": "img/fn/anniversary-team.jpg", "credit": ""}
     }
   ]
 }
