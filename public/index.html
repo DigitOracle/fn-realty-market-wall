@@ -43,6 +43,24 @@ h1{margin:0;font-size:32px;font-weight:700;color:var(--navy)}
 .big small{font-size:44px}
 .sub{font-size:18px;color:var(--navy70);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 
+/* day tag: which day the figures cover. stamp: when the section was last refreshed; .late when it is out of date */
+.day{font-family:'Barlow Condensed',Manrope,sans-serif;font-size:18px;font-weight:700;letter-spacing:.06em;background:var(--navy10);color:var(--navy);padding:1px 9px;border-radius:4px;white-space:nowrap}
+.day:empty{display:none}
+.stamp{flex:none;display:inline-flex;align-items:center;gap:7px;font:600 15px/1.2 Manrope,system-ui,sans-serif;letter-spacing:0;color:var(--navy70);white-space:nowrap}
+.stamp:empty{display:none}
+.stamp:not(:empty)::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--gold)}
+.stamp.late{background:var(--peach);color:var(--navy);font-weight:800;padding:3px 10px;border-radius:4px}
+.stamp.late::before{content:"!";width:auto;height:auto;border-radius:0;background:none;font-weight:800}
+.card{position:relative}
+.card>.stamp{position:absolute;top:15px;right:28px}
+.deal .stamp{color:var(--navy30)}.deal .stamp.late{color:var(--navy)}
+.deal .day{background:var(--navy90);color:var(--peach)}
+.band .tab .stamp{font-size:11px;font-weight:700;letter-spacing:.04em;margin-top:3px;gap:5px;color:inherit}
+.band .tab .stamp:not(:empty)::before{display:none}
+.band .tab .stamp.late{background:var(--navy);color:var(--peach);padding:0 7px;margin-top:2px}
+#markets .tab .stamp{margin-top:2px}
+#markets .tab .stamp.late{background:var(--peach);color:var(--navy)}
+
 main{flex:1;min-height:0;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:16px;padding:16px 32px}
 .col{display:flex;flex-direction:column;gap:16px;min-height:0}
 .story{flex:1;min-height:0;border-radius:14px;overflow:hidden;display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1fr)}
@@ -59,8 +77,9 @@ main{flex:1;min-height:0;display:grid;grid-template-columns:minmax(0,1.2fr) minm
 .place span{font-size:22px;font-weight:700;color:var(--peach);letter-spacing:.04em;display:flex;align-items:center;gap:8px}
 .place span .ico{font-size:24px}
 .storytxt{padding:26px 30px;display:flex;flex-direction:column;gap:14px;min-height:0}
-.kicker{font-size:17px;font-weight:700;letter-spacing:.1em;color:var(--navy70);display:flex;align-items:center;gap:10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.kicker::before{content:"";flex:none;width:26px;height:3px;background:var(--gold)}
+.kicker{font-size:17px;font-weight:700;letter-spacing:.1em;color:var(--navy70);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.kickrow{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.kicker::before{content:"";display:inline-block;vertical-align:middle;width:22px;height:3px;margin:-3px 9px 0 0;background:var(--gold)}
 h2.head{margin:0;font-size:44px;font-weight:700;line-height:1.1;color:var(--navy)}
 h2.head.m{font-size:38px;line-height:1.12}
 h2.head.s{font-size:33px;line-height:1.15}
@@ -80,7 +99,7 @@ h2.head.s{font-size:33px;line-height:1.15}
 .deal .glyph{flex:none;width:200px;height:132px;background:var(--navy90);display:flex;align-items:center;justify-content:center;color:var(--gold)}
 .deal .glyph .ico{font-size:92px}
 .deal .txt{flex:1;display:flex;flex-direction:column;gap:4px;overflow:hidden}
-.deal .k{font-size:20px;font-weight:800;letter-spacing:.12em;color:var(--peach)}
+.deal .k{font-size:20px;font-weight:800;letter-spacing:.12em;color:var(--peach);display:flex;align-items:center;gap:12px}
 .deal .t{font-size:22px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .deal .d{font-size:16px;color:var(--navy30);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .deal .v{font-size:54px;font-weight:800;color:var(--gold);white-space:nowrap}
@@ -88,8 +107,9 @@ h2.head.s{font-size:33px;line-height:1.15}
 .devs{border-radius:14px;padding:24px 30px;display:flex;flex-direction:column;gap:16px;min-height:0}
 .devs .h{display:flex;align-items:center;gap:14px}
 .devs .h .ico{font-size:34px;color:var(--gold)}
-.devs h2{margin:0;font-size:32px;font-weight:800;letter-spacing:.04em;color:var(--navy)}
-.devs .h span{font-size:16px;color:var(--navy70)}
+.devs h2{margin:0;white-space:nowrap;font-size:32px;font-weight:800;letter-spacing:.04em;color:var(--navy)}
+.devs .h>span:not(.stamp){font-size:16px;color:var(--navy70);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.devs .h .stamp{margin-left:auto}
 .row{display:grid;grid-template-columns:136px 170px minmax(0,1fr) 76px;align-items:center;gap:14px}
 .ini{width:136px;height:56px;border-radius:28px;display:flex;align-items:center;justify-content:center;font-size:20px;font-weight:800;background:var(--navy10);color:var(--navy)}
 /* developer logos: a silhouette drawn through the logo's own shape (CSS mask), so every mark is navy, gold or peach */
@@ -119,6 +139,7 @@ h2.head.s{font-size:33px;line-height:1.15}
 .news.life .ico,.news.life b{color:var(--gold)}
 #markets{height:60px;background:var(--white);color:var(--navy);border-top:1px solid var(--gold30)}
 #markets .tab{background:var(--navy90);color:var(--gold)}
+#markets .tab b{font-size:21px}
 #markets .tab span{color:var(--blush)}
 .mk{flex:none;display:flex;gap:10px;align-items:center;padding:0 26px;font-size:26px;white-space:nowrap;border-right:1px solid var(--gold30)}
 .mk b{font-weight:800}
@@ -208,15 +229,18 @@ h2.head.s{font-size:33px;line-height:1.15}
 
   <section class="cards">
     <div class="card">
-      <div class="txt"><div class="label cond"><svg class="ico"><use href="#d-coins"/></svg>AED SOLD</div><div id="aed" class="big cond">–</div><div id="aedSub" class="sub"></div></div>
+      <div class="txt"><div class="label cond"><svg class="ico"><use href="#d-coins"/></svg>AED SOLD<span id="aedDay" class="day"></span></div><div id="aed" class="big cond">–</div><div id="aedSub" class="sub"></div></div>
+      <span id="aedStamp" class="stamp"></span>
       <svg id="aedChart" viewBox="0 0 200 110" width="200" height="110" aria-hidden="true"></svg>
     </div>
     <div class="card">
-      <div class="txt"><div class="label cond"><svg class="ico"><use href="#d-handshake"/></svg>DEALS SIGNED</div><div id="deals" class="big cond">–</div><div id="dealsSub" class="sub"></div></div>
+      <div class="txt"><div class="label cond"><svg class="ico"><use href="#d-handshake"/></svg>DEALS SIGNED<span id="dealsDay" class="day"></span></div><div id="deals" class="big cond">–</div><div id="dealsSub" class="sub"></div></div>
+      <span id="dealsStamp" class="stamp"></span>
       <svg id="dealsChart" viewBox="0 0 200 110" width="200" height="110" aria-hidden="true"></svg>
     </div>
     <div class="card">
-      <div class="txt"><div class="label cond"><svg class="ico"><use href="#d-crane"/></svg>BOUGHT OFF-PLAN</div><div id="offplan" class="big cond">–</div><div id="offplanSub" class="sub"></div></div>
+      <div class="txt"><div class="label cond"><svg class="ico"><use href="#d-crane"/></svg>BOUGHT OFF-PLAN<span id="offplanDay" class="day"></span></div><div id="offplan" class="big cond">–</div><div id="offplanSub" class="sub"></div></div>
+      <span id="offplanStamp" class="stamp"></span>
       <svg id="donut" viewBox="0 0 120 120" width="116" height="116" aria-hidden="true">
         <circle cx="60" cy="60" r="46" fill="none" stroke="#E9EAEC" stroke-width="20"/>
         <circle id="donutArc" cx="60" cy="60" r="46" fill="none" stroke="#C9A97A" stroke-width="20" stroke-dasharray="0 289" transform="rotate(-90 60 60)"/>
@@ -229,14 +253,14 @@ h2.head.s{font-size:33px;line-height:1.15}
       <section class="story panel">
         <div class="pic">
           <svg id="skyline" viewBox="0 0 600 560" preserveAspectRatio="xMidYMax slice" aria-hidden="true"></svg>
-          <img id="photo" alt="">
+          <img id="photo" alt=""><img id="photo2" alt="">
           <div class="shade"></div>
-          <div class="chip cond">TOP STORY</div>
+          <div id="chip" class="chip cond">TOP STORY</div>
           <div id="credit" class="credit"></div>
           <div class="place"><b id="placeName" class="serif"></b><span id="placeSub" class="cond"></span></div>
         </div>
         <div class="storytxt">
-          <div id="kicker" class="kicker cond"></div>
+          <div class="kickrow"><div id="kicker" class="kicker cond"></div><span id="storyStamp" class="stamp"></span></div>
           <h2 id="headline" class="head serif">Dubai property sales</h2>
           <p id="dek" class="dek"></p>
           <div id="figs" class="figs"></div>
@@ -245,7 +269,7 @@ h2.head.s{font-size:33px;line-height:1.15}
       <section class="deal">
         <div id="dealGlyph" class="glyph"></div>
         <div class="txt">
-          <div class="k cond">DEAL OF THE DAY</div>
+          <div class="k cond">DEAL OF THE DAY<span id="dealDay" class="day"></span><span id="dealStamp" class="stamp"></span></div>
           <div id="dealTitle" class="t"></div>
           <div id="dealSub" class="d"></div>
         </div>
@@ -253,18 +277,18 @@ h2.head.s{font-size:33px;line-height:1.15}
       </section>
     </div>
     <section class="devs panel">
-      <div class="h"><svg class="ico"><use href="#d-buildings"/></svg><h2 class="cond">TOP DEVELOPERS</h2><span id="devSub">Sales value, AED million</span></div>
+      <div class="h"><svg class="ico"><use href="#d-buildings"/></svg><h2 class="cond">TOP DEVELOPERS</h2><span id="devSub">Sales value, AED million</span><span id="devStamp" class="stamp"></span></div>
       <div id="devRows" style="display:flex;flex-direction:column;gap:16px"></div>
       <div id="devNote" class="note"></div>
     </section>
   </main>
 
   <div id="latest" class="band">
-    <div class="tab"><b class="cond">LATEST</b><span>HEADLINES</span></div>
+    <div class="tab"><b class="cond">LATEST</b><span id="latestStamp" class="stamp">HEADLINES</span></div>
     <div class="win"><div id="latestStrip" class="strip"></div></div>
   </div>
   <div id="markets" class="band">
-    <div class="tab"><b class="cond">MARKETS</b><span id="mkSub">WEEK ON WEEK</span></div>
+    <div class="tab"><b class="cond">MARKETS</b><span id="mkSub">WEEK ON WEEK</span><span id="marketsStamp" class="stamp"></span></div>
     <div class="win"><div id="marketStrip" class="strip"></div></div>
   </div>
 </div>
@@ -333,6 +357,7 @@ h2.head.s{font-size:33px;line-height:1.15}
     const [y, m, d] = iso.split('-').map(Number);
     return `${d} ${MONTHS[m - 1]}`;
   }
+  const dayTag = s => s.as_of ? `${DAYS[s.weekday] || ''} ${dayLabel(s.as_of)}`.trim() : '';
   function vsNormal(p, weekday) {
     if (p == null) return '';
     return `${arrow(p)} ${Math.abs(p).toFixed(1)}% on a normal ${weekday}`;
@@ -350,7 +375,7 @@ h2.head.s{font-size:33px;line-height:1.15}
     }
     if (c.deals) {
       text('deals', n0(c.deals.value || 0));
-      text('dealsSub', c.deals.seconds_per_deal ? `One every ${c.deals.seconds_per_deal} seconds` : vsNormal(c.deals.vs_normal_pct, wd));
+      text('dealsSub', c.deals.seconds_per_deal ? `One every ${c.deals.seconds_per_deal} seconds over 8 hours` : vsNormal(c.deals.vs_normal_pct, wd));
       bars($('dealsChart'), (c.deals.series || []).map(p => p.v));
     }
     if (c.offplan) {
@@ -410,9 +435,36 @@ h2.head.s{font-size:33px;line-height:1.15}
     const d = Math.round(h / 24);
     return `${d} DAY${d === 1 ? '' : 'S'} AGO`;
   }
+  // FN Realty's own slides (data/features.json) take turns with the hourly story: story, slide 1, slide 2, ... every few seconds
+  let slides = [], slot = 0, turn = null, onAir = null, slidesSig = '';
+  function current(s) {
+    const all = [scheduled(s) || legacy(s), ...slides].filter(Boolean);
+    return all[slot % all.length];
+  }
+  async function features() {
+    try {
+      const r = await fetch('data/features.json?t=' + Date.now(), {cache: 'no-store'});
+      if (!r.ok) return;
+      const f = await r.json(), sig = JSON.stringify(f);
+      if (sig === slidesSig) return;           // unchanged: keep the rhythm
+      slidesSig = sig;
+      slides = (f.slides || []).filter(x => x && x.id && x.headline);
+      for (const x of slides) if (x.photo) new Image().src = x.photo.file;      // ready before its turn
+      clearInterval(turn);
+      if (slides.length) turn = setInterval(() => {
+        slot++;
+        if (shown) try { story(shown); stamps(shown); } catch (e) { console.error('slides', e); }
+      }, Math.max(5, f.seconds || 10) * 1000);
+      else slot = 0;
+    } catch (e) { /* offline: the hourly story carries on alone */ }
+  }
+  features();
+  setInterval(features, 15 * 60 * 1000);
+
   function story(s) {
-    const st = scheduled(s) || legacy(s);
+    const st = onAir = current(s);
     if (!st) return;
+    text('chip', st.chip || 'TOP STORY');
     const key = [st.id, st.headline, st.dek, (st.photo || {}).file].join('|');
     const kick = st.source ? [st.source.toUpperCase(), st.published ? ago(st.published) : ''].filter(Boolean).join(' · ')
                            : (st.kicker || 'DLD');
@@ -443,16 +495,18 @@ h2.head.s{font-size:33px;line-height:1.15}
     }
   }
   setInterval(() => { if (shown) try { story(shown); } catch (e) { console.error('story', e); } }, 30 * 1000);
-  function photo(p) {                // a real photo (area, topic or the developer's video still); the drawn skyline otherwise
-    const img = $('photo');
-    const file = p && /^img\/(areas|topics|launches)\/[A-Za-z0-9_-]+\.jpg$/.test(p.file) ? p.file : null;
+  let front = 0, want = null;
+  function photo(p) {                // a real photo (area, topic, launch still or FN Realty's own); the drawn skyline otherwise
+    const imgs = [$('photo'), $('photo2')], old = imgs[front];
+    const file = p && /^img\/(areas|topics|launches|fn)\/[A-Za-z0-9_-]+\.jpg$/.test(p.file) ? p.file : null;
     text('credit', file ? p.credit : '');
-    if (!file) { img.classList.remove('on'); img.removeAttribute('src'); return; }
-    if (img.getAttribute('src') === file) return;
-    img.classList.remove('on');
-    img.onload = () => img.classList.add('on');
-    img.onerror = () => { img.classList.remove('on'); text('credit', ''); };
-    img.src = file;
+    if (file && file === want) return;
+    want = file;
+    if (!file) { imgs.forEach(i => i.classList.remove('on')); return; }
+    const next = imgs[front ^= 1];   // two pictures, so one fades into the other
+    next.onload = () => { if (want === file) { next.classList.add('on'); old.classList.remove('on'); } };
+    next.onerror = () => { if (want === file) { want = null; imgs.forEach(i => i.classList.remove('on')); text('credit', ''); } };
+    next.src = file;
   }
   function skyline(el, seedText) {
     let seed = [...seedText].reduce((a, ch) => (a * 31 + ch.charCodeAt(0)) >>> 0, 7);
@@ -519,7 +573,7 @@ h2.head.s{font-size:33px;line-height:1.15}
       return r;
     });
     $('devRows').replaceChildren(...rows);
-    text('devSub', `Sales value on ${s.weekday || 'the day'}, AED million`);
+    text('devSub', `Sales on ${dayTag(s) || 'the day'}, AED million`);
     text('devNote', `DLD-registered sales on ${s.weekday || ''} ${dayLabel(s.as_of)}, matched to developers by project · logos from the DLD developer register and developers' own sites`);
   }
 
@@ -584,11 +638,56 @@ h2.head.s{font-size:33px;line-height:1.15}
     }, 110);
   }
 
+  // ---- refresh stamps: when each section last refreshed, worked out here so they also show when refreshes stop altogether ----
+  const DLD = ['aedStamp', 'dealsStamp', 'offplanStamp', 'devStamp', 'dealStamp'];
+  const HOUR = 3600e3, DAY = 24 * HOUR, DUBAI = 4 * HOUR;       // Dubai is UTC+4 all year
+  const SALES_LATE = 3;              // working days with no newer DLD sales; 1 or 2 is DLD's normal delay
+  function lastDue(now) {            // the refresh before last that should have happened: hourly, 09:05 to 21:05, 15 minutes' grace
+    let t = Math.floor((now + DUBAI) / HOUR) * HOUR + 5 * 60e3, due = 0;
+    for (;; t -= HOUR) {
+      const h = new Date(t).getUTCHours();
+      if (h >= 9 && h <= 21 && t + 15 * 60e3 <= now + DUBAI && ++due === 2) return t - DUBAI;
+    }
+  }
+  function refreshed(s, parts) {     // the oldest of the section's sources; NaN when one has never succeeded
+    return Math.min(...parts.map(n => {
+      const st = (s.status || {})[n] || {ok: true};
+      return Date.parse(st.updated_at || (st.ok ? s.generated_at : ''));
+    }));
+  }
+  function when(t, now) {            // '14:05' today, 'Sun 21:05' this week, '12 Dec 21:05' before that
+    const d = new Date(t + DUBAI), days = Math.floor((now + DUBAI) / DAY) - Math.floor((t + DUBAI) / DAY);
+    const hm = d.toISOString().slice(11, 16);
+    return days <= 0 ? hm : days < 7 ? `${Object.values(DAYS)[(d.getUTCDay() + 6) % 7]} ${hm}` : `${d.getUTCDate()} ${MONTHS[d.getUTCMonth()]} ${hm}`;
+  }
+  function workingDaysMissing(asOf, now) {
+    let n = 0;
+    for (let t = Date.parse(asOf) + DAY; t + DAY <= now + DUBAI; t += DAY) if (new Date(t).getUTCDay() % 6) n++;
+    return n;
+  }
+  function stamps(s) {
+    const now = Date.now(), due = lastDue(now) - 3 * 60e3;
+    const put = (id, parts, caps) => {
+      const t = refreshed(s, parts), late = !(t >= due);
+      const noSales = !late && DLD.includes(id) && s.as_of && workingDaysMissing(s.as_of, now) >= SALES_LATE;
+      const msg = noSales ? 'No newer sales data' : !isFinite(t) ? 'Refresh time unknown' : late ? `Last refreshed ${when(t, now)}` : `Refreshed ${when(t, now)}`;
+      $(id).className = 'stamp' + (late || noSales ? ' late' : '');
+      text(id, caps ? msg.replace('Last refreshed', '! Last').toUpperCase() : msg);
+    };
+    DLD.forEach(id => put(id, ['property']));
+    if (onAir && slides.some(x => x.id === onAir.id)) { $('storyStamp').className = 'stamp'; text('storyStamp', ''); }   // FN's own slides carry their own date
+    else put('storyStamp', ['top', 'property']);
+    put('latestStamp', ['news', 'developers', 'lifestyle'], true);
+    put('marketsStamp', ['markets', 'property'], true);
+    for (const id of ['aedDay', 'dealsDay', 'offplanDay', 'dealDay']) text(id, dayTag(s).toUpperCase());
+  }
+  setInterval(() => { if (shown) try { stamps(shown); } catch (e) { console.error('stamps', e); } }, 30 * 1000);
+
   function render(s) {
     if (!s || !s.cards) return;
     shown = s;
     text('asof', s.as_of ? `DLD · ${(DAYS[s.weekday] || '').toUpperCase()} ${dayLabel(s.as_of).toUpperCase()}` : 'DLD');
-    for (const part of [cards, story, deal, developers, latest, markets]) {
+    for (const part of [cards, story, deal, developers, latest, markets, stamps]) {
       try { part(s); } catch (e) { console.error(part.name, e); }
     }
   }

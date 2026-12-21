@@ -85,7 +85,10 @@ def run_all() -> dict:
         for fut in cf.as_completed(futures):
             name = futures[fut]
             try:
-                out[name] = {"ok": True, "data": fut.result(), "error": None}
+                data = fut.result()
+                if "items" in data and not data["items"]:   # every source failed: keep the last good items and their time
+                    raise RuntimeError("no items from any source")
+                out[name] = {"ok": True, "data": data, "error": None}
             except Exception as e:
                 out[name] = {"ok": False, "data": None, "error": f"{type(e).__name__}: {e}"}
             out[name]["seconds"] = round(time.time() - started[name], 1)
@@ -100,6 +103,17 @@ def interleave(*lists):
         for x in lists:
             if i < len(x):
                 out.append(x[i])
+    return out
+
+
+def refresh_times(res: dict, prev: dict, last: dict, now) -> dict:
+    """When each collector last succeeded, for the "Refreshed 14:05" stamps. A collector that failed keeps its old time, so the
+    page can say which section is out of date. `last` is the previous wall.json, for the first run after stamps were added."""
+    known, status = prev.get("_updated") or {}, last.get("status") or {}
+    out = {}
+    for name, r in res.items():
+        seen = known.get(name) or (last.get("generated_at") if (status.get(name) or {}).get("ok") else None)
+        out[name] = iso(now) if r["ok"] else seen
     return out
 
 
@@ -154,7 +168,7 @@ def with_photo(story: dict | None) -> dict | None:
 
 def build(tier: int = 4) -> dict:
     t0 = time.time()
-    prev = load_json(RAW, {})
+    prev, last = load_json(RAW, {}), load_json(SNAPSHOT, {})
     print("collecting, in parallel:", ", ".join(JOBS), flush=True)
     res = run_all()
 
@@ -169,6 +183,7 @@ def build(tier: int = 4) -> dict:
 
     import stories
     now = now_dubai()
+    updated = refresh_times(res, prev, last, now)
     try:
         news_c = stories.news_candidates(news, devs, mkts, prop.get("week_stats"), prop.get("week"), now)
         news_c += stories.life_candidates(life, prop.get("week_stats"), prop.get("week"), now)
@@ -194,19 +209,20 @@ def build(tier: int = 4) -> dict:
         "latest": latest_band(news, devs, prop.get("projects") or [], tier, life),
         "markets": markets_band(prop.get("tape") or [], mkts, tier),
         "status": {name: {"ok": r["ok"], "seconds": r["seconds"], "error": r["error"],
-                          "from_previous": not r["ok"] and bool(prev.get(name))}
+                          "from_previous": not r["ok"] and bool(prev.get(name)), "updated_at": updated[name]}
                    for name, r in res.items()},
         "build_seconds": round(time.time() - t0, 1),
     }
+    updated["top"] = refresh_times({"top": {"ok": bool(top)}}, prev, last, now)["top"]
     snap["status"]["top"] = {"ok": bool(top), "error": top_error or prop.get("story_candidates_error"),
-                             "stories": (top or {}).get("pool", 0)}
+                             "stories": (top or {}).get("pool", 0), "updated_at": updated["top"]}
     try:                             # developer logos, from public/img/logos (fetched on this PC by pipeline/logos.py)
         import logos
         logos.attach(snap)
     except Exception as e:           # no logos: the page shows initials
         print("  logos FAILED:", f"{type(e).__name__}: {e}", flush=True)
     # Keep each collector's last good output so a failed run can fall back to it.
-    save_json(RAW, {**prev, **{name: r["data"] for name, r in res.items() if r["ok"]}})
+    save_json(RAW, {**prev, **{name: r["data"] for name, r in res.items() if r["ok"]}, "_updated": updated})
     save_json(SNAPSHOT, snap)
     embed(snap)
     return snap

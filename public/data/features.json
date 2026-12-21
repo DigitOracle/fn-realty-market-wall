@@ -1,0 +1,42 @@
+{
+  "note": "FN Realty's own slides in the TOP STORY panel. The panel changes every `seconds`: the hourly top story first, then these in order. Delete a slide to drop it, or empty the list to turn the rotation off. Pictures live in img/fn, 922 x 988.",
+  "seconds": 10,
+  "slides": [
+    {
+      "id": "fn-anniversary-cake",
+      "chip": "FN REALTY",
+      "kicker": "FN REALTY · SUN 20 DEC",
+      "headline": "One year of FN Realty",
+      "dek": "FN Realty marked its first anniversary in the desert on Sunday. The programme included live violin, African drummers and dancers, and a fire show.",
+      "figs": [{"value": "1st", "label": "Anniversary"}, {"value": "20 Dec", "label": "Sunday"}, {"value": "4–10 PM", "label": "In the desert"}],
+      "place_title": "First Anniversary",
+      "place_sub": "CUTTING THE CAKE",
+      "icon": "d-confetti",
+      "photo": {"file": "img/fn/anniversary-cake.jpg", "credit": ""}
+    },
+    {
+      "id": "fn-anniversary-team",
+      "chip": "FN REALTY",
+      "kicker": "FN REALTY · SUN 20 DEC",
+      "headline": "Year one done. On to year two",
+      "dek": "The group photo from the First Anniversary Celebration. FN Realty works as advisors first and brokers second, for buyers and investors in Dubai.",
+      "figs": [{"value": "Year 2", "label": "Starts now"}, {"value": "Business Bay", "label": "Our office"}],
+      "place_title": "FN Realty",
+      "place_sub": "FIRST ANNIVERSARY CELEBRATION",
+      "icon": "d-star",
+      "photo": {"file": "img/fn/anniversary-team.jpg", "credit": ""}
+    },
+    {
+      "id": "fn-ali-kalhor-impactpreneur",
+      "chip": "IN THE PRESS",
+      "kicker": "IMPACTPRENEUR MAGAZINE · 26 NOV 2026",
+      "headline": "Ali Kalhor featured in Impactpreneur Magazine",
+      "dek": "The UAE business magazine tells our Executive Director’s story, from buying his first property in Dubai Marina to leading FN Realty.",
+      "figs": [{"value": "2005", "label": "Moved to Dubai"}, {"value": "2006", "label": "First property"}, {"value": "20+", "label": "Years in Dubai"}],
+      "place_title": "Ali Kalhor",
+      "place_sub": "EXECUTIVE DIRECTOR · FN REALTY",
+      "icon": "d-newspaper",
+      "photo": {"file": "img/fn/ali-kalhor.jpg", "credit": "Photo: Impactpreneur Magazine"}
+    }
+  ]
+}
