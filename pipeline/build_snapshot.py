@@ -192,6 +192,11 @@ def build(tier: int = 4) -> dict:
     except Exception as e:           # the page falls back to the single DLD story
         top, top_error = None, f"{type(e).__name__}: {e}"
         print("  top stories FAILED:", top_error, flush=True)
+    try:
+        reach = stories.build_reach(prop.get("week_stats"), mkts, prop.get("week"))
+    except Exception as e:           # keep the last good ones
+        reach = last.get("reach") or []
+        print("  extra stories FAILED:", f"{type(e).__name__}: {e}", flush=True)
 
     snap = {
         "generated_at": iso(now),
@@ -202,6 +207,7 @@ def build(tier: int = 4) -> dict:
         "cards": prop.get("cards"),
         "story": with_photo(prop.get("story")),
         "top": top,
+        "reach": reach,
         "top_areas": prop.get("top_areas"),
         "deal": prop.get("deal"),
         "developers": prop.get("developers"),

@@ -1,0 +1,169 @@
+{
+ "note": "Extra stories for the TOP STORY panel, picked by hand to show the range of sources (added 21 Dec 2026 for the FN Realty demo). The headlines are fixed; the figures under them are worked out again on every refresh. The first ones are shown, up to \"extra\" in public/data/features.json; the last three are spares for when a story or its picture is already on screen. To take them all off the wall, set \"extra\" to 0 there.",
+ "stories": [
+  {
+   "chip": "MEED",
+   "headline": "Dubai tenders Gold Line metro",
+   "source": "MEED",
+   "published": "2026-12-18T12:59+04:00",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9EUDdreWlIMGNzY2ltNWdTOExCa1NRNU9mZEJfcG1iRUNpUWNSRVhvUm8xWmRiamgtLV8ycmF2MFRUWUxLTTdGVkJxSG5sVlFOYmRrMEVJOU5rR2RKRURF?oc=5",
+   "photo": "img/topics/metro.jpg",
+   "figures": {
+    "pulse": "transport",
+    "variant": 1
+   },
+   "kind": "news"
+  },
+  {
+   "chip": "YOUTUBE",
+   "headline": "Chef Gabriela Chamorro – Dubai Chefs' Favourites",
+   "source": "Visit Dubai",
+   "channel": "Visit Dubai",
+   "published": "2026-12-21T16:25+04:00",
+   "url": "https://www.youtube.com/watch?v=r4cPo9MF4oI",
+   "figures": {
+    "pulse": "food",
+    "variant": 0
+   },
+   "kind": "life"
+  },
+  {
+   "chip": "BLOOMBERG",
+   "headline": "Middle East's Hedge Fund Duopoly Faces an Unlikely Challenger",
+   "source": "Bloomberg",
+   "published": "2026-12-21T15:38+04:00",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbU5rYzR4NTNYRll0emVlSWpKMlNlV1ZvQ29TV3NmajRHclpYdmV1MUdIcV9EcUVaNTlHbjBFZkMzZnR4djVlVGJZSUVDQUdLeDhRVkRCVV94V2ZzWERsaTVSb2c5UlVQV2syWDJRa1VvNzhjQWxHNklWUGFxb25qUEhRTWNvQnhsUjZIbHExRHBmaGVBUzQyRUJSM3pRYlhWMkRiX2ZFeC1nS1hWWXJRMlhUaG5DdHp5Q2c?oc=5",
+   "photo": "img/topics/rates.jpg",
+   "figures": {
+    "index": "DFM"
+   },
+   "kind": "news"
+  },
+  {
+   "chip": "TIME OUT DUBAI",
+   "headline": "Dubai Airport to start moving services to Al Maktoum from next year",
+   "source": "Time Out Dubai",
+   "published": "2026-12-18T15:30+04:00",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9hWmtCZDlEcE1fWmtheGgybXdDcmpHZ1loX1pubExVMFdoOHExN0h6WEVTQVE3Qy1BTjdPTG5WTU9DSzJiNEdDdEpoaVI5bGw2Z0l4ZEFMSV9KN0IwOHN5ZVJBaFoybHhGSHg4aXVrVWZkZw?oc=5",
+   "photo": "img/topics/airport-dwc.jpg",
+   "figures": {
+    "area": "Dubai South"
+   },
+   "kind": "news"
+  },
+  {
+   "chip": "YOUTUBE",
+   "headline": "Binghatti Starfall – Project Update – November 2026",
+   "source": "Binghatti",
+   "channel": "Binghatti",
+   "published": "2026-12-16T12:42+04:00",
+   "url": "https://www.youtube.com/watch?v=Kk6oooWQh2U",
+   "figures": {
+    "developer": "Binghatti",
+    "area": "Al Jaddaf"
+   },
+   "kind": "dev"
+  },
+  {
+   "chip": "KHALEEJ TIMES",
+   "headline": "Inside Dubai's first air taxi vertiport: 'Mini airport' with lounge, cafe, rooftop pads",
+   "source": "Khaleej Times",
+   "published": "2026-12-21T06:00+04:00",
+   "url": "https://www.khaleejtimes.com/uae/transport/dubai-first-air-taxi-vertiport-lounge-cafe-rooftop-pads",
+   "photo": "img/areas/downtown-dubai.jpg",
+   "figures": {
+    "city": "apartments"
+   },
+   "kind": "life"
+  },
+  {
+   "chip": "THE NATIONAL",
+   "headline": "UAE issues regulation allowing companies to transfer between free zones and mainland",
+   "source": "The National",
+   "published": "2026-12-21T16:03+04:00",
+   "url": "https://www.thenationalnews.com/business/economy/2026/12/21/uae-issues-regulation-allowing-companies-to-transfer-between-free-zones-and-mainland/",
+   "photo": "img/topics/abudhabi.jpg",
+   "figures": {
+    "index": "ADX"
+   },
+   "kind": "news"
+  },
+  {
+   "chip": "YOUTUBE",
+   "headline": "Where to Take Kids This Winter Break in Dubai",
+   "source": "Emaar Entertainment",
+   "channel": "Emaar Entertainment",
+   "published": "2026-12-17T16:33+04:00",
+   "url": "https://www.youtube.com/shorts/ULkyKEK88-Q",
+   "figures": {
+    "pulse": "family",
+    "variant": 2
+   },
+   "kind": "life"
+  },
+  {
+   "chip": "ARABIAN BUSINESS",
+   "headline": "The emerging new Dubai: Meydan Horizon brings a new dimension to urban living",
+   "source": "Arabian Business",
+   "published": "2026-12-16T16:10+04:00",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPN1Q1MFV6cDZoRnc4Y2tiT2ZHajZSVVRzRW1PazhDRkc1R2JJTjJPYVFnNlRtN0NmcDdKOVVRQ3Jsc3pCdmU1TmtSUW01Ql9WWUhoRDBrcmtpblFna3A0ZV9IYjU2ZmVncjdlWFJGWm5PbTRwNzhuX3dUTjV1NHVzaFBWY1Q5TDhsMzhmNjRVbnR2V2tNWFZlSnFteGtiS0xuUVRjMkIwNjRnRnhEdnM5bURSYjlONDBrdm81YQ?oc=5",
+   "photo": "img/areas/meydan.jpg",
+   "figures": {
+    "developer": "Meydan"
+   },
+   "kind": "dev",
+   "sub": "DEVELOPER NEWS"
+  },
+  {
+   "chip": "GULF NEWS",
+   "headline": "Dubai New Year's Eve 2027: Best free viewing spots to watch Burj Khalifa fireworks",
+   "source": "Gulf News",
+   "published": "2026-12-20T17:51+04:00",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObmJnS2VUZWhfT0J4WGZrSkF1ZGdDZVUySkY0TWFMX2MzMjZucmdCX1BTejBQZGF5ZGlwRkVsR0NsZjZaNWtzTFNxUDZxcFhNR1h2aDZVVWxrdTlFSzUxVDVWakxsd3F2cGVYWjE3c0RuU1BuS0FNbjJ2WmlZRGJFNUVfVmhWRTVmeXZ5WjRQcDhHZmxfYVdFQkRBd2lXTzlsWDc5VGdQSklwdFY2aGfSAcABQVVfeXFMT0JFcFZOOXVNY1JKS2RzQ0I2OWpRTXhjR2hRYlUwcG9Hc0drVjAzQ2xqQ1hNa3ppcGoxbmRBMlk3T20xVEtFUHBrVFN0WUlNUFNGS2EwTUlNNFh3T2RXQm8tT1BselJub2tkTlRqYU1Yd3hQNnZnb291bFBST1lkZ3U4X0FISzFHWlZqTEhKall3MkVEa1Y1c3dZX1BlNW1kdXRLVUkwQ2YtNGJKNXZsMTlCZVRQY1ZRTWF0N29oV3Bo?oc=5",
+   "photo": "img/areas/business-bay.jpg",
+   "figures": {
+    "area": "Downtown Dubai",
+    "theme": "events"
+   },
+   "kind": "life"
+  },
+  {
+   "chip": "CURLY TALES",
+   "headline": "Dubai Named The World's Cleanest City For Seventh Year In A Row!",
+   "source": "Curly Tales",
+   "published": "2026-12-18T14:47+04:00",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOUt2Wk9OeW54dkpPeklRa2RoSFhCZlFEUW94MllRSk9PblJScnBGOERoN1pncjZ6bUhpX29YdEctVllqelU4bVR5VmxJZHdpMGVheVpUSzE3OFNZa0MzV1dLUWMxb1MzR1o0NmJlOXNJNmd1X19ua1J2b0ZfZHhWa3A4cnRmaVpQRTdXZ0lqUU9GaVk0N0lZdzFpT1FGWGZHVXBaeVBRVzVOazDSAbABQVVfeXFMTkFwZzVYRDhZQXB3a3JCcFlDaXVwcHJoWUE1MlVpcm1WeHQ4WDZBYXdQWU9hby1jRHRtXzZJSXl5WGdYUVpZZXctOVBTUGgwbTE3U2Vrak5qMzdZRlFCdlA1THZYQW5sRVNPTmtFZ3Y5NGsya1VIRkxTWUVOTC03ZER3YW1nOHNZYzJnOGZqMW9KeHdzMno2VEIyUFlrYURoTFVYbDh6UlZuWFRMSmcyWVI?oc=5",
+   "photo": "img/areas/dubai-marina.jpg",
+   "figures": {
+    "city": ""
+   },
+   "kind": "life"
+  },
+  {
+   "chip": "DEVELOPER WEBSITE",
+   "headline": "Element by IMAN in Dubai Science Park sells out in one hour",
+   "source": "Iman Developers",
+   "published": "2026-11-28T12:00+04:00",
+   "url": "https://www.imandevelopers.com/media-centers/element-by-iman-in-dubai-science-park-sells-out-in-one-hour",
+   "photo": "img/areas/dubai-science-park.jpg",
+   "figures": {
+    "developer": "Iman",
+    "area": "Dubai Science Park"
+   },
+   "kind": "dev",
+   "sub": "DEVELOPER NEWS"
+  },
+  {
+   "chip": "YOUTUBE",
+   "headline": "Introducing LEOS Royal",
+   "source": "Leos",
+   "channel": "Leos",
+   "published": "2026-12-07T17:11+04:00",
+   "url": "https://www.youtube.com/watch?v=rPWByV5G6oQ",
+   "figures": {
+    "city": "off-plan"
+   },
+   "kind": "dev"
+  }
+ ]
+}

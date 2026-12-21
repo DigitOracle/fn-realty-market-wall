@@ -1,7 +1,8 @@
 {
-  "note": "FN Realty's own slides in the TOP STORY panel. The panel changes every `seconds` (5 is the shortest): the hourly top story, then these in order, with `stories` top stories in all (1 to 3) spread between them. Delete a slide to drop it, or empty the list to turn the rotation off. Pictures live in img/fn: 922 x 988 beside the text, or 1280 x 629 for a slide with \"wide\": true, where the picture fills the panel and only headline and place_sub show.",
+  "note": "FN Realty's own slides in the TOP STORY panel. The panel changes every `seconds` (5 is the shortest): the hourly top story, then these in order, with `stories` top stories in all (1 to 3) and `extra` hand-picked ones (pipeline/config/reach.json; 0 takes them off) spread between them. Delete a slide to drop it, or empty the list to turn the rotation off. Pictures live in img/fn: 922 x 988 beside the text, or 1280 x 629 for a slide with \"wide\": true, where the picture fills the panel and only headline and place_sub show.",
   "seconds": 5,
   "stories": 3,
+  "extra": 10,
   "slides": [
     {
       "id": "fn-anniversary-cake",

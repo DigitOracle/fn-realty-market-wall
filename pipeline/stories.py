@@ -209,7 +209,7 @@ class Ctx:
         self.wk = f"in the week to {day_label(self.end)}"
         self.vs = "on the week before" if consecutive else f"on the week of {day_label(self.base_start)}"
         self.wk_short = f"wk to {day_label(self.end)}"
-        self.vs_short = "Change on week before" if consecutive else f"Change vs wk of {day_label(self.base_start)}"
+        self.vs_short = "vs week before" if consecutive else f"vs week of {day_label(self.base_start)}"
 
     def market(self, label):
         m = self.mk.get(label)
@@ -241,8 +241,8 @@ def hook_energy(c: Ctx, photo: str) -> dict | None:
     day = brent.get("day_change")
     figs = [{"value": brent["value"], "label": "Brent crude"}]
     if day is not None:
-        figs.append({"value": signed(day), "label": "Brent, latest session"})
-    figs.append({"value": signed(brent["change"]), "label": "Brent, past week"})
+        figs.append({"value": signed(day), "label": "Latest session"})
+    figs.append({"value": signed(brent["change"]), "label": "Past week"})
     dek = (f"Brent crude is at {brent['value']}, " + (f"{moved(day)} in the latest session and " if day is not None else "")
            + f"{moved(brent['change'])} over the past week.")
     parts = [f"the DFM index is {moved(m.get('day_change'))} on the day" if (m := dfm) and m.get("day_change") is not None else None,
@@ -284,8 +284,8 @@ def hook_markets(c: Ctx, abu_dhabi: bool) -> dict | None:
     day = idx.get("day_change")
     figs = [{"value": idx["value"], "label": name}]
     if day is not None:
-        figs.append({"value": signed(day), "label": f"{name}, latest session"})
-    figs.append({"value": signed(idx["change"]), "label": f"{name}, past week"})
+        figs.append({"value": signed(day), "label": "Latest session"})
+    figs.append({"value": signed(idx["change"]), "label": "Past week"})
     dek = (f"The {name} stands at {idx['value']}, " + (f"{moved(day)} in the latest session and " if day is not None else "")
            + f"{moved(idx['change'])} over the past week.")
     if emaar:
@@ -388,7 +388,7 @@ def hook_pulse(c: Ctx, theme: str, variant: int = 0) -> dict | None:
     v = variant % 3
     if v == 1 and renew and new:
         figs = [{"value": f"{renew:,}", "label": "Tenancies renewed"}, {"value": f"{new:,}", "label": "New tenancies"},
-                {"value": f"{round(100 * renew / total)}%", "label": "Tenants who renewed"}]
+                {"value": f"{round(100 * renew / total)}%", "label": "Share renewed"}]
         dek = f"{renew:,} Dubai tenants renewed their leases {c.wk}, and {new:,} new tenancies were signed."
     elif v == 2 or not new:
         figs = [{"value": short_money(cur["aed"]), "label": "AED of homes bought"}, {"value": f"{cur['deals']:,}", "label": "Sales"},
@@ -581,6 +581,52 @@ def attach_photo(s: dict) -> dict:
             photo = {"file": info["file"], "credit": info["credit"]}
     s["photo"] = photo
     return s
+
+
+# ----------------------------------------------------------------------------- hand-picked extras
+
+
+def _reach_figures(c: Ctx, f: dict) -> dict | None:
+    if "developer" in f:
+        return hook_developer(c, f["developer"], f.get("area"), False)
+    if "area" in f:
+        h = hook_area(c, f["area"])
+        if h and f.get("theme"):
+            h["place_sub"] = f"{LIFE_SUB.get(f['theme'], 'WHY DUBAI')} · {h['place_sub'].split(' · ')[0]}"
+        return h
+    if "index" in f:
+        return hook_markets(c, f["index"] == "ADX")
+    if "pulse" in f:
+        return hook_pulse(c, f["pulse"], f.get("variant", 0))
+    return hook_city(c, f.get("city", ""))
+
+
+def build_reach(stats: dict, markets: list, week: dict) -> list[dict]:
+    """The hand-picked stories in config/reach.json, with this refresh's figures. The page decides how many to show."""
+    picks = load_json(ROOT / "pipeline" / "config" / "reach.json", {}).get("stories") or []
+    if not picks or not stats or not week:
+        return []
+    c, m, out = Ctx(stats, markets, week), _media(), []
+    for p in picks:
+        t = parse_time(p.get("published"))
+        h = _reach_figures(c, p.get("figures") or {}) or hook_city(c)
+        if not t or not h:
+            continue
+        st = _news_story(sid(p["kind"], p.get("url") or p["headline"]), p["headline"], p["source"], p.get("url"), t,
+                         p["kind"], "reach", h, 0)
+        if p.get("photo"):
+            credits = load_json(ROOT / "public" / p["photo"].rsplit("/", 1)[0] / "credits.json", {})
+            st["photo"] = next(({"file": e["file"], "credit": e.get("credit") or ""} for e in credits.values()
+                                if isinstance(e, dict) and e.get("file") == p["photo"]), None)
+        else:
+            st["photo"] = m.youtube_thumb(p.get("url"), p.get("channel") or "") if m else None
+        if not st["photo"]:
+            continue
+        st["chip"] = p.get("chip")
+        st["place_sub"] = p.get("sub") or st["place_sub"]
+        out.append({k: st[k] for k in ("id", "chip", "headline", "source", "published", "url", "dek", "figs",
+                                       "place_title", "place_sub", "icon", "photo")})
+    return out
 
 
 # ----------------------------------------------------------------------------- DLD candidates, normalised
