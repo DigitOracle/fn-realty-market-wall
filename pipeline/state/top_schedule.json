@@ -17,11 +17,11 @@
   "life-f331b808f5",
   "surge-serenz-by-danube-jvc-2026-12-21",
   "news-161d64fa8c",
-  "surge-dubai-south-2026-12-21",
-  "news-a9afd03252",
-  "life-c741ebcb0e",
-  "dev-106088363e",
   "mover-business-bay-off-plan-2026-12-20",
+  "news-56b6e7fdbc",
+  "life-b6038d6b83",
+  "news-a9afd03252",
+  "mover-al-jaddaf-off-plan-2026-12-20",
   "life-b652784dea",
   "lead-the-woods-al-yufrah-2026-12-21",
   "lead-the-woods-al-yufrah-2026-12-21",
@@ -35,17 +35,17 @@
   "lead-the-woods-al-yufrah-2026-12-21",
   "lead-the-woods-al-yufrah-2026-12-21",
   "lead-the-woods-al-yufrah-2026-12-21",
-  "mover-al-jaddaf-off-plan-2026-12-20",
-  "mover-al-jaddaf-off-plan-2026-12-20",
-  "dev-ec5de321b5",
-  "dev-ec5de321b5",
   "mover-jaddaf-waterfront-off-plan-2026-12-20",
   "mover-jaddaf-waterfront-off-plan-2026-12-20",
-  "dev-bf8fbcde0b",
-  "dev-bf8fbcde0b",
+  "dev-77359f455e",
+  "dev-77359f455e",
   "rents-al-nahda-first-2026-12-20",
-  "dev-9f32fd2c7a",
+  "rents-al-nahda-first-2026-12-20",
+  "dev-bf8fbcde0b",
+  "dev-bf8fbcde0b",
   "rents-al-qusais-2026-12-20",
+  "rents-al-qusais-2026-12-20",
+  "project-coralis-2026-12-18",
   "project-coralis-2026-12-18",
   "lead-the-woods-al-yufrah-2026-12-21",
   "lead-the-woods-al-yufrah-2026-12-21",
@@ -116,7 +116,7 @@
    "icon": "d-buildings",
    "area": null,
    "photo_topic": "skyline",
-   "score": 85.9,
+   "score": 85.3,
    "photo": {
     "file": "img/topics/skyline.jpg",
     "credit": "Photo: Qsync via Google Maps"
@@ -186,7 +186,7 @@
    "icon": "d-sun-horizon",
    "area": null,
    "photo_topic": "skyline",
-   "score": 64.6,
+   "score": 64.5,
    "youtube": null,
    "developer": "SundiataPost",
    "photo": {
@@ -258,150 +258,10 @@
    "icon": "d-bank",
    "area": null,
    "photo_topic": "rates",
-   "score": 74.6,
+   "score": 74.1,
    "photo": {
     "file": "img/topics/rates.jpg",
     "credit": "Photo: Jonny CH via Google Maps"
-   }
-  },
-  "surge-dubai-south-2026-12-21": {
-   "id": "surge-dubai-south-2026-12-21",
-   "kind": "surge",
-   "topic": "property",
-   "group": "area:Dubai South",
-   "headline": "Dubai South sales reach 2.1 times a normal Monday",
-   "source": null,
-   "kicker": "DLD · MONDAY 21 DEC",
-   "dek": "Dubai South recorded 32 sales on Monday, against an average of 16 on the previous four Mondays. 94% were off-plan. Terra Woods was the busiest project, with 8.",
-   "figs": [
-    {
-     "value": "32",
-     "label": "Deals on Monday"
-    },
-    {
-     "value": "2.1x",
-     "label": "vs a normal Monday"
-    },
-    {
-     "value": "94%",
-     "label": "Off-plan share"
-    }
-   ],
-   "place_title": "Dubai South",
-   "place_sub": "32 DEALS · 94% OFF-PLAN",
-   "icon": "d-map-pin",
-   "area": "Dubai South",
-   "photo_topic": null,
-   "score": 57.0,
-   "date": "2026-12-21",
-   "photo": {
-    "file": "img/areas/dubai-south.jpg",
-    "credit": "Photo: Amir Maljai via Google Maps"
-   }
-  },
-  "news-a9afd03252": {
-   "id": "news-a9afd03252",
-   "kind": "news",
-   "topic": "oil",
-   "group": "energy",
-   "headline": "Oil Price Today (December 22): Brent crude at $90 as traders balance fresh attacks and sharp exports. Wher",
-   "source": "The Economic Times",
-   "published": "2026-12-22T06:28+04:00",
-   "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPZU9xbWItRmhmMnFFTTNLSHVFNzJIX1JvYW5yQkVIVEFqdTRPMzAzdjZCX3ZUNmRkVi13MTZUU3lLdUZuTkN6SXFyZm85ZGU3Mnp3dGJyVi0zOWtWLWdXeW9SYlBZX1RvTHlUd0U5Z2lWNmpBd3ZtLWRiLXVaYWR3c1FydVpIX3hPQlg1ZkxGOWt6djlKbi1HQmdrd1N0M0dvdDVWLXJyT1BvVE1QRVVKSF94dDlTc0JqWW5yS1pQVko3TlFvUHNpM1o2ejNoVEF0bmY4MUFXbnA5UXRqYVpSREpfdGExUlhucGtWZnVMN2djSzhkTVJXaEV0djZBeDMxMjVyZmNqYnlVLWVGOFZyOUNscXJERGMyVktkb3dLS0hkaHFRVUHSAasCQVVfeXFMUFFQcDJfWWNUbjlDV1pnTXhQc1czZ3BrNXBScUJmOFA1TjlVMHZFSmlFeUJLYnNUV0p0M205WWlUbU9RN2hxTlJJV25xUnFuQVUyZlRwZ2plSFFKYzg1emJpT0Jnd1NuYXNXVW5MUEVMVmJVRHZHOUdkUFh0M0VJY2tucmhxamkyUENsSzZoSFN1YkZwZjNYLWRqU2V5akh3YWFheXdhY3JpSE9UMFZYdlFtei1VY1RyS3NMWEtWQ2o2Q0ZmVGdxOE1idF95TE5uOXgyMDNvSnc2d1AzNFZua1hmemlDaF9aNmFVQ05iVFVfbXVHNjlGTmxOTTVnZUk3bkdHWWtoTzQ1NVNpbXhIaHdwN0dFTW5DQ2VFdk44UEVCRGtSSUVPZTRqNm8?oc=5",
-   "dek": "Brent crude is at $88.48, down 1.7% in the latest session and up 4.4% over the past week. In Dubai, the DFM index is down 0.2% on the day and Emaar shares are up 1.4%.",
-   "figs": [
-    {
-     "value": "$88.48",
-     "label": "Brent crude"
-    },
-    {
-     "value": "−1.7%",
-     "label": "Latest session"
-    },
-    {
-     "value": "+4.4%",
-     "label": "Past week"
-    }
-   ],
-   "place_title": "Brent crude",
-   "place_sub": "$88.48 · +4.4% THIS WEEK",
-   "icon": "d-drop",
-   "area": null,
-   "photo_topic": "oil",
-   "score": 68.1,
-   "photo": {
-    "file": "img/topics/oil.jpg",
-    "credit": "Photo: Nour Elmasry via Google Maps"
-   }
-  },
-  "life-c741ebcb0e": {
-   "id": "life-c741ebcb0e",
-   "kind": "news",
-   "topic": "life",
-   "group": "life:events",
-   "headline": "Christmas markets in Dubai & Abu Dhabi still open this week",
-   "source": "Explore AE on YouTube",
-   "published": "2026-12-21T18:00+04:00",
-   "url": "https://www.youtube.com/shorts/mpRGSjfPwoM",
-   "dek": "Dubai registered 5,887 new tenancies and 2,134 property sales in the week to 20 Dec.",
-   "figs": [
-    {
-     "value": "5,887",
-     "label": "New tenancies"
-    },
-    {
-     "value": "2,134",
-     "label": "Homes and plots sold"
-    },
-    {
-     "value": "56%",
-     "label": "Bought off-plan"
-    }
-   ],
-   "place_title": "Dubai life",
-   "place_sub": "WHAT'S ON",
-   "icon": "d-sun-horizon",
-   "area": null,
-   "photo_topic": "skyline",
-   "score": 63.1,
-   "youtube": "https://www.youtube.com/shorts/mpRGSjfPwoM",
-   "developer": "Explore AE",
-   "photo": {
-    "file": "img/launches/mpRGSjfPwoM.jpg",
-    "credit": "Image: Explore AE on YouTube"
-   }
-  },
-  "dev-106088363e": {
-   "id": "dev-106088363e",
-   "kind": "news",
-   "topic": "launch",
-   "group": "dev:prestige one",
-   "headline": "Topping Out Ceremony of Golf Residences by Prestige One Developments",
-   "source": "Prestige One on YouTube",
-   "published": "2026-12-20T00:49+04:00",
-   "url": "https://www.youtube.com/shorts/jLVtLbNEjd0",
-   "dek": "Prestige One sold AED 3.5M of property across 3 DLD-registered deals in the week to 20 Dec.",
-   "figs": [
-    {
-     "value": "3.5M",
-     "label": "AED sold by Prestige One"
-    },
-    {
-     "value": "3",
-     "label": "Prestige One sales"
-    }
-   ],
-   "place_title": "Prestige One",
-   "place_sub": "NEW LAUNCH",
-   "icon": "d-crane",
-   "area": null,
-   "photo_topic": "construction",
-   "score": 66.0,
-   "youtube": "https://www.youtube.com/shorts/jLVtLbNEjd0",
-   "developer": "Prestige One",
-   "photo": {
-    "file": "img/launches/jLVtLbNEjd0.jpg",
-    "credit": "Image: Prestige One on YouTube"
    }
   },
   "mover-business-bay-off-plan-2026-12-20": {
@@ -439,24 +299,59 @@
     "credit": "Photo: Anna Khomenko via Google Maps"
    }
   },
-  "life-b652784dea": {
-   "id": "life-b652784dea",
+  "news-56b6e7fdbc": {
+   "id": "news-56b6e7fdbc",
    "kind": "news",
-   "topic": "life",
-   "group": "life:food",
-   "headline": "GAYA to unveil its first Dubai fine dining guide in January at Atlantis The Royal",
-   "source": "Caterer Middle East",
-   "published": "2026-12-21T12:50+04:00",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOY1NnSThYWUp5bVVJVmI5VFJjVWd0V18xblFLVXlnb0lJWFEtSm5OQm1teHcxRzNwTEF5cWtYUWJ0N2FWT1BpckQwdDd5T1dlMG53OV9INkd1b21oMlVWd291N3BFNDlabFpLdU9XVFlmLWRQZzU1cjBScWhhSVRjMUFkSE1Zdmx3MzdTbndhdk92RVdEeUc1Y2lJRnA0NnNyM05KRi16MUY5ZjBseHVfMjBNMHRwSTk4enZj?oc=5",
-   "dek": "Dubai registered 5,887 new tenancies and 2,134 property sales in the week to 20 Dec.",
+   "topic": "economy",
+   "group": "area:Dubai South",
+   "headline": "Expo City Dubai and VFS Global join forces: What this means for the future of government services",
+   "source": "Gulf Business",
+   "published": "2026-12-22T09:37+04:00",
+   "url": "https://gulfbusiness.com/en/2026/utilities/expo-city-dubai-and-vfs-global-join-forces-what-this-means-for-the-future-of-government-services/",
+   "dek": "Dubai South recorded 80 property sales in the week to 20 Dec, 76% of them off-plan, down 8.0% on the week before. Homes there sold for a typical AED 1,530 per sq ft.",
    "figs": [
     {
-     "value": "5,887",
-     "label": "New tenancies"
+     "value": "80",
+     "label": "Sales"
+    },
+    {
+     "value": "76%",
+     "label": "Bought off-plan"
+    },
+    {
+     "value": "−8.0%",
+     "label": "vs week before"
+    }
+   ],
+   "place_title": "Dubai South",
+   "place_sub": "80 SALES · 76% OFF-PLAN",
+   "icon": "d-map-pin",
+   "area": "Dubai South",
+   "photo_topic": null,
+   "score": 68.8,
+   "photo": {
+    "file": "img/areas/dubai-south.jpg",
+    "credit": "Photo: Amir Maljai via Google Maps"
+   }
+  },
+  "life-b6038d6b83": {
+   "id": "life-b6038d6b83",
+   "kind": "news",
+   "topic": "life",
+   "group": "life:events",
+   "headline": "Celebrate the festive season by the sea at Dubai's newly opened Six Senses resort",
+   "source": "Time Out Dubai",
+   "published": "2026-12-21T16:45+04:00",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNVU5rdUJ1VEdQRVlYZ09rZXhRNkwwQzhvVDlFM1BUUVdGY2l2bkd2b3NsaE8xZ25FWXcyNi13TkE3M0VNdm11SU5TMDFYcXRuQUJzRU91RS1PQXo5U2VYN05VLThqRGRycUVsbFQ2ZjFjb1ItQzB3NXBSNmVjbWhldXNBYW1Wb29pTDlUNS11ZW93OTdNaTQ5YlVXcXBSMjJwaW5LdEFMaDJCTGM0aHVVQ2lrV2pnMmRmdmV0a0Y0UzUwWnZZd3dQOU5rQ1N3blV6WFY4?oc=5",
+   "dek": "Buyers spent AED 7.07bn on 2,134 Dubai properties in the week to 20 Dec, 56% of them off-plan.",
+   "figs": [
+    {
+     "value": "7.07bn",
+     "label": "AED of homes bought"
     },
     {
      "value": "2,134",
-     "label": "Homes and plots sold"
+     "label": "Sales"
     },
     {
      "value": "56%",
@@ -464,16 +359,51 @@
     }
    ],
    "place_title": "Dubai life",
-   "place_sub": "EAT AND DRINK",
+   "place_sub": "WHAT'S ON",
    "icon": "d-sun-horizon",
    "area": null,
-   "photo_topic": "creek",
-   "score": 60.8,
+   "photo_topic": "skyline",
+   "score": 61.0,
    "youtube": null,
-   "developer": "Caterer Middle East",
+   "developer": "Time Out Dubai",
    "photo": {
-    "file": "img/topics/creek.jpg",
-    "credit": "Photo: Karim Elzeky via Google Maps"
+    "file": "img/topics/skyline.jpg",
+    "credit": "Photo: Qsync via Google Maps"
+   }
+  },
+  "news-a9afd03252": {
+   "id": "news-a9afd03252",
+   "kind": "news",
+   "topic": "oil",
+   "group": "energy",
+   "headline": "Oil Price Today (December 22): Brent crude at $90 as traders balance fresh attacks and sharp exports. Wher",
+   "source": "The Economic Times",
+   "published": "2026-12-22T06:28+04:00",
+   "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPZU9xbWItRmhmMnFFTTNLSHVFNzJIX1JvYW5yQkVIVEFqdTRPMzAzdjZCX3ZUNmRkVi13MTZUU3lLdUZuTkN6SXFyZm85ZGU3Mnp3dGJyVi0zOWtWLWdXeW9SYlBZX1RvTHlUd0U5Z2lWNmpBd3ZtLWRiLXVaYWR3c1FydVpIX3hPQlg1ZkxGOWt6djlKbi1HQmdrd1N0M0dvdDVWLXJyT1BvVE1QRVVKSF94dDlTc0JqWW5yS1pQVko3TlFvUHNpM1o2ejNoVEF0bmY4MUFXbnA5UXRqYVpSREpfdGExUlhucGtWZnVMN2djSzhkTVJXaEV0djZBeDMxMjVyZmNqYnlVLWVGOFZyOUNscXJERGMyVktkb3dLS0hkaHFRVUHSAasCQVVfeXFMUFFQcDJfWWNUbjlDV1pnTXhQc1czZ3BrNXBScUJmOFA1TjlVMHZFSmlFeUJLYnNUV0p0M205WWlUbU9RN2hxTlJJV25xUnFuQVUyZlRwZ2plSFFKYzg1emJpT0Jnd1NuYXNXVW5MUEVMVmJVRHZHOUdkUFh0M0VJY2tucmhxamkyUENsSzZoSFN1YkZwZjNYLWRqU2V5akh3YWFheXdhY3JpSE9UMFZYdlFtei1VY1RyS3NMWEtWQ2o2Q0ZmVGdxOE1idF95TE5uOXgyMDNvSnc2d1AzNFZua1hmemlDaF9aNmFVQ05iVFVfbXVHNjlGTmxOTTVnZUk3bkdHWWtoTzQ1NVNpbXhIaHdwN0dFTW5DQ2VFdk44UEVCRGtSSUVPZTRqNm8?oc=5",
+   "dek": "Brent crude is at $88.26, down 2.6% in the latest session and up 6.1% over the past week. In Dubai, the DFM index is down 0.2% on the day and Emaar shares are up 1.4%.",
+   "figs": [
+    {
+     "value": "$88.26",
+     "label": "Brent crude"
+    },
+    {
+     "value": "−2.6%",
+     "label": "Latest session"
+    },
+    {
+     "value": "+6.1%",
+     "label": "Past week"
+    }
+   ],
+   "place_title": "Brent crude",
+   "place_sub": "$88.26 · +6.1% THIS WEEK",
+   "icon": "d-drop",
+   "area": null,
+   "photo_topic": "oil",
+   "score": 67.5,
+   "photo": {
+    "file": "img/topics/oil.jpg",
+    "credit": "Photo: Nour Elmasry via Google Maps"
    }
   },
   "mover-al-jaddaf-off-plan-2026-12-20": {
@@ -511,37 +441,41 @@
     "credit": "Photo: BIJIN BOBAN via Google Maps"
    }
   },
-  "dev-ec5de321b5": {
-   "id": "dev-ec5de321b5",
+  "life-b652784dea": {
+   "id": "life-b652784dea",
    "kind": "news",
-   "topic": "launch",
-   "group": "dev:damac",
-   "headline": "The Tropics at DAMAC Islands. Coming soon",
-   "source": "DAMAC on YouTube",
-   "published": "2026-12-16T19:00+04:00",
-   "url": "https://www.youtube.com/shorts/omGODFUhKqM",
-   "dek": "DAMAC sold AED 118M of property across 64 DLD-registered deals in the week to 20 Dec.",
+   "topic": "life",
+   "group": "life:food",
+   "headline": "GAYA to unveil its first Dubai fine dining guide in January at Atlantis The Royal",
+   "source": "Caterer Middle East",
+   "published": "2026-12-21T12:50+04:00",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOY1NnSThYWUp5bVVJVmI5VFJjVWd0V18xblFLVXlnb0lJWFEtSm5OQm1teHcxRzNwTEF5cWtYUWJ0N2FWT1BpckQwdDd5T1dlMG53OV9INkd1b21oMlVWd291N3BFNDlabFpLdU9XVFlmLWRQZzU1cjBScWhhSVRjMUFkSE1Zdmx3MzdTbndhdk92RVdEeUc1Y2lJRnA0NnNyM05KRi16MUY5ZjBseHVfMjBNMHRwSTk4enZj?oc=5",
+   "dek": "Dubai registered 5,887 new tenancies and 2,134 property sales in the week to 20 Dec.",
    "figs": [
     {
-     "value": "118M",
-     "label": "AED sold by DAMAC"
+     "value": "5,887",
+     "label": "New tenancies"
     },
     {
-     "value": "64",
-     "label": "DAMAC sales"
+     "value": "2,134",
+     "label": "Homes and plots sold"
+    },
+    {
+     "value": "56%",
+     "label": "Bought off-plan"
     }
    ],
-   "place_title": "DAMAC",
-   "place_sub": "NEW LAUNCH",
-   "icon": "d-crane",
+   "place_title": "Dubai life",
+   "place_sub": "EAT AND DRINK",
+   "icon": "d-sun-horizon",
    "area": null,
-   "photo_topic": "construction",
-   "score": 59.1,
-   "youtube": "https://www.youtube.com/shorts/omGODFUhKqM",
-   "developer": "DAMAC",
+   "photo_topic": "creek",
+   "score": 60.7,
+   "youtube": null,
+   "developer": "Caterer Middle East",
    "photo": {
-    "file": "img/launches/omGODFUhKqM.jpg",
-    "credit": "Image: DAMAC on YouTube"
+    "file": "img/topics/creek.jpg",
+    "credit": "Photo: Karim Elzeky via Google Maps"
    }
   },
   "mover-jaddaf-waterfront-off-plan-2026-12-20": {
@@ -579,34 +513,34 @@
     "credit": "Photo: Messi via Google Maps"
    }
   },
-  "dev-bf8fbcde0b": {
-   "id": "dev-bf8fbcde0b",
+  "dev-77359f455e": {
+   "id": "dev-77359f455e",
    "kind": "news",
    "topic": "launch",
-   "group": "dev:meydan",
-   "headline": "Kasumigaseki Properties Development marks UAE debut with prime first-row residential project overlooking Ras Al Khor Wildlife Sanctuary at Meydan…",
-   "source": "Zawya",
-   "published": "2026-12-16T11:15+04:00",
-   "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxNVVJOby0xRTJVbmY5d1BYSmlHVk1Rc2xrOGFtd1oyU0RvQXZac0x4VDlZYnlpNTY0aE5oSVhKSmFWS0NrbG0zWjJiY2NBM2FfSEhyMkNNNVJuMG9XQWJvNFVwQzhXa2VaNlVoN3NsWkdvS3g3YWlMc2JrZzAwSGREOEl1S2FRU3g1bUJKc09PMlhVa3ZBbjB1a3ZvWlRMbzNHTnNqakd2WldCV21MeWFhbHhjc2VEa2lMMWZGbkxIdk01bktsd1pnMnlTYnlhcjlfVEtSYzItY09vdGtSY3RNZlF5TVU4UGgycXJVVWtuUjJ5RXNOMnhQU1BhQ3FrempmV1pmNDVoUTlmRHhSTTBtT2VrRlV1b0FobDVFLVdjX19TV25mdThMcjF3NDJfck9aWTFEd0FYUE1RMTA?oc=5",
-   "dek": "Meydan sold AED 9.2M of property across 3 DLD-registered deals in the week to 20 Dec.",
+   "group": "dev:azizi",
+   "headline": "Azizi breaks ground on US $1.28bn Mohammed bin Rashid Endowment District",
+   "source": "Middle East Construction News",
+   "published": "2026-12-16T12:09+04:00",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQc2VKM0NEeG5EazAyMTdhd3BMZGFaN1JjZVctRm1ZMFVVSzdDdldXZzBCaXBPaXEta2hpbDZaVFZQWExSZk9ZcnF4SVZDU1hVRVdURUdBNDFCVWdSV1RBNmJIX2oxTnFCLVkyNHVFOENrZFY4VFhpTEtaOTdTalA4YzlCQ0tCV3AyeGlybG85aWJ2OUVrbW9nbEdQNG1ZRDlRSzFaSVQzekg?oc=5",
+   "dek": "Azizi sold AED 93.0M of property across 82 DLD-registered deals in the week to 20 Dec.",
    "figs": [
     {
-     "value": "9.2M",
-     "label": "AED sold by Meydan"
+     "value": "93.0M",
+     "label": "AED sold by Azizi"
     },
     {
-     "value": "3",
-     "label": "Meydan sales"
+     "value": "82",
+     "label": "Azizi sales"
     }
    ],
-   "place_title": "Meydan",
+   "place_title": "Azizi",
    "place_sub": "NEW LAUNCH",
    "icon": "d-crane",
    "area": null,
    "photo_topic": "construction",
-   "score": 58.4,
+   "score": 58.3,
    "youtube": null,
-   "developer": "Meydan",
+   "developer": "Azizi",
    "photo": {
     "file": "img/topics/skyline.jpg",
     "credit": "Photo: Qsync via Google Maps"
@@ -644,37 +578,37 @@
    "date": "2026-12-20",
    "photo": null
   },
-  "dev-9f32fd2c7a": {
-   "id": "dev-9f32fd2c7a",
+  "dev-bf8fbcde0b": {
+   "id": "dev-bf8fbcde0b",
    "kind": "news",
-   "topic": "developer",
-   "group": "dev:iman developers",
-   "headline": "15 Cascade – Construction Update – December 2026",
-   "source": "Iman Developers on YouTube",
-   "published": "2026-12-22T08:00+04:00",
-   "url": "https://www.youtube.com/watch?v=MOEuuD3DuA8",
-   "dek": "Iman sold AED 15.9M of property across 11 DLD-registered deals in the week to 20 Dec.",
+   "topic": "launch",
+   "group": "dev:meydan",
+   "headline": "Kasumigaseki Properties Development marks UAE debut with prime first-row residential project overlooking Ras Al Khor Wildlife Sanctuary at Meydan…",
+   "source": "Zawya",
+   "published": "2026-12-16T11:15+04:00",
+   "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxNVVJOby0xRTJVbmY5d1BYSmlHVk1Rc2xrOGFtd1oyU0RvQXZac0x4VDlZYnlpNTY0aE5oSVhKSmFWS0NrbG0zWjJiY2NBM2FfSEhyMkNNNVJuMG9XQWJvNFVwQzhXa2VaNlVoN3NsWkdvS3g3YWlMc2JrZzAwSGREOEl1S2FRU3g1bUJKc09PMlhVa3ZBbjB1a3ZvWlRMbzNHTnNqakd2WldCV21MeWFhbHhjc2VEa2lMMWZGbkxIdk01bktsd1pnMnlTYnlhcjlfVEtSYzItY09vdGtSY3RNZlF5TVU4UGgycXJVVWtuUjJ5RXNOMnhQU1BhQ3FrempmV1pmNDVoUTlmRHhSTTBtT2VrRlV1b0FobDVFLVdjX19TV25mdThMcjF3NDJfck9aWTFEd0FYUE1RMTA?oc=5",
+   "dek": "Meydan sold AED 9.2M of property across 3 DLD-registered deals in the week to 20 Dec.",
    "figs": [
     {
-     "value": "15.9M",
-     "label": "AED sold by Iman"
+     "value": "9.2M",
+     "label": "AED sold by Meydan"
     },
     {
-     "value": "11",
-     "label": "Iman sales"
+     "value": "3",
+     "label": "Meydan sales"
     }
    ],
-   "place_title": "Iman Developers",
-   "place_sub": "IMAN DEVELOPERS",
-   "icon": "d-buildings",
+   "place_title": "Meydan",
+   "place_sub": "NEW LAUNCH",
+   "icon": "d-crane",
    "area": null,
    "photo_topic": "construction",
-   "score": 52.8,
-   "youtube": "https://www.youtube.com/watch?v=MOEuuD3DuA8",
-   "developer": "Iman Developers",
+   "score": 58.2,
+   "youtube": null,
+   "developer": "Meydan",
    "photo": {
-    "file": "img/launches/MOEuuD3DuA8.jpg",
-    "credit": "Image: Iman Developers on YouTube"
+    "file": "img/topics/skyline.jpg",
+    "credit": "Photo: Qsync via Google Maps"
    }
   },
   "rents-al-qusais-2026-12-20": {
