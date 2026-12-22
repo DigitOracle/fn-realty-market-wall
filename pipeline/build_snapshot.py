@@ -166,6 +166,14 @@ def with_photo(story: dict | None) -> dict | None:
     return story
 
 
+def with_area_photos(leaders: dict | None) -> dict | None:
+    """Attach the photo on file to each of the top areas; the page draws a map pin for an area without one."""
+    if not leaders:
+        return leaders
+    import media
+    return {**leaders, "areas": [{**a, "photo": media.area_photo(a["name"])} for a in leaders["areas"]]}
+
+
 def build(tier: int = 4) -> dict:
     t0 = time.time()
     prev, last = load_json(RAW, {}), load_json(SNAPSHOT, {})
@@ -210,7 +218,8 @@ def build(tier: int = 4) -> dict:
         "reach": reach,
         "top_areas": prop.get("top_areas"),
         "deal": prop.get("deal"),
-        "developers": prop.get("developers"),
+        "developers": prop.get("developers"),   # one day; the page shows "leaders", a wall opened before 22 Dec still reads this
+        "leaders": with_area_photos(prop.get("leaders")),
         "week": prop.get("week"),
         "latest": latest_band(news, devs, prop.get("projects") or [], tier, life),
         "markets": markets_band(prop.get("tape") or [], mkts, tier),

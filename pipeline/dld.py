@@ -1,8 +1,8 @@
 """Property zones of the wall, from the MotherDuck `najma` warehouse.
 
 Sales come from `lk_dld_transactions` (DLD daily extract, current rows only).
-The cards, top story, deal of the day and top developers use the latest
-complete DLD day. The MARKETS tape uses the latest complete Monday-to-Sunday
+The cards, top story and deal of the day use the latest complete DLD day.
+Top developers and top areas use the seven days up to it. The MARKETS tape uses the latest complete Monday-to-Sunday
 week against the week before: sales from DLD, rents from Ejari.
 """
 from __future__ import annotations
@@ -182,16 +182,7 @@ def build(con=None) -> dict:
             "aed_per_sqft": round(worth / (sqm * SQFT)) if sqm else None,
         }
 
-    devs = con.execute("""
-        SELECT p.brand, sum(t.v), count(*) FROM tx t JOIN proj p ON p.pkey = upper(trim(t.project))
-        WHERE t.grp='Sales' AND t.d = ? GROUP BY 1 ORDER BY 2 DESC LIMIT 14""", [day]).fetchall()
-    mb: dict[str, list] = {}
-    for raw, aed, n in devs:
-        m = mb.setdefault(brand_name(raw), [0.0, 0])
-        m[0] += aed; m[1] += n
-    taken: set = set()
-    developers = [{"name": b, "initials": initials(b, taken), "aed": v[0], "deals": v[1]}
-                  for b, v in sorted(mb.items(), key=lambda kv: -kv[1][0])][:7]
+    developers = top_developers(con, day, day)
     matched = sum(d["deals"] for d in developers)
 
     w = compare_weeks(con, day)
@@ -200,10 +191,41 @@ def build(con=None) -> dict:
     return {
         "as_of": str(day), "weekday": weekday, "latest_loaded": str(daily[-1][0]),
         "cards": cards, "top_areas": top, "story": story, "deal": deal_of_day, "developers": developers,
+        "leaders": leaders(con, day),
         "developer_coverage": {"matched_deals_top7": matched, "all_deals": today[1]},
         "tape": markets[:5] + rents[:2] + _interleave(markets[5:], rents[2:]),
         "week": {k: str(v) for k, v in w.items()},
     }
+
+
+def _top_by_value(rows: list, name) -> list[dict]:
+    """The seven biggest by sales value. Two DLD spellings can share one name, so names are merged before ranking."""
+    merged: dict[str, list] = {}
+    for raw, aed, n in rows:
+        m = merged.setdefault(name(raw), [0.0, 0])
+        m[0] += aed or 0; m[1] += n
+    return [{"name": k, "aed": v[0], "deals": v[1]} for k, v in sorted(merged.items(), key=lambda kv: -kv[1][0])[:7]]
+
+
+def top_developers(con, start: dt.date, end: dt.date) -> list[dict]:
+    out = _top_by_value(con.execute("""
+        SELECT p.brand, sum(t.v), count(*) FROM tx t JOIN proj p ON p.pkey = upper(trim(t.project))
+        WHERE t.grp='Sales' AND t.d BETWEEN ? AND ? GROUP BY 1""", [start, end]).fetchall(), brand_name)
+    taken: set = set()
+    return [{**d, "initials": initials(d["name"], taken)} for d in out]
+
+
+def leaders(con, day: dt.date) -> dict:
+    """Top developers and top areas over the seven days up to the latest complete one.
+
+    Not a single day: on one day a 7-name list keeps only 2 or 3 names from the day before, and a name can be there
+    on one deal. Seven days keep 5 or 6, and the list still moves every working day."""
+    start = day - dt.timedelta(days=6)
+    areas = con.execute("""
+        SELECT area, sum(v), count(*) FROM tx
+        WHERE grp='Sales' AND d BETWEEN ? AND ? AND area IS NOT NULL GROUP BY 1""", [start, day]).fetchall()
+    return {"start": str(start), "end": str(day), "developers": top_developers(con, start, day),
+            "areas": _top_by_value(areas, area_name)}
 
 
 def _interleave(a: list, b: list) -> list:

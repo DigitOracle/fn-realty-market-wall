@@ -61,7 +61,7 @@ def attach(snap: dict) -> dict:
             return {"file": e["file"], "ar": round(e["w"] / e["h"], 2)}
         return None
 
-    for d in snap.get("developers") or []:
+    for d in (snap.get("developers") or []) + ((snap.get("leaders") or {}).get("developers") or []):
         if (lg := logo(d.get("name"))):
             d["logo"] = lg
     for it in snap.get("latest") or []:
