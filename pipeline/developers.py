@@ -623,7 +623,7 @@ def _youtube(dev: dict, now: dt.datetime) -> dict:
         # Only videos that read like news, and that pass the developer's own filters.
         if not (LAUNCH_VIDEO.search(t) or NEWSY.search(t)) or GUIDE.search(t) or not _relevant(t, "", dev):
             continue
-        res["items"].append({"url": r["link"], "title": t, "date": r["date"], "via": "youtube"})
+        res["items"].append({"url": r["link"], "title": t, "date": r["date"], "via": "youtube", "summary": r["summary"]})
     return res
 
 
@@ -768,7 +768,7 @@ def collect() -> dict:
                          "date": iso(it["date"]), "kind": kind_of(text), "_ts": it["date"].timestamp()})
         for it in tube.get(name, {}).get("items", []) + news.get(name, {}).get("items", []):
             pool.append({"tag": d["tag"], "text": it["title"], "source": name, "dev": name, "via": it["via"], "url": it["url"],
-                         "date": iso(it["date"]), "kind": kind_of(it["title"]), "_ts": it["date"].timestamp()})
+                         "summary": it.get("summary") or "", "date": iso(it["date"]), "kind": kind_of(it["title"]), "_ts": it["date"].timestamp()})
 
     kept = _dedupe(pool, by_name)
     # Per developer: launches first, then newest; at most PER_DEV items, and at most one video.

@@ -699,7 +699,7 @@ def collect(debug: bool = False) -> dict:
                 "url": link if link.startswith("https://") else None,
                 "date": date, "topic": "life", "theme": theme_of(text, src.get("theme", "openings")),
                 "via": item_via, "tone": tone_of(text), "place": place_of(text),
-                "_src": src["name"], "_kind": src["kind"], "_prio": prio, "_pos": pos,
+                "summary": rec.get("summary") or "", "_src": src["name"], "_kind": src["kind"], "_prio": prio, "_pos": pos,
                 "_norm": norm_title(text), "_tok": tokens(text), "_tri": trigrams(text),
             })
 
@@ -761,7 +761,7 @@ def collect(debug: bool = False) -> dict:
         report[c["_src"]]["kept"] += 1
     out = {
         "items": [{"tag": c["tag"], "text": c["text"], "source": c["source"], "url": c["url"],
-                   "date": iso(c["date"]), "topic": c["topic"], "theme": c["theme"], "via": c["via"],
+                   "date": iso(c["date"]), "topic": c["topic"], "theme": c["theme"], "via": c["via"], "summary": c["summary"],
                    "tone": c["tone"], "place": c["place"]} for c in chosen],
         "sources": list(report.values()),
         "generated_at": iso(now),

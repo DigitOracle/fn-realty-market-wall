@@ -14,6 +14,7 @@ import datetime as dt
 import hashlib
 import re
 
+import story_text
 from common import ROOT, STATE, iso, load_json, save_json
 
 DUBAI = dt.timezone(dt.timedelta(hours=4))
@@ -182,6 +183,8 @@ def route(text: str, topic: str) -> str | None:
         return "dwc"
     if re.match(r"\s*(gold|silver|bitcoin|crypto)\b", t):
         return None
+    if re.search(r"\b((gulf|gcc) (stocks|shares|markets)|(uae|dubai|abu dhabi) (stocks|equities))\b", t):
+        return "adx" if "abu dhabi" in t else "markets"
     if topic == "oil" or re.search(r"\b(brent|crude|oil prices?|opec)\b", t):
         return "fuel" if re.search(r"\b(petrol|fuel|diesel)\b", t) else "oil"
     if topic == "shipping" or re.search(r"\b(hormuz|tankers?|shipping|red sea)\b", t):
@@ -320,8 +323,8 @@ def hook_city(c: Ctx, text: str = "") -> dict | None:
                     "place_sub": f"{sc['deals']:,} {word.upper()} SALES · {signed(ch)}", "strength": abs(ch or 0)}
     ch = pct(cur["aed"], base["aed"])
     share = round(100 * cur["offplan"] / cur["deals"])
-    figs = [{"value": short_money(cur["aed"]), "label": f"AED sold"},
-            {"value": f"{cur['deals']:,}", "label": "Sales"},
+    figs = [{"value": short_money(cur["aed"]), "label": "AED sold in Dubai"},
+            {"value": f"{cur['deals']:,}", "label": "Sales in Dubai"},
             {"value": f"{cur['ppsf']:,}" if cur.get("ppsf") else f"{share}%",
              "label": "AED per sq ft" if cur.get("ppsf") else "Bought off-plan"}]
     dek = (f"Dubai recorded {cur['deals']:,} property sales worth AED {short_money(cur['aed'])} {c.wk}, "
@@ -432,7 +435,8 @@ def life_candidates(life: list, stats: dict, week: dict, now: dt.datetime, limit
         source = (f"{n.get('source')} on YouTube" if via == "youtube" else
                   via.split(":", 1)[1] if via.startswith("google_news:") else n.get("source") or n.get("tag") or "")
         score = 40 + 3 * int(n.get("tone") or 3) + max(0.0, 10 * (1 - hours / LAUNCH_MAX_HOURS)) + (5 if via == "youtube" else 0)
-        st = _news_story(sid("life", n.get("url") or text), text, source, n.get("url"), t, "life", f"life:{theme}", h, score)
+        st = _news_story(sid("life", n.get("url") or text), text, source, n.get("url"), t, "life", f"life:{theme}", h, score,
+                         n.get("summary"))
         st["youtube"] = n.get("url") if via == "youtube" else None
         st["developer"] = n.get("source") or ""
         out.append(st)
@@ -502,7 +506,12 @@ def news_candidates(news: list, devs: list, markets: list, stats: dict, week: di
         source = (n.get("source") or n.get("tag") or "").strip()
         score = (base + max(0.0, 20 * (1 - hours / NEWS_MAX_HOURS)) + min(12, 4 * coverage)
                  + (8 if source.lower() in AUTHORITY else 0) + (6 if h["strength"] >= 10 else 3 if h["strength"] >= 3 else 0))
-        out.append(_news_story(sid("news", n.get("url") or text), text, source, n.get("url"), t, topic, group, h, score))
+        # what our figures are about, when that is the story's own subject; None = only the story's own text will do
+        about = {"oil": "oil", "fuel": "oil", "rates": "rates", "markets": "markets", "adx": "markets", "city": "property"}.get(kind)
+        if place or kind == "dwc":
+            about = "property" if topic in ("property", "projects") else None
+        out.append(_news_story(sid("news", n.get("url") or text), text, source, n.get("url"), t, topic, group, h, score,
+                               n.get("summary"), about))
 
     for d in devs:
         text = (d.get("text") or "").strip()
@@ -524,7 +533,10 @@ def news_candidates(news: list, devs: list, markets: list, stats: dict, week: di
         span = LAUNCH_MAX_HOURS if launch else NEWS_MAX_HOURS
         score = (56 if launch else 38) + max(0.0, 15 * (1 - hours / span)) + (4 if place else 0)
         st = _news_story(sid("dev", d.get("url") or text), text, source, d.get("url"), t,
-                         "launch" if launch else "developer", f"dev:{developer.lower()}", h, score)
+                         "launch" if launch else "developer", f"dev:{developer.lower()}", h, score,
+                         d.get("summary"),
+                         # their DLD sales belong under their own news, not under another company's project in their district
+                         "property" if d.get("via") in ("site", "youtube") or text.lower().startswith(developer.lower()) else None)
         st["youtube"] = d.get("url") if via == "youtube" else None
         st["developer"] = developer
         out.append(st)
@@ -540,12 +552,12 @@ def news_candidates(news: list, devs: list, markets: list, stats: dict, week: di
     return keep
 
 
-def _news_story(id_, text, source, url, t, topic, group, h, score) -> dict:
+def _news_story(id_, text, source, url, t, topic, group, h, score, summary=None, about=None) -> dict:
     return {"id": id_, "kind": "news", "topic": topic, "group": group, "headline": text, "source": source,
             "published": iso(t), "url": url if str(url or "").startswith("https://") else None,
             "dek": h["dek"], "figs": h["figs"], "place_title": h["place_title"], "place_sub": h["place_sub"],
             "icon": h.get("icon", "d-map-pin"), "area": h.get("area"), "photo_topic": h.get("photo_topic"),
-            "score": round(min(100.0, score), 1)}
+            "score": round(min(100.0, score), 1), "summary": summary or "", "about": about}
 
 
 # ----------------------------------------------------------------------------- photos
@@ -586,46 +598,21 @@ def attach_photo(s: dict) -> dict:
 # ----------------------------------------------------------------------------- hand-picked extras
 
 
-def _reach_figures(c: Ctx, f: dict) -> dict | None:
-    if "developer" in f:
-        return hook_developer(c, f["developer"], f.get("area"), False)
-    if "area" in f:
-        h = hook_area(c, f["area"])
-        if h and f.get("theme"):
-            h["place_sub"] = f"{LIFE_SUB.get(f['theme'], 'WHY DUBAI')} · {h['place_sub'].split(' · ')[0]}"
-        return h
-    if "index" in f:
-        return hook_markets(c, f["index"] == "ADX")
-    if "pulse" in f:
-        return hook_pulse(c, f["pulse"], f.get("variant", 0))
-    return hook_city(c, f.get("city", ""))
-
-
-def build_reach(stats: dict, markets: list, week: dict) -> list[dict]:
-    """The hand-picked stories in config/reach.json, with this refresh's figures. The page decides how many to show."""
-    picks = load_json(ROOT / "pipeline" / "config" / "reach.json", {}).get("stories") or []
-    if not picks or not stats or not week:
-        return []
-    c, m, out = Ctx(stats, markets, week), _media(), []
-    for p in picks:
-        t = parse_time(p.get("published"))
-        h = _reach_figures(c, p.get("figures") or {}) or hook_city(c)
-        if not t or not h:
-            continue
-        st = _news_story(sid(p["kind"], p.get("url") or p["headline"]), p["headline"], p["source"], p.get("url"), t,
-                         p["kind"], "reach", h, 0)
+def build_reach() -> list[dict]:
+    """The hand-picked stories in config/reach.json, each with its picture. The page decides how many to show."""
+    m, out = _media(), []
+    for p in load_json(ROOT / "pipeline" / "config" / "reach.json", {}).get("stories") or []:
         if p.get("photo"):
             credits = load_json(ROOT / "public" / p["photo"].rsplit("/", 1)[0] / "credits.json", {})
-            st["photo"] = next(({"file": e["file"], "credit": e.get("credit") or ""} for e in credits.values()
-                                if isinstance(e, dict) and e.get("file") == p["photo"]), None)
+            photo = next(({"file": e["file"], "credit": e.get("credit") or ""} for e in credits.values()
+                          if isinstance(e, dict) and e.get("file") == p["photo"]), None)
         else:
-            st["photo"] = m.youtube_thumb(p.get("url"), p.get("channel") or "") if m else None
-        if not st["photo"]:
-            continue
-        st["chip"] = p.get("chip")
-        st["place_sub"] = p.get("sub") or st["place_sub"]
-        out.append({k: st[k] for k in ("id", "chip", "headline", "source", "published", "url", "dek", "figs",
-                                       "place_title", "place_sub", "icon", "photo")})
+            photo = m.youtube_thumb(p.get("url"), p.get("channel") or "") if m else None
+        if photo:
+            out.append({"id": sid(p["kind"], p.get("url") or p["headline"]), "chip": p.get("chip"), "headline": p["headline"],
+                        "source": p["source"], "published": p["published"], "url": p.get("url"), "dek": p["dek"],
+                        "figs": p.get("figs") or [], "place_title": p["place"], "place_sub": p["sub"],
+                        "icon": p.get("icon") or "d-map-pin", "photo": photo})
     return out
 
 
@@ -707,7 +694,9 @@ def build_top(dld_cands: list[dict], news_cands: list[dict], now: dt.datetime, a
         if s["group"].startswith("area:") and s["group"] in best:
             continue
         best.setdefault(s["group"] if s["group"].startswith("area:") else s["id"], s)
-    pool = sorted(best.values(), key=lambda s: -s["score"])
+    prev = load_json(STATEFILE, {})
+    prev_stories = prev.get("stories", {})
+    pool = story_text.apply(sorted(best.values(), key=lambda s: -s["score"]), prev_stories, BLOCK)
     if not pool:
         return None
     leads = [s for s in pool if s["kind"] == "lead"] or [s for s in pool if s["kind"] != "news"] or pool
@@ -716,8 +705,8 @@ def build_top(dld_cands: list[dict], news_cands: list[dict], now: dt.datetime, a
     stories = {s["id"]: attach_photo(s) for s in [lead] + rest}
 
     # keep what has already been on screen today
-    prev = load_json(STATEFILE, {})
-    prev_hours, prev_stories = [], prev.get("stories", {})
+    prev_stories = {k: v for k, v in prev_stories.items() if v.get("kind") != "news" or v.get("own_text")}
+    prev_hours = []
     if prev.get("date") == today.isoformat():
         prev_hours = prev.get("hours", [])[:24]
     elif prev.get("date") == (today - dt.timedelta(days=1)).isoformat():

@@ -193,7 +193,7 @@ def build(tier: int = 4) -> dict:
         top, top_error = None, f"{type(e).__name__}: {e}"
         print("  top stories FAILED:", top_error, flush=True)
     try:
-        reach = stories.build_reach(prop.get("week_stats"), mkts, prop.get("week"))
+        reach = stories.build_reach()
     except Exception as e:           # keep the last good ones
         reach = last.get("reach") or []
         print("  extra stories FAILED:", f"{type(e).__name__}: {e}", flush=True)

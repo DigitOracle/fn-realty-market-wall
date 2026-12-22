@@ -122,7 +122,7 @@ def fit(options, limit: int) -> str | None:
 
 
 def fig(value: str, labels) -> dict | None:
-    label = fit(labels, 26)
+    label = fit(labels, 21)          # what fits a third of the panel
     ok = len(value) <= (9 if value.startswith("AED ") else 8)
     return {"value": value, "label": label} if ok and label else None
 
@@ -304,12 +304,12 @@ def _spotlight(ctx: dict, a: dict, angle: str, strength: float) -> dict | None:
         heads = ([f"Off-plan makes up {s}% of {pl} sales on {wd}", f"Off-plan makes up {s}% of {pl} sales"] if s >= 50 else
                  [f"Ready property makes up {100 - s}% of {pl} sales on {wd}", f"Ready property leads {pl} sales"])
         fact = f"{a['op']} of the {n} sales in {pl} on {wd} were off-plan, against {ctx['op_share']}% across Dubai."
-        figs = [deals, fig(f"{s}%", "Off-plan share"), fig(f"{ctx['op_share']}%", "Off-plan share, citywide")]
+        figs = [deals, fig(f"{s}%", "Off-plan share"), fig(f"{ctx['op_share']}%", "City off-plan share")]
     elif angle == "under1m":
         u = a["u1m_share"]
         heads = [f"{u}% of {pl} sales on {wd} were under AED 1 million", f"{u}% of {pl} sales came in under AED 1M"]
         fact = f"{a['u1m']} of the {n} sales in {pl} on {wd} were below AED 1 million, against {ctx['u1m_share']}% across Dubai."
-        figs = [deals, fig(f"{u}%", "Under AED 1M"), fig(f"{ctx['u1m_share']}%", "Under AED 1M, citywide")]
+        figs = [deals, fig(f"{u}%", "Under AED 1M"), fig(f"{ctx['u1m_share']}%", "City, under AED 1M")]
     elif angle == "normal":
         r = a["ratio"]
         heads = ([f"{pl} runs {num(100 * (r - 1))}% above a normal {wd}"] if r > 1 else
@@ -323,7 +323,7 @@ def _spotlight(ctx: dict, a: dict, angle: str, strength: float) -> dict | None:
         heads = [f"Typical {pl} price: AED {p:,} per sq ft on {wd}", f"Typical {pl} price: AED {p:,} per sq ft"]
         fact = (f"The median flat or villa sold in {pl} on {wd} went for AED {p:,} per sq ft, across {a['ppsf_n']} deals, "
                 f"against AED {p30:,} over the previous 30 days.")
-        figs = [fig(f"{p:,}", "AED per sq ft, median"), fig(f"{p30:,}", "30-day median, AED/sq ft"),
+        figs = [fig(f"{p:,}", "AED per sq ft, median"), fig(f"{p30:,}", "30-day median"),
                 fig(str(a["ppsf_n"]), "Flat and villa deals")]
         sub = f"{n} DEALS · AED {p:,}/SQ FT"
     return story("area", pl, day, heads, [fact + lead_proj, fact], figs, pl, sub, {"area": pl}, score, fact)
@@ -486,7 +486,7 @@ def _movers(ctx: dict, w: dict, daily_projects: set, per_dev: dict) -> list[dict
         score = 28 + min(25, abs(ch) / 6) + min(10, max(c, p) / 25)
         picks.append((dev or key_proj, story(
             "mover", f"{pl} {seg}", w["end"], heads, [fact + extra, fact],
-            [fig(str(c), f"{seg} deals last week"), fig(str(p), [f"Week to {bend}", "Base week"]), fig(signed(ch), "Change")],
+            [fig(str(c), f"{seg}, last week"), fig(str(p), [f"Week to {bend}", "Base week"]), fig(signed(ch), "Change")],
             pl, f"{seg.upper()} · {c} DEALS · {signed(ch)}", {"area": pl}, score, fact)))
     out, seen = [], set()
     for owner, s in sorted((p for p in picks if p[1]), key=lambda p: -p[1]["score"]):
@@ -535,8 +535,8 @@ def _rents(ctx: dict, w: dict) -> list[dict]:
             "rents", pl, w["end"],
             [f"{pl} rents {'rise' if ch > 0 else 'ease'} {num(abs(ch), 1)}% last week on like-for-like leases",
              f"{pl} rents {'rise' if ch > 0 else 'ease'} {num(abs(ch), 1)}% last week"],
-            fact, [fig(("+" if ch > 0 else "-") + num(abs(ch), 1) + "%", "Like-for-like rent change"), fig(f"{c_now:,}", "Leases last week"),
-                   fig(f"{c_prev:,}", [f"Leases, week to {bend}", "Leases, base week"])],
+            fact, [fig(("+" if ch > 0 else "-") + num(abs(ch), 1) + "%", "Rent, like for like"), fig(f"{c_now:,}", "Leases last week"),
+                   fig(f"{c_prev:,}", [f"Week to {bend}", "Leases, base week"])],
             pl, f"{c_now:,} LEASES · {'+' if ch > 0 else '-'}{num(abs(ch), 1)}%", {"area": pl}, 28 + min(14, 2 * abs(ch)) + min(12, c_now / 60), fact))
     out = sorted((s for s in out if s), key=lambda s: -s["score"])[:2]
     t = {r[0]: r[1:] for r in con.execute("""

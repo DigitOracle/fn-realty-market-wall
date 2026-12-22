@@ -472,7 +472,7 @@ def collect(debug: bool = False) -> dict:
             candidates.append({
                 "tag": tag, "text": text, "source": source, "url": real_link(rec.get("link") or ""),
                 "date": date, "topic": topic,
-                "_feed": feed["id"], "_prio": int(feed.get("priority", 3)), "_pos": pos,
+                "summary": rec.get("summary") or "", "_feed": feed["id"], "_prio": int(feed.get("priority", 3)), "_pos": pos,
                 "_stale": age_h / max(limit, 1.0),  # 0 = just out, 1 = about to expire
                 "_norm": norm_title(text), "_tok": tokens(text),
             })
@@ -536,7 +536,7 @@ def collect(debug: bool = False) -> dict:
         sources[c["_feed"]]["kept"] += 1
     out = {
         "items": [{"tag": c["tag"], "text": c["text"], "source": c["source"], "url": c["url"],
-                   "date": iso(c["date"]), "topic": c["topic"]} for c in chosen],
+                   "date": iso(c["date"]), "topic": c["topic"], "summary": c["summary"]} for c in chosen],
         "sources": list(sources.values()),
         "generated_at": iso(now),
     }

@@ -133,7 +133,9 @@ def parse_feed(text: str) -> list[dict]:
             elif name == "source":
                 rec["source"] = clean(ch.text)
             elif name in ("description", "summary") and not rec["summary"]:
-                rec["summary"] = clean(ch.text)[:300]
+                rec["summary"] = clean(ch.text)[:600]
+            elif name == "group" and not rec["summary"]:          # YouTube: media:group/media:description
+                rec["summary"] = next((clean(g.text)[:600] for g in ch if _local(g.tag) == "description"), "")
         if rec["title"]:
             items.append(rec)
     return items
@@ -148,7 +150,7 @@ def _parse_feed_regex(text: str) -> list[dict]:
         link = clean(tag("link")) or (re.search(r'<link[^>]+href="([^"]+)"', block) or [None, ""])[1]
         out.append({"title": clean(tag("title")), "link": link,
                     "date": parse_date(clean(tag("pubDate")) or clean(tag("published")) or clean(tag("updated"))),
-                    "source": clean(tag("source")), "summary": clean(tag("description"))[:300]})
+                    "source": clean(tag("source")), "summary": clean(tag("description"))[:600]})
     return [o for o in out if o["title"]]
 
 

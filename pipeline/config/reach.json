@@ -1,5 +1,5 @@
 {
- "note": "Extra stories for the TOP STORY panel, picked by hand to show the range of sources (added 21 Dec 2026 for the FN Realty demo). The headlines are fixed; the figures under them are worked out again on every refresh. The first ones are shown, up to \"extra\" in public/data/features.json; the last three are spares for when a story or its picture is already on screen. To take them all off the wall, set \"extra\" to 0 there.",
+ "note": "Extra stories for the TOP STORY panel, picked by hand to show the range of sources (added 21 Dec 2026 for the FN Realty demo). The text (\"dek\") and figures (\"figs\") under each headline are facts from the story itself, checked against the article or video on 22 Dec 2026; they are fixed, like the headline. The first ones are shown, up to \"extra\" in public/data/features.json; the last three are spares for when a story or its picture is already on screen. To take them all off the wall, set \"extra\" to 0 there.",
  "stories": [
   {
    "chip": "MEED",
@@ -8,11 +8,25 @@
    "published": "2026-12-18T12:59+04:00",
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9EUDdreWlIMGNzY2ltNWdTOExCa1NRNU9mZEJfcG1iRUNpUWNSRVhvUm8xWmRiamgtLV8ycmF2MFRUWUxLTTdGVkJxSG5sVlFOYmRrMEVJOU5rR2RKRURF?oc=5",
    "photo": "img/topics/metro.jpg",
-   "figures": {
-    "pulse": "transport",
-    "variant": 1
-   },
-   "kind": "news"
+   "kind": "news",
+   "dek": "Dubai's RTA has put the Gold Line's main contract out to tender. The fully underground metro will link Al Ghubaiba with Jumeirah Golf Estates and is due for completion in September 2032.",
+   "figs": [
+    {
+     "value": "42 km",
+     "label": "Metro line length"
+    },
+    {
+     "value": "18",
+     "label": "Underground stations"
+    },
+    {
+     "value": "2032",
+     "label": "Planned completion"
+    }
+   ],
+   "place": "Gold Line",
+   "sub": "GETTING AROUND",
+   "icon": "d-train"
   },
   {
    "chip": "YOUTUBE",
@@ -21,11 +35,25 @@
    "channel": "Visit Dubai",
    "published": "2026-12-21T16:25+04:00",
    "url": "https://www.youtube.com/watch?v=r4cPo9MF4oI",
-   "figures": {
-    "pulse": "food",
-    "variant": 0
-   },
-   "kind": "life"
+   "kind": "life",
+   "dek": "Chef Gabriela Chamorro visits three of her favourite places to eat in Dubai, and says what makes each one special.",
+   "figs": [
+    {
+     "value": "piehaus",
+     "label": "Restaurant one"
+    },
+    {
+     "value": "Mythos",
+     "label": "Restaurant two"
+    },
+    {
+     "value": "Al Hallab",
+     "label": "Restaurant three"
+    }
+   ],
+   "place": "Dubai life",
+   "sub": "EAT AND DRINK",
+   "icon": "d-fork-knife"
   },
   {
    "chip": "BLOOMBERG",
@@ -34,10 +62,25 @@
    "published": "2026-12-21T15:38+04:00",
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbU5rYzR4NTNYRll0emVlSWpKMlNlV1ZvQ29TV3NmajRHclpYdmV1MUdIcV9EcUVaNTlHbjBFZkMzZnR4djVlVGJZSUVDQUdLeDhRVkRCVV94V2ZzWERsaTVSb2c5UlVQV2syWDJRa1VvNzhjQWxHNklWUGFxb25qUEhRTWNvQnhsUjZIbHExRHBmaGVBUzQyRUJSM3pRYlhWMkRiX2ZFeC1nS1hWWXJRMlhUaG5DdHp5Q2c?oc=5",
    "photo": "img/topics/rates.jpg",
-   "figures": {
-    "index": "DFM"
-   },
-   "kind": "news"
+   "kind": "news",
+   "dek": "Oman is courting hedge funds too. London-based ProMeritum has opened in Muscat, backed by Oman's sovereign fund, in a market led by Dubai and Abu Dhabi.",
+   "figs": [
+    {
+     "value": "Oman",
+     "label": "The challenger"
+    },
+    {
+     "value": "$1.3bn",
+     "label": "ProMeritum's assets"
+    },
+    {
+     "value": "Muscat",
+     "label": "Its new office"
+    }
+   ],
+   "place": "Gulf finance",
+   "sub": "HEDGE FUNDS",
+   "icon": "d-coins"
   },
   {
    "chip": "TIME OUT DUBAI",
@@ -46,10 +89,25 @@
    "published": "2026-12-18T15:30+04:00",
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9hWmtCZDlEcE1fWmtheGgybXdDcmpHZ1loX1pubExVMFdoOHExN0h6WEVTQVE3Qy1BTjdPTG5WTU9DSzJiNEdDdEpoaVI5bGw2Z0l4ZEFMSV9KN0IwOHN5ZVJBaFoybHhGSHg4aXVrVWZkZw?oc=5",
    "photo": "img/topics/airport-dwc.jpg",
-   "figures": {
-    "area": "Dubai South"
-   },
-   "kind": "news"
+   "kind": "news",
+   "dek": "Flights are likely to start moving from DXB to Al Maktoum International in 2027, the year its second runway is due. Flydubai is expected to go first, with the full move planned by 2032.",
+   "figs": [
+    {
+     "value": "2027",
+     "label": "Second runway due"
+    },
+    {
+     "value": "Flydubai",
+     "label": "Likely first to move"
+    },
+    {
+     "value": "2032",
+     "label": "Full move planned"
+    }
+   ],
+   "place": "Dubai South",
+   "sub": "AIRPORT MOVE",
+   "icon": "d-airplane-tilt"
   },
   {
    "chip": "YOUTUBE",
@@ -58,11 +116,25 @@
    "channel": "Binghatti",
    "published": "2026-12-16T12:42+04:00",
    "url": "https://www.youtube.com/watch?v=Kk6oooWQh2U",
-   "figures": {
-    "developer": "Binghatti",
-    "area": "Al Jaddaf"
-   },
-   "kind": "dev"
+   "kind": "dev",
+   "dek": "Binghatti's November site update for Starfall, its new building of studios and one and two-bedroom homes on Sheikh Rashid Road in Al Jaddaf.",
+   "figs": [
+    {
+     "value": "771",
+     "label": "Planned units"
+    },
+    {
+     "value": "14",
+     "label": "Residential floors"
+    },
+    {
+     "value": "4",
+     "label": "Podium levels"
+    }
+   ],
+   "place": "Al Jaddaf",
+   "sub": "PROJECT UPDATE",
+   "icon": "d-crane"
   },
   {
    "chip": "KHALEEJ TIMES",
@@ -71,10 +143,25 @@
    "published": "2026-12-21T06:00+04:00",
    "url": "https://www.khaleejtimes.com/uae/transport/dubai-first-air-taxi-vertiport-lounge-cafe-rooftop-pads",
    "photo": "img/areas/downtown-dubai.jpg",
-   "figures": {
-    "city": "apartments"
-   },
-   "kind": "life"
+   "kind": "life",
+   "dek": "Dubai's first air taxi station, beside DXB airport, has lounges, a cafe and two rooftop pads. Check-in to take-off should take about 10 minutes. Paid flights are planned for later in 2027.",
+   "figs": [
+    {
+     "value": "2 pads",
+     "label": "On the rooftop"
+    },
+    {
+     "value": "10 min",
+     "label": "Check-in to take-off"
+    },
+    {
+     "value": "170,000",
+     "label": "Passengers a year"
+    }
+   ],
+   "place": "Dubai",
+   "sub": "AIR TAXIS",
+   "icon": "d-airplane-tilt"
   },
   {
    "chip": "THE NATIONAL",
@@ -83,10 +170,25 @@
    "published": "2026-12-21T16:03+04:00",
    "url": "https://www.thenationalnews.com/business/economy/2026/12/21/uae-issues-regulation-allowing-companies-to-transfer-between-free-zones-and-mainland/",
    "photo": "img/topics/abudhabi.jpg",
-   "figures": {
-    "index": "ADX"
-   },
-   "kind": "news"
+   "kind": "news",
+   "dek": "New UAE rules let companies move between the mainland and financial free zones, in either direction, without forming a new legal entity. Their existing rights and obligations carry over.",
+   "figs": [
+    {
+     "value": "Two-way",
+     "label": "Mainland, free zone"
+    },
+    {
+     "value": "2",
+     "label": "Certificates needed"
+    },
+    {
+     "value": "21 Dec",
+     "label": "Rules announced"
+    }
+   ],
+   "place": "UAE",
+   "sub": "BUSINESS RULES",
+   "icon": "d-arrows-left-right"
   },
   {
    "chip": "YOUTUBE",
@@ -95,11 +197,25 @@
    "channel": "Emaar Entertainment",
    "published": "2026-12-17T16:33+04:00",
    "url": "https://www.youtube.com/shorts/ULkyKEK88-Q",
-   "figures": {
-    "pulse": "family",
-    "variant": 2
-   },
-   "kind": "life"
+   "kind": "life",
+   "dek": "Emaar Entertainment's ideas for indoor days out this winter break: slides and rides, role-play at KidZania and games at Play DXB.",
+   "figs": [
+    {
+     "value": "KidZania",
+     "label": "Role-play for kids"
+    },
+    {
+     "value": "Play DXB",
+     "label": "Games"
+    },
+    {
+     "value": "Indoor",
+     "label": "All of the fun"
+    }
+   ],
+   "place": "Dubai life",
+   "sub": "FAMILY DAYS OUT",
+   "icon": "d-ticket"
   },
   {
    "chip": "ARABIAN BUSINESS",
@@ -108,11 +224,25 @@
    "published": "2026-12-16T16:10+04:00",
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPN1Q1MFV6cDZoRnc4Y2tiT2ZHajZSVVRzRW1PazhDRkc1R2JJTjJPYVFnNlRtN0NmcDdKOVVRQ3Jsc3pCdmU1TmtSUW01Ql9WWUhoRDBrcmtpblFna3A0ZV9IYjU2ZmVncjdlWFJGWm5PbTRwNzhuX3dUTjV1NHVzaFBWY1Q5TDhsMzhmNjRVbnR2V2tNWFZlSnFteGtiS0xuUVRjMkIwNjRnRnhEdnM5bURSYjlONDBrdm81YQ?oc=5",
    "photo": "img/areas/meydan.jpg",
-   "figures": {
-    "developer": "Meydan"
-   },
    "kind": "dev",
-   "sub": "DEVELOPER NEWS"
+   "sub": "NEW DISTRICT",
+   "dek": "Meydan Horizon is a planned district near Downtown Dubai and Business Bay. Its masterplan includes a lagoon, landscaped parks, shaded promenades, cafes and shops.",
+   "figs": [
+    {
+     "value": "Lagoon",
+     "label": "In the masterplan"
+    },
+    {
+     "value": "Parks",
+     "label": "And shaded walks"
+    },
+    {
+     "value": "Cafes",
+     "label": "And shops"
+    }
+   ],
+   "place": "Meydan",
+   "icon": "d-buildings"
   },
   {
    "chip": "GULF NEWS",
@@ -121,11 +251,25 @@
    "published": "2026-12-20T17:51+04:00",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObmJnS2VUZWhfT0J4WGZrSkF1ZGdDZVUySkY0TWFMX2MzMjZucmdCX1BTejBQZGF5ZGlwRkVsR0NsZjZaNWtzTFNxUDZxcFhNR1h2aDZVVWxrdTlFSzUxVDVWakxsd3F2cGVYWjE3c0RuU1BuS0FNbjJ2WmlZRGJFNUVfVmhWRTVmeXZ5WjRQcDhHZmxfYVdFQkRBd2lXTzlsWDc5VGdQSklwdFY2aGfSAcABQVVfeXFMT0JFcFZOOXVNY1JKS2RzQ0I2OWpRTXhjR2hRYlUwcG9Hc0drVjAzQ2xqQ1hNa3ppcGoxbmRBMlk3T20xVEtFUHBrVFN0WUlNUFNGS2EwTUlNNFh3T2RXQm8tT1BselJub2tkTlRqYU1Yd3hQNnZnb291bFBST1lkZ3U4X0FISzFHWlZqTEhKall3MkVEa1Y1c3dZX1BlNW1kdXRLVUkwQ2YtNGJKNXZsMTlCZVRQY1ZRTWF0N29oV3Bo?oc=5",
    "photo": "img/areas/business-bay.jpg",
-   "figures": {
-    "area": "Downtown Dubai",
-    "theme": "events"
-   },
-   "kind": "life"
+   "kind": "life",
+   "dek": "Free viewing areas will open across Downtown Dubai, with no ticket or badge needed. Places are first come, first served, and roads may start closing from 4pm on 31 December.",
+   "figs": [
+    {
+     "value": "Free",
+     "label": "No ticket or badge"
+    },
+    {
+     "value": "4pm",
+     "label": "Roads may close from"
+    },
+    {
+     "value": "35 min",
+     "label": "Cirque du Soleil show"
+    }
+   ],
+   "place": "Downtown Dubai",
+   "sub": "NEW YEAR'S EVE",
+   "icon": "d-confetti"
   },
   {
    "chip": "CURLY TALES",
@@ -134,10 +278,21 @@
    "published": "2026-12-18T14:47+04:00",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOUt2Wk9OeW54dkpPeklRa2RoSFhCZlFEUW94MllRSk9PblJScnBGOERoN1pncjZ6bUhpX29YdEctVllqelU4bVR5VmxJZHdpMGVheVpUSzE3OFNZa0MzV1dLUWMxb1MzR1o0NmJlOXNJNmd1X19ua1J2b0ZfZHhWa3A4cnRmaVpQRTdXZ0lqUU9GaVk0N0lZdzFpT1FGWGZHVXBaeVBRVzVOazDSAbABQVVfeXFMTkFwZzVYRDhZQXB3a3JCcFlDaXVwcHJoWUE1MlVpcm1WeHQ4WDZBYXdQWU9hby1jRHRtXzZJSXl5WGdYUVpZZXctOVBTUGgwbTE3U2Vrak5qMzdZRlFCdlA1THZYQW5sRVNPTmtFZ3Y5NGsya1VIRkxTWUVOTC03ZER3YW1nOHNZYzJnOGZqMW9KeHdzMno2VEIyUFlrYURoTFVYbDh6UlZuWFRMSmcyWVI?oc=5",
    "photo": "img/areas/dubai-marina.jpg",
-   "figures": {
-    "city": ""
-   },
-   "kind": "life"
+   "kind": "life",
+   "dek": "Dubai has again been ranked the world's cleanest city in Japan's Global Power City Index. Sheikh Hamdan thanked residents for respecting shared spaces.",
+   "figs": [
+    {
+     "value": "7 years",
+     "label": "In a row"
+    },
+    {
+     "value": "No. 1",
+     "label": "For cleanliness"
+    }
+   ],
+   "place": "Dubai",
+   "sub": "CITY RANKINGS",
+   "icon": "d-trophy"
   },
   {
    "chip": "DEVELOPER WEBSITE",
@@ -146,12 +301,25 @@
    "published": "2026-11-28T12:00+04:00",
    "url": "https://www.imandevelopers.com/media-centers/element-by-iman-in-dubai-science-park-sells-out-in-one-hour",
    "photo": "img/areas/dubai-science-park.jpg",
-   "figures": {
-    "developer": "Iman",
-    "area": "Dubai Science Park"
-   },
    "kind": "dev",
-   "sub": "DEVELOPER NEWS"
+   "sub": "DEVELOPER NEWS",
+   "dek": "All 158 homes at Element by IMAN sold within an hour of sales opening, the developer says. It is IMAN's first residential project in Dubai Science Park, with handover due in Q2 2029.",
+   "figs": [
+    {
+     "value": "1 hour",
+     "label": "To sell out"
+    },
+    {
+     "value": "158",
+     "label": "Homes sold"
+    },
+    {
+     "value": "Q2 2029",
+     "label": "Handover due"
+    }
+   ],
+   "place": "Dubai Science Park",
+   "icon": "d-key"
   },
   {
    "chip": "YOUTUBE",
@@ -160,10 +328,12 @@
    "channel": "Leos",
    "published": "2026-12-07T17:11+04:00",
    "url": "https://www.youtube.com/watch?v=rPWByV5G6oQ",
-   "figures": {
-    "city": "off-plan"
-   },
-   "kind": "dev"
+   "kind": "dev",
+   "dek": "Leos introduces LEOS Royal, which the developer calls the world's first AI green living community.",
+   "figs": [],
+   "place": "Dubai",
+   "sub": "DEVELOPER NEWS",
+   "icon": "d-play-circle"
   }
  ]
 }
