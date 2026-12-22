@@ -10,6 +10,7 @@ Run monthly, or when a new area reaches the top story:
 
     python -I pipeline/area_photos.py            # fetch missing photos for the top 60 areas
     python -I pipeline/area_photos.py --refresh  # fetch them all again
+    python -I pipeline/area_photos.py --only "Al Wasl" "Palm Jebel Ali"   # fetch just these, by the names the wall shows
 """
 from __future__ import annotations
 
@@ -38,6 +39,7 @@ QUERY_HINTS = {
     "Palm Jumeirah": "Palm Jumeirah", "Business Bay": "Business Bay Dubai canal",
     "Creek Harbour": "Dubai Creek Harbour", "JLT": "Jumeirah Lakes Towers",
     "JVC": "Jumeirah Village Circle", "JVT": "Jumeirah Village Triangle",
+    "Emirates Living": "Emirates Hills", "Al Wasl": "City Walk Dubai", "Barsha Heights": "Barsha Heights Tecom",
     "Dubai Hills": "Dubai Hills Estate", "MBR City": "Mohammed Bin Rashid City Dubai",
 }
 
@@ -108,11 +110,11 @@ def download(key: str, photo_name: str, dest: Path) -> None:
     dest.write_bytes(data)
 
 
-def run(limit: int = 60, refresh: bool = False) -> dict:
+def run(limit: int = 60, refresh: bool = False, only: list[str] | None = None) -> dict:
     key = api_key()
     IMG.mkdir(parents=True, exist_ok=True)
     credits = load_json(CREDITS, {})
-    areas = [a for a in top_areas(limit) if refresh or not (IMG / f"{slug(a)}.jpg").exists()]
+    areas = only or [a for a in top_areas(limit) if refresh or not (IMG / f"{slug(a)}.jpg").exists()]
 
     def one(area: str):
         try:
@@ -140,6 +142,7 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--limit", type=int, default=60)
     ap.add_argument("--refresh", action="store_true")
+    ap.add_argument("--only", nargs="+", metavar="AREA")
     a = ap.parse_args()
-    c = run(a.limit, a.refresh)
+    c = run(a.limit, a.refresh, a.only)
     print(f"{len(c)} area photos in {IMG.relative_to(ROOT)}")

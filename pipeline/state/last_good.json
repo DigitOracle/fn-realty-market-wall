@@ -17,15 +17,15 @@
    {
     "label": "ADX INDEX",
     "value": "10,144",
-    "change": -0.3,
+    "change": 0.0,
     "unit": "%",
     "kind": "market",
     "tier": 3,
     "symbol": "FADGI.FGI",
     "last": 10144.33,
-    "week_ago": 10171.21,
+    "week_ago": 10147.4,
     "as_of": "2026-12-22T14:59+04:00",
-    "day_change": -0.2
+    "day_change": 0.0
    },
    {
     "label": "TADAWUL",
@@ -36,7 +36,7 @@
     "tier": 3,
     "symbol": "^TASI.SR",
     "last": 9889.85,
-    "week_ago": 9883.29,
+    "week_ago": 9883.32,
     "as_of": "2026-12-22T16:19+04:00",
     "day_change": -0.1
    },
@@ -159,133 +159,133 @@
    },
    {
     "label": "BRENT",
-    "value": "$91.38",
-    "change": 9.9,
+    "value": "$90.88",
+    "change": 9.3,
     "unit": "%",
     "kind": "market",
     "tier": 4,
     "symbol": "BZ=F",
-    "last": 91.38,
+    "last": 90.88,
     "week_ago": 83.17,
-    "as_of": "2026-12-22T18:15+04:00",
-    "day_change": 0.8
+    "as_of": "2026-12-22T18:51+04:00",
+    "day_change": 0.3
    },
    {
     "label": "WTI",
-    "value": "$84.44",
-    "change": 11.0,
+    "value": "$84.10",
+    "change": 10.5,
     "unit": "%",
     "kind": "market",
     "tier": 4,
     "symbol": "CL=F",
-    "last": 84.44,
+    "last": 84.1,
     "week_ago": 76.08,
-    "as_of": "2026-12-22T18:15+04:00",
-    "day_change": 3.1
+    "as_of": "2026-12-22T18:51+04:00",
+    "day_change": 2.6
    },
    {
     "label": "NATURAL GAS",
-    "value": "$3.57",
-    "change": -7.4,
+    "value": "$3.58",
+    "change": -7.1,
     "unit": "%",
     "kind": "market",
     "tier": 4,
     "symbol": "NG=F",
-    "last": 3.567,
+    "last": 3.577,
     "week_ago": 3.852,
-    "as_of": "2026-12-22T18:15+04:00",
-    "day_change": 1.9
+    "as_of": "2026-12-22T18:51+04:00",
+    "day_change": 2.2
    },
    {
     "label": "GOLD",
-    "value": "$3,611",
-    "change": -3.4,
+    "value": "$3,628",
+    "change": -2.9,
     "unit": "%",
     "kind": "market",
     "tier": 4,
     "symbol": "GC=F",
-    "last": 3611.2,
+    "last": 3628.0,
     "week_ago": 3738.1,
-    "as_of": "2026-12-22T18:15+04:00",
-    "day_change": -0.7
+    "as_of": "2026-12-22T18:51+04:00",
+    "day_change": -0.2
    },
    {
     "label": "SILVER",
-    "value": "$41.15",
-    "change": -4.2,
+    "value": "$41.67",
+    "change": -3.0,
     "unit": "%",
     "kind": "market",
     "tier": 4,
     "symbol": "SI=F",
-    "last": 41.155,
+    "last": 41.67,
     "week_ago": 42.938,
-    "as_of": "2026-12-22T18:15+04:00",
-    "day_change": -1.8
+    "as_of": "2026-12-22T18:51+04:00",
+    "day_change": -0.6
    },
    {
     "label": "COPPER",
-    "value": "$5.44",
-    "change": 3.7,
+    "value": "$5.47",
+    "change": 4.2,
     "unit": "%",
     "kind": "market",
     "tier": 4,
     "symbol": "HG=F",
-    "last": 5.4365,
+    "last": 5.4655,
     "week_ago": 5.2435,
-    "as_of": "2026-12-22T18:15+04:00",
-    "day_change": 0.4
+    "as_of": "2026-12-22T18:51+04:00",
+    "day_change": 0.9
    },
    {
     "label": "DOLLAR INDEX",
-    "value": "106.13",
-    "change": 0.4,
+    "value": "106.07",
+    "change": 0.3,
     "unit": "%",
     "kind": "market",
     "tier": 4,
     "symbol": "DX-Y.NYB",
-    "last": 106.129,
+    "last": 106.075,
     "week_ago": 105.72,
-    "as_of": "2026-12-22T18:15+04:00",
-    "day_change": 0.0
+    "as_of": "2026-12-22T18:51+04:00",
+    "day_change": -0.1
    },
    {
     "label": "USD/AED",
-    "value": "3.6728",
-    "change": 0.04,
+    "value": "3.6726",
+    "change": 0.03,
     "unit": "%",
     "kind": "market",
     "tier": 4,
     "symbol": "AED=X",
-    "last": 3.6728,
+    "last": 3.6726,
     "week_ago": 3.6715,
-    "as_of": "2026-12-22T18:25+04:00",
-    "day_change": 0.04
+    "as_of": "2026-12-22T19:01+04:00",
+    "day_change": 0.03
    },
    {
     "label": "GBP/AED",
-    "value": "4.700",
-    "change": -0.37,
+    "value": "4.699",
+    "change": -0.39,
     "unit": "%",
     "kind": "market",
     "tier": 4,
     "symbol": "GBPAED=X",
-    "last": 4.7001,
+    "last": 4.6992,
     "week_ago": 4.71779,
-    "as_of": "2026-12-22T18:23+04:00",
-    "day_change": 0.34
+    "as_of": "2026-12-22T18:58+04:00",
+    "day_change": 0.32
    },
    {
     "label": "EUR/AED",
-    "value": "3.930",
-    "change": -0.33,
+    "value": "3.932",
+    "change": -0.27,
     "unit": "%",
     "kind": "market",
     "tier": 4,
     "symbol": "EURAED=X",
-    "last": 3.9296,
+    "last": 3.9317,
     "week_ago": 3.9425,
-    "as_of": "2026-12-22T18:23+04:00",
-    "day_change": 3.24
+    "as_of": "2026-12-22T18:58+04:00",
+    "day_change": 3.3
    },
    {
     "label": "INR/AED",
@@ -297,7 +297,7 @@
     "symbol": "INRAED=X",
     "last": 0.03953,
     "week_ago": 0.039872,
-    "as_of": "2026-12-22T18:23+04:00",
+    "as_of": "2026-12-22T18:58+04:00",
     "day_change": -0.45
    },
    {
@@ -326,29 +326,29 @@
    },
    {
     "label": "S&P 500",
-    "value": "7,349",
-    "change": 5.2,
+    "value": "7,296",
+    "change": 5.8,
     "unit": "%",
     "kind": "market",
     "tier": 4,
     "symbol": "^GSPC",
-    "last": 7349.16,
-    "week_ago": 6984.58,
-    "as_of": "2026-12-22T01:43+04:00",
-    "day_change": 0.7
+    "last": 7295.64,
+    "week_ago": 6893.46,
+    "as_of": "2026-12-22T19:01+04:00",
+    "day_change": -0.7
    },
    {
     "label": "FTSE 100",
-    "value": "10,780",
-    "change": 1.7,
+    "value": "10,801",
+    "change": 1.8,
     "unit": "%",
     "kind": "market",
     "tier": 4,
     "symbol": "^FTSE",
-    "last": 10780.33,
+    "last": 10800.83,
     "week_ago": 10604.9,
-    "as_of": "2026-12-22T18:10+04:00",
-    "day_change": 0.2
+    "as_of": "2026-12-22T18:46+04:00",
+    "day_change": 0.4
    },
    {
     "label": "NIFTY 50",
@@ -378,16 +378,16 @@
    },
    {
     "label": "US 10-YEAR",
-    "value": "5.02%",
-    "change": 18,
+    "value": "5.01%",
+    "change": 17,
     "unit": "bp",
     "kind": "market",
     "tier": 4,
     "symbol": "^TNX",
-    "last": 5.022,
+    "last": 5.007,
     "week_ago": 4.839,
-    "as_of": "2026-12-22T18:10+04:00",
-    "day_change": 1
+    "as_of": "2026-12-22T18:46+04:00",
+    "day_change": 0
    }
   ],
   "sources": [
@@ -547,7 +547,7 @@
     "error": null
    }
   ],
-  "generated_at": "2026-12-22T18:25+04:00"
+  "generated_at": "2026-12-22T19:01+04:00"
  },
  "property": {
   "as_of": "2026-12-21",
@@ -1051,9 +1051,9 @@
     "kind": "rent"
    },
    {
-    "label": "OFF-PLAN · DUBAI SOUTH",
+    "label": "READY · JLT",
     "value": "54 deals",
-    "change": -18.2,
+    "change": 145.5,
     "unit": "%",
     "tier": 1,
     "kind": "property"
@@ -1067,9 +1067,9 @@
     "kind": "rent"
    },
    {
-    "label": "READY · JLT",
+    "label": "OFF-PLAN · DUBAI SOUTH",
     "value": "54 deals",
-    "change": 145.5,
+    "change": -18.2,
     "unit": "%",
     "tier": 1,
     "kind": "property"
@@ -1398,33 +1398,19 @@
   ],
   "week_stats": {
    "areas": {
-    "Jaddaf Waterfront": {
-     "deals": 59,
-     "deals_base": 216,
-     "offplan": 58,
-     "aed": 105450639.68999997,
-     "ppsf": 1707
+    "The Lakes": {
+     "deals": 3,
+     "deals_base": 4,
+     "offplan": 0,
+     "aed": 12625000.0,
+     "ppsf": 2077
     },
-    "Dubailand Residence Complex": {
-     "deals": 122,
-     "deals_base": 123,
-     "offplan": 102,
-     "aed": 171014855.2400001,
-     "ppsf": 1483
-    },
-    "Production City": {
-     "deals": 46,
-     "deals_base": 38,
-     "offplan": 25,
-     "aed": 246737035.14,
-     "ppsf": 1465
-    },
-    "JVT": {
-     "deals": 31,
-     "deals_base": 60,
-     "offplan": 19,
-     "aed": 41813030.04,
-     "ppsf": 1548
+    "Wadi Al Safa 4": {
+     "deals": 3,
+     "deals_base": 3,
+     "offplan": 3,
+     "aed": 6403000.0,
+     "ppsf": 2105
     },
     "DAMAC Hills": {
      "deals": 76,
@@ -1433,13 +1419,6 @@
      "aed": 155382420.0,
      "ppsf": 1754
     },
-    "Al Suq Al Kabeer": {
-     "deals": 0,
-     "deals_base": 1,
-     "offplan": 0,
-     "aed": 0.0,
-     "ppsf": null
-    },
     "Al Barari": {
      "deals": 2,
      "deals_base": 3,
@@ -1447,166 +1426,12 @@
      "aed": 37447575.0,
      "ppsf": 2891
     },
-    "International City": {
-     "deals": 25,
-     "deals_base": 32,
-     "offplan": 8,
-     "aed": 15378549.65,
-     "ppsf": 737
-    },
-    "Sobha Hartland": {
-     "deals": 30,
-     "deals_base": 30,
-     "offplan": 3,
-     "aed": 119309048.0,
-     "ppsf": 1935
-    },
-    "LA MER": {
-     "deals": 2,
-     "deals_base": 2,
-     "offplan": 1,
-     "aed": 106203000.0,
-     "ppsf": 5580
-    },
-    "Sports City": {
-     "deals": 42,
-     "deals_base": 39,
-     "offplan": 23,
-     "aed": 140878033.01,
-     "ppsf": 1201
-    },
-    "Dubai Industrial City": {
-     "deals": 21,
-     "deals_base": 12,
-     "offplan": 19,
-     "aed": 24596180.94,
-     "ppsf": 1484
-    },
-    "Dubai Marina": {
-     "deals": 40,
-     "deals_base": 56,
-     "offplan": 3,
-     "aed": 134116991.82000001,
-     "ppsf": 2058
-    },
-    "DAMAC Hills 2": {
-     "deals": 11,
-     "deals_base": 13,
-     "offplan": 0,
-     "aed": 41825000.0,
-     "ppsf": 1880
-    },
-    "Discovery Gardens": {
-     "deals": 13,
-     "deals_base": 61,
-     "offplan": 0,
-     "aed": 9005404.0,
-     "ppsf": 1022
-    },
-    "Creek Harbour": {
-     "deals": 20,
-     "deals_base": 30,
-     "offplan": 2,
-     "aed": 45777664.0,
-     "ppsf": 2197
-    },
-    "Silicon Oasis": {
-     "deals": 37,
-     "deals_base": 20,
-     "offplan": 6,
-     "aed": 49558545.239999995,
-     "ppsf": 1135
-    },
-    "Palm Deira": {
-     "deals": 23,
-     "deals_base": 27,
-     "offplan": 21,
-     "aed": 94324042.76,
-     "ppsf": 2622
-    },
-    "Al Rowaiyah": {
-     "deals": 104,
-     "deals_base": 94,
-     "offplan": 99,
-     "aed": 488969834.54999995,
-     "ppsf": 2564
-    },
-    "Al Yelayiss 2": {
-     "deals": 23,
-     "deals_base": 27,
-     "offplan": 8,
-     "aed": 32541228.0,
-     "ppsf": 1353
-    },
-    "Bukadra": {
-     "deals": 15,
-     "deals_base": 17,
-     "offplan": 15,
-     "aed": 34909654.0,
-     "ppsf": 2475
-    },
-    "Wadi Al Safa 7": {
-     "deals": 8,
-     "deals_base": 9,
-     "offplan": 1,
-     "aed": 25765000.0,
-     "ppsf": 1075
-    },
-    "Dubai Healthcare City - Phase 2": {
-     "deals": 10,
-     "deals_base": 5,
-     "offplan": 8,
-     "aed": 18994603.18,
-     "ppsf": 2008
-    },
-    "Mirdif": {
-     "deals": 3,
-     "deals_base": 4,
-     "offplan": 0,
-     "aed": 9780000.0,
-     "ppsf": 1187
-    },
-    "Madinat Hind 4": {
-     "deals": 20,
-     "deals_base": 28,
-     "offplan": 1,
-     "aed": 32704000.0,
-     "ppsf": 1094
-    },
-    "Jumeirah Heights": {
-     "deals": 0,
-     "deals_base": 1,
-     "offplan": 0,
-     "aed": 0.0,
-     "ppsf": null
-    },
-    "Jumeirah Third": {
-     "deals": 1,
-     "deals_base": 1,
-     "offplan": 0,
-     "aed": 11942517.72,
-     "ppsf": null
-    },
-    "Al Jaddaf": {
-     "deals": 44,
-     "deals_base": 238,
-     "offplan": 32,
-     "aed": 213683386.23000002,
-     "ppsf": 1917
-    },
-    "Tecom Site a": {
+    "Sufouh Gardens": {
      "deals": 5,
-     "deals_base": 6,
+     "deals_base": 1,
      "offplan": 4,
-     "aed": 17004249.93,
-     "ppsf": 2513
-    },
-    "Business Park": {
-     "deals": 27,
-     "deals_base": 40,
-     "offplan": 27,
-     "aed": 83512521.22999999,
-     "ppsf": 3437
+     "aed": 12588836.34,
+     "ppsf": 2179
     },
     "Dubai Healthcare City - Phase 1": {
      "deals": 1,
@@ -1615,19 +1440,54 @@
      "aed": 2400000.0,
      "ppsf": 1458
     },
-    "Al Satwa": {
-     "deals": 31,
-     "deals_base": 24,
-     "offplan": 19,
-     "aed": 52614637.529999994,
-     "ppsf": 2445
-    },
-    "Barsha Heights": {
-     "deals": 15,
-     "deals_base": 5,
+    "Remraam": {
+     "deals": 4,
+     "deals_base": 2,
      "offplan": 0,
-     "aed": 37483792.7,
-     "ppsf": 1475
+     "aed": 3805000.0,
+     "ppsf": 923
+    },
+    "Al Mararr": {
+     "deals": 3,
+     "deals_base": 0,
+     "offplan": 0,
+     "aed": 7950000.0,
+     "ppsf": null
+    },
+    "Mudon": {
+     "deals": 4,
+     "deals_base": 2,
+     "offplan": 0,
+     "aed": 18449000.0,
+     "ppsf": 1449
+    },
+    "Liwan": {
+     "deals": 15,
+     "deals_base": 12,
+     "offplan": 1,
+     "aed": 9095188.0,
+     "ppsf": 622
+    },
+    "Wadi Al Safa 3": {
+     "deals": 13,
+     "deals_base": 16,
+     "offplan": 4,
+     "aed": 76759475.0,
+     "ppsf": 1807
+    },
+    "DIP": {
+     "deals": 22,
+     "deals_base": 37,
+     "offplan": 18,
+     "aed": 27496884.0,
+     "ppsf": 1058
+    },
+    "Downtown Jebel Ali": {
+     "deals": 36,
+     "deals_base": 39,
+     "offplan": 35,
+     "aed": 41991922.269999996,
+     "ppsf": 1830
     },
     "Al Kifaf": {
      "deals": 8,
@@ -1636,27 +1496,6 @@
      "aed": 22039164.0,
      "ppsf": 2104
     },
-    "Zaabeel First": {
-     "deals": 3,
-     "deals_base": 1,
-     "offplan": 2,
-     "aed": 55050000.0,
-     "ppsf": 2820
-    },
-    "Ras Al Khor Industrial First": {
-     "deals": 13,
-     "deals_base": 5,
-     "offplan": 13,
-     "aed": 33228298.0,
-     "ppsf": 2400
-    },
-    "Jebel Ali": {
-     "deals": 47,
-     "deals_base": 29,
-     "offplan": 45,
-     "aed": 93244383.0,
-     "ppsf": 2803
-    },
     "Majan": {
      "deals": 28,
      "deals_base": 44,
@@ -1664,33 +1503,40 @@
      "aed": 40057871.519999996,
      "ppsf": 1350
     },
-    "Jabel ALI Hills": {
-     "deals": 2,
-     "deals_base": 4,
-     "offplan": 0,
-     "aed": 14344290.0,
-     "ppsf": null
+    "Bukadra": {
+     "deals": 15,
+     "deals_base": 17,
+     "offplan": 15,
+     "aed": 34909654.0,
+     "ppsf": 2475
     },
-    "The Field": {
-     "deals": 3,
+    "Rukan": {
+     "deals": 2,
+     "deals_base": 0,
+     "offplan": 0,
+     "aed": 2285000.0,
+     "ppsf": 1107
+    },
+    "Barsha Heights": {
+     "deals": 15,
      "deals_base": 5,
      "offplan": 0,
-     "aed": 9520000.0,
-     "ppsf": 1323
+     "aed": 37483792.7,
+     "ppsf": 1475
     },
-    "Wadi Al Safa 2": {
+    "Al Waheda": {
      "deals": 2,
-     "deals_base": 2,
-     "offplan": 1,
-     "aed": 4364000.0,
-     "ppsf": 783
-    },
-    "Jumeira Bay": {
-     "deals": 0,
      "deals_base": 1,
      "offplan": 0,
-     "aed": 0.0,
+     "aed": 3480000.0,
      "ppsf": null
+    },
+    "Madinat Hind 4": {
+     "deals": 20,
+     "deals_base": 28,
+     "offplan": 1,
+     "aed": 32704000.0,
+     "ppsf": 1094
     },
     "Me'Aisem Second": {
      "deals": 4,
@@ -1699,20 +1545,6 @@
      "aed": 100882425.0,
      "ppsf": null
     },
-    "Al Barsha Second": {
-     "deals": 1,
-     "deals_base": 2,
-     "offplan": 0,
-     "aed": 7500000.0,
-     "ppsf": null
-    },
-    "Jumeirah Golf": {
-     "deals": 3,
-     "deals_base": 5,
-     "offplan": 0,
-     "aed": 6780000.0,
-     "ppsf": 1400
-    },
     "Palm Jebel Ali": {
      "deals": 2,
      "deals_base": 4,
@@ -1720,39 +1552,18 @@
      "aed": 41131000.0,
      "ppsf": null
     },
-    "Um Suqaim Second": {
-     "deals": 0,
-     "deals_base": 2,
-     "offplan": 0,
-     "aed": 0.0,
-     "ppsf": null
-    },
-    "Al Yelayiss 1": {
-     "deals": 12,
-     "deals_base": 15,
-     "offplan": 6,
-     "aed": 41831880.0,
-     "ppsf": 1932
-    },
-    "City Walk": {
-     "deals": 2,
-     "deals_base": 1,
-     "offplan": 0,
-     "aed": 5600000.0,
-     "ppsf": 2326
-    },
-    "Al Kheeran": {
-     "deals": 0,
-     "deals_base": 2,
-     "offplan": 0,
-     "aed": 0.0,
-     "ppsf": null
-    },
     "Hor Al Anz": {
      "deals": 2,
      "deals_base": 2,
      "offplan": 0,
      "aed": 3100000.0,
+     "ppsf": null
+    },
+    "Al Twar Fourth": {
+     "deals": 1,
+     "deals_base": 1,
+     "offplan": 0,
+     "aed": 2700000.0,
      "ppsf": null
     },
     "Mira": {
@@ -1769,348 +1580,12 @@
      "aed": 5672252.0,
      "ppsf": 1372
     },
-    "Al Waheda": {
-     "deals": 2,
-     "deals_base": 1,
-     "offplan": 0,
-     "aed": 3480000.0,
-     "ppsf": null
-    },
-    "Al Murqabat": {
-     "deals": 0,
-     "deals_base": 1,
-     "offplan": 0,
-     "aed": 0.0,
-     "ppsf": null
-    },
-    "Abu Hail": {
-     "deals": 0,
-     "deals_base": 2,
-     "offplan": 0,
-     "aed": 0.0,
-     "ppsf": null
-    },
-    "Dubai Harbour": {
-     "deals": 12,
-     "deals_base": 5,
-     "offplan": 6,
-     "aed": 49561552.0,
-     "ppsf": 3911
-    },
-    "Al Barsha First": {
-     "deals": 0,
-     "deals_base": 2,
-     "offplan": 0,
-     "aed": 0.0,
-     "ppsf": null
-    },
-    "Trade Center First": {
-     "deals": 4,
-     "deals_base": 1,
-     "offplan": 2,
-     "aed": 14253000.0,
-     "ppsf": 3397
-    },
-    "Emaar South": {
-     "deals": 1,
-     "deals_base": 3,
-     "offplan": 0,
-     "aed": 2000000.0,
-     "ppsf": 897
-    },
-    "Hor Al Anz East": {
-     "deals": 0,
-     "deals_base": 1,
-     "offplan": 0,
-     "aed": 0.0,
-     "ppsf": null
-    },
-    "Al Hebiah Third": {
-     "deals": 2,
-     "deals_base": 1,
-     "offplan": 0,
-     "aed": 30544510.0,
-     "ppsf": null
-    },
-    "Al Twar Fourth": {
-     "deals": 1,
-     "deals_base": 1,
-     "offplan": 0,
-     "aed": 2700000.0,
-     "ppsf": null
-    },
-    "Nad Al Hamar": {
-     "deals": 0,
-     "deals_base": 1,
-     "offplan": 0,
-     "aed": 0.0,
-     "ppsf": null
-    },
-    "NAD Al Sheba Gardens": {
-     "deals": 2,
-     "deals_base": 1,
-     "offplan": 0,
-     "aed": 25500000.0,
-     "ppsf": 1848
-    },
-    "Eyal Nasser": {
-     "deals": 0,
-     "deals_base": 1,
-     "offplan": 0,
-     "aed": 0.0,
-     "ppsf": null
-    },
-    "Sufouh Gardens": {
-     "deals": 5,
-     "deals_base": 1,
-     "offplan": 4,
-     "aed": 12588836.34,
-     "ppsf": 2179
-    },
-    "Al Wasl": {
-     "deals": 8,
-     "deals_base": 10,
-     "offplan": 3,
-     "aed": 27200378.89,
-     "ppsf": 3059
-    },
-    "Dubai Maritime City": {
-     "deals": 55,
-     "deals_base": 67,
-     "offplan": 55,
-     "aed": 138543293.32,
-     "ppsf": 4326
-    },
-    "Arjan": {
-     "deals": 36,
-     "deals_base": 52,
-     "offplan": 28,
-     "aed": 203566504.04999998,
-     "ppsf": 1512
-    },
-    "JVC": {
-     "deals": 157,
-     "deals_base": 157,
-     "offplan": 79,
-     "aed": 249852768.22000003,
-     "ppsf": 1479
-    },
-    "Dubai Studio City": {
-     "deals": 19,
-     "deals_base": 17,
-     "offplan": 18,
-     "aed": 18481974.0,
-     "ppsf": 1450
-    },
     "Dubai South": {
      "deals": 80,
      "deals_base": 87,
      "offplan": 61,
      "aed": 147489021.0,
      "ppsf": 1530
-    },
-    "The Lakes": {
-     "deals": 3,
-     "deals_base": 4,
-     "offplan": 0,
-     "aed": 12625000.0,
-     "ppsf": 2077
-    },
-    "Al Goze First": {
-     "deals": 1,
-     "deals_base": 2,
-     "offplan": 0,
-     "aed": 800000.0,
-     "ppsf": null
-    },
-    "Business Bay": {
-     "deals": 132,
-     "deals_base": 84,
-     "offplan": 69,
-     "aed": 644708122.23,
-     "ppsf": 2477
-    },
-    "Meydan Avenue": {
-     "deals": 5,
-     "deals_base": 3,
-     "offplan": 1,
-     "aed": 11359505.0,
-     "ppsf": 1858
-    },
-    "Mudon": {
-     "deals": 4,
-     "deals_base": 2,
-     "offplan": 0,
-     "aed": 18449000.0,
-     "ppsf": 1449
-    },
-    "Motor City": {
-     "deals": 27,
-     "deals_base": 59,
-     "offplan": 20,
-     "aed": 53291125.0,
-     "ppsf": 1387
-    },
-    "Dubai Science Park": {
-     "deals": 7,
-     "deals_base": 11,
-     "offplan": 5,
-     "aed": 7477988.14,
-     "ppsf": 1707
-    },
-    "Jumeirah Beach Residence": {
-     "deals": 10,
-     "deals_base": 13,
-     "offplan": 0,
-     "aed": 30130000.0,
-     "ppsf": 1769
-    },
-    "Dubai Hills": {
-     "deals": 26,
-     "deals_base": 34,
-     "offplan": 4,
-     "aed": 141113664.0,
-     "ppsf": 2180
-    },
-    "Wadi Al Safa 3": {
-     "deals": 13,
-     "deals_base": 16,
-     "offplan": 4,
-     "aed": 76759475.0,
-     "ppsf": 1807
-    },
-    "Remraam": {
-     "deals": 4,
-     "deals_base": 2,
-     "offplan": 0,
-     "aed": 3805000.0,
-     "ppsf": 923
-    },
-    "Al Yufrah": {
-     "deals": 33,
-     "deals_base": 48,
-     "offplan": 23,
-     "aed": 149216560.0,
-     "ppsf": 1875
-    },
-    "Downtown Jebel Ali": {
-     "deals": 36,
-     "deals_base": 39,
-     "offplan": 35,
-     "aed": 41991922.269999996,
-     "ppsf": 1830
-    },
-    "JLT": {
-     "deals": 68,
-     "deals_base": 25,
-     "offplan": 14,
-     "aed": 153085070.01999998,
-     "ppsf": 2027
-    },
-    "Emirates Living": {
-     "deals": 15,
-     "deals_base": 7,
-     "offplan": 0,
-     "aed": 184086998.0,
-     "ppsf": 1625
-    },
-    "Arabian Ranches I": {
-     "deals": 8,
-     "deals_base": 6,
-     "offplan": 0,
-     "aed": 92169999.0,
-     "ppsf": 1238
-    },
-    "Um Suqaim Third": {
-     "deals": 1,
-     "deals_base": 5,
-     "offplan": 0,
-     "aed": 4000000.0,
-     "ppsf": 3331
-    },
-    "DIP": {
-     "deals": 22,
-     "deals_base": 37,
-     "offplan": 18,
-     "aed": 27496884.0,
-     "ppsf": 1058
-    },
-    "Al Furjan": {
-     "deals": 24,
-     "deals_base": 26,
-     "offplan": 8,
-     "aed": 34347099.239999995,
-     "ppsf": 1269
-    },
-    "The Greens": {
-     "deals": 8,
-     "deals_base": 9,
-     "offplan": 0,
-     "aed": 11366888.0,
-     "ppsf": 1583
-    },
-    "Downtown Dubai": {
-     "deals": 43,
-     "deals_base": 37,
-     "offplan": 8,
-     "aed": 238529132.49,
-     "ppsf": 2608
-    },
-    "Town Square": {
-     "deals": 9,
-     "deals_base": 16,
-     "offplan": 0,
-     "aed": 9073934.4,
-     "ppsf": 1346
-    },
-    "International City 2": {
-     "deals": 38,
-     "deals_base": 129,
-     "offplan": 36,
-     "aed": 34817787.63999999,
-     "ppsf": 1429
-    },
-    "Liwan": {
-     "deals": 15,
-     "deals_base": 12,
-     "offplan": 1,
-     "aed": 9095188.0,
-     "ppsf": 622
-    },
-    "Meydan ONE": {
-     "deals": 13,
-     "deals_base": 25,
-     "offplan": 5,
-     "aed": 15360200.0,
-     "ppsf": 1728
-    },
-    "Meydan": {
-     "deals": 6,
-     "deals_base": 6,
-     "offplan": 0,
-     "aed": 52361000.0,
-     "ppsf": 2783
-    },
-    "Horizon": {
-     "deals": 9,
-     "deals_base": 11,
-     "offplan": 9,
-     "aed": 18086467.0,
-     "ppsf": 2270
-    },
-    "MBR District 7": {
-     "deals": 3,
-     "deals_base": 1,
-     "offplan": 0,
-     "aed": 7510328.0,
-     "ppsf": 1600
-    },
-    "Dubai Water Canal": {
-     "deals": 5,
-     "deals_base": 5,
-     "offplan": 2,
-     "aed": 12971900.0,
-     "ppsf": 2266
     },
     "Palm Jumeirah": {
      "deals": 25,
@@ -2119,109 +1594,88 @@
      "aed": 476965201.0,
      "ppsf": 3399
     },
-    "City of Arabia": {
-     "deals": 24,
-     "deals_base": 18,
-     "offplan": 23,
-     "aed": 84455400.0,
-     "ppsf": 1660
+    "Dubai Lifestyle City": {
+     "deals": 0,
+     "deals_base": 1,
+     "offplan": 0,
+     "aed": 0.0,
+     "ppsf": null
     },
-    "DIP 2": {
-     "deals": 9,
-     "deals_base": 8,
+    "Dubai Water Canal": {
+     "deals": 5,
+     "deals_base": 5,
+     "offplan": 2,
+     "aed": 12971900.0,
+     "ppsf": 2266
+    },
+    "Al Karama": {
+     "deals": 0,
+     "deals_base": 2,
+     "offplan": 0,
+     "aed": 0.0,
+     "ppsf": null
+    },
+    "JVT": {
+     "deals": 31,
+     "deals_base": 60,
+     "offplan": 19,
+     "aed": 41813030.04,
+     "ppsf": 1548
+    },
+    "Al Satwa": {
+     "deals": 31,
+     "deals_base": 24,
+     "offplan": 19,
+     "aed": 52614637.529999994,
+     "ppsf": 2445
+    },
+    "Al Yelayiss 2": {
+     "deals": 23,
+     "deals_base": 27,
+     "offplan": 8,
+     "aed": 32541228.0,
+     "ppsf": 1353
+    },
+    "Al Hebiah Third": {
+     "deals": 2,
+     "deals_base": 1,
+     "offplan": 0,
+     "aed": 30544510.0,
+     "ppsf": null
+    },
+    "Zaabeel First": {
+     "deals": 3,
+     "deals_base": 1,
+     "offplan": 2,
+     "aed": 55050000.0,
+     "ppsf": 2820
+    },
+    "Mirdif": {
+     "deals": 3,
+     "deals_base": 4,
+     "offplan": 0,
+     "aed": 9780000.0,
+     "ppsf": 1187
+    },
+    "International City": {
+     "deals": 25,
+     "deals_base": 32,
+     "offplan": 8,
+     "aed": 15378549.65,
+     "ppsf": 737
+    },
+    "Dubai Harbour": {
+     "deals": 12,
+     "deals_base": 5,
      "offplan": 6,
-     "aed": 35904180.0,
-     "ppsf": 1475
+     "aed": 49561552.0,
+     "ppsf": 3911
     },
     "Al Warsan Third": {
      "deals": 2,
      "deals_base": 3,
      "offplan": 0,
      "aed": 3712000.0,
-     "ppsf": null
-    },
-    "Jumeirah First": {
-     "deals": 1,
-     "deals_base": 0,
-     "offplan": 0,
-     "aed": 2350000.0,
-     "ppsf": 2884
-    },
-    "Living Legends": {
-     "deals": 6,
-     "deals_base": 7,
-     "offplan": 2,
-     "aed": 11265000.0,
-     "ppsf": 1093
-    },
-    "Bluewaters": {
-     "deals": 1,
-     "deals_base": 1,
-     "offplan": 0,
-     "aed": 7850000.0,
-     "ppsf": 3736
-    },
-    "Arabian Ranches III": {
-     "deals": 1,
-     "deals_base": 2,
-     "offplan": 0,
-     "aed": 3050000.0,
-     "ppsf": 1956
-    },
-    "Jumeirah Park": {
-     "deals": 2,
-     "deals_base": 4,
-     "offplan": 0,
-     "aed": 20150000.0,
-     "ppsf": null
-    },
-    "Saih Shuaib 1": {
-     "deals": 4,
-     "deals_base": 0,
-     "offplan": 4,
-     "aed": 21547841.520000003,
-     "ppsf": 2120
-    },
-    "Wadi Al Safa 4": {
-     "deals": 3,
-     "deals_base": 3,
-     "offplan": 3,
-     "aed": 6403000.0,
-     "ppsf": 2105
-    },
-    "Tilal Al Ghaf": {
-     "deals": 2,
-     "deals_base": 2,
-     "offplan": 0,
-     "aed": 8200000.0,
-     "ppsf": 2138
-    },
-    "Al Khawaneej Second": {
-     "deals": 1,
-     "deals_base": 0,
-     "offplan": 0,
-     "aed": 5000000.0,
-     "ppsf": null
-    },
-    "Arabian Ranches II": {
-     "deals": 1,
-     "deals_base": 2,
-     "offplan": 0,
-     "aed": 3000000.0,
-     "ppsf": 1991
-    },
-    "Villanova": {
-     "deals": 2,
-     "deals_base": 2,
-     "offplan": 0,
-     "aed": 6200000.0,
-     "ppsf": 1438
-    },
-    "Al Khawaneej First": {
-     "deals": 2,
-     "deals_base": 0,
-     "offplan": 0,
-     "aed": 24500000.0,
      "ppsf": null
     },
     "Al Rashidiya": {
@@ -2231,19 +1685,26 @@
      "aed": 5252004.5,
      "ppsf": null
     },
-    "Warsan First": {
-     "deals": 1,
-     "deals_base": 9,
-     "offplan": 0,
-     "aed": 740000.0,
-     "ppsf": 1176
-    },
-    "Jumeirah Living": {
+    "Arabian Ranches III": {
      "deals": 1,
      "deals_base": 2,
      "offplan": 0,
-     "aed": 3850000.0,
-     "ppsf": 2250
+     "aed": 3050000.0,
+     "ppsf": 1956
+    },
+    "Ghadeer Al tair": {
+     "deals": 0,
+     "deals_base": 1,
+     "offplan": 0,
+     "aed": 0.0,
+     "ppsf": null
+    },
+    "Port Saeed": {
+     "deals": 0,
+     "deals_base": 1,
+     "offplan": 0,
+     "aed": 0.0,
+     "ppsf": null
     },
     "Al Twar First": {
      "deals": 1,
@@ -2252,12 +1713,19 @@
      "aed": 2800000.0,
      "ppsf": null
     },
-    "Palmarosa": {
-     "deals": 2,
-     "deals_base": 0,
+    "Emaar South": {
+     "deals": 1,
+     "deals_base": 3,
      "offplan": 0,
-     "aed": 5900000.0,
-     "ppsf": 746
+     "aed": 2000000.0,
+     "ppsf": 897
+    },
+    "Eyal Nasser": {
+     "deals": 0,
+     "deals_base": 1,
+     "offplan": 0,
+     "aed": 0.0,
+     "ppsf": null
     },
     "Dubai Water Front": {
      "deals": 1,
@@ -2266,33 +1734,75 @@
      "aed": 1530000.0,
      "ppsf": null
     },
-    "Zaabeel Second": {
-     "deals": 1,
+    "Sobha Hartland": {
+     "deals": 30,
+     "deals_base": 30,
+     "offplan": 3,
+     "aed": 119309048.0,
+     "ppsf": 1935
+    },
+    "Jebel Ali": {
+     "deals": 47,
+     "deals_base": 29,
+     "offplan": 45,
+     "aed": 93244383.0,
+     "ppsf": 2803
+    },
+    "Jabel ALI Hills": {
+     "deals": 2,
      "deals_base": 4,
      "offplan": 0,
-     "aed": 3869910.0,
-     "ppsf": 2946
+     "aed": 14344290.0,
+     "ppsf": null
     },
-    "MBR District 1": {
-     "deals": 1,
+    "JVC": {
+     "deals": 157,
+     "deals_base": 157,
+     "offplan": 79,
+     "aed": 249852768.22000003,
+     "ppsf": 1479
+    },
+    "JLT": {
+     "deals": 68,
+     "deals_base": 25,
+     "offplan": 14,
+     "aed": 153085070.01999998,
+     "ppsf": 2027
+    },
+    "Tilal Al Ghaf": {
+     "deals": 2,
+     "deals_base": 2,
+     "offplan": 0,
+     "aed": 8200000.0,
+     "ppsf": 2138
+    },
+    "City Walk": {
+     "deals": 2,
      "deals_base": 1,
      "offplan": 0,
-     "aed": 3850000.0,
-     "ppsf": 2004
+     "aed": 5600000.0,
+     "ppsf": 2326
     },
-    "The World": {
-     "deals": 1,
-     "deals_base": 0,
-     "offplan": 1,
-     "aed": 6270604.0,
-     "ppsf": null
+    "Trade Center First": {
+     "deals": 4,
+     "deals_base": 1,
+     "offplan": 2,
+     "aed": 14253000.0,
+     "ppsf": 3397
     },
-    "Arabian Ranches Polo Club": {
-     "deals": 1,
+    "Villanova": {
+     "deals": 2,
+     "deals_base": 2,
+     "offplan": 0,
+     "aed": 6200000.0,
+     "ppsf": 1438
+    },
+    "Palmarosa": {
+     "deals": 2,
      "deals_base": 0,
      "offplan": 0,
-     "aed": 20000000.0,
-     "ppsf": null
+     "aed": 5900000.0,
+     "ppsf": 746
     },
     "Um Al Sheif": {
      "deals": 1,
@@ -2308,13 +1818,6 @@
      "aed": 8945237.0,
      "ppsf": null
     },
-    "Saih Shuaib 2": {
-     "deals": 2,
-     "deals_base": 1,
-     "offplan": 2,
-     "aed": 1139408.0,
-     "ppsf": 1508
-    },
     "Dubai International Academic City": {
      "deals": 1,
      "deals_base": 0,
@@ -2322,44 +1825,107 @@
      "aed": 15000000.0,
      "ppsf": null
     },
-    "Serena": {
-     "deals": 0,
+    "Warsan First": {
+     "deals": 1,
+     "deals_base": 9,
+     "offplan": 0,
+     "aed": 740000.0,
+     "ppsf": 1176
+    },
+    "Downtown Dubai": {
+     "deals": 43,
+     "deals_base": 37,
+     "offplan": 8,
+     "aed": 238529132.49,
+     "ppsf": 2608
+    },
+    "Jumeirah Beach Residence": {
+     "deals": 10,
+     "deals_base": 13,
+     "offplan": 0,
+     "aed": 30130000.0,
+     "ppsf": 1769
+    },
+    "Town Square": {
+     "deals": 9,
+     "deals_base": 16,
+     "offplan": 0,
+     "aed": 9073934.4,
+     "ppsf": 1346
+    },
+    "Um Suqaim Third": {
+     "deals": 1,
      "deals_base": 5,
      "offplan": 0,
-     "aed": 0.0,
-     "ppsf": null
+     "aed": 4000000.0,
+     "ppsf": 3331
     },
-    "Dubai Lifestyle City": {
-     "deals": 0,
-     "deals_base": 1,
-     "offplan": 0,
-     "aed": 0.0,
-     "ppsf": null
-    },
-    "Al Karama": {
-     "deals": 0,
+    "Jumeirah Living": {
+     "deals": 1,
      "deals_base": 2,
      "offplan": 0,
-     "aed": 0.0,
+     "aed": 3850000.0,
+     "ppsf": 2250
+    },
+    "Al Jaddaf": {
+     "deals": 44,
+     "deals_base": 238,
+     "offplan": 32,
+     "aed": 213683386.23000002,
+     "ppsf": 1917
+    },
+    "Dubai Marina": {
+     "deals": 40,
+     "deals_base": 56,
+     "offplan": 3,
+     "aed": 134116991.82000001,
+     "ppsf": 2058
+    },
+    "Production City": {
+     "deals": 46,
+     "deals_base": 38,
+     "offplan": 25,
+     "aed": 246737035.14,
+     "ppsf": 1465
+    },
+    "Wadi Al Safa 7": {
+     "deals": 8,
+     "deals_base": 9,
+     "offplan": 1,
+     "aed": 25765000.0,
+     "ppsf": 1075
+    },
+    "Dubai Industrial City": {
+     "deals": 21,
+     "deals_base": 12,
+     "offplan": 19,
+     "aed": 24596180.94,
+     "ppsf": 1484
+    },
+    "Business Park": {
+     "deals": 27,
+     "deals_base": 40,
+     "offplan": 27,
+     "aed": 83512521.22999999,
+     "ppsf": 3437
+    },
+    "Al Mizhar First": {
+     "deals": 1,
+     "deals_base": 0,
+     "offplan": 0,
+     "aed": 13000000.0,
      "ppsf": null
+    },
+    "Muhaisanah First": {
+     "deals": 3,
+     "deals_base": 0,
+     "offplan": 0,
+     "aed": 4062731.5,
+     "ppsf": 1267
     },
     "Jebel Ali Industrial": {
      "deals": 0,
      "deals_base": 4,
-     "offplan": 0,
-     "aed": 0.0,
-     "ppsf": null
-    },
-    "Jumeirah Islands": {
-     "deals": 0,
-     "deals_base": 1,
-     "offplan": 0,
-     "aed": 0.0,
-     "ppsf": null
-    },
-    "Ghadeer Al tair": {
-     "deals": 0,
-     "deals_base": 1,
      "offplan": 0,
      "aed": 0.0,
      "ppsf": null
@@ -2371,12 +1937,460 @@
      "aed": 0.0,
      "ppsf": null
     },
-    "Falcon City of Wonders": {
+    "NAD Al Sheba Gardens": {
+     "deals": 2,
+     "deals_base": 1,
+     "offplan": 0,
+     "aed": 25500000.0,
+     "ppsf": 1848
+    },
+    "Al Kheeran": {
      "deals": 0,
      "deals_base": 2,
      "offplan": 0,
      "aed": 0.0,
      "ppsf": null
+    },
+    "Al Murqabat": {
+     "deals": 0,
+     "deals_base": 1,
+     "offplan": 0,
+     "aed": 0.0,
+     "ppsf": null
+    },
+    "DAMAC Hills 2": {
+     "deals": 11,
+     "deals_base": 13,
+     "offplan": 0,
+     "aed": 41825000.0,
+     "ppsf": 1880
+    },
+    "Silicon Oasis": {
+     "deals": 37,
+     "deals_base": 20,
+     "offplan": 6,
+     "aed": 49558545.239999995,
+     "ppsf": 1135
+    },
+    "Dubai Healthcare City - Phase 2": {
+     "deals": 10,
+     "deals_base": 5,
+     "offplan": 8,
+     "aed": 18994603.18,
+     "ppsf": 2008
+    },
+    "Ras Al Khor Industrial First": {
+     "deals": 13,
+     "deals_base": 5,
+     "offplan": 13,
+     "aed": 33228298.0,
+     "ppsf": 2400
+    },
+    "Al Wasl": {
+     "deals": 8,
+     "deals_base": 10,
+     "offplan": 3,
+     "aed": 27200378.89,
+     "ppsf": 3059
+    },
+    "Dubai Maritime City": {
+     "deals": 55,
+     "deals_base": 67,
+     "offplan": 55,
+     "aed": 138543293.32,
+     "ppsf": 4326
+    },
+    "Business Bay": {
+     "deals": 132,
+     "deals_base": 84,
+     "offplan": 69,
+     "aed": 644708122.23,
+     "ppsf": 2477
+    },
+    "Al Yufrah": {
+     "deals": 33,
+     "deals_base": 48,
+     "offplan": 23,
+     "aed": 149216560.0,
+     "ppsf": 1875
+    },
+    "Horizon": {
+     "deals": 9,
+     "deals_base": 11,
+     "offplan": 9,
+     "aed": 18086467.0,
+     "ppsf": 2270
+    },
+    "Al Yelayiss 1": {
+     "deals": 12,
+     "deals_base": 15,
+     "offplan": 6,
+     "aed": 41831880.0,
+     "ppsf": 1932
+    },
+    "Arabian Ranches II": {
+     "deals": 1,
+     "deals_base": 2,
+     "offplan": 0,
+     "aed": 3000000.0,
+     "ppsf": 1991
+    },
+    "Arabian Ranches Polo Club": {
+     "deals": 1,
+     "deals_base": 0,
+     "offplan": 0,
+     "aed": 20000000.0,
+     "ppsf": null
+    },
+    "Jumeira Bay": {
+     "deals": 0,
+     "deals_base": 1,
+     "offplan": 0,
+     "aed": 0.0,
+     "ppsf": null
+    },
+    "Nad Al Hamar": {
+     "deals": 0,
+     "deals_base": 1,
+     "offplan": 0,
+     "aed": 0.0,
+     "ppsf": null
+    },
+    "Jumeirah First": {
+     "deals": 1,
+     "deals_base": 0,
+     "offplan": 0,
+     "aed": 2350000.0,
+     "ppsf": 2884
+    },
+    "Saih Shuaib 1": {
+     "deals": 4,
+     "deals_base": 0,
+     "offplan": 4,
+     "aed": 21547841.520000003,
+     "ppsf": 2120
+    },
+    "Abu Hail": {
+     "deals": 0,
+     "deals_base": 2,
+     "offplan": 0,
+     "aed": 0.0,
+     "ppsf": null
+    },
+    "Al Khawaneej Second": {
+     "deals": 1,
+     "deals_base": 0,
+     "offplan": 0,
+     "aed": 5000000.0,
+     "ppsf": null
+    },
+    "The World": {
+     "deals": 1,
+     "deals_base": 0,
+     "offplan": 1,
+     "aed": 6270604.0,
+     "ppsf": null
+    },
+    "Jaddaf Waterfront": {
+     "deals": 59,
+     "deals_base": 216,
+     "offplan": 58,
+     "aed": 105450639.68999997,
+     "ppsf": 1707
+    },
+    "Dubailand Residence Complex": {
+     "deals": 122,
+     "deals_base": 123,
+     "offplan": 102,
+     "aed": 171014855.2400001,
+     "ppsf": 1483
+    },
+    "LA MER": {
+     "deals": 2,
+     "deals_base": 2,
+     "offplan": 1,
+     "aed": 106203000.0,
+     "ppsf": 5580
+    },
+    "Creek Harbour": {
+     "deals": 20,
+     "deals_base": 30,
+     "offplan": 2,
+     "aed": 45777664.0,
+     "ppsf": 2197
+    },
+    "Palm Deira": {
+     "deals": 23,
+     "deals_base": 27,
+     "offplan": 21,
+     "aed": 94324042.76,
+     "ppsf": 2622
+    },
+    "Jumeirah Heights": {
+     "deals": 0,
+     "deals_base": 1,
+     "offplan": 0,
+     "aed": 0.0,
+     "ppsf": null
+    },
+    "Jumeirah Golf": {
+     "deals": 3,
+     "deals_base": 5,
+     "offplan": 0,
+     "aed": 6780000.0,
+     "ppsf": 1400
+    },
+    "Um Suqaim Second": {
+     "deals": 0,
+     "deals_base": 2,
+     "offplan": 0,
+     "aed": 0.0,
+     "ppsf": null
+    },
+    "Arjan": {
+     "deals": 36,
+     "deals_base": 52,
+     "offplan": 28,
+     "aed": 203566504.04999998,
+     "ppsf": 1512
+    },
+    "Dubai Studio City": {
+     "deals": 19,
+     "deals_base": 17,
+     "offplan": 18,
+     "aed": 18481974.0,
+     "ppsf": 1450
+    },
+    "Emirates Living": {
+     "deals": 15,
+     "deals_base": 7,
+     "offplan": 0,
+     "aed": 184086998.0,
+     "ppsf": 1625
+    },
+    "Arabian Ranches I": {
+     "deals": 8,
+     "deals_base": 6,
+     "offplan": 0,
+     "aed": 92169999.0,
+     "ppsf": 1238
+    },
+    "Al Furjan": {
+     "deals": 24,
+     "deals_base": 26,
+     "offplan": 8,
+     "aed": 34347099.239999995,
+     "ppsf": 1269
+    },
+    "The Greens": {
+     "deals": 8,
+     "deals_base": 9,
+     "offplan": 0,
+     "aed": 11366888.0,
+     "ppsf": 1583
+    },
+    "International City 2": {
+     "deals": 38,
+     "deals_base": 129,
+     "offplan": 36,
+     "aed": 34817787.63999999,
+     "ppsf": 1429
+    },
+    "Meydan ONE": {
+     "deals": 13,
+     "deals_base": 25,
+     "offplan": 5,
+     "aed": 15360200.0,
+     "ppsf": 1728
+    },
+    "MBR District 7": {
+     "deals": 3,
+     "deals_base": 1,
+     "offplan": 0,
+     "aed": 7510328.0,
+     "ppsf": 1600
+    },
+    "City of Arabia": {
+     "deals": 24,
+     "deals_base": 18,
+     "offplan": 23,
+     "aed": 84455400.0,
+     "ppsf": 1660
+    },
+    "Al Barsha First": {
+     "deals": 0,
+     "deals_base": 2,
+     "offplan": 0,
+     "aed": 0.0,
+     "ppsf": null
+    },
+    "MBR District 1": {
+     "deals": 1,
+     "deals_base": 1,
+     "offplan": 0,
+     "aed": 3850000.0,
+     "ppsf": 2004
+    },
+    "Al Suq Al Kabeer": {
+     "deals": 0,
+     "deals_base": 1,
+     "offplan": 0,
+     "aed": 0.0,
+     "ppsf": null
+    },
+    "Sports City": {
+     "deals": 42,
+     "deals_base": 39,
+     "offplan": 23,
+     "aed": 140878033.01,
+     "ppsf": 1201
+    },
+    "Discovery Gardens": {
+     "deals": 13,
+     "deals_base": 61,
+     "offplan": 0,
+     "aed": 9005404.0,
+     "ppsf": 1022
+    },
+    "Al Rowaiyah": {
+     "deals": 104,
+     "deals_base": 94,
+     "offplan": 99,
+     "aed": 488969834.54999995,
+     "ppsf": 2564
+    },
+    "Jumeirah Third": {
+     "deals": 1,
+     "deals_base": 1,
+     "offplan": 0,
+     "aed": 11942517.72,
+     "ppsf": null
+    },
+    "Tecom Site a": {
+     "deals": 5,
+     "deals_base": 6,
+     "offplan": 4,
+     "aed": 17004249.93,
+     "ppsf": 2513
+    },
+    "The Field": {
+     "deals": 3,
+     "deals_base": 5,
+     "offplan": 0,
+     "aed": 9520000.0,
+     "ppsf": 1323
+    },
+    "Wadi Al Safa 2": {
+     "deals": 2,
+     "deals_base": 2,
+     "offplan": 1,
+     "aed": 4364000.0,
+     "ppsf": 783
+    },
+    "Al Barsha Second": {
+     "deals": 1,
+     "deals_base": 2,
+     "offplan": 0,
+     "aed": 7500000.0,
+     "ppsf": null
+    },
+    "Al Goze First": {
+     "deals": 1,
+     "deals_base": 2,
+     "offplan": 0,
+     "aed": 800000.0,
+     "ppsf": null
+    },
+    "Meydan Avenue": {
+     "deals": 5,
+     "deals_base": 3,
+     "offplan": 1,
+     "aed": 11359505.0,
+     "ppsf": 1858
+    },
+    "Motor City": {
+     "deals": 27,
+     "deals_base": 59,
+     "offplan": 20,
+     "aed": 53291125.0,
+     "ppsf": 1387
+    },
+    "Dubai Science Park": {
+     "deals": 7,
+     "deals_base": 11,
+     "offplan": 5,
+     "aed": 7477988.14,
+     "ppsf": 1707
+    },
+    "Dubai Hills": {
+     "deals": 26,
+     "deals_base": 34,
+     "offplan": 4,
+     "aed": 141113664.0,
+     "ppsf": 2180
+    },
+    "Meydan": {
+     "deals": 6,
+     "deals_base": 6,
+     "offplan": 0,
+     "aed": 52361000.0,
+     "ppsf": 2783
+    },
+    "DIP 2": {
+     "deals": 9,
+     "deals_base": 8,
+     "offplan": 6,
+     "aed": 35904180.0,
+     "ppsf": 1475
+    },
+    "Living Legends": {
+     "deals": 6,
+     "deals_base": 7,
+     "offplan": 2,
+     "aed": 11265000.0,
+     "ppsf": 1093
+    },
+    "Bluewaters": {
+     "deals": 1,
+     "deals_base": 1,
+     "offplan": 0,
+     "aed": 7850000.0,
+     "ppsf": 3736
+    },
+    "Jumeirah Park": {
+     "deals": 2,
+     "deals_base": 4,
+     "offplan": 0,
+     "aed": 20150000.0,
+     "ppsf": null
+    },
+    "Hor Al Anz East": {
+     "deals": 0,
+     "deals_base": 1,
+     "offplan": 0,
+     "aed": 0.0,
+     "ppsf": null
+    },
+    "Al Khawaneej First": {
+     "deals": 2,
+     "deals_base": 0,
+     "offplan": 0,
+     "aed": 24500000.0,
+     "ppsf": null
+    },
+    "Zaabeel Second": {
+     "deals": 1,
+     "deals_base": 4,
+     "offplan": 0,
+     "aed": 3869910.0,
+     "ppsf": 2946
+    },
+    "Saih Shuaib 2": {
+     "deals": 2,
+     "deals_base": 1,
+     "offplan": 2,
+     "aed": 1139408.0,
+     "ppsf": 1508
     },
     "Al Yelayiss 5": {
      "deals": 0,
@@ -2385,25 +2399,11 @@
      "aed": 0.0,
      "ppsf": null
     },
-    "Port Saeed": {
-     "deals": 0,
-     "deals_base": 1,
-     "offplan": 0,
-     "aed": 0.0,
-     "ppsf": null
-    },
-    "Rukan": {
+    "Jabal Ali Industrial First": {
      "deals": 2,
      "deals_base": 0,
      "offplan": 0,
-     "aed": 2285000.0,
-     "ppsf": 1107
-    },
-    "Al Mizhar First": {
-     "deals": 1,
-     "deals_base": 0,
-     "offplan": 0,
-     "aed": 13000000.0,
+     "aed": 108000000.0,
      "ppsf": null
     },
     "Al Khail Heights": {
@@ -2413,25 +2413,25 @@
      "aed": 2960000.0,
      "ppsf": 916
     },
-    "Muhaisanah First": {
-     "deals": 3,
-     "deals_base": 0,
+    "Jumeirah Islands": {
+     "deals": 0,
+     "deals_base": 1,
      "offplan": 0,
-     "aed": 4062731.5,
-     "ppsf": 1267
-    },
-    "Jabal Ali Industrial First": {
-     "deals": 2,
-     "deals_base": 0,
-     "offplan": 0,
-     "aed": 108000000.0,
+     "aed": 0.0,
      "ppsf": null
     },
-    "Al Mararr": {
-     "deals": 3,
-     "deals_base": 0,
+    "Falcon City of Wonders": {
+     "deals": 0,
+     "deals_base": 2,
      "offplan": 0,
-     "aed": 7950000.0,
+     "aed": 0.0,
+     "ppsf": null
+    },
+    "Serena": {
+     "deals": 0,
+     "deals_base": 5,
+     "offplan": 0,
+     "aed": 0.0,
      "ppsf": null
     },
     "Al Ras": {
@@ -2450,107 +2450,11 @@
     }
    },
    "brands": {
-    "North Dubailand Projects": {
-     "deals": 2,
-     "aed": 6200000.0,
-     "deals_base": 14,
-     "aed_base": 39861000.0
-    },
-    "Reef Luxury": {
-     "deals": 37,
-     "aed": 37272357.75999999,
-     "deals_base": 15,
-     "aed_base": 15025486.360000003
-    },
-    "Loutraki Real Estate": {
-     "deals": 0,
-     "aed": 0.0,
-     "deals_base": 8,
-     "aed_base": 6280319.0
-    },
-    "Sobha": {
-     "deals": 105,
-     "aed": 309851563.0,
-     "deals_base": 116,
-     "aed_base": 306968854.0
-    },
-    "Danube": {
-     "deals": 136,
-     "aed": 313993738.5,
-     "deals_base": 87,
-     "aed_base": 194147844.58999997
-    },
     "MDN Real Estate": {
      "deals": 14,
      "aed": 55275000.0,
      "deals_base": 15,
      "aed_base": 60520020.0
-    },
-    "Island Oasis": {
-     "deals": 59,
-     "aed": 123484870.0,
-     "deals_base": 60,
-     "aed_base": 103973190.0
-    },
-    "Al Fara'a Properties": {
-     "deals": 0,
-     "aed": 0.0,
-     "deals_base": 1,
-     "aed_base": 680000.0
-    },
-    "Townx": {
-     "deals": 9,
-     "aed": 9179600.45,
-     "deals_base": 9,
-     "aed_base": 8756907.5
-    },
-    "DAMAC": {
-     "deals": 64,
-     "aed": 118238041.51,
-     "deals_base": 78,
-     "aed_base": 171026219.05
-    },
-    "Dubai Sports City": {
-     "deals": 1,
-     "aed": 1350000.0,
-     "deals_base": 3,
-     "aed_base": 5405000.0
-    },
-    "MAG Property": {
-     "deals": 1,
-     "aed": 900000.0,
-     "deals_base": 1,
-     "aed_base": 1500000.0
-    },
-    "SKY Courts": {
-     "deals": 7,
-     "aed": 3678114.0,
-     "deals_base": 6,
-     "aed_base": 4618890.0
-    },
-    "ONE Yard": {
-     "deals": 0,
-     "aed": 0.0,
-     "deals_base": 3,
-     "aed_base": 3099683.0
-    },
-    "Dugasta Properties": {
-     "deals": 17,
-     "aed": 12225896.0,
-     "deals_base": 1,
-     "aed_base": 615872.0
-    },
-    "Azizi": {
-     "deals": 82,
-     "aed": 93005728.21999998,
-     "deals_base": 97,
-     "aed_base": 85263522.0
-    },
-    "Credo Investments F Z E": {
-     "deals": 2,
-     "aed": 3467109.0,
-     "deals_base": 2,
-     "aed_base": 1660000.0
     },
     "Digo BR of Invest Group Overseas": {
      "deals": 2,
@@ -2558,53 +2462,11 @@
      "deals_base": 3,
      "aed_base": 5799758.98
     },
-    "Nakheel": {
-     "deals": 6,
-     "aed": 55418600.0,
-     "deals_base": 6,
-     "aed_base": 71797000.0
-    },
-    "The Lagoons": {
-     "deals": 13,
-     "aed": 29954776.0,
-     "deals_base": 24,
-     "aed_base": 65330733.0
-    },
-    "Time Properties": {
-     "deals": 2,
-     "aed": 1164533.0,
-     "deals_base": 5,
-     "aed_base": 3850000.0
-    },
-    "Tarrad Prime": {
-     "deals": 0,
-     "aed": 0.0,
-     "deals_base": 12,
-     "aed_base": 9653058.879999999
-    },
-    "Dhre 2 BTS": {
-     "deals": 5,
-     "aed": 39015000.0,
-     "deals_base": 4,
-     "aed_base": 25050000.0
-    },
     "Tameer Holding Investment": {
      "deals": 2,
      "aed": 2215000.0,
      "deals_base": 7,
      "aed_base": 9293284.82
-    },
-    "Peak Summit": {
-     "deals": 2,
-     "aed": 2718461.0,
-     "deals_base": 6,
-     "aed_base": 6573640.0
-    },
-    "Trident International Holding": {
-     "deals": 1,
-     "aed": 3822000.0,
-     "deals_base": 2,
-     "aed_base": 6815000.0
     },
     "Falak Properties": {
      "deals": 0,
@@ -2612,119 +2474,11 @@
      "deals_base": 1,
      "aed_base": 430000.0
     },
-    "Dubai Investment Real Estate": {
-     "deals": 2,
-     "aed": 1335000.0,
-     "deals_base": 4,
-     "aed_base": 5481000.0
-    },
-    "Continental Investments LMD": {
-     "deals": 6,
-     "aed": 6885000.0,
-     "deals_base": 7,
-     "aed_base": 11500000.0
-    },
-    "Green Properties .": {
-     "deals": 1,
-     "aed": 1320000.0,
-     "deals_base": 1,
-     "aed_base": 866850.0
-    },
-    "Lion Stone Properties": {
-     "deals": 0,
-     "aed": 0.0,
-     "deals_base": 4,
-     "aed_base": 3922524.0
-    },
-    "D G M Vision House": {
-     "deals": 0,
-     "aed": 0.0,
-     "deals_base": 2,
-     "aed_base": 3450000.0
-    },
-    "Al Mazaya Holding Company": {
-     "deals": 6,
-     "aed": 16588324.0,
-     "deals_base": 2,
-     "aed_base": 5365565.0
-    },
     "Swiss Tower": {
      "deals": 1,
      "aed": 7153383.0,
      "deals_base": 1,
      "aed_base": 3365431.0
-    },
-    "IGO Property FZ": {
-     "deals": 1,
-     "aed": 2435000.0,
-     "deals_base": 1,
-     "aed_base": 2200000.0
-    },
-    "Park 1": {
-     "deals": 8,
-     "aed": 22039164.0,
-     "deals_base": 5,
-     "aed_base": 15493331.0
-    },
-    "PAN Global": {
-     "deals": 0,
-     "aed": 0.0,
-     "deals_base": 2,
-     "aed_base": 738000.0
-    },
-    "AB Developers": {
-     "deals": 2,
-     "aed": 1770000.0,
-     "deals_base": 5,
-     "aed_base": 3571000.0
-    },
-    "Sunrise Valley": {
-     "deals": 2,
-     "aed": 12001000.0,
-     "deals_base": 2,
-     "aed_base": 13352000.0
-    },
-    "Sola Residences": {
-     "deals": 0,
-     "aed": 0.0,
-     "deals_base": 1,
-     "aed_base": 905000.0
-    },
-    "Marquis Home Developer": {
-     "deals": 0,
-     "aed": 0.0,
-     "deals_base": 2,
-     "aed_base": 2839795.0
-    },
-    "Phoenix Holdings": {
-     "deals": 1,
-     "aed": 465000.0,
-     "deals_base": 2,
-     "aed_base": 940500.0
-    },
-    "Mashriq Elite": {
-     "deals": 5,
-     "aed": 5526480.0,
-     "deals_base": 2,
-     "aed_base": 1819000.0
-    },
-    "Triplanet International FZC": {
-     "deals": 1,
-     "aed": 842500.0,
-     "deals_base": 5,
-     "aed_base": 2085000.0
-    },
-    "Lucky Aeon": {
-     "deals": 2,
-     "aed": 975000.0,
-     "deals_base": 1,
-     "aed_base": 1005000.0
-    },
-    "Ayat": {
-     "deals": 0,
-     "aed": 0.0,
-     "deals_base": 1,
-     "aed_base": 1790000.0
     },
     "Meydan": {
      "deals": 3,
@@ -2744,287 +2498,11 @@
      "deals_base": 1,
      "aed_base": 2250000.0
     },
-    "ACW Holding": {
-     "deals": 0,
-     "aed": 0.0,
-     "deals_base": 4,
-     "aed_base": 2910000.0
-    },
-    "Rufi Gardens": {
-     "deals": 0,
-     "aed": 0.0,
-     "deals_base": 1,
-     "aed_base": 460000.0
-    },
-    "Arabian Gulf Properties": {
-     "deals": 5,
-     "aed": 6205000.0,
-     "deals_base": 2,
-     "aed_base": 3598166.72
-    },
     "GFH Real Estate": {
      "deals": 0,
      "aed": 0.0,
      "deals_base": 1,
      "aed_base": 4100000.0
-    },
-    "Tabeer": {
-     "deals": 1,
-     "aed": 1619199.0,
-     "deals_base": 8,
-     "aed_base": 6883100.0
-    },
-    "Skyland Horizons": {
-     "deals": 3,
-     "aed": 2674560.0,
-     "deals_base": 1,
-     "aed_base": 1163000.0
-    },
-    "Bali Builders": {
-     "deals": 1,
-     "aed": 1400000.0,
-     "deals_base": 1,
-     "aed_base": 775000.0
-    },
-    "Segrex": {
-     "deals": 0,
-     "aed": 0.0,
-     "deals_base": 2,
-     "aed_base": 1555000.0
-    },
-    "Expo City Sidr Residences": {
-     "deals": 0,
-     "aed": 0.0,
-     "deals_base": 1,
-     "aed_base": 2810000.0
-    },
-    "Sheikh Suroor BIN Mohd Alnehayan": {
-     "deals": 0,
-     "aed": 0.0,
-     "deals_base": 1,
-     "aed_base": 1000000.0
-    },
-    "Majid Al Futtaim": {
-     "deals": 6,
-     "aed": 28503000.0,
-     "deals_base": 7,
-     "aed_base": 54939000.0
-    },
-    "IKR": {
-     "deals": 1,
-     "aed": 1050900.0,
-     "deals_base": 1,
-     "aed_base": 1030000.0
-    },
-    "Bavaria Gulf Sandoval": {
-     "deals": 1,
-     "aed": 1200000.0,
-     "deals_base": 2,
-     "aed_base": 1040000.0
-    },
-    "AME": {
-     "deals": 1,
-     "aed": 1065000.0,
-     "deals_base": 2,
-     "aed_base": 3670000.0
-    },
-    "Object ONE": {
-     "deals": 9,
-     "aed": 8094666.0,
-     "deals_base": 6,
-     "aed_base": 7606671.0
-    },
-    "Alwifaq Investment Properties": {
-     "deals": 0,
-     "aed": 0.0,
-     "deals_base": 2,
-     "aed_base": 785000.0
-    },
-    "Samana Premium": {
-     "deals": 6,
-     "aed": 8553927.82,
-     "deals_base": 8,
-     "aed_base": 10880015.379999999
-    },
-    "Samana Platinum": {
-     "deals": 50,
-     "aed": 54647908.619999975,
-     "deals_base": 35,
-     "aed_base": 39021078.42000002
-    },
-    "Peace Homes": {
-     "deals": 19,
-     "aed": 17846965.0,
-     "deals_base": 5,
-     "aed_base": 5400000.0
-    },
-    "Dubai Creek Harbour": {
-     "deals": 7,
-     "aed": 15822888.0,
-     "deals_base": 6,
-     "aed_base": 15859888.0
-    },
-    "Regent Star Property": {
-     "deals": 1,
-     "aed": 1005120.0,
-     "deals_base": 1,
-     "aed_base": 959040.0
-    },
-    "Arada": {
-     "deals": 2,
-     "aed": 16880000.0,
-     "deals_base": 3,
-     "aed_base": 26013500.0
-    },
-    "Meteora Elite": {
-     "deals": 2,
-     "aed": 1524803.0,
-     "deals_base": 2,
-     "aed_base": 1946962.0
-    },
-    "Prescott": {
-     "deals": 3,
-     "aed": 6289140.0,
-     "deals_base": 4,
-     "aed_base": 5821230.0
-    },
-    "Meraki": {
-     "deals": 2,
-     "aed": 3110000.0,
-     "deals_base": 2,
-     "aed_base": 1801040.67
-    },
-    "Alfurjan": {
-     "deals": 1,
-     "aed": 7750000.0,
-     "deals_base": 3,
-     "aed_base": 12640000.0
-    },
-    "Dheeraj & East Coast": {
-     "deals": 0,
-     "aed": 0.0,
-     "deals_base": 2,
-     "aed_base": 2950000.0
-    },
-    "SRG Real Estate Developer": {
-     "deals": 0,
-     "aed": 0.0,
-     "deals_base": 3,
-     "aed_base": 3140776.0
-    },
-    "Qube": {
-     "deals": 0,
-     "aed": 0.0,
-     "deals_base": 3,
-     "aed_base": 3392928.9400000004
-    },
-    "Samana Islands": {
-     "deals": 9,
-     "aed": 10076470.620000001,
-     "deals_base": 5,
-     "aed_base": 5479482.37
-    },
-    "Union Properties": {
-     "deals": 0,
-     "aed": 0.0,
-     "deals_base": 1,
-     "aed_base": 3425000.0
-    },
-    "The Developer Properties": {
-     "deals": 2,
-     "aed": 3650000.0,
-     "deals_base": 3,
-     "aed_base": 1900000.0
-    },
-    "ARY & MAZ": {
-     "deals": 0,
-     "aed": 0.0,
-     "deals_base": 2,
-     "aed_base": 1843877.0
-    },
-    "RS Realty FZ": {
-     "deals": 0,
-     "aed": 0.0,
-     "deals_base": 1,
-     "aed_base": 530000.0
-    },
-    "Meteora": {
-     "deals": 0,
-     "aed": 0.0,
-     "deals_base": 2,
-     "aed_base": 1600000.0
-    },
-    "Peninsula Elit": {
-     "deals": 2,
-     "aed": 2481400.0,
-     "deals_base": 1,
-     "aed_base": 1048800.0
-    },
-    "Peace Homes Real Estate": {
-     "deals": 4,
-     "aed": 3426600.0,
-     "deals_base": 6,
-     "aed_base": 4411637.0
-    },
-    "Acube Abodes": {
-     "deals": 0,
-     "aed": 0.0,
-     "deals_base": 2,
-     "aed_base": 2909260.81
-    },
-    "Al Habtoor City Br. of Dubai National Investment": {
-     "deals": 1,
-     "aed": 2350000.0,
-     "deals_base": 7,
-     "aed_base": 113195135.0
-    },
-    "Azha J V T Residences": {
-     "deals": 0,
-     "aed": 0.0,
-     "deals_base": 1,
-     "aed_base": 1275484.12
-    },
-    "Al Aryam": {
-     "deals": 1,
-     "aed": 4300000.0,
-     "deals_base": 4,
-     "aed_base": 13600000.0
-    },
-    "Hircon International": {
-     "deals": 0,
-     "aed": 0.0,
-     "deals_base": 1,
-     "aed_base": 4100000.0
-    },
-    "Central Dubai Projects": {
-     "deals": 1,
-     "aed": 336304.08,
-     "deals_base": 3,
-     "aed_base": 6900000.0
-    },
-    "E L P D Developers": {
-     "deals": 3,
-     "aed": 5432656.0,
-     "deals_base": 2,
-     "aed_base": 2950000.0
-    },
-    "Skyline Builders Real Estate": {
-     "deals": 2,
-     "aed": 2210000.0,
-     "deals_base": 1,
-     "aed_base": 696148.0
-    },
-    "ONE International": {
-     "deals": 0,
-     "aed": 0.0,
-     "deals_base": 5,
-     "aed_base": 7481317.0
-    },
-    "Alseeb": {
-     "deals": 0,
-     "aed": 0.0,
-     "deals_base": 1,
-     "aed_base": 1000000.0
     },
     "EH 3": {
      "deals": 0,
@@ -3032,113 +2510,185 @@
      "deals_base": 2,
      "aed_base": 8350000.0
     },
-    "District One FZ": {
-     "deals": 3,
-     "aed": 50850000.0,
-     "deals_base": 1,
-     "aed_base": 1330000.0
-    },
-    "First Homes": {
-     "deals": 2,
-     "aed": 745000.0,
-     "deals_base": 1,
-     "aed_base": 700000.0
-    },
-    "Abdulwahed Faqeeh Properties": {
-     "deals": 1,
-     "aed": 1120000.0,
-     "deals_base": 2,
-     "aed_base": 2600000.0
-    },
-    "Titans Real Estate Developers": {
-     "deals": 0,
-     "aed": 0.0,
-     "deals_base": 1,
-     "aed_base": 800000.0
-    },
     "Arista Heights": {
      "deals": 0,
      "aed": 0.0,
      "deals_base": 1,
      "aed_base": 1410000.0
     },
-    "Amberton Echo Properties": {
-     "deals": 0,
-     "aed": 0.0,
+    "Namaa Properties": {
+     "deals": 2,
+     "aed": 3500001.0,
      "deals_base": 1,
-     "aed_base": 6125714.29
+     "aed_base": 880000.0
     },
-    "Pantheon Elysee": {
-     "deals": 9,
-     "aed": 6386300.0,
-     "deals_base": 2,
-     "aed_base": 1313502.0
-    },
-    "Avenew": {
-     "deals": 0,
-     "aed": 0.0,
-     "deals_base": 1,
-     "aed_base": 1568000.0
-    },
-    "JGE Real Estate": {
-     "deals": 10,
-     "aed": 176718000.0,
-     "deals_base": 1,
-     "aed_base": 17905000.0
-    },
-    "Leos": {
-     "deals": 0,
-     "aed": 0.0,
-     "deals_base": 1,
-     "aed_base": 595082.0
-    },
-    "Aurora SPV 1": {
+    "Al Qudra Estates": {
      "deals": 1,
-     "aed": 4050000.0,
-     "deals_base": 4,
-     "aed_base": 15722600.0
+     "aed": 5925000.0,
+     "deals_base": 1,
+     "aed_base": 10650000.0
     },
-    "Alansari": {
+    "West F 5": {
+     "deals": 0,
+     "aed": 0.0,
+     "deals_base": 1,
+     "aed_base": 2327500.0
+    },
+    "Murano Properties": {
+     "deals": 0,
+     "aed": 0.0,
+     "deals_base": 1,
+     "aed_base": 1345000.0
+    },
+    "Reportage": {
+     "deals": 22,
+     "aed": 20418747.0,
+     "deals_base": 38,
+     "aed_base": 52131022.0
+    },
+    "Algouta Properties": {
+     "deals": 1,
+     "aed": 2565000.0,
+     "deals_base": 0,
+     "aed_base": 0.0
+    },
+    "Emirates Properties Investments": {
+     "deals": 1,
+     "aed": 2300000.0,
+     "deals_base": 0,
+     "aed_base": 0.0
+    },
+    "Iman": {
+     "deals": 11,
+     "aed": 15860980.340000002,
+     "deals_base": 12,
+     "aed_base": 11206964.92
+    },
+    "Expo City Mangrove Residences": {
+     "deals": 1,
+     "aed": 1800000.0,
+     "deals_base": 0,
+     "aed_base": 0.0
+    },
+    "Dawn": {
+     "deals": 5,
+     "aed": 8115000.0,
+     "deals_base": 3,
+     "aed_base": 4950000.0
+    },
+    "Saba Properties Dmcc": {
+     "deals": 3,
+     "aed": 8220000.0,
+     "deals_base": 1,
+     "aed_base": 2100000.0
+    },
+    "D H G Property": {
+     "deals": 1,
+     "aed": 1397700.0,
+     "deals_base": 0,
+     "aed_base": 0.0
+    },
+    "Luxury": {
+     "deals": 2,
+     "aed": 104050000.0,
+     "deals_base": 1,
+     "aed_base": 33950000.0
+    },
+    "GPD Investments SPV ONE": {
+     "deals": 1,
+     "aed": 3030000.0,
+     "deals_base": 1,
+     "aed_base": 2210000.0
+    },
+    "Binary": {
+     "deals": 1,
+     "aed": 58200000.0,
+     "deals_base": 0,
+     "aed_base": 0.0
+    },
+    "Durar Properties": {
+     "deals": 1,
+     "aed": 3625000.0,
+     "deals_base": 0,
+     "aed_base": 0.0
+    },
+    "Beyond": {
+     "deals": 1,
+     "aed": 2918730.0,
+     "deals_base": 0,
+     "aed_base": 0.0
+    },
+    "Laraix Developers": {
+     "deals": 1,
+     "aed": 559550.0,
+     "deals_base": 0,
+     "aed_base": 0.0
+    },
+    "Behnam ALI Keivan": {
+     "deals": 1,
+     "aed": 400000.0,
+     "deals_base": 0,
+     "aed_base": 0.0
+    },
+    "NAS Estates": {
+     "deals": 1,
+     "aed": 15597000.0,
+     "deals_base": 1,
+     "aed_base": 11300000.0
+    },
+    "Aura Infinite": {
+     "deals": 2,
+     "aed": 2181984.0,
+     "deals_base": 0,
+     "aed_base": 0.0
+    },
+    "The Lagoons": {
+     "deals": 13,
+     "aed": 29954776.0,
+     "deals_base": 24,
+     "aed_base": 65330733.0
+    },
+    "Time Properties": {
+     "deals": 2,
+     "aed": 1164533.0,
+     "deals_base": 5,
+     "aed_base": 3850000.0
+    },
+    "Green Properties .": {
+     "deals": 1,
+     "aed": 1320000.0,
+     "deals_base": 1,
+     "aed_base": 866850.0
+    },
+    "Al Mazaya Holding Company": {
+     "deals": 6,
+     "aed": 16588324.0,
+     "deals_base": 2,
+     "aed_base": 5365565.0
+    },
+    "Sunrise Valley": {
+     "deals": 2,
+     "aed": 12001000.0,
+     "deals_base": 2,
+     "aed_base": 13352000.0
+    },
+    "Marquis Home Developer": {
      "deals": 0,
      "aed": 0.0,
      "deals_base": 2,
-     "aed_base": 3646500.0
+     "aed_base": 2839795.0
     },
-    "Abwab Real Estate": {
-     "deals": 0,
-     "aed": 0.0,
+    "IKR": {
+     "deals": 1,
+     "aed": 1050900.0,
      "deals_base": 1,
-     "aed_base": 2200000.0
+     "aed_base": 1030000.0
     },
-    "Rashed Mohammed Abdulla Almazroui": {
-     "deals": 7,
-     "aed": 22053028.0,
-     "deals_base": 1,
-     "aed_base": 2370000.0
-    },
-    "RP Global Developers": {
-     "deals": 0,
-     "aed": 0.0,
-     "deals_base": 1,
-     "aed_base": 5697360.0
-    },
-    "Capital International Real Estate Developer": {
-     "deals": 0,
-     "aed": 0.0,
-     "deals_base": 1,
-     "aed_base": 3018554.0
-    },
-    "Vantage Capital": {
-     "deals": 0,
-     "aed": 0.0,
+    "AME": {
+     "deals": 1,
+     "aed": 1065000.0,
      "deals_base": 2,
-     "aed_base": 2720223.45
-    },
-    "Nasser BIN Abdullatif Alserkal .": {
-     "deals": 0,
-     "aed": 0.0,
-     "deals_base": 2,
-     "aed_base": 2939313.0
+     "aed_base": 3670000.0
     },
     "Remraam": {
      "deals": 4,
@@ -3146,17 +2696,251 @@
      "deals_base": 2,
      "aed_base": 1550000.0
     },
-    "Glorious Future": {
+    "Takaya": {
      "deals": 0,
      "aed": 0.0,
      "deals_base": 1,
-     "aed_base": 535000.0
+     "aed_base": 631303.0
     },
-    "Jamal Mohammed Alhassan & Bachar Bakri Almradi": {
+    "City View Urban": {
+     "deals": 1,
+     "aed": 1881600.0,
+     "deals_base": 3,
+     "aed_base": 3911500.0
+    },
+    "B N H Real Estate Developer": {
      "deals": 0,
      "aed": 0.0,
      "deals_base": 1,
-     "aed_base": 870000.0
+     "aed_base": 1600000.0
+    },
+    "TFG S C": {
+     "deals": 6,
+     "aed": 6024025.0,
+     "deals_base": 3,
+     "aed_base": 1231500.0
+    },
+    "Seasons": {
+     "deals": 1,
+     "aed": 540000.0,
+     "deals_base": 2,
+     "aed_base": 2675000.0
+    },
+    "Bold Living": {
+     "deals": 0,
+     "aed": 0.0,
+     "deals_base": 2,
+     "aed_base": 2500000.0
+    },
+    "Binghatti": {
+     "deals": 274,
+     "aed": 847122659.0500001,
+     "deals_base": 761,
+     "aed_base": 1306998593.969995
+    },
+    "Zimaya Properties": {
+     "deals": 17,
+     "aed": 15482785.0,
+     "deals_base": 8,
+     "aed_base": 7810262.5
+    },
+    "Nshama": {
+     "deals": 32,
+     "aed": 41615162.4,
+     "deals_base": 43,
+     "aed_base": 59534376.0
+    },
+    "Jumeirah Hills": {
+     "deals": 2,
+     "aed": 7850000.0,
+     "deals_base": 7,
+     "aed_base": 22975000.0
+    },
+    "Deyaar": {
+     "deals": 26,
+     "aed": 45083528.0,
+     "deals_base": 13,
+     "aed_base": 15484633.0
+    },
+    "G& FZ": {
+     "deals": 3,
+     "aed": 9520000.0,
+     "deals_base": 5,
+     "aed_base": 18625000.0
+    },
+    "Bay Central": {
+     "deals": 2,
+     "aed": 2750000.0,
+     "deals_base": 1,
+     "aed_base": 1380000.0
+    },
+    "Wadan": {
+     "deals": 7,
+     "aed": 6666738.640000001,
+     "deals_base": 2,
+     "aed_base": 2072498.2
+    },
+    "Dubai Islands": {
+     "deals": 4,
+     "aed": 27358000.0,
+     "deals_base": 3,
+     "aed_base": 18015000.0
+    },
+    "Laya Developers": {
+     "deals": 2,
+     "aed": 1832418.0,
+     "deals_base": 2,
+     "aed_base": 2082980.48
+    },
+    "G J R E Real Estate": {
+     "deals": 2,
+     "aed": 4755033.6,
+     "deals_base": 0,
+     "aed_base": 0.0
+    },
+    "Zazen Property": {
+     "deals": 4,
+     "aed": 6625000.0,
+     "deals_base": 0,
+     "aed_base": 0.0
+    },
+    "Fortis Plus Holdings": {
+     "deals": 1,
+     "aed": 2070000.0,
+     "deals_base": 0,
+     "aed_base": 0.0
+    },
+    "SCC Vertex Property": {
+     "deals": 1,
+     "aed": 1690972.0,
+     "deals_base": 0,
+     "aed_base": 0.0
+    },
+    "Holm Avenue": {
+     "deals": 14,
+     "aed": 24526558.7,
+     "deals_base": 0,
+     "aed_base": 0.0
+    },
+    "Wellington Elite": {
+     "deals": 1,
+     "aed": 2520000.0,
+     "deals_base": 0,
+     "aed_base": 0.0
+    },
+    "The Waves FZ": {
+     "deals": 1,
+     "aed": 380000.0,
+     "deals_base": 4,
+     "aed_base": 1775000.0
+    },
+    "MAK Developers": {
+     "deals": 1,
+     "aed": 3143375.0,
+     "deals_base": 0,
+     "aed_base": 0.0
+    },
+    "National Properties Owned by National Bonds Corporation PSC": {
+     "deals": 1,
+     "aed": 4990000.0,
+     "deals_base": 2,
+     "aed_base": 8100000.0
+    },
+    "ED Residences": {
+     "deals": 1,
+     "aed": 13521628.98,
+     "deals_base": 0,
+     "aed_base": 0.0
+    },
+    "Regent Star Property": {
+     "deals": 1,
+     "aed": 1005120.0,
+     "deals_base": 1,
+     "aed_base": 959040.0
+    },
+    "SRG Real Estate Developer": {
+     "deals": 0,
+     "aed": 0.0,
+     "deals_base": 3,
+     "aed_base": 3140776.0
+    },
+    "Al Habtoor City Br. of Dubai National Investment": {
+     "deals": 1,
+     "aed": 2350000.0,
+     "deals_base": 7,
+     "aed_base": 113195135.0
+    },
+    "E L P D Developers": {
+     "deals": 3,
+     "aed": 5432656.0,
+     "deals_base": 2,
+     "aed_base": 2950000.0
+    },
+    "North Dubailand Projects": {
+     "deals": 2,
+     "aed": 6200000.0,
+     "deals_base": 14,
+     "aed_base": 39861000.0
+    },
+    "Sobha": {
+     "deals": 105,
+     "aed": 309851563.0,
+     "deals_base": 116,
+     "aed_base": 306968854.0
+    },
+    "Dhre 2 BTS": {
+     "deals": 5,
+     "aed": 39015000.0,
+     "deals_base": 4,
+     "aed_base": 25050000.0
+    },
+    "Dubai Investment Real Estate": {
+     "deals": 2,
+     "aed": 1335000.0,
+     "deals_base": 4,
+     "aed_base": 5481000.0
+    },
+    "Lion Stone Properties": {
+     "deals": 0,
+     "aed": 0.0,
+     "deals_base": 4,
+     "aed_base": 3922524.0
+    },
+    "Segrex": {
+     "deals": 0,
+     "aed": 0.0,
+     "deals_base": 2,
+     "aed_base": 1555000.0
+    },
+    "Bavaria Gulf Sandoval": {
+     "deals": 1,
+     "aed": 1200000.0,
+     "deals_base": 2,
+     "aed_base": 1040000.0
+    },
+    "District One FZ": {
+     "deals": 3,
+     "aed": 50850000.0,
+     "deals_base": 1,
+     "aed_base": 1330000.0
+    },
+    "Avenew": {
+     "deals": 0,
+     "aed": 0.0,
+     "deals_base": 1,
+     "aed_base": 1568000.0
+    },
+    "Alansari": {
+     "deals": 0,
+     "aed": 0.0,
+     "deals_base": 2,
+     "aed_base": 3646500.0
+    },
+    "Vantage Capital": {
+     "deals": 0,
+     "aed": 0.0,
+     "deals_base": 2,
+     "aed_base": 2720223.45
     },
     "Grid VIV": {
      "deals": 1,
@@ -3164,23 +2948,197 @@
      "deals_base": 5,
      "aed_base": 5751130.0
     },
-    "Takaya": {
-     "deals": 0,
-     "aed": 0.0,
-     "deals_base": 1,
-     "aed_base": 631303.0
-    },
     "J a Parks": {
      "deals": 2,
      "aed": 3771900.0,
      "deals_base": 2,
      "aed_base": 8710090.0
     },
-    "A D E Properties": {
+    "Zuari Infraworld S J M Properties": {
      "deals": 1,
-     "aed": 2650000.0,
+     "aed": 10850000.0,
+     "deals_base": 1,
+     "aed_base": 3700000.0
+    },
+    "Clear Vision": {
+     "deals": 1,
+     "aed": 1605875.33,
+     "deals_base": 3,
+     "aed_base": 4679120.0
+    },
+    "Meraas": {
+     "deals": 8,
+     "aed": 22077000.0,
+     "deals_base": 3,
+     "aed_base": 16150000.0
+    },
+    "Triplanet Range 2 Investments": {
+     "deals": 1,
+     "aed": 380000.0,
+     "deals_base": 0,
+     "aed_base": 0.0
+    },
+    "Vincitore Premium": {
+     "deals": 4,
+     "aed": 6807000.0,
+     "deals_base": 4,
+     "aed_base": 4542780.0
+    },
+    "Oro24": {
+     "deals": 2,
+     "aed": 1846491.0,
+     "deals_base": 8,
+     "aed_base": 6607663.0
+    },
+    "32 Group Properties": {
+     "deals": 1,
+     "aed": 981000.0,
+     "deals_base": 1,
+     "aed_base": 1090000.0
+    },
+    "T F G Real Estate": {
+     "deals": 10,
+     "aed": 11824545.9,
+     "deals_base": 9,
+     "aed_base": 7816241.0
+    },
+    "Ajmal Estate Developers": {
+     "deals": 5,
+     "aed": 3416633.0,
+     "deals_base": 5,
+     "aed_base": 4189661.0
+    },
+    "Bloom Heights Properties": {
+     "deals": 2,
+     "aed": 1120000.0,
      "deals_base": 2,
-     "aed_base": 1946170.0
+     "aed_base": 1835000.0
+    },
+    "True Future": {
+     "deals": 2,
+     "aed": 2797071.0,
+     "deals_base": 1,
+     "aed_base": 1521986.0
+    },
+    "LIV": {
+     "deals": 1,
+     "aed": 3275000.0,
+     "deals_base": 0,
+     "aed_base": 0.0
+    },
+    "Urban Properties": {
+     "deals": 1,
+     "aed": 1836757.89,
+     "deals_base": 0,
+     "aed_base": 0.0
+    },
+    "HRE": {
+     "deals": 1,
+     "aed": 660000.0,
+     "deals_base": 2,
+     "aed_base": 1772500.0
+    },
+    "Vincitore": {
+     "deals": 1,
+     "aed": 730000.0,
+     "deals_base": 2,
+     "aed_base": 1530000.0
+    },
+    "Mered": {
+     "deals": 1,
+     "aed": 7636947.93,
+     "deals_base": 1,
+     "aed_base": 5691940.92
+    },
+    "Gold Vision": {
+     "deals": 1,
+     "aed": 718000.0,
+     "deals_base": 0,
+     "aed_base": 0.0
+    },
+    "Arada": {
+     "deals": 2,
+     "aed": 16880000.0,
+     "deals_base": 3,
+     "aed_base": 26013500.0
+    },
+    "Dheeraj & East Coast": {
+     "deals": 0,
+     "aed": 0.0,
+     "deals_base": 2,
+     "aed_base": 2950000.0
+    },
+    "Acube Abodes": {
+     "deals": 0,
+     "aed": 0.0,
+     "deals_base": 2,
+     "aed_base": 2909260.81
+    },
+    "Azha J V T Residences": {
+     "deals": 0,
+     "aed": 0.0,
+     "deals_base": 1,
+     "aed_base": 1275484.12
+    },
+    "DAMAC": {
+     "deals": 64,
+     "aed": 118238041.51,
+     "deals_base": 78,
+     "aed_base": 171026219.05
+    },
+    "Dubai Sports City": {
+     "deals": 1,
+     "aed": 1350000.0,
+     "deals_base": 3,
+     "aed_base": 5405000.0
+    },
+    "Azizi": {
+     "deals": 82,
+     "aed": 93005728.21999998,
+     "deals_base": 97,
+     "aed_base": 85263522.0
+    },
+    "Park 1": {
+     "deals": 8,
+     "aed": 22039164.0,
+     "deals_base": 5,
+     "aed_base": 15493331.0
+    },
+    "Phoenix Holdings": {
+     "deals": 1,
+     "aed": 465000.0,
+     "deals_base": 2,
+     "aed_base": 940500.0
+    },
+    "Triplanet International FZC": {
+     "deals": 1,
+     "aed": 842500.0,
+     "deals_base": 5,
+     "aed_base": 2085000.0
+    },
+    "Sheikh Suroor BIN Mohd Alnehayan": {
+     "deals": 0,
+     "aed": 0.0,
+     "deals_base": 1,
+     "aed_base": 1000000.0
+    },
+    "Amberton Echo Properties": {
+     "deals": 0,
+     "aed": 0.0,
+     "deals_base": 1,
+     "aed_base": 6125714.29
+    },
+    "Leos": {
+     "deals": 0,
+     "aed": 0.0,
+     "deals_base": 1,
+     "aed_base": 595082.0
+    },
+    "RP Global Developers": {
+     "deals": 0,
+     "aed": 0.0,
+     "deals_base": 1,
+     "aed_base": 5697360.0
     },
     "Al Aseel Investments": {
      "deals": 2,
@@ -3200,59 +3158,11 @@
      "deals_base": 1,
      "aed_base": 400000.0
     },
-    "AB Properties": {
-     "deals": 1,
-     "aed": 2950000.0,
-     "deals_base": 1,
-     "aed_base": 2700000.0
-    },
-    "Namaa Properties": {
-     "deals": 2,
-     "aed": 3500001.0,
-     "deals_base": 1,
-     "aed_base": 880000.0
-    },
-    "Al Qudra Estates": {
-     "deals": 1,
-     "aed": 5925000.0,
-     "deals_base": 1,
-     "aed_base": 10650000.0
-    },
-    "City View Urban": {
-     "deals": 1,
-     "aed": 1881600.0,
-     "deals_base": 3,
-     "aed_base": 3911500.0
-    },
-    "Pantheon": {
-     "deals": 0,
-     "aed": 0.0,
-     "deals_base": 1,
-     "aed_base": 535000.0
-    },
     "Global Group Holdings": {
      "deals": 0,
      "aed": 0.0,
      "deals_base": 1,
      "aed_base": 960000.0
-    },
-    "Jebel ALI Village": {
-     "deals": 0,
-     "aed": 0.0,
-     "deals_base": 3,
-     "aed_base": 22250000.0
-    },
-    "Mohammad Rahif Hakmi": {
-     "deals": 0,
-     "aed": 0.0,
-     "deals_base": 1,
-     "aed_base": 900100.0
-    },
-    "Links Properties Investment": {
-     "deals": 0,
-     "aed": 0.0,
-     "deals_base": 1,
-     "aed_base": 12300000.0
     },
     "Blue Waters Residential": {
      "deals": 1,
@@ -3260,149 +3170,11 @@
      "deals_base": 1,
      "aed_base": 10800000.0
     },
-    "B N H Real Estate Developer": {
-     "deals": 0,
-     "aed": 0.0,
-     "deals_base": 1,
-     "aed_base": 1600000.0
-    },
-    "Zuari Infraworld S J M Properties": {
-     "deals": 1,
-     "aed": 10850000.0,
-     "deals_base": 1,
-     "aed_base": 3700000.0
-    },
-    "Myka Luxe": {
-     "deals": 0,
-     "aed": 0.0,
-     "deals_base": 1,
-     "aed_base": 1250000.0
-    },
-    "Fakhruddin": {
-     "deals": 4,
-     "aed": 6337130.0,
-     "deals_base": 1,
-     "aed_base": 2750000.0
-    },
-    "TFG S C": {
-     "deals": 6,
-     "aed": 6024025.0,
-     "deals_base": 3,
-     "aed_base": 1231500.0
-    },
-    "Seven Tides": {
-     "deals": 3,
-     "aed": 7216000.0,
-     "deals_base": 3,
-     "aed_base": 3025401.0
-    },
     "JAD Global": {
      "deals": 0,
      "aed": 0.0,
      "deals_base": 2,
      "aed_base": 2742100.0
-    },
-    "Seasons": {
-     "deals": 1,
-     "aed": 540000.0,
-     "deals_base": 2,
-     "aed_base": 2675000.0
-    },
-    "Clear Vision": {
-     "deals": 1,
-     "aed": 1605875.33,
-     "deals_base": 3,
-     "aed_base": 4679120.0
-    },
-    "Star Gigaestablishment": {
-     "deals": 4,
-     "aed": 5540000.0,
-     "deals_base": 1,
-     "aed_base": 1575000.0
-    },
-    "GKT Holdings": {
-     "deals": 0,
-     "aed": 0.0,
-     "deals_base": 1,
-     "aed_base": 1700000.0
-    },
-    "The Circuit": {
-     "deals": 6,
-     "aed": 12914108.0,
-     "deals_base": 1,
-     "aed_base": 1278400.0
-    },
-    "Bold Living": {
-     "deals": 0,
-     "aed": 0.0,
-     "deals_base": 2,
-     "aed_base": 2500000.0
-    },
-    "Rabdan": {
-     "deals": 0,
-     "aed": 0.0,
-     "deals_base": 1,
-     "aed_base": 700000.0
-    },
-    "West F 5": {
-     "deals": 0,
-     "aed": 0.0,
-     "deals_base": 1,
-     "aed_base": 2327500.0
-    },
-    "Murano Properties": {
-     "deals": 0,
-     "aed": 0.0,
-     "deals_base": 1,
-     "aed_base": 1345000.0
-    },
-    "Al Barari Ixora Real Estate": {
-     "deals": 1,
-     "aed": 6250000.0,
-     "deals_base": 1,
-     "aed_base": 8300000.0
-    },
-    "Matrix": {
-     "deals": 0,
-     "aed": 0.0,
-     "deals_base": 1,
-     "aed_base": 720000.0
-    },
-    "Condor Golf Links 18": {
-     "deals": 0,
-     "aed": 0.0,
-     "deals_base": 1,
-     "aed_base": 1175000.0
-    },
-    "Newbury Chapter": {
-     "deals": 3,
-     "aed": 1530000.0,
-     "deals_base": 1,
-     "aed_base": 575100.0
-    },
-    "Black Soil": {
-     "deals": 0,
-     "aed": 0.0,
-     "deals_base": 1,
-     "aed_base": 400000.0
-    },
-    "schon investments": {
-     "deals": 0,
-     "aed": 0.0,
-     "deals_base": 1,
-     "aed_base": 1610000.0
-    },
-    "Aqua": {
-     "deals": 2,
-     "aed": 2088795.0,
-     "deals_base": 1,
-     "aed_base": 2750000.0
-    },
-    "The Onyx for": {
-     "deals": 1,
-     "aed": 2950000.0,
-     "deals_base": 1,
-     "aed_base": 3130000.0
     },
     "NEW World": {
      "deals": 2,
@@ -3416,149 +3188,197 @@
      "deals_base": 6,
      "aed_base": 6577510.0
     },
-    "Meraas": {
-     "deals": 8,
-     "aed": 22077000.0,
-     "deals_base": 3,
-     "aed_base": 16150000.0
-    },
-    "Binghatti": {
-     "deals": 274,
-     "aed": 847122659.0500001,
-     "deals_base": 761,
-     "aed_base": 1306998593.969995
-    },
-    "Golden Wood": {
-     "deals": 1,
-     "aed": 1270620.0,
-     "deals_base": 0,
-     "aed_base": 0.0
-    },
-    "Emaar": {
-     "deals": 94,
-     "aed": 638507647.0,
-     "deals_base": 67,
-     "aed_base": 408872484.0
-    },
-    "Ellington": {
-     "deals": 15,
-     "aed": 32937764.0,
-     "deals_base": 12,
-     "aed_base": 27932641.8
-    },
-    "Samana Signature": {
-     "deals": 12,
-     "aed": 17169120.759999998,
-     "deals_base": 4,
-     "aed_base": 5271269.74
-    },
-    "Triplanet Range 2 Investments": {
-     "deals": 1,
-     "aed": 380000.0,
-     "deals_base": 0,
-     "aed_base": 0.0
-    },
-    "Select Group": {
-     "deals": 23,
-     "aed": 61326000.0,
-     "deals_base": 31,
-     "aed_base": 95670260.0
-    },
-    "Vincitore Premium": {
-     "deals": 4,
-     "aed": 6807000.0,
-     "deals_base": 4,
-     "aed_base": 4542780.0
-    },
     "Obj1": {
      "deals": 4,
      "aed": 5466509.0,
      "deals_base": 5,
      "aed_base": 5727961.0
     },
-    "Zimaya Properties": {
-     "deals": 17,
-     "aed": 15482785.0,
-     "deals_base": 8,
-     "aed_base": 7810262.5
-    },
-    "Oro24": {
+    "Arsenal East": {
      "deals": 2,
-     "aed": 1846491.0,
-     "deals_base": 8,
-     "aed_base": 6607663.0
+     "aed": 4286216.0,
+     "deals_base": 0,
+     "aed_base": 0.0
     },
-    "Prestige One": {
+    "Front Line Investment Management": {
+     "deals": 20,
+     "aed": 32704000.0,
+     "deals_base": 27,
+     "aed_base": 48914760.0
+    },
+    "LMD Ventures": {
+     "deals": 39,
+     "aed": 267151566.42000002,
+     "deals_base": 7,
+     "aed_base": 66031756.32
+    },
+    "Peninsula Dorel": {
+     "deals": 20,
+     "aed": 79419000.0,
+     "deals_base": 11,
+     "aed_base": 45904040.0
+    },
+    "Tiger Properties": {
+     "deals": 9,
+     "aed": 8555560.04,
+     "deals_base": 14,
+     "aed_base": 12964728.09
+    },
+    "Empire Crown": {
+     "deals": 1,
+     "aed": 636288.0,
+     "deals_base": 0,
+     "aed_base": 0.0
+    },
+    "Yangtze International Real Estate Developer": {
      "deals": 3,
-     "aed": 3535000.0,
-     "deals_base": 3,
-     "aed_base": 7225000.0
+     "aed": 2157633.6500000004,
+     "deals_base": 2,
+     "aed_base": 2176632.92
     },
-    "Dubai Hills Estate": {
-     "deals": 22,
-     "aed": 109113664.0,
-     "deals_base": 23,
-     "aed_base": 77147776.0
+    "Pashaone": {
+     "deals": 3,
+     "aed": 2960025.18,
+     "deals_base": 5,
+     "aed_base": 4548774.16
+    },
+    "Metrical": {
+     "deals": 2,
+     "aed": 2280000.0,
+     "deals_base": 1,
+     "aed_base": 870000.0
+    },
+    "ALA": {
+     "deals": 1,
+     "aed": 667872.0,
+     "deals_base": 0,
+     "aed_base": 0.0
+    },
+    "Meraki": {
+     "deals": 2,
+     "aed": 3110000.0,
+     "deals_base": 2,
+     "aed_base": 1801040.67
+    },
+    "Peninsula Elit": {
+     "deals": 2,
+     "aed": 2481400.0,
+     "deals_base": 1,
+     "aed_base": 1048800.0
+    },
+    "ONE International": {
+     "deals": 0,
+     "aed": 0.0,
+     "deals_base": 5,
+     "aed_base": 7481317.0
+    },
+    "Island Oasis": {
+     "deals": 59,
+     "aed": 123484870.0,
+     "deals_base": 60,
+     "aed_base": 103973190.0
+    },
+    "Al Fara'a Properties": {
+     "deals": 0,
+     "aed": 0.0,
+     "deals_base": 1,
+     "aed_base": 680000.0
+    },
+    "Townx": {
+     "deals": 9,
+     "aed": 9179600.45,
+     "deals_base": 9,
+     "aed_base": 8756907.5
+    },
+    "SKY Courts": {
+     "deals": 7,
+     "aed": 3678114.0,
+     "deals_base": 6,
+     "aed_base": 4618890.0
+    },
+    "ONE Yard": {
+     "deals": 0,
+     "aed": 0.0,
+     "deals_base": 3,
+     "aed_base": 3099683.0
+    },
+    "PAN Global": {
+     "deals": 0,
+     "aed": 0.0,
+     "deals_base": 2,
+     "aed_base": 738000.0
+    },
+    "AB Developers": {
+     "deals": 2,
+     "aed": 1770000.0,
+     "deals_base": 5,
+     "aed_base": 3571000.0
+    },
+    "Tabeer": {
+     "deals": 1,
+     "aed": 1619199.0,
+     "deals_base": 8,
+     "aed_base": 6883100.0
+    },
+    "Bali Builders": {
+     "deals": 1,
+     "aed": 1400000.0,
+     "deals_base": 1,
+     "aed_base": 775000.0
+    },
+    "Majid Al Futtaim": {
+     "deals": 6,
+     "aed": 28503000.0,
+     "deals_base": 7,
+     "aed_base": 54939000.0
+    },
+    "Abwab Real Estate": {
+     "deals": 0,
+     "aed": 0.0,
+     "deals_base": 1,
+     "aed_base": 2200000.0
+    },
+    "Nasser BIN Abdullatif Alserkal .": {
+     "deals": 0,
+     "aed": 0.0,
+     "deals_base": 2,
+     "aed_base": 2939313.0
+    },
+    "Jamal Mohammed Alhassan & Bachar Bakri Almradi": {
+     "deals": 0,
+     "aed": 0.0,
+     "deals_base": 1,
+     "aed_base": 870000.0
+    },
+    "Fakhruddin": {
+     "deals": 4,
+     "aed": 6337130.0,
+     "deals_base": 1,
+     "aed_base": 2750000.0
+    },
+    "GKT Holdings": {
+     "deals": 0,
+     "aed": 0.0,
+     "deals_base": 1,
+     "aed_base": 1700000.0
+    },
+    "Black Soil": {
+     "deals": 0,
+     "aed": 0.0,
+     "deals_base": 1,
+     "aed_base": 400000.0
+    },
+    "schon investments": {
+     "deals": 0,
+     "aed": 0.0,
+     "deals_base": 1,
+     "aed_base": 1610000.0
     },
     "Crystal Three FZ": {
      "deals": 6,
      "aed": 36929990.0,
      "deals_base": 8,
      "aed_base": 65913800.0
-    },
-    "Nshama": {
-     "deals": 32,
-     "aed": 41615162.4,
-     "deals_base": 43,
-     "aed_base": 59534376.0
-    },
-    "Gulf General Investments . P.s.c": {
-     "deals": 6,
-     "aed": 3795000.0,
-     "deals_base": 4,
-     "aed_base": 3970000.0
-    },
-    "Zoya ONE": {
-     "deals": 2,
-     "aed": 1755600.0,
-     "deals_base": 45,
-     "aed_base": 29090325.5
-    },
-    "Samana International": {
-     "deals": 9,
-     "aed": 7879344.64,
-     "deals_base": 10,
-     "aed_base": 12833524.6
-    },
-    "LA MER North Residential": {
-     "deals": 1,
-     "aed": 16500000.0,
-     "deals_base": 0,
-     "aed_base": 0.0
-    },
-    "Earth Developers": {
-     "deals": 1,
-     "aed": 351000.0,
-     "deals_base": 0,
-     "aed_base": 0.0
-    },
-    "Jumeirah Hills": {
-     "deals": 2,
-     "aed": 7850000.0,
-     "deals_base": 7,
-     "aed_base": 22975000.0
-    },
-    "Reportage": {
-     "deals": 22,
-     "aed": 20418747.0,
-     "deals_base": 38,
-     "aed_base": 52131022.0
-    },
-    "Arsenal East": {
-     "deals": 2,
-     "aed": 4286216.0,
-     "deals_base": 0,
-     "aed_base": 0.0
     },
     "Zabeel Square": {
      "deals": 2,
@@ -3578,47 +3398,17 @@
      "deals_base": 2,
      "aed_base": 3320000.0
     },
-    "Algouta Properties": {
-     "deals": 1,
-     "aed": 2565000.0,
-     "deals_base": 0,
-     "aed_base": 0.0
-    },
-    "ONE Zaabeel": {
-     "deals": 1,
-     "aed": 47500000.0,
-     "deals_base": 0,
-     "aed_base": 0.0
-    },
     "Al Mazaya Real Estate FZ": {
      "deals": 12,
      "aed": 6643900.0,
      "deals_base": 6,
      "aed_base": 4215000.0
     },
-    "Emirates Properties Investments": {
-     "deals": 1,
-     "aed": 2300000.0,
-     "deals_base": 0,
-     "aed_base": 0.0
-    },
-    "Deyaar": {
-     "deals": 26,
-     "aed": 45083528.0,
-     "deals_base": 13,
-     "aed_base": 15484633.0
-    },
     "Imtiaz": {
      "deals": 4,
      "aed": 3740000.0,
      "deals_base": 23,
      "aed_base": 44262328.82
-    },
-    "Iman": {
-     "deals": 11,
-     "aed": 15860980.340000002,
-     "deals_base": 12,
-     "aed_base": 11206964.92
     },
     "Y a S Developers": {
      "deals": 1,
@@ -3632,173 +3422,17 @@
      "deals_base": 1,
      "aed_base": 2160000.0
     },
-    "Koro": {
-     "deals": 1,
-     "aed": 841500.0,
-     "deals_base": 0,
-     "aed_base": 0.0
-    },
-    "Front Line Investment Management": {
-     "deals": 20,
-     "aed": 32704000.0,
-     "deals_base": 27,
-     "aed_base": 48914760.0
-    },
-    "S O L Properties": {
-     "deals": 4,
-     "aed": 23310100.0,
-     "deals_base": 4,
-     "aed_base": 9276560.0
-    },
-    "32 Group Properties": {
-     "deals": 1,
-     "aed": 981000.0,
-     "deals_base": 1,
-     "aed_base": 1090000.0
-    },
     "Structure": {
      "deals": 1,
      "aed": 1500000.0,
      "deals_base": 0,
      "aed_base": 0.0
     },
-    "LMD Ventures": {
-     "deals": 39,
-     "aed": 267151566.42000002,
-     "deals_base": 7,
-     "aed_base": 66031756.32
-    },
-    "Peninsula Dorel": {
-     "deals": 20,
-     "aed": 79419000.0,
-     "deals_base": 11,
-     "aed_base": 45904040.0
-    },
-    "Riviera Vista": {
-     "deals": 5,
-     "aed": 6768654.27,
-     "deals_base": 4,
-     "aed_base": 6206400.96
-    },
-    "Mina Rashid Properties": {
-     "deals": 1,
-     "aed": 3430000.0,
-     "deals_base": 2,
-     "aed_base": 5050776.0
-    },
-    "JAG": {
-     "deals": 14,
-     "aed": 23513000.0,
-     "deals_base": 2,
-     "aed_base": 9148000.0
-    },
-    "T F G Real Estate": {
-     "deals": 10,
-     "aed": 11824545.9,
-     "deals_base": 9,
-     "aed_base": 7816241.0
-    },
-    "G& FZ": {
-     "deals": 3,
-     "aed": 9520000.0,
-     "deals_base": 5,
-     "aed_base": 18625000.0
-    },
-    "Bay Central": {
-     "deals": 2,
-     "aed": 2750000.0,
-     "deals_base": 1,
-     "aed_base": 1380000.0
-    },
-    "Pdlm Residential": {
-     "deals": 1,
-     "aed": 2350000.0,
-     "deals_base": 2,
-     "aed_base": 6150000.0
-    },
-    "Tiger Properties": {
-     "deals": 9,
-     "aed": 8555560.04,
-     "deals_base": 14,
-     "aed_base": 12964728.09
-    },
     "A Y S Property": {
      "deals": 3,
      "aed": 3226430.95,
      "deals_base": 2,
      "aed_base": 1775000.0
-    },
-    "Wadan": {
-     "deals": 7,
-     "aed": 6666738.640000001,
-     "deals_base": 2,
-     "aed_base": 2072498.2
-    },
-    "Dubai Islands": {
-     "deals": 4,
-     "aed": 27358000.0,
-     "deals_base": 3,
-     "aed_base": 18015000.0
-    },
-    "Expo City Mangrove Residences": {
-     "deals": 1,
-     "aed": 1800000.0,
-     "deals_base": 0,
-     "aed_base": 0.0
-    },
-    "Dawn": {
-     "deals": 5,
-     "aed": 8115000.0,
-     "deals_base": 3,
-     "aed_base": 4950000.0
-    },
-    "Ajmal Estate Developers": {
-     "deals": 5,
-     "aed": 3416633.0,
-     "deals_base": 5,
-     "aed_base": 4189661.0
-    },
-    "Bloom Heights Properties": {
-     "deals": 2,
-     "aed": 1120000.0,
-     "deals_base": 2,
-     "aed_base": 1835000.0
-    },
-    "Sweid & Sweid Hillside Dmcc": {
-     "deals": 1,
-     "aed": 5800000.0,
-     "deals_base": 1,
-     "aed_base": 2000000.0
-    },
-    "Tebyan Enterprises": {
-     "deals": 1,
-     "aed": 2550000.0,
-     "deals_base": 0,
-     "aed_base": 0.0
-    },
-    "Zabeel Investments": {
-     "deals": 2,
-     "aed": 12650000.0,
-     "deals_base": 0,
-     "aed_base": 0.0
-    },
-    "Laya Developers": {
-     "deals": 2,
-     "aed": 1832418.0,
-     "deals_base": 2,
-     "aed_base": 2082980.48
-    },
-    "DAR Global Properties": {
-     "deals": 4,
-     "aed": 8506492.0,
-     "deals_base": 0,
-     "aed_base": 0.0
-    },
-    "Empire Crown": {
-     "deals": 1,
-     "aed": 636288.0,
-     "deals_base": 0,
-     "aed_base": 0.0
     },
     "Aurora SPV 3": {
      "deals": 4,
@@ -3812,123 +3446,9 @@
      "deals_base": 4,
      "aed_base": 65241000.0
     },
-    "Yangtze International Real Estate Developer": {
-     "deals": 3,
-     "aed": 2157633.6500000004,
-     "deals_base": 2,
-     "aed_base": 2176632.92
-    },
-    "G J R E Real Estate": {
-     "deals": 2,
-     "aed": 4755033.6,
-     "deals_base": 0,
-     "aed_base": 0.0
-    },
-    "Abou EID": {
-     "deals": 3,
-     "aed": 3839919.0,
-     "deals_base": 1,
-     "aed_base": 1457427.0
-    },
-    "Saba Properties Dmcc": {
-     "deals": 3,
-     "aed": 8220000.0,
-     "deals_base": 1,
-     "aed_base": 2100000.0
-    },
-    "Marquis Circle Real Estate Developer": {
-     "deals": 1,
-     "aed": 1060000.0,
-     "deals_base": 3,
-     "aed_base": 3570000.0
-    },
-    "Rashed Darwish Al Ketbi": {
-     "deals": 1,
-     "aed": 2000000.0,
-     "deals_base": 1,
-     "aed_base": 1875000.0
-    },
-    "True Future": {
-     "deals": 2,
-     "aed": 2797071.0,
-     "deals_base": 1,
-     "aed_base": 1521986.0
-    },
-    "Kasco": {
-     "deals": 1,
-     "aed": 210389.0,
-     "deals_base": 1,
-     "aed_base": 1439474.0
-    },
-    "London Gate": {
-     "deals": 2,
-     "aed": 1975000.0,
-     "deals_base": 1,
-     "aed_base": 800000.0
-    },
-    "D H G Property": {
-     "deals": 1,
-     "aed": 1397700.0,
-     "deals_base": 0,
-     "aed_base": 0.0
-    },
-    "Alta": {
-     "deals": 1,
-     "aed": 10132358.0,
-     "deals_base": 0,
-     "aed_base": 0.0
-    },
-    "Zazen Property": {
-     "deals": 4,
-     "aed": 6625000.0,
-     "deals_base": 0,
-     "aed_base": 0.0
-    },
-    "Luxury": {
-     "deals": 2,
-     "aed": 104050000.0,
-     "deals_base": 1,
-     "aed_base": 33950000.0
-    },
-    "GPD Investments SPV ONE": {
-     "deals": 1,
-     "aed": 3030000.0,
-     "deals_base": 1,
-     "aed_base": 2210000.0
-    },
-    "Zumurud Real Estate": {
-     "deals": 1,
-     "aed": 1100000.0,
-     "deals_base": 0,
-     "aed_base": 0.0
-    },
-    "Devan": {
-     "deals": 5,
-     "aed": 4569810.0,
-     "deals_base": 0,
-     "aed_base": 0.0
-    },
-    "Binary": {
-     "deals": 1,
-     "aed": 58200000.0,
-     "deals_base": 0,
-     "aed_base": 0.0
-    },
     "OP 17": {
      "deals": 1,
      "aed": 1130000.0,
-     "deals_base": 0,
-     "aed_base": 0.0
-    },
-    "Blue Haven": {
-     "deals": 1,
-     "aed": 34822004.0,
-     "deals_base": 0,
-     "aed_base": 0.0
-    },
-    "Fortis Plus Holdings": {
-     "deals": 1,
-     "aed": 2070000.0,
      "deals_base": 0,
      "aed_base": 0.0
     },
@@ -3938,47 +3458,317 @@
      "deals_base": 2,
      "aed_base": 2057232.0
     },
-    "H M B Homes": {
+    "OLD Town Views": {
+     "deals": 1,
+     "aed": 1800000.0,
+     "deals_base": 0,
+     "aed_base": 0.0
+    },
+    "Kappa Acca": {
      "deals": 2,
-     "aed": 1690000.0,
+     "aed": 2104150.0,
+     "deals_base": 0,
+     "aed_base": 0.0
+    },
+    "Range 4": {
+     "deals": 1,
+     "aed": 158020.0,
      "deals_base": 1,
-     "aed_base": 585000.0
+     "aed_base": 715000.0
     },
-    "Gulab": {
+    "Pearlshire": {
      "deals": 1,
-     "aed": 980000.0,
+     "aed": 1342777.0,
      "deals_base": 0,
      "aed_base": 0.0
     },
-    "SCC Vertex Property": {
-     "deals": 1,
-     "aed": 1690972.0,
-     "deals_base": 0,
-     "aed_base": 0.0
+    "Qube": {
+     "deals": 0,
+     "aed": 0.0,
+     "deals_base": 3,
+     "aed_base": 3392928.9400000004
     },
-    "Durar Properties": {
-     "deals": 1,
-     "aed": 3625000.0,
-     "deals_base": 0,
-     "aed_base": 0.0
-    },
-    "Elpg": {
-     "deals": 1,
-     "aed": 23531828.0,
-     "deals_base": 0,
-     "aed_base": 0.0
-    },
-    "Holm Avenue": {
-     "deals": 14,
-     "aed": 24526558.7,
-     "deals_base": 0,
-     "aed_base": 0.0
-    },
-    "Sandy Shores Real Estate": {
-     "deals": 1,
-     "aed": 7444000.0,
+    "RS Realty FZ": {
+     "deals": 0,
+     "aed": 0.0,
      "deals_base": 1,
-     "aed_base": 3534000.0
+     "aed_base": 530000.0
+    },
+    "Meteora": {
+     "deals": 0,
+     "aed": 0.0,
+     "deals_base": 2,
+     "aed_base": 1600000.0
+    },
+    "Al Aryam": {
+     "deals": 1,
+     "aed": 4300000.0,
+     "deals_base": 4,
+     "aed_base": 13600000.0
+    },
+    "Hircon International": {
+     "deals": 0,
+     "aed": 0.0,
+     "deals_base": 1,
+     "aed_base": 4100000.0
+    },
+    "Skyline Builders Real Estate": {
+     "deals": 2,
+     "aed": 2210000.0,
+     "deals_base": 1,
+     "aed_base": 696148.0
+    },
+    "Royal Dunes": {
+     "deals": 0,
+     "aed": 0.0,
+     "deals_base": 1,
+     "aed_base": 2100000.0
+    },
+    "Bonyan International Investment Group Holding": {
+     "deals": 0,
+     "aed": 0.0,
+     "deals_base": 3,
+     "aed_base": 2145000.0
+    },
+    "Forum": {
+     "deals": 0,
+     "aed": 0.0,
+     "deals_base": 1,
+     "aed_base": 2550000.0
+    },
+    "Myra Real Estate Deveiopment": {
+     "deals": 0,
+     "aed": 0.0,
+     "deals_base": 1,
+     "aed_base": 825000.0
+    },
+    "Aqua Properties FZ": {
+     "deals": 0,
+     "aed": 0.0,
+     "deals_base": 1,
+     "aed_base": 958888.0
+    },
+    "Gutti": {
+     "deals": 2,
+     "aed": 3958115.0,
+     "deals_base": 0,
+     "aed_base": 0.0
+    },
+    "hamid PROPERTIES": {
+     "deals": 1,
+     "aed": 2100000.0,
+     "deals_base": 0,
+     "aed_base": 0.0
+    },
+    "Balqis Residence": {
+     "deals": 1,
+     "aed": 4750000.0,
+     "deals_base": 0,
+     "aed_base": 0.0
+    },
+    "Jumeirah Park": {
+     "deals": 2,
+     "aed": 20150000.0,
+     "deals_base": 0,
+     "aed_base": 0.0
+    },
+    "Amaal Emirates": {
+     "deals": 1,
+     "aed": 1578944.0,
+     "deals_base": 0,
+     "aed_base": 0.0
+    },
+    "Pacific Ventures": {
+     "deals": 1,
+     "aed": 1000000.0,
+     "deals_base": 0,
+     "aed_base": 0.0
+    },
+    "Suncrest Hills Property": {
+     "deals": 2,
+     "aed": 1406678.0,
+     "deals_base": 0,
+     "aed_base": 0.0
+    },
+    "ME DO RE Properties DMCC": {
+     "deals": 2,
+     "aed": 3875000.0,
+     "deals_base": 0,
+     "aed_base": 0.0
+    },
+    "Ahad": {
+     "deals": 1,
+     "aed": 3000000.0,
+     "deals_base": 0,
+     "aed_base": 0.0
+    },
+    "Valores Property": {
+     "deals": 1,
+     "aed": 1545000.0,
+     "deals_base": 0,
+     "aed_base": 0.0
+    },
+    "ONE Quantem": {
+     "deals": 1,
+     "aed": 710500.0,
+     "deals_base": 0,
+     "aed_base": 0.0
+    },
+    "Peace Homes Signatures": {
+     "deals": 1,
+     "aed": 1400000.0,
+     "deals_base": 0,
+     "aed_base": 0.0
+    },
+    "MBL Royal Dmcc": {
+     "deals": 1,
+     "aed": 4200000.0,
+     "deals_base": 0,
+     "aed_base": 0.0
+    },
+    "Marquis Star": {
+     "deals": 1,
+     "aed": 1552800.0,
+     "deals_base": 0,
+     "aed_base": 0.0
+    },
+    "Souq Residences": {
+     "deals": 1,
+     "aed": 6450000.0,
+     "deals_base": 0,
+     "aed_base": 0.0
+    },
+    "Zenica Property": {
+     "deals": 1,
+     "aed": 2250000.0,
+     "deals_base": 0,
+     "aed_base": 0.0
+    },
+    "The Palm Vacation Club": {
+     "deals": 0,
+     "aed": 0.0,
+     "deals_base": 7,
+     "aed_base": 21314197.0
+    },
+    "Reef Luxury": {
+     "deals": 37,
+     "aed": 37272357.75999999,
+     "deals_base": 15,
+     "aed_base": 15025486.360000003
+    },
+    "Tarrad Prime": {
+     "deals": 0,
+     "aed": 0.0,
+     "deals_base": 12,
+     "aed_base": 9653058.879999999
+    },
+    "Trident International Holding": {
+     "deals": 1,
+     "aed": 3822000.0,
+     "deals_base": 2,
+     "aed_base": 6815000.0
+    },
+    "Mashriq Elite": {
+     "deals": 5,
+     "aed": 5526480.0,
+     "deals_base": 2,
+     "aed_base": 1819000.0
+    },
+    "Alseeb": {
+     "deals": 0,
+     "aed": 0.0,
+     "deals_base": 1,
+     "aed_base": 1000000.0
+    },
+    "First Homes": {
+     "deals": 2,
+     "aed": 745000.0,
+     "deals_base": 1,
+     "aed_base": 700000.0
+    },
+    "JGE Real Estate": {
+     "deals": 10,
+     "aed": 176718000.0,
+     "deals_base": 1,
+     "aed_base": 17905000.0
+    },
+    "Glorious Future": {
+     "deals": 0,
+     "aed": 0.0,
+     "deals_base": 1,
+     "aed_base": 535000.0
+    },
+    "A D E Properties": {
+     "deals": 1,
+     "aed": 2650000.0,
+     "deals_base": 2,
+     "aed_base": 1946170.0
+    },
+    "Pantheon": {
+     "deals": 0,
+     "aed": 0.0,
+     "deals_base": 1,
+     "aed_base": 535000.0
+    },
+    "Seven Tides": {
+     "deals": 3,
+     "aed": 7216000.0,
+     "deals_base": 3,
+     "aed_base": 3025401.0
+    },
+    "Star Gigaestablishment": {
+     "deals": 4,
+     "aed": 5540000.0,
+     "deals_base": 1,
+     "aed_base": 1575000.0
+    },
+    "Rabdan": {
+     "deals": 0,
+     "aed": 0.0,
+     "deals_base": 1,
+     "aed_base": 700000.0
+    },
+    "Condor Golf Links 18": {
+     "deals": 0,
+     "aed": 0.0,
+     "deals_base": 1,
+     "aed_base": 1175000.0
+    },
+    "Samana International": {
+     "deals": 9,
+     "aed": 7879344.64,
+     "deals_base": 10,
+     "aed_base": 12833524.6
+    },
+    "Earth Developers": {
+     "deals": 1,
+     "aed": 351000.0,
+     "deals_base": 0,
+     "aed_base": 0.0
+    },
+    "Pdlm Residential": {
+     "deals": 1,
+     "aed": 2350000.0,
+     "deals_base": 2,
+     "aed_base": 6150000.0
+    },
+    "Sweid & Sweid Hillside Dmcc": {
+     "deals": 1,
+     "aed": 5800000.0,
+     "deals_base": 1,
+     "aed_base": 2000000.0
+    },
+    "Rashed Darwish Al Ketbi": {
+     "deals": 1,
+     "aed": 2000000.0,
+     "deals_base": 1,
+     "aed_base": 1875000.0
+    },
+    "Blue Haven": {
+     "deals": 1,
+     "aed": 34822004.0,
+     "deals_base": 0,
+     "aed_base": 0.0
     },
     "Mill Hill Riviera": {
      "deals": 1,
@@ -3992,165 +3782,9 @@
      "deals_base": 0,
      "aed_base": 0.0
     },
-    "LIV": {
-     "deals": 1,
-     "aed": 3275000.0,
-     "deals_base": 0,
-     "aed_base": 0.0
-    },
-    "Wellington Elite": {
-     "deals": 1,
-     "aed": 2520000.0,
-     "deals_base": 0,
-     "aed_base": 0.0
-    },
-    "Beyond": {
-     "deals": 1,
-     "aed": 2918730.0,
-     "deals_base": 0,
-     "aed_base": 0.0
-    },
-    "NEO Solutions": {
-     "deals": 2,
-     "aed": 980000.0,
-     "deals_base": 1,
-     "aed_base": 495000.0
-    },
-    "Ahmed Alansari": {
-     "deals": 1,
-     "aed": 1755428.0,
-     "deals_base": 0,
-     "aed_base": 0.0
-    },
-    "TFG International": {
-     "deals": 7,
-     "aed": 8373337.0,
-     "deals_base": 2,
-     "aed_base": 2160000.0
-    },
-    "Artar": {
-     "deals": 1,
-     "aed": 2900000.0,
-     "deals_base": 0,
-     "aed_base": 0.0
-    },
-    "Rockwell": {
-     "deals": 1,
-     "aed": 3200000.0,
-     "deals_base": 1,
-     "aed_base": 1070000.0
-    },
-    "Pashaone": {
-     "deals": 3,
-     "aed": 2960025.18,
-     "deals_base": 5,
-     "aed_base": 4548774.16
-    },
-    "Urban Properties": {
-     "deals": 1,
-     "aed": 1836757.89,
-     "deals_base": 0,
-     "aed_base": 0.0
-    },
-    "OLD Town Views": {
-     "deals": 1,
-     "aed": 1800000.0,
-     "deals_base": 0,
-     "aed_base": 0.0
-    },
-    "Boujee": {
-     "deals": 1,
-     "aed": 1282560.0,
-     "deals_base": 3,
-     "aed_base": 12403560.0
-    },
-    "Laraix Developers": {
-     "deals": 1,
-     "aed": 559550.0,
-     "deals_base": 0,
-     "aed_base": 0.0
-    },
-    "Prestige Luxe": {
-     "deals": 1,
-     "aed": 3011400.0,
-     "deals_base": 0,
-     "aed_base": 0.0
-    },
-    "The Waves FZ": {
-     "deals": 1,
-     "aed": 380000.0,
-     "deals_base": 4,
-     "aed_base": 1775000.0
-    },
-    "International City": {
-     "deals": 2,
-     "aed": 2395000.0,
-     "deals_base": 4,
-     "aed_base": 4883000.0
-    },
-    "Behnam ALI Keivan": {
-     "deals": 1,
-     "aed": 400000.0,
-     "deals_base": 0,
-     "aed_base": 0.0
-    },
-    "Kappa Acca": {
-     "deals": 2,
-     "aed": 2104150.0,
-     "deals_base": 0,
-     "aed_base": 0.0
-    },
-    "HRE": {
-     "deals": 1,
-     "aed": 660000.0,
-     "deals_base": 2,
-     "aed_base": 1772500.0
-    },
-    "Range 4": {
-     "deals": 1,
-     "aed": 158020.0,
-     "deals_base": 1,
-     "aed_base": 715000.0
-    },
-    "Metrical": {
-     "deals": 2,
-     "aed": 2280000.0,
-     "deals_base": 1,
-     "aed_base": 870000.0
-    },
     "Al Maskan Al Hadeeth Real Estate Developmant": {
      "deals": 4,
      "aed": 4520000.0,
-     "deals_base": 0,
-     "aed_base": 0.0
-    },
-    "Vincitore": {
-     "deals": 1,
-     "aed": 730000.0,
-     "deals_base": 2,
-     "aed_base": 1530000.0
-    },
-    "Pearlshire": {
-     "deals": 1,
-     "aed": 1342777.0,
-     "deals_base": 0,
-     "aed_base": 0.0
-    },
-    "Mered": {
-     "deals": 1,
-     "aed": 7636947.93,
-     "deals_base": 1,
-     "aed_base": 5691940.92
-    },
-    "Marbella D W I": {
-     "deals": 1,
-     "aed": 6270604.0,
-     "deals_base": 0,
-     "aed_base": 0.0
-    },
-    "Gold Vision": {
-     "deals": 1,
-     "aed": 718000.0,
      "deals_base": 0,
      "aed_base": 0.0
     },
@@ -4166,57 +3800,9 @@
      "deals_base": 1,
      "aed_base": 800000.0
     },
-    "MAK Developers": {
-     "deals": 1,
-     "aed": 3143375.0,
-     "deals_base": 0,
-     "aed_base": 0.0
-    },
-    "National Properties Owned by National Bonds Corporation PSC": {
-     "deals": 1,
-     "aed": 4990000.0,
-     "deals_base": 2,
-     "aed_base": 8100000.0
-    },
-    "Rove Hospitality": {
-     "deals": 1,
-     "aed": 591020.89,
-     "deals_base": 0,
-     "aed_base": 0.0
-    },
-    "Emirates National Investment": {
-     "deals": 1,
-     "aed": 1075000.0,
-     "deals_base": 0,
-     "aed_base": 0.0
-    },
-    "NAS Estates": {
-     "deals": 1,
-     "aed": 15597000.0,
-     "deals_base": 1,
-     "aed_base": 11300000.0
-    },
-    "ED Residences": {
-     "deals": 1,
-     "aed": 13521628.98,
-     "deals_base": 0,
-     "aed_base": 0.0
-    },
-    "Aura Infinite": {
-     "deals": 2,
-     "aed": 2181984.0,
-     "deals_base": 0,
-     "aed_base": 0.0
-    },
     "SKY Overseas": {
      "deals": 1,
      "aed": 900000.0,
-     "deals_base": 0,
-     "aed_base": 0.0
-    },
-    "ALA": {
-     "deals": 1,
-     "aed": 667872.0,
      "deals_base": 0,
      "aed_base": 0.0
     },
@@ -4226,15 +3812,1005 @@
      "deals_base": 1,
      "aed_base": 2200000.0
     },
+    "Samana Platinum": {
+     "deals": 50,
+     "aed": 54647908.619999975,
+     "deals_base": 35,
+     "aed_base": 39021078.42000002
+    },
+    "Prescott": {
+     "deals": 3,
+     "aed": 6289140.0,
+     "deals_base": 4,
+     "aed_base": 5821230.0
+    },
+    "Alfurjan": {
+     "deals": 1,
+     "aed": 7750000.0,
+     "deals_base": 3,
+     "aed_base": 12640000.0
+    },
+    "Peace Homes Real Estate": {
+     "deals": 4,
+     "aed": 3426600.0,
+     "deals_base": 6,
+     "aed_base": 4411637.0
+    },
+    "Loutraki Real Estate": {
+     "deals": 0,
+     "aed": 0.0,
+     "deals_base": 8,
+     "aed_base": 6280319.0
+    },
+    "Danube": {
+     "deals": 136,
+     "aed": 313993738.5,
+     "deals_base": 87,
+     "aed_base": 194147844.58999997
+    },
+    "MAG Property": {
+     "deals": 1,
+     "aed": 900000.0,
+     "deals_base": 1,
+     "aed_base": 1500000.0
+    },
+    "Credo Investments F Z E": {
+     "deals": 2,
+     "aed": 3467109.0,
+     "deals_base": 2,
+     "aed_base": 1660000.0
+    },
+    "D G M Vision House": {
+     "deals": 0,
+     "aed": 0.0,
+     "deals_base": 2,
+     "aed_base": 3450000.0
+    },
+    "IGO Property FZ": {
+     "deals": 1,
+     "aed": 2435000.0,
+     "deals_base": 1,
+     "aed_base": 2200000.0
+    },
+    "Ayat": {
+     "deals": 0,
+     "aed": 0.0,
+     "deals_base": 1,
+     "aed_base": 1790000.0
+    },
+    "ACW Holding": {
+     "deals": 0,
+     "aed": 0.0,
+     "deals_base": 4,
+     "aed_base": 2910000.0
+    },
+    "Skyland Horizons": {
+     "deals": 3,
+     "aed": 2674560.0,
+     "deals_base": 1,
+     "aed_base": 1163000.0
+    },
+    "Abdulwahed Faqeeh Properties": {
+     "deals": 1,
+     "aed": 1120000.0,
+     "deals_base": 2,
+     "aed_base": 2600000.0
+    },
+    "Pantheon Elysee": {
+     "deals": 9,
+     "aed": 6386300.0,
+     "deals_base": 2,
+     "aed_base": 1313502.0
+    },
+    "Mohammad Rahif Hakmi": {
+     "deals": 0,
+     "aed": 0.0,
+     "deals_base": 1,
+     "aed_base": 900100.0
+    },
+    "Myka Luxe": {
+     "deals": 0,
+     "aed": 0.0,
+     "deals_base": 1,
+     "aed_base": 1250000.0
+    },
+    "Matrix": {
+     "deals": 0,
+     "aed": 0.0,
+     "deals_base": 1,
+     "aed_base": 720000.0
+    },
+    "Newbury Chapter": {
+     "deals": 3,
+     "aed": 1530000.0,
+     "deals_base": 1,
+     "aed_base": 575100.0
+    },
+    "The Onyx for": {
+     "deals": 1,
+     "aed": 2950000.0,
+     "deals_base": 1,
+     "aed_base": 3130000.0
+    },
+    "Golden Wood": {
+     "deals": 1,
+     "aed": 1270620.0,
+     "deals_base": 0,
+     "aed_base": 0.0
+    },
+    "Samana Signature": {
+     "deals": 12,
+     "aed": 17169120.759999998,
+     "deals_base": 4,
+     "aed_base": 5271269.74
+    },
+    "Select Group": {
+     "deals": 23,
+     "aed": 61326000.0,
+     "deals_base": 31,
+     "aed_base": 95670260.0
+    },
+    "Prestige One": {
+     "deals": 3,
+     "aed": 3535000.0,
+     "deals_base": 3,
+     "aed_base": 7225000.0
+    },
+    "Gulf General Investments . P.s.c": {
+     "deals": 6,
+     "aed": 3795000.0,
+     "deals_base": 4,
+     "aed_base": 3970000.0
+    },
+    "Mina Rashid Properties": {
+     "deals": 1,
+     "aed": 3430000.0,
+     "deals_base": 2,
+     "aed_base": 5050776.0
+    },
+    "Zabeel Investments": {
+     "deals": 2,
+     "aed": 12650000.0,
+     "deals_base": 0,
+     "aed_base": 0.0
+    },
+    "Abou EID": {
+     "deals": 3,
+     "aed": 3839919.0,
+     "deals_base": 1,
+     "aed_base": 1457427.0
+    },
+    "Marquis Circle Real Estate Developer": {
+     "deals": 1,
+     "aed": 1060000.0,
+     "deals_base": 3,
+     "aed_base": 3570000.0
+    },
+    "Alta": {
+     "deals": 1,
+     "aed": 10132358.0,
+     "deals_base": 0,
+     "aed_base": 0.0
+    },
+    "Gulab": {
+     "deals": 1,
+     "aed": 980000.0,
+     "deals_base": 0,
+     "aed_base": 0.0
+    },
+    "Elpg": {
+     "deals": 1,
+     "aed": 23531828.0,
+     "deals_base": 0,
+     "aed_base": 0.0
+    },
+    "Sandy Shores Real Estate": {
+     "deals": 1,
+     "aed": 7444000.0,
+     "deals_base": 1,
+     "aed_base": 3534000.0
+    },
+    "NEO Solutions": {
+     "deals": 2,
+     "aed": 980000.0,
+     "deals_base": 1,
+     "aed_base": 495000.0
+    },
+    "Artar": {
+     "deals": 1,
+     "aed": 2900000.0,
+     "deals_base": 0,
+     "aed_base": 0.0
+    },
+    "Boujee": {
+     "deals": 1,
+     "aed": 1282560.0,
+     "deals_base": 3,
+     "aed_base": 12403560.0
+    },
+    "Prestige Luxe": {
+     "deals": 1,
+     "aed": 3011400.0,
+     "deals_base": 0,
+     "aed_base": 0.0
+    },
+    "International City": {
+     "deals": 2,
+     "aed": 2395000.0,
+     "deals_base": 4,
+     "aed_base": 4883000.0
+    },
+    "Rove Hospitality": {
+     "deals": 1,
+     "aed": 591020.89,
+     "deals_base": 0,
+     "aed_base": 0.0
+    },
+    "Samana Islands": {
+     "deals": 9,
+     "aed": 10076470.620000001,
+     "deals_base": 5,
+     "aed_base": 5479482.37
+    },
+    "Union Properties": {
+     "deals": 0,
+     "aed": 0.0,
+     "deals_base": 1,
+     "aed_base": 3425000.0
+    },
+    "The Developer Properties": {
+     "deals": 2,
+     "aed": 3650000.0,
+     "deals_base": 3,
+     "aed_base": 1900000.0
+    },
+    "Central Dubai Projects": {
+     "deals": 1,
+     "aed": 336304.08,
+     "deals_base": 3,
+     "aed_base": 6900000.0
+    },
+    "Bukadra": {
+     "deals": 1,
+     "aed": 2493000.0,
+     "deals_base": 0,
+     "aed_base": 0.0
+    },
+    "Reef Real Estate Investment": {
+     "deals": 0,
+     "aed": 0.0,
+     "deals_base": 2,
+     "aed_base": 2100123.0
+    },
+    "Al Tajir Real Estate": {
+     "deals": 0,
+     "aed": 0.0,
+     "deals_base": 1,
+     "aed_base": 790000.0
+    },
+    "HMA Exec .": {
+     "deals": 0,
+     "aed": 0.0,
+     "deals_base": 1,
+     "aed_base": 700000.0
+    },
+    "Falconcity of Wonders": {
+     "deals": 0,
+     "aed": 0.0,
+     "deals_base": 2,
+     "aed_base": 14480000.0
+    },
+    "Condor": {
+     "deals": 0,
+     "aed": 0.0,
+     "deals_base": 1,
+     "aed_base": 1200000.0
+    },
+    "Expo City Valley Apartments": {
+     "deals": 0,
+     "aed": 0.0,
+     "deals_base": 6,
+     "aed_base": 15108000.0
+    },
+    "Alyakka Developers": {
+     "deals": 2,
+     "aed": 3689964.0,
+     "deals_base": 0,
+     "aed_base": 0.0
+    },
+    "Zenith": {
+     "deals": 1,
+     "aed": 1030000.0,
+     "deals_base": 0,
+     "aed_base": 0.0
+    },
+    "Dubai Multi Commodities Center": {
+     "deals": 4,
+     "aed": 9400000.0,
+     "deals_base": 0,
+     "aed_base": 0.0
+    },
+    "Al Khail Heights": {
+     "deals": 3,
+     "aed": 2960000.0,
+     "deals_base": 0,
+     "aed_base": 0.0
+    },
+    "Rani International": {
+     "deals": 1,
+     "aed": 7000000.0,
+     "deals_base": 0,
+     "aed_base": 0.0
+    },
+    "Global Group International": {
+     "deals": 1,
+     "aed": 1400000.0,
+     "deals_base": 0,
+     "aed_base": 0.0
+    },
+    "Grovy Homes": {
+     "deals": 1,
+     "aed": 900000.0,
+     "deals_base": 0,
+     "aed_base": 0.0
+    },
+    "MAG 5 Property": {
+     "deals": 3,
+     "aed": 1432150.0,
+     "deals_base": 0,
+     "aed_base": 0.0
+    },
+    "Mulk Properties": {
+     "deals": 5,
+     "aed": 13833602.5,
+     "deals_base": 0,
+     "aed_base": 0.0
+    },
+    "Prestige Harbour": {
+     "deals": 1,
+     "aed": 1616954.62,
+     "deals_base": 0,
+     "aed_base": 0.0
+    },
+    "Lootah": {
+     "deals": 0,
+     "aed": 0.0,
+     "deals_base": 1,
+     "aed_base": 840000.0
+    },
+    "Expo City Al Waha Residences": {
+     "deals": 0,
+     "aed": 0.0,
+     "deals_base": 1,
+     "aed_base": 2003000.0
+    },
+    "Korek Real Estate Developers": {
+     "deals": 0,
+     "aed": 0.0,
+     "deals_base": 1,
+     "aed_base": 1000000.0
+    },
+    "MARINA LIV Br of MARINA 2 GROUP DUBAI BRANCH": {
+     "deals": 0,
+     "aed": 0.0,
+     "deals_base": 1,
+     "aed_base": 2000000.0
+    },
+    "Madison Holding": {
+     "deals": 0,
+     "aed": 0.0,
+     "deals_base": 1,
+     "aed_base": 1140000.0
+    },
+    "Barari Three": {
+     "deals": 1,
+     "aed": 5947575.0,
+     "deals_base": 0,
+     "aed_base": 0.0
+    },
+    "Alfahad Holding Real Estates Inviestments PSC Dubai Branch": {
+     "deals": 1,
+     "aed": 850000.0,
+     "deals_base": 0,
+     "aed_base": 0.0
+    },
+    "Omniyat": {
+     "deals": 2,
+     "aed": 23397705.4,
+     "deals_base": 0,
+     "aed_base": 0.0
+    },
+    "Crestarc Developers": {
+     "deals": 6,
+     "aed": 31975968.0,
+     "deals_base": 0,
+     "aed_base": 0.0
+    },
+    "SP International Property Developers": {
+     "deals": 1,
+     "aed": 4350000.0,
+     "deals_base": 0,
+     "aed_base": 0.0
+    },
+    "IGO FZ": {
+     "deals": 0,
+     "aed": 0.0,
+     "deals_base": 2,
+     "aed_base": 2850000.0
+    },
+    "Dugasta Properties": {
+     "deals": 17,
+     "aed": 12225896.0,
+     "deals_base": 1,
+     "aed_base": 615872.0
+    },
+    "Nakheel": {
+     "deals": 6,
+     "aed": 55418600.0,
+     "deals_base": 6,
+     "aed_base": 71797000.0
+    },
+    "Peak Summit": {
+     "deals": 2,
+     "aed": 2718461.0,
+     "deals_base": 6,
+     "aed_base": 6573640.0
+    },
+    "Continental Investments LMD": {
+     "deals": 6,
+     "aed": 6885000.0,
+     "deals_base": 7,
+     "aed_base": 11500000.0
+    },
+    "Sola Residences": {
+     "deals": 0,
+     "aed": 0.0,
+     "deals_base": 1,
+     "aed_base": 905000.0
+    },
+    "Lucky Aeon": {
+     "deals": 2,
+     "aed": 975000.0,
+     "deals_base": 1,
+     "aed_base": 1005000.0
+    },
+    "Rufi Gardens": {
+     "deals": 0,
+     "aed": 0.0,
+     "deals_base": 1,
+     "aed_base": 460000.0
+    },
+    "Arabian Gulf Properties": {
+     "deals": 5,
+     "aed": 6205000.0,
+     "deals_base": 2,
+     "aed_base": 3598166.72
+    },
+    "Expo City Sidr Residences": {
+     "deals": 0,
+     "aed": 0.0,
+     "deals_base": 1,
+     "aed_base": 2810000.0
+    },
+    "Object ONE": {
+     "deals": 9,
+     "aed": 8094666.0,
+     "deals_base": 6,
+     "aed_base": 7606671.0
+    },
+    "Alwifaq Investment Properties": {
+     "deals": 0,
+     "aed": 0.0,
+     "deals_base": 2,
+     "aed_base": 785000.0
+    },
+    "Titans Real Estate Developers": {
+     "deals": 0,
+     "aed": 0.0,
+     "deals_base": 1,
+     "aed_base": 800000.0
+    },
+    "Aurora SPV 1": {
+     "deals": 1,
+     "aed": 4050000.0,
+     "deals_base": 4,
+     "aed_base": 15722600.0
+    },
+    "Rashed Mohammed Abdulla Almazroui": {
+     "deals": 7,
+     "aed": 22053028.0,
+     "deals_base": 1,
+     "aed_base": 2370000.0
+    },
+    "Capital International Real Estate Developer": {
+     "deals": 0,
+     "aed": 0.0,
+     "deals_base": 1,
+     "aed_base": 3018554.0
+    },
+    "AB Properties": {
+     "deals": 1,
+     "aed": 2950000.0,
+     "deals_base": 1,
+     "aed_base": 2700000.0
+    },
+    "Jebel ALI Village": {
+     "deals": 0,
+     "aed": 0.0,
+     "deals_base": 3,
+     "aed_base": 22250000.0
+    },
+    "Links Properties Investment": {
+     "deals": 0,
+     "aed": 0.0,
+     "deals_base": 1,
+     "aed_base": 12300000.0
+    },
+    "The Circuit": {
+     "deals": 6,
+     "aed": 12914108.0,
+     "deals_base": 1,
+     "aed_base": 1278400.0
+    },
+    "Al Barari Ixora Real Estate": {
+     "deals": 1,
+     "aed": 6250000.0,
+     "deals_base": 1,
+     "aed_base": 8300000.0
+    },
+    "Aqua": {
+     "deals": 2,
+     "aed": 2088795.0,
+     "deals_base": 1,
+     "aed_base": 2750000.0
+    },
+    "Emaar": {
+     "deals": 94,
+     "aed": 638507647.0,
+     "deals_base": 67,
+     "aed_base": 408872484.0
+    },
+    "Ellington": {
+     "deals": 15,
+     "aed": 32937764.0,
+     "deals_base": 12,
+     "aed_base": 27932641.8
+    },
+    "Dubai Hills Estate": {
+     "deals": 22,
+     "aed": 109113664.0,
+     "deals_base": 23,
+     "aed_base": 77147776.0
+    },
+    "Zoya ONE": {
+     "deals": 2,
+     "aed": 1755600.0,
+     "deals_base": 45,
+     "aed_base": 29090325.5
+    },
+    "LA MER North Residential": {
+     "deals": 1,
+     "aed": 16500000.0,
+     "deals_base": 0,
+     "aed_base": 0.0
+    },
+    "ONE Zaabeel": {
+     "deals": 1,
+     "aed": 47500000.0,
+     "deals_base": 0,
+     "aed_base": 0.0
+    },
+    "Koro": {
+     "deals": 1,
+     "aed": 841500.0,
+     "deals_base": 0,
+     "aed_base": 0.0
+    },
+    "S O L Properties": {
+     "deals": 4,
+     "aed": 23310100.0,
+     "deals_base": 4,
+     "aed_base": 9276560.0
+    },
+    "Riviera Vista": {
+     "deals": 5,
+     "aed": 6768654.27,
+     "deals_base": 4,
+     "aed_base": 6206400.96
+    },
+    "JAG": {
+     "deals": 14,
+     "aed": 23513000.0,
+     "deals_base": 2,
+     "aed_base": 9148000.0
+    },
+    "Tebyan Enterprises": {
+     "deals": 1,
+     "aed": 2550000.0,
+     "deals_base": 0,
+     "aed_base": 0.0
+    },
+    "DAR Global Properties": {
+     "deals": 4,
+     "aed": 8506492.0,
+     "deals_base": 0,
+     "aed_base": 0.0
+    },
+    "Kasco": {
+     "deals": 1,
+     "aed": 210389.0,
+     "deals_base": 1,
+     "aed_base": 1439474.0
+    },
+    "London Gate": {
+     "deals": 2,
+     "aed": 1975000.0,
+     "deals_base": 1,
+     "aed_base": 800000.0
+    },
+    "Zumurud Real Estate": {
+     "deals": 1,
+     "aed": 1100000.0,
+     "deals_base": 0,
+     "aed_base": 0.0
+    },
+    "Devan": {
+     "deals": 5,
+     "aed": 4569810.0,
+     "deals_base": 0,
+     "aed_base": 0.0
+    },
+    "H M B Homes": {
+     "deals": 2,
+     "aed": 1690000.0,
+     "deals_base": 1,
+     "aed_base": 585000.0
+    },
+    "Ahmed Alansari": {
+     "deals": 1,
+     "aed": 1755428.0,
+     "deals_base": 0,
+     "aed_base": 0.0
+    },
+    "TFG International": {
+     "deals": 7,
+     "aed": 8373337.0,
+     "deals_base": 2,
+     "aed_base": 2160000.0
+    },
+    "Rockwell": {
+     "deals": 1,
+     "aed": 3200000.0,
+     "deals_base": 1,
+     "aed_base": 1070000.0
+    },
+    "Marbella D W I": {
+     "deals": 1,
+     "aed": 6270604.0,
+     "deals_base": 0,
+     "aed_base": 0.0
+    },
+    "Emirates National Investment": {
+     "deals": 1,
+     "aed": 1075000.0,
+     "deals_base": 0,
+     "aed_base": 0.0
+    },
     "Samana Star": {
      "deals": 1,
      "aed": 1088966.0,
      "deals_base": 0,
      "aed_base": 0.0
     },
-    "Bukadra": {
+    "Samana Premium": {
+     "deals": 6,
+     "aed": 8553927.82,
+     "deals_base": 8,
+     "aed_base": 10880015.379999999
+    },
+    "Peace Homes": {
+     "deals": 19,
+     "aed": 17846965.0,
+     "deals_base": 5,
+     "aed_base": 5400000.0
+    },
+    "Dubai Creek Harbour": {
+     "deals": 7,
+     "aed": 15822888.0,
+     "deals_base": 6,
+     "aed_base": 15859888.0
+    },
+    "Meteora Elite": {
+     "deals": 2,
+     "aed": 1524803.0,
+     "deals_base": 2,
+     "aed_base": 1946962.0
+    },
+    "ARY & MAZ": {
+     "deals": 0,
+     "aed": 0.0,
+     "deals_base": 2,
+     "aed_base": 1843877.0
+    },
+    "AUM": {
+     "deals": 0,
+     "aed": 0.0,
+     "deals_base": 2,
+     "aed_base": 2005271.15
+    },
+    "Varnada": {
+     "deals": 0,
+     "aed": 0.0,
+     "deals_base": 1,
+     "aed_base": 1000000.0
+    },
+    "Irth Urban": {
+     "deals": 0,
+     "aed": 0.0,
+     "deals_base": 1,
+     "aed_base": 3361127.0
+    },
+    "Ghaff Land": {
+     "deals": 0,
+     "aed": 0.0,
+     "deals_base": 1,
+     "aed_base": 953510.0
+    },
+    "Al Falak Residence": {
      "deals": 1,
-     "aed": 2493000.0,
+     "aed": 570000.0,
+     "deals_base": 0,
+     "aed_base": 0.0
+    },
+    "Fatima International FZC": {
+     "deals": 1,
+     "aed": 1525000.0,
+     "deals_base": 0,
+     "aed_base": 0.0
+    },
+    "Ginco Properties": {
+     "deals": 1,
+     "aed": 1360000.0,
+     "deals_base": 0,
+     "aed_base": 0.0
+    },
+    "Mars Estates": {
+     "deals": 2,
+     "aed": 980000.0,
+     "deals_base": 0,
+     "aed_base": 0.0
+    },
+    "ROZ": {
+     "deals": 1,
+     "aed": 2487158.5,
+     "deals_base": 0,
+     "aed_base": 0.0
+    },
+    "Casagrand Gallantee Real Estate": {
+     "deals": 1,
+     "aed": 1950000.0,
+     "deals_base": 0,
+     "aed_base": 0.0
+    },
+    "Ashton": {
+     "deals": 1,
+     "aed": 1100000.0,
+     "deals_base": 0,
+     "aed_base": 0.0
+    },
+    "Emirates PV Dubai": {
+     "deals": 0,
+     "aed": 0.0,
+     "deals_base": 1,
+     "aed_base": 10400000.0
+    },
+    "H&H": {
+     "deals": 0,
+     "aed": 0.0,
+     "deals_base": 7,
+     "aed_base": 70044155.36000001
+    },
+    "PG Properties Dmcc": {
+     "deals": 0,
+     "aed": 0.0,
+     "deals_base": 1,
+     "aed_base": 1255000.0
+    },
+    "Sunrise Properties": {
+     "deals": 0,
+     "aed": 0.0,
+     "deals_base": 1,
+     "aed_base": 33700000.0
+    },
+    "Wellington Ocean": {
+     "deals": 0,
+     "aed": 0.0,
+     "deals_base": 1,
+     "aed_base": 2102298.0
+    },
+    "Althuraya": {
+     "deals": 0,
+     "aed": 0.0,
+     "deals_base": 1,
+     "aed_base": 1175000.0
+    },
+    "Consolidated Urban .": {
+     "deals": 0,
+     "aed": 0.0,
+     "deals_base": 1,
+     "aed_base": 308000.0
+    },
+    "Tarrad": {
+     "deals": 0,
+     "aed": 0.0,
+     "deals_base": 3,
+     "aed_base": 1938288.0
+    },
+    "Realty Capital Middle East FZ": {
+     "deals": 0,
+     "aed": 0.0,
+     "deals_base": 1,
+     "aed_base": 2141978.0
+    },
+    "Deca": {
+     "deals": 2,
+     "aed": 1500000.0,
+     "deals_base": 0,
+     "aed_base": 0.0
+    },
+    "Five": {
+     "deals": 4,
+     "aed": 6617147.0,
+     "deals_base": 0,
+     "aed_base": 0.0
+    },
+    "Triplanet Elite Developements": {
+     "deals": 1,
+     "aed": 1680000.0,
+     "deals_base": 0,
+     "aed_base": 0.0
+    },
+    "RKM Durar Properties": {
+     "deals": 1,
+     "aed": 1510000.0,
+     "deals_base": 0,
+     "aed_base": 0.0
+    },
+    "IFC Developers": {
+     "deals": 1,
+     "aed": 3250000.0,
+     "deals_base": 0,
+     "aed_base": 0.0
+    },
+    "Prestige Golf Residences": {
+     "deals": 3,
+     "aed": 2484000.0,
+     "deals_base": 0,
+     "aed_base": 0.0
+    },
+    "Swiss Property": {
+     "deals": 1,
+     "aed": 800000.0,
+     "deals_base": 0,
+     "aed_base": 0.0
+    },
+    "AUM 99 Home": {
+     "deals": 0,
+     "aed": 0.0,
+     "deals_base": 1,
+     "aed_base": 879490.0
+    },
+    "SKY ONE Real Estate": {
+     "deals": 0,
+     "aed": 0.0,
+     "deals_base": 1,
+     "aed_base": 1000000.0
+    },
+    "Mirha Homes": {
+     "deals": 0,
+     "aed": 0.0,
+     "deals_base": 3,
+     "aed_base": 2325000.0
+    },
+    "DAR Al Karama Real Estate": {
+     "deals": 0,
+     "aed": 0.0,
+     "deals_base": 1,
+     "aed_base": 570000.0
+    },
+    "Scope Investment Dubai Branch": {
+     "deals": 0,
+     "aed": 0.0,
+     "deals_base": 1,
+     "aed_base": 5150000.0
+    },
+    "Sheffield Real Estat.l .l .c": {
+     "deals": 0,
+     "aed": 0.0,
+     "deals_base": 1,
+     "aed_base": 570000.0
+    },
+    "Mirfa IBC": {
+     "deals": 0,
+     "aed": 0.0,
+     "deals_base": 2,
+     "aed_base": 5525000.0
+    },
+    "Purvanchal Real Estate Developers": {
+     "deals": 0,
+     "aed": 0.0,
+     "deals_base": 1,
+     "aed_base": 2063350.0
+    },
+    "BLG": {
+     "deals": 0,
+     "aed": 0.0,
+     "deals_base": 1,
+     "aed_base": 1335828.0
+    },
+    "Mirfa Harmony": {
+     "deals": 0,
+     "aed": 0.0,
+     "deals_base": 1,
+     "aed_base": 1054990.0
+    },
+    "Uniestate Properties": {
+     "deals": 1,
+     "aed": 550000.0,
+     "deals_base": 0,
+     "aed_base": 0.0
+    },
+    "Mars Star": {
+     "deals": 2,
+     "aed": 1800500.0,
+     "deals_base": 0,
+     "aed_base": 0.0
+    },
+    "Maximus International F.Z.C": {
+     "deals": 1,
+     "aed": 2650000.0,
+     "deals_base": 0,
+     "aed_base": 0.0
+    },
+    "C Fourteen": {
+     "deals": 3,
+     "aed": 7141333.0,
+     "deals_base": 0,
+     "aed_base": 0.0
+    },
+    "KHK Realestate": {
+     "deals": 2,
+     "aed": 1700000.0,
+     "deals_base": 0,
+     "aed_base": 0.0
+    },
+    "77 Shades of Green Realestate": {
+     "deals": 1,
+     "aed": 1200000.0,
+     "deals_base": 0,
+     "aed_base": 0.0
+    },
+    "The Eugene Real Estate": {
+     "deals": 1,
+     "aed": 3150000.0,
+     "deals_base": 0,
+     "aed_base": 0.0
+    },
+    "R.k.m. Real Estate": {
+     "deals": 2,
+     "aed": 4400000.0,
+     "deals_base": 0,
+     "aed_base": 0.0
+    },
+    "Crescent 17": {
+     "deals": 1,
+     "aed": 40000000.0,
+     "deals_base": 0,
+     "aed_base": 0.0
+    },
+    "Palmridge": {
+     "deals": 1,
+     "aed": 1144000.0,
      "deals_base": 0,
      "aed_base": 0.0
     },
@@ -4244,59 +4820,167 @@
      "deals_base": 1,
      "aed_base": 1000000.0
     },
-    "AUM": {
-     "deals": 0,
-     "aed": 0.0,
-     "deals_base": 2,
-     "aed_base": 2005271.15
-    },
-    "Royal Dunes": {
-     "deals": 0,
-     "aed": 0.0,
-     "deals_base": 1,
-     "aed_base": 2100000.0
-    },
-    "PG Properties Dmcc": {
-     "deals": 0,
-     "aed": 0.0,
-     "deals_base": 1,
-     "aed_base": 1255000.0
-    },
-    "Bonyan International Investment Group Holding": {
-     "deals": 0,
-     "aed": 0.0,
-     "deals_base": 3,
-     "aed_base": 2145000.0
-    },
     "Main Realty Real Estate": {
      "deals": 0,
      "aed": 0.0,
      "deals_base": 3,
      "aed_base": 6226109.7
     },
-    "Mirha Homes": {
+    "ETA Star Property Developers": {
+     "deals": 0,
+     "aed": 0.0,
+     "deals_base": 1,
+     "aed_base": 615000.0
+    },
+    "Allana Feroz Abdul Razak & Allana Shiraz Abdul Razak": {
+     "deals": 0,
+     "aed": 0.0,
+     "deals_base": 1,
+     "aed_base": 1700000.0
+    },
+    "Dyar Amwaj": {
+     "deals": 0,
+     "aed": 0.0,
+     "deals_base": 1,
+     "aed_base": 1748272.32
+    },
+    "Dalmore": {
      "deals": 0,
      "aed": 0.0,
      "deals_base": 3,
-     "aed_base": 2325000.0
+     "aed_base": 4563000.0
     },
-    "Reef Real Estate Investment": {
-     "deals": 0,
-     "aed": 0.0,
-     "deals_base": 2,
-     "aed_base": 2100123.0
-    },
-    "Sunrise Properties": {
+    "Centurion Capital ONE Properties": {
      "deals": 0,
      "aed": 0.0,
      "deals_base": 1,
-     "aed_base": 33700000.0
+     "aed_base": 5013000.0
     },
-    "Expo City Al Waha Residences": {
+    "Triveni Builders & Promoters": {
      "deals": 0,
      "aed": 0.0,
      "deals_base": 1,
-     "aed_base": 2003000.0
+     "aed_base": 790000.0
+    },
+    "Barco Properties": {
+     "deals": 0,
+     "aed": 0.0,
+     "deals_base": 1,
+     "aed_base": 1000000.0
+    },
+    "Diamond Star": {
+     "deals": 1,
+     "aed": 385000.0,
+     "deals_base": 0,
+     "aed_base": 0.0
+    },
+    "Dubai Land Residences": {
+     "deals": 1,
+     "aed": 4999000.0,
+     "deals_base": 0,
+     "aed_base": 0.0
+    },
+    "Casa Vista": {
+     "deals": 1,
+     "aed": 2203033.14,
+     "deals_base": 0,
+     "aed_base": 0.0
+    },
+    "Swank": {
+     "deals": 1,
+     "aed": 12500000.0,
+     "deals_base": 0,
+     "aed_base": 0.0
+    },
+    "LIV Island": {
+     "deals": 1,
+     "aed": 2399548.0,
+     "deals_base": 0,
+     "aed_base": 0.0
+    },
+    "Eminent FZ": {
+     "deals": 1,
+     "aed": 1761130.0,
+     "deals_base": 0,
+     "aed_base": 0.0
+    },
+    "Rose Homes Investment": {
+     "deals": 2,
+     "aed": 4120000.0,
+     "deals_base": 0,
+     "aed_base": 0.0
+    },
+    "MBL Dmcc": {
+     "deals": 2,
+     "aed": 2865000.0,
+     "deals_base": 0,
+     "aed_base": 0.0
+    },
+    "Al Helal Al Zahaby": {
+     "deals": 1,
+     "aed": 1150000.0,
+     "deals_base": 0,
+     "aed_base": 0.0
+    },
+    "Pure Bliss": {
+     "deals": 1,
+     "aed": 1211163.0,
+     "deals_base": 0,
+     "aed_base": 0.0
+    },
+    "Galaxy SKY": {
+     "deals": 1,
+     "aed": 2050000.0,
+     "deals_base": 0,
+     "aed_base": 0.0
+    },
+    "Deniz Properties": {
+     "deals": 1,
+     "aed": 1381999.0,
+     "deals_base": 0,
+     "aed_base": 0.0
+    },
+    "Enaam Properties": {
+     "deals": 15,
+     "aed": 19301000.0,
+     "deals_base": 0,
+     "aed_base": 0.0
+    },
+    "DAR Al Aiham Properties": {
+     "deals": 1,
+     "aed": 1400000.0,
+     "deals_base": 0,
+     "aed_base": 0.0
+    },
+    "Dubai Waterfront": {
+     "deals": 1,
+     "aed": 1530000.0,
+     "deals_base": 0,
+     "aed_base": 0.0
+    },
+    "Bolton FZ": {
+     "deals": 1,
+     "aed": 1370000.0,
+     "deals_base": 0,
+     "aed_base": 0.0
+    },
+    "Empire": {
+     "deals": 0,
+     "aed": 0.0,
+     "deals_base": 1,
+     "aed_base": 1177208.0
+    },
+    "Tharwaa Escan Investments": {
+     "deals": 0,
+     "aed": 0.0,
+     "deals_base": 1,
+     "aed_base": 2000000.0
+    },
+    "Fortune 5 Property": {
+     "deals": 0,
+     "aed": 0.0,
+     "deals_base": 1,
+     "aed_base": 1500000.0
     },
     "Avelon": {
      "deals": 0,
@@ -4322,209 +5006,17 @@
      "deals_base": 1,
      "aed_base": 1782000.0
     },
-    "Al Tajir Real Estate": {
-     "deals": 0,
-     "aed": 0.0,
-     "deals_base": 1,
-     "aed_base": 790000.0
-    },
-    "Korek Real Estate Developers": {
-     "deals": 0,
-     "aed": 0.0,
-     "deals_base": 1,
-     "aed_base": 1000000.0
-    },
-    "DAR Al Karama Real Estate": {
-     "deals": 0,
-     "aed": 0.0,
-     "deals_base": 1,
-     "aed_base": 570000.0
-    },
-    "MARINA LIV Br of MARINA 2 GROUP DUBAI BRANCH": {
-     "deals": 0,
-     "aed": 0.0,
-     "deals_base": 1,
-     "aed_base": 2000000.0
-    },
-    "Scope Investment Dubai Branch": {
-     "deals": 0,
-     "aed": 0.0,
-     "deals_base": 1,
-     "aed_base": 5150000.0
-    },
-    "Varnada": {
-     "deals": 0,
-     "aed": 0.0,
-     "deals_base": 1,
-     "aed_base": 1000000.0
-    },
-    "Forum": {
-     "deals": 0,
-     "aed": 0.0,
-     "deals_base": 1,
-     "aed_base": 2550000.0
-    },
-    "HMA Exec .": {
-     "deals": 0,
-     "aed": 0.0,
-     "deals_base": 1,
-     "aed_base": 700000.0
-    },
-    "ETA Star Property Developers": {
-     "deals": 0,
-     "aed": 0.0,
-     "deals_base": 1,
-     "aed_base": 615000.0
-    },
-    "BAM Eskan": {
-     "deals": 0,
-     "aed": 0.0,
-     "deals_base": 3,
-     "aed_base": 3245959.33
-    },
-    "AUM 99 Home": {
-     "deals": 0,
-     "aed": 0.0,
-     "deals_base": 1,
-     "aed_base": 879490.0
-    },
-    "IGO FZ": {
-     "deals": 0,
-     "aed": 0.0,
-     "deals_base": 2,
-     "aed_base": 2850000.0
-    },
-    "Lootah": {
-     "deals": 0,
-     "aed": 0.0,
-     "deals_base": 1,
-     "aed_base": 840000.0
-    },
-    "Empire": {
-     "deals": 0,
-     "aed": 0.0,
-     "deals_base": 1,
-     "aed_base": 1177208.0
-    },
-    "The Palm Vacation Club": {
-     "deals": 0,
-     "aed": 0.0,
-     "deals_base": 7,
-     "aed_base": 21314197.0
-    },
-    "Tharwaa Escan Investments": {
-     "deals": 0,
-     "aed": 0.0,
-     "deals_base": 1,
-     "aed_base": 2000000.0
-    },
-    "Emirates PV Dubai": {
-     "deals": 0,
-     "aed": 0.0,
-     "deals_base": 1,
-     "aed_base": 10400000.0
-    },
-    "H&H": {
-     "deals": 0,
-     "aed": 0.0,
-     "deals_base": 7,
-     "aed_base": 70044155.36000001
-    },
-    "SKY ONE Real Estate": {
-     "deals": 0,
-     "aed": 0.0,
-     "deals_base": 1,
-     "aed_base": 1000000.0
-    },
-    "Fortune 5 Property": {
-     "deals": 0,
-     "aed": 0.0,
-     "deals_base": 1,
-     "aed_base": 1500000.0
-    },
     "Aurora SPV 2": {
      "deals": 0,
      "aed": 0.0,
      "deals_base": 3,
      "aed_base": 9876920.0
     },
-    "Myra Real Estate Deveiopment": {
-     "deals": 0,
-     "aed": 0.0,
-     "deals_base": 1,
-     "aed_base": 825000.0
-    },
-    "Irth Urban": {
-     "deals": 0,
-     "aed": 0.0,
-     "deals_base": 1,
-     "aed_base": 3361127.0
-    },
-    "Sheffield Real Estat.l .l .c": {
-     "deals": 0,
-     "aed": 0.0,
-     "deals_base": 1,
-     "aed_base": 570000.0
-    },
-    "Falconcity of Wonders": {
-     "deals": 0,
-     "aed": 0.0,
-     "deals_base": 2,
-     "aed_base": 14480000.0
-    },
-    "Allana Feroz Abdul Razak & Allana Shiraz Abdul Razak": {
-     "deals": 0,
-     "aed": 0.0,
-     "deals_base": 1,
-     "aed_base": 1700000.0
-    },
-    "Mirfa IBC": {
-     "deals": 0,
-     "aed": 0.0,
-     "deals_base": 2,
-     "aed_base": 5525000.0
-    },
-    "Dyar Amwaj": {
-     "deals": 0,
-     "aed": 0.0,
-     "deals_base": 1,
-     "aed_base": 1748272.32
-    },
     "Sunny Beach Properties O.f": {
      "deals": 0,
      "aed": 0.0,
      "deals_base": 2,
      "aed_base": 8145668.0
-    },
-    "Condor": {
-     "deals": 0,
-     "aed": 0.0,
-     "deals_base": 1,
-     "aed_base": 1200000.0
-    },
-    "Wellington Ocean": {
-     "deals": 0,
-     "aed": 0.0,
-     "deals_base": 1,
-     "aed_base": 2102298.0
-    },
-    "Madison Holding": {
-     "deals": 0,
-     "aed": 0.0,
-     "deals_base": 1,
-     "aed_base": 1140000.0
-    },
-    "Dalmore": {
-     "deals": 0,
-     "aed": 0.0,
-     "deals_base": 3,
-     "aed_base": 4563000.0
-    },
-    "Centurion Capital ONE Properties": {
-     "deals": 0,
-     "aed": 0.0,
-     "deals_base": 1,
-     "aed_base": 5013000.0
     },
     "Eden Hills": {
      "deals": 0,
@@ -4538,83 +5030,17 @@
      "deals_base": 1,
      "aed_base": 2120000.0
     },
-    "Althuraya": {
-     "deals": 0,
-     "aed": 0.0,
-     "deals_base": 1,
-     "aed_base": 1175000.0
-    },
-    "Ghaff Land": {
-     "deals": 0,
-     "aed": 0.0,
-     "deals_base": 1,
-     "aed_base": 953510.0
-    },
-    "Aqua Properties FZ": {
-     "deals": 0,
-     "aed": 0.0,
-     "deals_base": 1,
-     "aed_base": 958888.0
-    },
-    "Purvanchal Real Estate Developers": {
-     "deals": 0,
-     "aed": 0.0,
-     "deals_base": 1,
-     "aed_base": 2063350.0
-    },
-    "BLG": {
-     "deals": 0,
-     "aed": 0.0,
-     "deals_base": 1,
-     "aed_base": 1335828.0
-    },
-    "Expo City Valley Apartments": {
-     "deals": 0,
-     "aed": 0.0,
-     "deals_base": 6,
-     "aed_base": 15108000.0
-    },
     "Diamond Developers": {
      "deals": 0,
      "aed": 0.0,
      "deals_base": 1,
      "aed_base": 849312.0
     },
-    "Triveni Builders & Promoters": {
-     "deals": 0,
-     "aed": 0.0,
-     "deals_base": 1,
-     "aed_base": 790000.0
-    },
-    "Consolidated Urban .": {
-     "deals": 0,
-     "aed": 0.0,
-     "deals_base": 1,
-     "aed_base": 308000.0
-    },
     "P C I Real Estate Developers": {
      "deals": 0,
      "aed": 0.0,
      "deals_base": 1,
      "aed_base": 1200000.0
-    },
-    "Tarrad": {
-     "deals": 0,
-     "aed": 0.0,
-     "deals_base": 3,
-     "aed_base": 1938288.0
-    },
-    "Realty Capital Middle East FZ": {
-     "deals": 0,
-     "aed": 0.0,
-     "deals_base": 1,
-     "aed_base": 2141978.0
-    },
-    "Mirfa Harmony": {
-     "deals": 0,
-     "aed": 0.0,
-     "deals_base": 1,
-     "aed_base": 1054990.0
     },
     "Andi": {
      "deals": 0,
@@ -4628,189 +5054,9 @@
      "deals_base": 1,
      "aed_base": 1550000.0
     },
-    "Barco Properties": {
-     "deals": 0,
-     "aed": 0.0,
-     "deals_base": 1,
-     "aed_base": 1000000.0
-    },
-    "Diamond Star": {
-     "deals": 1,
-     "aed": 385000.0,
-     "deals_base": 0,
-     "aed_base": 0.0
-    },
-    "Barari Three": {
-     "deals": 1,
-     "aed": 5947575.0,
-     "deals_base": 0,
-     "aed_base": 0.0
-    },
-    "Dubai Land Residences": {
-     "deals": 1,
-     "aed": 4999000.0,
-     "deals_base": 0,
-     "aed_base": 0.0
-    },
-    "Uniestate Properties": {
-     "deals": 1,
-     "aed": 550000.0,
-     "deals_base": 0,
-     "aed_base": 0.0
-    },
-    "Al Falak Residence": {
-     "deals": 1,
-     "aed": 570000.0,
-     "deals_base": 0,
-     "aed_base": 0.0
-    },
-    "Deca": {
-     "deals": 2,
-     "aed": 1500000.0,
-     "deals_base": 0,
-     "aed_base": 0.0
-    },
-    "Alfahad Holding Real Estates Inviestments PSC Dubai Branch": {
-     "deals": 1,
-     "aed": 850000.0,
-     "deals_base": 0,
-     "aed_base": 0.0
-    },
-    "Fatima International FZC": {
-     "deals": 1,
-     "aed": 1525000.0,
-     "deals_base": 0,
-     "aed_base": 0.0
-    },
-    "Casa Vista": {
-     "deals": 1,
-     "aed": 2203033.14,
-     "deals_base": 0,
-     "aed_base": 0.0
-    },
-    "Gutti": {
-     "deals": 2,
-     "aed": 3958115.0,
-     "deals_base": 0,
-     "aed_base": 0.0
-    },
-    "Five": {
-     "deals": 4,
-     "aed": 6617147.0,
-     "deals_base": 0,
-     "aed_base": 0.0
-    },
-    "Alyakka Developers": {
-     "deals": 2,
-     "aed": 3689964.0,
-     "deals_base": 0,
-     "aed_base": 0.0
-    },
-    "Zenith": {
-     "deals": 1,
-     "aed": 1030000.0,
-     "deals_base": 0,
-     "aed_base": 0.0
-    },
-    "hamid PROPERTIES": {
-     "deals": 1,
-     "aed": 2100000.0,
-     "deals_base": 0,
-     "aed_base": 0.0
-    },
-    "Ginco Properties": {
-     "deals": 1,
-     "aed": 1360000.0,
-     "deals_base": 0,
-     "aed_base": 0.0
-    },
-    "Balqis Residence": {
-     "deals": 1,
-     "aed": 4750000.0,
-     "deals_base": 0,
-     "aed_base": 0.0
-    },
-    "Swank": {
-     "deals": 1,
-     "aed": 12500000.0,
-     "deals_base": 0,
-     "aed_base": 0.0
-    },
-    "LIV Island": {
-     "deals": 1,
-     "aed": 2399548.0,
-     "deals_base": 0,
-     "aed_base": 0.0
-    },
-    "Dubai Multi Commodities Center": {
-     "deals": 4,
-     "aed": 9400000.0,
-     "deals_base": 0,
-     "aed_base": 0.0
-    },
-    "Mars Star": {
-     "deals": 2,
-     "aed": 1800500.0,
-     "deals_base": 0,
-     "aed_base": 0.0
-    },
-    "Mars Estates": {
-     "deals": 2,
-     "aed": 980000.0,
-     "deals_base": 0,
-     "aed_base": 0.0
-    },
-    "Jumeirah Park": {
-     "deals": 2,
-     "aed": 20150000.0,
-     "deals_base": 0,
-     "aed_base": 0.0
-    },
     "Zaya": {
      "deals": 5,
      "aed": 22472841.520000003,
-     "deals_base": 0,
-     "aed_base": 0.0
-    },
-    "Omniyat": {
-     "deals": 2,
-     "aed": 23397705.4,
-     "deals_base": 0,
-     "aed_base": 0.0
-    },
-    "Eminent FZ": {
-     "deals": 1,
-     "aed": 1761130.0,
-     "deals_base": 0,
-     "aed_base": 0.0
-    },
-    "Amaal Emirates": {
-     "deals": 1,
-     "aed": 1578944.0,
-     "deals_base": 0,
-     "aed_base": 0.0
-    },
-    "Rose Homes Investment": {
-     "deals": 2,
-     "aed": 4120000.0,
-     "deals_base": 0,
-     "aed_base": 0.0
-    },
-    "MBL Dmcc": {
-     "deals": 2,
-     "aed": 2865000.0,
-     "deals_base": 0,
-     "aed_base": 0.0
-    },
-    "Maximus International F.Z.C": {
-     "deals": 1,
-     "aed": 2650000.0,
-     "deals_base": 0,
-     "aed_base": 0.0
-    },
-    "C Fourteen": {
-     "deals": 3,
-     "aed": 7141333.0,
      "deals_base": 0,
      "aed_base": 0.0
     },
@@ -4820,75 +5066,9 @@
      "deals_base": 0,
      "aed_base": 0.0
     },
-    "Al Khail Heights": {
-     "deals": 3,
-     "aed": 2960000.0,
-     "deals_base": 0,
-     "aed_base": 0.0
-    },
-    "Rani International": {
-     "deals": 1,
-     "aed": 7000000.0,
-     "deals_base": 0,
-     "aed_base": 0.0
-    },
-    "Pacific Ventures": {
-     "deals": 1,
-     "aed": 1000000.0,
-     "deals_base": 0,
-     "aed_base": 0.0
-    },
-    "Al Helal Al Zahaby": {
-     "deals": 1,
-     "aed": 1150000.0,
-     "deals_base": 0,
-     "aed_base": 0.0
-    },
-    "Global Group International": {
-     "deals": 1,
-     "aed": 1400000.0,
-     "deals_base": 0,
-     "aed_base": 0.0
-    },
-    "Grovy Homes": {
-     "deals": 1,
-     "aed": 900000.0,
-     "deals_base": 0,
-     "aed_base": 0.0
-    },
-    "Pure Bliss": {
-     "deals": 1,
-     "aed": 1211163.0,
-     "deals_base": 0,
-     "aed_base": 0.0
-    },
-    "Crestarc Developers": {
-     "deals": 6,
-     "aed": 31975968.0,
-     "deals_base": 0,
-     "aed_base": 0.0
-    },
-    "Suncrest Hills Property": {
-     "deals": 2,
-     "aed": 1406678.0,
-     "deals_base": 0,
-     "aed_base": 0.0
-    },
     "Cobia": {
      "deals": 2,
      "aed": 8042000.0,
-     "deals_base": 0,
-     "aed_base": 0.0
-    },
-    "ME DO RE Properties DMCC": {
-     "deals": 2,
-     "aed": 3875000.0,
-     "deals_base": 0,
-     "aed_base": 0.0
-    },
-    "Ahad": {
-     "deals": 1,
-     "aed": 3000000.0,
      "deals_base": 0,
      "aed_base": 0.0
     },
@@ -4898,63 +5078,9 @@
      "deals_base": 0,
      "aed_base": 0.0
     },
-    "SP International Property Developers": {
-     "deals": 1,
-     "aed": 4350000.0,
-     "deals_base": 0,
-     "aed_base": 0.0
-    },
-    "Valores Property": {
-     "deals": 1,
-     "aed": 1545000.0,
-     "deals_base": 0,
-     "aed_base": 0.0
-    },
-    "Galaxy SKY": {
-     "deals": 1,
-     "aed": 2050000.0,
-     "deals_base": 0,
-     "aed_base": 0.0
-    },
-    "MAG 5 Property": {
-     "deals": 3,
-     "aed": 1432150.0,
-     "deals_base": 0,
-     "aed_base": 0.0
-    },
-    "KHK Realestate": {
-     "deals": 2,
-     "aed": 1700000.0,
-     "deals_base": 0,
-     "aed_base": 0.0
-    },
-    "Deniz Properties": {
-     "deals": 1,
-     "aed": 1381999.0,
-     "deals_base": 0,
-     "aed_base": 0.0
-    },
     "Park Residency": {
      "deals": 1,
      "aed": 524382.24,
-     "deals_base": 0,
-     "aed_base": 0.0
-    },
-    "Enaam Properties": {
-     "deals": 15,
-     "aed": 19301000.0,
-     "deals_base": 0,
-     "aed_base": 0.0
-    },
-    "77 Shades of Green Realestate": {
-     "deals": 1,
-     "aed": 1200000.0,
-     "deals_base": 0,
-     "aed_base": 0.0
-    },
-    "The Eugene Real Estate": {
-     "deals": 1,
-     "aed": 3150000.0,
      "deals_base": 0,
      "aed_base": 0.0
     },
@@ -4964,111 +5090,9 @@
      "deals_base": 0,
      "aed_base": 0.0
     },
-    "DAR Al Aiham Properties": {
-     "deals": 1,
-     "aed": 1400000.0,
-     "deals_base": 0,
-     "aed_base": 0.0
-    },
-    "R.k.m. Real Estate": {
-     "deals": 2,
-     "aed": 4400000.0,
-     "deals_base": 0,
-     "aed_base": 0.0
-    },
-    "Triplanet Elite Developements": {
-     "deals": 1,
-     "aed": 1680000.0,
-     "deals_base": 0,
-     "aed_base": 0.0
-    },
-    "ROZ": {
-     "deals": 1,
-     "aed": 2487158.5,
-     "deals_base": 0,
-     "aed_base": 0.0
-    },
-    "ONE Quantem": {
-     "deals": 1,
-     "aed": 710500.0,
-     "deals_base": 0,
-     "aed_base": 0.0
-    },
-    "Casagrand Gallantee Real Estate": {
-     "deals": 1,
-     "aed": 1950000.0,
-     "deals_base": 0,
-     "aed_base": 0.0
-    },
     "Gulf Developers FZC": {
      "deals": 2,
      "aed": 5900000.0,
-     "deals_base": 0,
-     "aed_base": 0.0
-    },
-    "Dubai Waterfront": {
-     "deals": 1,
-     "aed": 1530000.0,
-     "deals_base": 0,
-     "aed_base": 0.0
-    },
-    "RKM Durar Properties": {
-     "deals": 1,
-     "aed": 1510000.0,
-     "deals_base": 0,
-     "aed_base": 0.0
-    },
-    "Peace Homes Signatures": {
-     "deals": 1,
-     "aed": 1400000.0,
-     "deals_base": 0,
-     "aed_base": 0.0
-    },
-    "IFC Developers": {
-     "deals": 1,
-     "aed": 3250000.0,
-     "deals_base": 0,
-     "aed_base": 0.0
-    },
-    "Mulk Properties": {
-     "deals": 5,
-     "aed": 13833602.5,
-     "deals_base": 0,
-     "aed_base": 0.0
-    },
-    "Bolton FZ": {
-     "deals": 1,
-     "aed": 1370000.0,
-     "deals_base": 0,
-     "aed_base": 0.0
-    },
-    "Prestige Harbour": {
-     "deals": 1,
-     "aed": 1616954.62,
-     "deals_base": 0,
-     "aed_base": 0.0
-    },
-    "Crescent 17": {
-     "deals": 1,
-     "aed": 40000000.0,
-     "deals_base": 0,
-     "aed_base": 0.0
-    },
-    "MBL Royal Dmcc": {
-     "deals": 1,
-     "aed": 4200000.0,
-     "deals_base": 0,
-     "aed_base": 0.0
-    },
-    "Prestige Golf Residences": {
-     "deals": 3,
-     "aed": 2484000.0,
-     "deals_base": 0,
-     "aed_base": 0.0
-    },
-    "Ashton": {
-     "deals": 1,
-     "aed": 1100000.0,
      "deals_base": 0,
      "aed_base": 0.0
     },
@@ -5078,35 +5102,11 @@
      "deals_base": 0,
      "aed_base": 0.0
     },
-    "Swiss Property": {
-     "deals": 1,
-     "aed": 800000.0,
-     "deals_base": 0,
-     "aed_base": 0.0
-    },
-    "Marquis Star": {
-     "deals": 1,
-     "aed": 1552800.0,
-     "deals_base": 0,
-     "aed_base": 0.0
-    },
-    "Palmridge": {
-     "deals": 1,
-     "aed": 1144000.0,
-     "deals_base": 0,
-     "aed_base": 0.0
-    },
-    "Souq Residences": {
-     "deals": 1,
-     "aed": 6450000.0,
-     "deals_base": 0,
-     "aed_base": 0.0
-    },
-    "Zenica Property": {
-     "deals": 1,
-     "aed": 2250000.0,
-     "deals_base": 0,
-     "aed_base": 0.0
+    "BAM Eskan": {
+     "deals": 0,
+     "aed": 0.0,
+     "deals_base": 3,
+     "aed_base": 3245959.33
     }
    },
    "city": {
@@ -5558,24 +5558,6 @@
     "summary": ""
    },
    {
-    "tag": "REUTERS",
-    "text": "Most Gulf bourses retreat, with regional conflict in focus",
-    "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNU84akVoM1V0NVJTa29Vc0lqYk5MUV9YMUs2X2F0dDhnbU81aHhockZWZ25UWjAtR1VOTy11bUd6RERDczJkLU9jYU1xaVJkLWltSll0aDd6TnJZNWdHcjlJUU5XcHM2RUJiQUhwdjBJVUZqTFlwcklycFE1RzFEUVJ4T1JzbXBPTXpIZXZIZ3hxRlZkWS1uNF9tSjh1Rnh2YV9BZ0wxaW8yUlhhX3dpWDRWTk1JM2lfVTJ3S1h5aDRZZ2xRRVVfTXAzbXA?oc=5",
-    "date": "2026-12-22T17:49+04:00",
-    "topic": "region",
-    "summary": "Most Gulf bourses retreat, with regional conflict in focus Reuters"
-   },
-   {
-    "tag": "ZAWYA",
-    "text": "Wasl Group, Emirates to develop housing for 6,000 cabin crew",
-    "source": "Zawya",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNmUzYjdIZ0pXaEJnX05HbWJ5U0h5TWxRQTZ6SmdrVGR0Z3ZUZG4xLUFBQkkwaEx6c3Fldkw3Tk1ndHFSTFJYR3BWUmgyTWVzTTMzVm1ZcDZ6a0N0LV94SUc5YXZ6aHloMmtNQmRqRk96VUJzV0Q3VS1VWVkxejI2bkFETGNaZTFDQVF2ODN1WWp0RHJ0a3RoSEoyaTkwX1NsMmE5ckNRZzNIRWhXaXc?oc=5",
-    "date": "2026-12-22T14:59+04:00",
-    "topic": "property",
-    "summary": "Wasl Group, Emirates to develop housing for 6,000 cabin crew Zawya"
-   },
-   {
     "tag": "FORBES ME",
     "text": "Schneider Electric, Outsight Target Gulf Airport Operations",
     "source": "Forbes Middle East",
@@ -5583,6 +5565,15 @@
     "date": "2026-12-22T14:28+04:00",
     "topic": "travel",
     "summary": "Schneider Electric, Outsight Target Gulf Airport Operations Forbes Middle East"
+   },
+   {
+    "tag": "AL JAZEERA",
+    "text": "Iran to refer UAE to UN Security Council over official's claim on strikes",
+    "source": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/22/iran-to-refer-uae-to-un-security-council-over-officials-claim-on-strikes?traffic_source=rss",
+    "date": "2026-12-22T14:18+04:00",
+    "topic": "region",
+    "summary": "Spokesman for Iran's foreign ministry says Tehran has also formally conveyed its protest to the UAE government."
    },
    {
     "tag": "ME CONSTRUCTION",
@@ -5622,12 +5613,21 @@
    },
    {
     "tag": "MEED",
-    "text": "CCC wins $189m Cairo Citygate villas deal",
+    "text": "Fitch forecasts Gulf rebound as conflict costs lag",
     "source": "MEED",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9Xa0Yxc0hlREM3UjJ5QkQ2aXdXMzg0cHk2ei1LU1pwSTVOQzI0eG15MTVxcUNzVTA0VG9nS1RkVWVSS2lKRlBCLVZRZnJzV1F2bXhjVWxxRVpvX0NxWFRxbXZWbExIdldVU2xtTWVn?oc=5",
-    "date": "2026-12-22T12:29+04:00",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5sTG92NkFialZ1NVJmRTdwc3hzZGVGMDJIa3E4dFFzcGF3WFRkWlVSWTBvMEg3NlJKUTVlZm9CaktBMEtwem9ZYTg5MktQazRWUGpzelZLaFE3NFhNcmxndm5ITXZtTmMwWlU3Um8xWHNwZ05jeFlyV0c0RQ?oc=5",
+    "date": "2026-12-22T08:38+04:00",
     "topic": "projects",
-    "summary": "CCC wins $189m Cairo Citygate villas deal MEED"
+    "summary": "Fitch forecasts Gulf rebound as conflict costs lag MEED"
+   },
+   {
+    "tag": "CBNME",
+    "text": "Three Years of Mammoth Growth: How Dr. (CA) Ankur Aggarwal Built an AED 32 Billion Real Estate Portfolio in the UAE",
+    "source": "Construction Business News ME",
+    "url": "https://www.cbnme.com/news/uae-real-estate-portfolio-ankur-aggarwal/",
+    "date": "2026-12-21T13:18+04:00",
+    "topic": "property",
+    "summary": "From being raised by a single mother in Delhi to leading a UAE real estate enterprise with over 750 professionals, Indian entrepreneur Dr. (CA) Ankur Aggarwal’s journey reflects personal determination, financial discipline, and entrepreneurial ambition. With a Gross Development Value (GDV) exceeding AED 32 billion, a portfolio of 23 projects and over 750 professionals representing […] The post Three Years of Mammoth Growth: How Dr. (CA) Ankur Aggarwal Built an AED 32 Billion Real Estate Portfolio in the UAE appeared first on Construction Business News Middle East ."
    },
    {
     "tag": "GULF BUSINESS",
@@ -5639,15 +5639,6 @@
     "summary": "UAE fuel prices for December 2026 announced Gulf Business"
    },
    {
-    "tag": "REUTERS",
-    "text": "Oil prices jump more than 3% on escalating Middle East attacks",
-    "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWmZZeFBxZ1VIQVVBSk1CLTk4eTVNWnBrRi1oX2JFLU5vYUVpbS12QmxFVHBSTklEcm9haFVjQ0tSa1JhaDNGMEFBUC1rdHdId0otTDJfVzJ1ZlNuNzRucEdCa1B0RHNkWXEzUjBSU0MyOEIyT0pPS2o5Z0ZiQ3F1QmVDSUhpQ0RyenlKV0MzcjIxUmVFYk9nX1BaOVNyREZhemFWNHhYaGF6ZGM?oc=5",
-    "date": "2026-12-22T17:38+04:00",
-    "topic": "oil",
-    "summary": "Oil prices jump more than 3% on escalating Middle East attacks Reuters"
-   },
-   {
     "tag": "THE NATIONAL",
     "text": "New UAE company regulations to offer 'significant' simplification for businesses",
     "source": "The National",
@@ -5655,87 +5646,6 @@
     "date": "2026-12-22T17:23+04:00",
     "topic": "economy",
     "summary": ""
-   },
-   {
-    "tag": "REUTERS",
-    "text": "Oil tanker hit in Iraqi port, officials say no major damage or reported injuries",
-    "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNOXRLdG1vaUM0NEpjT29ZZ1dyV0RXZFJLdkdrU3h6ODNpTFJOZzVlc3d2cDd5c2NaLWY3Y05TOTNhWVJGT3Z5dHFGdlRyWlNhTUtsdmctYlhNcVNqMnJMLWFfaV93alp2VDFZdHJSVWF3YVREWjJwb3BZVkU1cHl4T0haZUJpQ0I0blAzU2dPdEFLcTloX2dlbmhwY2JDLXJIRWZDaW5aN3Yzc3pCaFRYVjg5TU5nSFBtV19CX2doc1VGTFhWaEJPVkVFZ2xmQQ?oc=5",
-    "date": "2026-12-22T15:38+04:00",
-    "topic": "shipping",
-    "summary": "Oil tanker hit in Iraqi port, officials say no major damage or reported injuries Reuters"
-   },
-   {
-    "tag": "AL JAZEERA",
-    "text": "Kuwait condemns Iran attacks after IRGC says it hit US Patriot missile site",
-    "source": "Al Jazeera",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVk9iVEpIS3pCejA2bElsVWF6LUpzVU1xdkF6QnBkV0NsWG9tT09Ca2dKS1dQcHJQc2RTTlY5OGU0b190dGhzSHd4cGMzUlNwUEYycGpHMlBSZldnRDNvczFIZjhwd1hKSzBlbTlfb2JQQnFjOHJrSkN3aUpFZE9jeS1zNUthdHpzeXIzMVNnTUgxUmlHZ3duVlVOazNFU2JwTS1IVkphWjdfSFJs0gGyAUFVX3lxTE84MUNtZzlxckN6al9DYXNGVDBOempEaWJUcGlaSGF2SGJEelh4YzNaWWUycUc2NkY2Z2lnTHR1dlVyZm5NSXNNWnpJUlI5b2ZFQXQzNjhJUVZzMjlpLW1DZHRDd21mbFF1WEJ5OFExSkd1V2ljQVlabkZzaXJPYmt4Vm5uSkFIdGlhM3RCV1Q2RFo3Y2t6a0VDVlZpb081LW1mUWhTLUY3ZlExOTRxWVpHVGc?oc=5",
-    "date": "2026-12-22T15:21+04:00",
-    "topic": "region",
-    "summary": "Kuwait condemns Iran attacks after IRGC says it hit US Patriot missile site Al Jazeera"
-   },
-   {
-    "tag": "GULF BUSINESS",
-    "text": "From market expansion to localisation: Inside Cinfa's Middle East growth strategy",
-    "source": "Gulf Business",
-    "url": "https://gulfbusiness.com/en/2026/brand-view/from-market-expansion-to-localisation-inside-cinfas-middle-east-growth-strategy/",
-    "date": "2026-12-22T14:41+04:00",
-    "topic": "projects",
-    "summary": "Cinfa’s chief international officer Franc Vives Ribera outlines the company’s plans to establish the UAE as its first pharmaceutical localisation hub outside Spain"
-   },
-   {
-    "tag": "ZAWYA",
-    "text": "Nolte FZE surpasses 7,500 deliveries across AMEA in 2026, eyes further growth in UAE real estate sector",
-    "source": "Zawya",
-    "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOOEdEOFllUVFBeWg5RFIzOVZRdVhhN0VfUlVjSVBTYTdiYTJDNU9pZGVDd1lMNlRYQTVZQlNPQzhYR2FGUW9xUmJBTnV1RW1rOWpNQWltSzVMLUFaLVpKRWFZa3lIWlFyWUp1aVlpbkZzV0lBTHViT2J2ZUM2dzA1OUF1WXZndE1BZFd5Mm0wUWFYbzBYb3paaGNSMlBBNjdYX2tWRGFmU09tRTI1UjJsdFZyZktaelhRNmNzZUsyZXFROE95X2RTSjJSbW9RZ3N3ZjRGZU5GUy1aM3hKaTJQOGJoOW96eVpkMkJYeE1mRF9aMzd6Vmc?oc=5",
-    "date": "2026-12-22T12:31+04:00",
-    "topic": "property",
-    "summary": "Nolte FZE surpasses 7,500 deliveries across AMEA in 2026, eyes further growth in UAE real estate sector Zawya"
-   },
-   {
-    "tag": "ZAWYA",
-    "text": "Aldar generates over $1.36bln in sales at launch of The Grounds in Dubai",
-    "source": "Zawya",
-    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNa0YyNmV5Y1ZKYzI4eGpURUNXTGhycGNHdUFyUEhfV3VpZjBDNTZFRWFaRm5td1dMc21PX1p6Q25YWEx5SGFpUFZYUWpnVm03akt2Qkg4UzhhcGRWSmtEel9tbk5JR2xnc0NzMXB2dGhjYm9tX1RDUWJlVm5LUm9hOXRnaF94Z3F5Z1Q4a2hNanNPbEo4bkhBb1ZZVVFja1FuN1JhVVh3ZHcwMUZEQVdXcUYyeUxwUmN5emN3Z2tlbjZ2X0cw?oc=5",
-    "date": "2026-12-22T12:01+04:00",
-    "topic": "property",
-    "summary": "Aldar generates over $1.36bln in sales at launch of The Grounds in Dubai Zawya"
-   },
-   {
-    "tag": "ZAWYA",
-    "text": "Saudi Arabia's Al Kathiri secures $40mln financing for Hyatt Centric Abha hotel",
-    "source": "Zawya",
-    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOS2R3Zy1CSzlISjh5N1hndUxZRGRTSmdGU3dLb2VIdS1KYXRUMGwtN0VfUXlnV3VpbDhrUGtDZFdUZnEwT3NZRlVxOXJ1UjlnUXhnVXRIU3VmTHRVT0dDWVU5YzBwYllGNVJ5N1Rkd2loWWxzOWZUclBZYmtvQ2tEYk40UU1jNk9aUmY1THBkR0tuWFBEeUUzOHhVWHE4cDVBeUJ4d1RlcFVveTVhSGQwdGoxRTFfRXZrR3B4a1FPOTc5aW1CczNUcDJkNGE?oc=5",
-    "date": "2026-12-22T10:59+04:00",
-    "topic": "travel",
-    "summary": "Saudi Arabia’s Al Kathiri secures $40mln financing for Hyatt Centric Abha hotel Zawya"
-   },
-   {
-    "tag": "MEED",
-    "text": "Fitch forecasts Gulf rebound as conflict costs lag",
-    "source": "MEED",
-    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5sTG92NkFialZ1NVJmRTdwc3hzZGVGMDJIa3E4dFFzcGF3WFRkWlVSWTBvMEg3NlJKUTVlZm9CaktBMEtwem9ZYTg5MktQazRWUGpzelZLaFE3NFhNcmxndm5ITXZtTmMwWlU3Um8xWHNwZ05jeFlyV0c0RQ?oc=5",
-    "date": "2026-12-22T08:38+04:00",
-    "topic": "projects",
-    "summary": "Fitch forecasts Gulf rebound as conflict costs lag MEED"
-   },
-   {
-    "tag": "REUTERS",
-    "text": "Gulf stocks mixed as attacks, US rate hike concerns weigh",
-    "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQd3JFNHRNQV9FbWVLUFRFRTRqaXlXbU1PY0FWR1UwODlvWVhNamdYOUpFUXZZeFZmTzZzdEItbnNtQ0tTRjRsSGZnLWFic0VSQnhzZjN3aEtPenU3N1k3bk5GanRENlllX3FrZ0RHcF95dVRJekIxTTdOLXVzN3duVW1ZQU5BTDhUZjlEeHRGM1lmOVhFNUZxV2ZYdU5rcnAtd2hQMjgtY3F5cWdzd0E?oc=5",
-    "date": "2026-12-21T17:25+04:00",
-    "topic": "rates",
-    "summary": "Gulf stocks mixed as attacks, US rate hike concerns weigh Reuters"
-   },
-   {
-    "tag": "ZAWYA",
-    "text": "UAE 2026 in review: Resilient economy adapts to change, opens new avenues for growth",
-    "source": "Zawya",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOc1pFZ0Ezcmk3a2d1amFqMlhpVUJYYVNvdmo2M2VKZ3hxWGZCUWFJY19EYmt2SUo4WERJNXFUamtNLUNhTTFLanc2REpBc3NIUFJFOGtqQ2pHWlNHR0kwQlk3MmVrbUpEdE9Qa3lqSEgtNG5mTnlLUkgwTGlRX29MX3Z3eTJ5amxmeDlDVlZFT2JqMnAweUFHenREWElVMXBrcXVqcDZ1Q1NlN1FDQzZCM1NxamJNd2F4VERObUVzSjA?oc=5",
-    "date": "2026-12-22T15:04+04:00",
-    "topic": "economy",
-    "summary": "UAE 2026 in review: Resilient economy adapts to change, opens new avenues for growth Zawya"
    },
    {
     "tag": "ECONOMIC TIMES",
@@ -5747,13 +5657,13 @@
     "summary": "Rupee logs 5th straight session of loss, slips 39 paise to 92.79 as Brent spikes, firm dollar weighs The Economic Times"
    },
    {
-    "tag": "REUTERS",
-    "text": "Trump, Israel's Eisenkot to meet for first time, with Iran and Gaza on agenda",
-    "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNN2dqRmlUbzh4NGtxTjllM1ZWSV9xc2ZTN0FBVEJCb21BWWo5OGhsNFlRY1BYUjRnb0I4WlQtTEhSQ0hiNkUtZUc3S3hsaE0wbnNoTnRncXQySkt5alcwYzFwaFJpV2FWcEZ2NXBtcGtZMlRrNFdHT0FPcEhVQjZybUU5RGx2YnI0NHFNak8zNnYwVkxqUm1BSVNOeG9aTlB0aXNLdmFfZ1c2STZZVVQ0NkdpT3Q?oc=5",
-    "date": "2026-12-22T14:24+04:00",
-    "topic": "region",
-    "summary": "Trump, Israel's Eisenkot to meet for first time, with Iran and Gaza on agenda Reuters"
+    "tag": "GULF BUSINESS",
+    "text": "From market expansion to localisation: Inside Cinfa's Middle East growth strategy",
+    "source": "Gulf Business",
+    "url": "https://gulfbusiness.com/en/2026/brand-view/from-market-expansion-to-localisation-inside-cinfas-middle-east-growth-strategy/",
+    "date": "2026-12-22T14:41+04:00",
+    "topic": "projects",
+    "summary": "Cinfa’s chief international officer Franc Vives Ribera outlines the company’s plans to establish the UAE as its first pharmaceutical localisation hub outside Spain"
    },
    {
     "tag": "MONEYCONTROL",
@@ -5763,6 +5673,15 @@
     "date": "2026-12-22T14:21+04:00",
     "topic": "shipping",
     "summary": "Another ship attacked near Strait of Hormuz: LNG tanker catches fire after 'unknown projectile'... Moneycontrol.com"
+   },
+   {
+    "tag": "GULF BUSINESS",
+    "text": "IRTH Group and Rove Hotels introduce new property ownership model in Dubai",
+    "source": "Gulf Business",
+    "url": "https://gulfbusiness.com/en/2026/real-estate/irth-group-and-rove-hotels-introduce-new-property-ownership-model-in-dubai/",
+    "date": "2026-12-22T11:46+04:00",
+    "topic": "property",
+    "summary": "The 201-unit residential development introduces three managed ownership pathways, combining hospitality-led operations with flexible property investment options"
    },
    {
     "tag": "THE NATIONAL",
@@ -5783,15 +5702,6 @@
     "summary": "Fit-out, theming & museum specialist ALEC FITOUT has been awarded approximately AED400 million across two significant projects in the UAE in the fourth quarter of 2026, reflecting the core sectors and strategy that will shape the business moving forward. ALEC FITOUT has been awarded the refurbishment scope at an iconic luxury hotel, and has also […] The post ALEC FITOUT Secures AED400 Million in Q4 2026 as Demand for Iconic Hospitality and Entertainment Attractions Holds Strong appeared first on Construction Business News Middle East ."
    },
    {
-    "tag": "CBNME",
-    "text": "Three Years of Mammoth Growth: How Dr. (CA) Ankur Aggarwal Built an AED 32 Billion Real Estate Portfolio in the UAE",
-    "source": "Construction Business News ME",
-    "url": "https://www.cbnme.com/news/uae-real-estate-portfolio-ankur-aggarwal/",
-    "date": "2026-12-21T13:18+04:00",
-    "topic": "property",
-    "summary": "From being raised by a single mother in Delhi to leading a UAE real estate enterprise with over 750 professionals, Indian entrepreneur Dr. (CA) Ankur Aggarwal’s journey reflects personal determination, financial discipline, and entrepreneurial ambition. With a Gross Development Value (GDV) exceeding AED 32 billion, a portfolio of 23 projects and over 750 professionals representing […] The post Three Years of Mammoth Growth: How Dr. (CA) Ankur Aggarwal Built an AED 32 Billion Real Estate Portfolio in the UAE appeared first on Construction Business News Middle East ."
-   },
-   {
     "tag": "ME CONSTRUCTION",
     "text": "Grovy Developers begins superstructure works at RIVO residential project in Dubai",
     "source": "ME Construction News",
@@ -5801,31 +5711,31 @@
     "summary": "The milestone marks the transition from substructure to superstructure construction, with ground floor slab casting now underway"
    },
    {
-    "tag": "MEED",
-    "text": "Dubai tenders Gold Line metro",
-    "source": "MEED",
-    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9EUDdreWlIMGNzY2ltNWdTOExCa1NRNU9mZEJfcG1iRUNpUWNSRVhvUm8xWmRiamgtLV8ycmF2MFRUWUxLTTdGVkJxSG5sVlFOYmRrMEVJOU5rR2RKRURF?oc=5",
-    "date": "2026-12-18T12:59+04:00",
-    "topic": "projects",
-    "summary": "Dubai tenders Gold Line metro MEED"
-   },
-   {
-    "tag": "REUTERS",
-    "text": "Saudi Arabia affirms 'pivotal role' in supporting energy markets and reliability of supplies",
-    "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPWnB5ZXozdTQtR0RPV21obUxhMmxYenZLS3kzZTJWRmlvZFpQRzlEMnZsVTNwQm9JeUwwaHFfOTFVZXBkYWdIRm52VXpTWDB5Zy0yemo3Q1JHVW5hZjR0UDl0aUF0aDZRRG0yNFpqd3lxRWVRemR1enZycUNEMnp5cnBIemUtbGdEeG4xa0NHM1JzdmV2dmlBUURJMndydnN3UVJZNDRET3FwQmM3N2wtZTlpMjk0alNkZUxVRjE0eTB2NnFpY0h3VlFwM2swNE0?oc=5",
-    "date": "2026-12-22T14:48+04:00",
-    "topic": "economy",
-    "summary": "Saudi Arabia affirms 'pivotal role' in supporting energy markets and reliability of supplies Reuters"
-   },
-   {
-    "tag": "AL JAZEERA",
-    "text": "Iran to refer UAE to UN Security Council over official's claim on strikes",
-    "source": "Al Jazeera",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMWVoaTZNTXgyRFdtX1Q2ZjY1clE0Wkl2SmthMWpZdkIxTGV2RU1QRFJSOXV4OE5aYzZnbjhvT3JLZmJ1X2U3bmhlRWUwbFp0NU1FQVNHX09tcml6bUhYZUhSMlFRYXZtQzhrSlNYTTlnMHhQTFJ0eDBxSC1QaUtVNmctUWNWZmR3TDJKbnVDQ1JDTVZOT3pVaDdYTm9fZmZuSkNxZEJ0RThhVnlzUWYxOG1maWHSAboBQVVfeXFMUHdWblpiR21hajMtQzlCU2xNeWM5UTRwMnFYUGUyMmlIVGMyNTAyS3dhRXFXZUQzQ0MzZVM0U2xYS0x6bmxlMUNkZkg4bDdYcnREM1ByMDFhZmc1Mm1LdTBrYWY4YnlHT21GMFpYT2RMNi10ZDk2V2RXS1owOGs3YzR4SVdDV2pjTmsxc0Q4X0M5Y2xkNEdfR1NVTUhrOVNJcWRkQTJudVlzVlZ6T0FldmFIaTYyd2dzVjRR?oc=5",
-    "date": "2026-12-22T14:19+04:00",
+    "tag": "BLOOMBERG",
+    "text": "Goldman, JPMorgan and UBS Deepen UAE Wealth Push Despite War",
+    "source": "Bloomberg.com",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPaXl3NFhMTHA3RjBSc0w1RUFLNUZodVM4TVU0Z0Z4VzVYR2dHdTFsOHFJclNDVTRNQUxnOGQzSEZUbG9DUzJ2b1FCTk1UNjFBSjRVUXJyWFpkZXA1WUN1dlpPb0VrdzhkbjVMYnc4WmJZODVJX0xsT2c3bXZkSy1vUFRpSGZ5MTBqZ0VkWjhLNjZMWG5RMmxXblZIX2tvRHhqOTF5a2VEREJwWkRiamhieklWczBEWUs4U3dodXV0NndpQ2s?oc=5",
+    "date": "2026-12-21T12:20+04:00",
     "topic": "region",
-    "summary": "Iran to refer UAE to UN Security Council over official’s claim on strikes Al Jazeera"
+    "summary": "Goldman, JPMorgan and UBS Deepen UAE Wealth Push Despite War Bloomberg.com"
+   },
+   {
+    "tag": "KHALEEJ TIMES",
+    "text": "UAE residents face higher loan costs as Fed rate hikes loom in January",
+    "source": "Khaleej Times",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQc3NCRHlTZERXVWM3OURFTlNfelhEWlhlNDhVV2ctQnhIUXNzUWRzWlVWbmpVREpyRHp0dmNyTGN5dmtpNS0xY05veFc3T3NDQXRpeW1IQXBXWlBZZTdzR2ktc3dUMzNBb2paRWhWYUotQXRRLU1CaktuVWNKNWhQY3o4c0g0cEg0NWw3TGU2ZTdoMS1ObEJzU2lqc2RSaFZNZUtkZGExaEc5WHpK0gG0AUFVX3lxTE9icEcySUN2OUloc092dW40YU1JeUdobkJkNDk3NUhETmc1eXlVWkg5ajFENW5RaDg2blBlSjJIdXpmRkZPMWIxTmloLVk3RWVBSXYyMFFzM3JGWC1NUmMzdGhCd0xiLWhMRmpfbmxockhmX2pRVzUtRXdLQkVfdk1IdEphVUJxNGZTbkh1QjBMU3NLcVJtNmVvZkk2UHhST3hvNkZ5Zi1jSW9mZHNvQmIzdnVzbw?oc=5",
+    "date": "2026-12-17T16:23+04:00",
+    "topic": "rates",
+    "summary": "UAE residents face higher loan costs as Fed rate hikes loom in January Khaleej Times"
+   },
+   {
+    "tag": "GULF BUSINESS",
+    "text": "US approves possible $12bn defence and satellite package for Saudi Arabia",
+    "source": "Gulf Business",
+    "url": "https://gulfbusiness.com/en/2026/news/us-approves-possible-12bn-defence-and-satellite-package-for-saudi-arabia/",
+    "date": "2026-12-22T14:18+04:00",
+    "topic": "economy",
+    "summary": "Proposed sale covers ballistic missile warning and satellite communications systems as the kingdom faces heightened regional security threats"
    },
    {
     "tag": "AL JAZEERA",
@@ -5837,15 +5747,6 @@
     "summary": "Fighting intensifies around the besieged Yemeni city as UNICEF says 12.2 million children need humanitarian aid."
    },
    {
-    "tag": "GULF BUSINESS",
-    "text": "IRTH Group and Rove Hotels introduce new property ownership model in Dubai",
-    "source": "Gulf Business",
-    "url": "https://gulfbusiness.com/en/2026/real-estate/irth-group-and-rove-hotels-introduce-new-property-ownership-model-in-dubai/",
-    "date": "2026-12-22T11:46+04:00",
-    "topic": "property",
-    "summary": "The 201-unit residential development introduces three managed ownership pathways, combining hospitality-led operations with flexible property investment options"
-   },
-   {
     "tag": "THE NATIONAL",
     "text": "Aldar makes Dh5.5bn in home sales from new Dh30bn Dubai project",
     "source": "The National",
@@ -5853,6 +5754,15 @@
     "date": "2026-12-22T11:37+04:00",
     "topic": "property",
     "summary": ""
+   },
+   {
+    "tag": "KHALEEJ TIMES",
+    "text": "How private wellness is reshaping Dubai's property market",
+    "source": "Khaleej Times",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNT2RtUmVHa2dOekxXc2t6NVNRM0FyclE0Z2h2TTJrckQ5dHViZGZ0M2NoczVJZ1JQU0FfTXdUV1otcnpBOGx5VXdUVXdvWTRVQm9KbDZZWUt5aG42RWp1YnJha2ViUXo1LTlaa3h5ZUptUmZGMHYyaHRqY2puaXlHaU84c3lJcjFwb0pvUlFHSkRVaUxuVVV4MHV0NNIBowFBVV95cUxPWXlkWk4wT0xoU3J2NVVETTVwNndlSzFmUmdqQWFXZmNyV1RDOVhFbG1lSlVQcTBWc3I4QVFkT0ZNRWdoeFF3V2tYcHV2WElTalU2WXN6TjUxYmVVcnlaWTRCWHJGTjIzLUJGT2ZVdzBpZHNNSkJuX0xldF9yMUJsdHNmdC1aeHdDVFZUSXpnbXNNLUNOOGFBOW13STZhQlFqNWxv?oc=5",
+    "date": "2026-12-22T08:30+04:00",
+    "topic": "property",
+    "summary": "How private wellness is reshaping Dubai's property market Khaleej Times"
    },
    {
     "tag": "ARAB NEWS",
@@ -5873,6 +5783,15 @@
     "summary": "Dubai Airport to start moving services to Al Maktoum from next year Time Out Dubai"
    },
    {
+    "tag": "MEED",
+    "text": "Dubai tenders Gold Line metro",
+    "source": "MEED",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9EUDdreWlIMGNzY2ltNWdTOExCa1NRNU9mZEJfcG1iRUNpUWNSRVhvUm8xWmRiamgtLV8ycmF2MFRUWUxLTTdGVkJxSG5sVlFOYmRrMEVJOU5rR2RKRURF?oc=5",
+    "date": "2026-12-18T12:59+04:00",
+    "topic": "projects",
+    "summary": "Dubai tenders Gold Line metro MEED"
+   },
+   {
     "tag": "ME CONSTRUCTION",
     "text": "Royal Development Holding awards contracts for 3 Abu Dhabi projects",
     "source": "ME Construction News",
@@ -5880,6 +5799,60 @@
     "date": "2026-12-17T10:26+04:00",
     "topic": "projects",
     "summary": "The contracts cover Rotana Residences North, Rotana Residences South and Radisson Residences Al Reem Island"
+   },
+   {
+    "tag": "THE NATIONAL",
+    "text": "Abu Dhabi's Adia becomes lead investor in $1bn China-focused fund",
+    "source": "The National",
+    "url": "https://www.thenationalnews.com/business/2026/12/22/abu-dhabis-adia-becomes-lead-investor-in-1bn-china-focused-fund/",
+    "date": "2026-12-22T13:43+04:00",
+    "topic": "economy",
+    "summary": ""
+   },
+   {
+    "tag": "ECONOMIC TIMES",
+    "text": "Oil Price Today (December 22): Brent crude at $90 as traders balance fresh attacks and sharp exports. Wher",
+    "source": "The Economic Times",
+    "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPZU9xbWItRmhmMnFFTTNLSHVFNzJIX1JvYW5yQkVIVEFqdTRPMzAzdjZCX3ZUNmRkVi13MTZUU3lLdUZuTkN6SXFyZm85ZGU3Mnp3dGJyVi0zOWtWLWdXeW9SYlBZX1RvTHlUd0U5Z2lWNmpBd3ZtLWRiLXVaYWR3c1FydVpIX3hPQlg1ZkxGOWt6djlKbi1HQmdrd1N0M0dvdDVWLXJyT1BvVE1QRVVKSF94dDlTc0JqWW5yS1pQVko3TlFvUHNpM1o2ejNoVEF0bmY4MUFXbnA5UXRqYVpSREpfdGExUlhucGtWZnVMN2djSzhkTVJXaEV0djZBeDMxMjVyZmNqYnlVLWVGOFZyOUNscXJERGMyVktkb3dLS0hkaHFRVUHSAasCQVVfeXFMUFFQcDJfWWNUbjlDV1pnTXhQc1czZ3BrNXBScUJmOFA1TjlVMHZFSmlFeUJLYnNUV0p0M205WWlUbU9RN2hxTlJJV25xUnFuQVUyZlRwZ2plSFFKYzg1emJpT0Jnd1NuYXNXVW5MUEVMVmJVRHZHOUdkUFh0M0VJY2tucmhxamkyUENsSzZoSFN1YkZwZjNYLWRqU2V5akh3YWFheXdhY3JpSE9UMFZYdlFtei1VY1RyS3NMWEtWQ2o2Q0ZmVGdxOE1idF95TE5uOXgyMDNvSnc2d1AzNFZua1hmemlDaF9aNmFVQ05iVFVfbXVHNjlGTmxOTTVnZUk3bkdHWWtoTzQ1NVNpbXhIaHdwN0dFTW5DQ2VFdk44UEVCRGtSSUVPZTRqNm8?oc=5",
+    "date": "2026-12-22T06:28+04:00",
+    "topic": "oil",
+    "summary": "Oil Price Today (December 22): Brent crude at $90 as traders balance fresh attacks and sharp exports. Wher The Economic Times"
+   },
+   {
+    "tag": "ARABIAN BUSINESS",
+    "text": "Emirates to build 6 residential towers for cabin crew in Dubai",
+    "source": "Arabian Business",
+    "url": "https://www.arabianbusiness.com/real-estate/emirates-to-build-6-residential-towers-for-cabin-crew-in-dubai",
+    "date": "2026-12-22T05:48+04:00",
+    "topic": "property",
+    "summary": "Emirates Group has announced it will deliver new homes for around 6,000 cabin crew by the end of 2029. The strategic partnership with Wasl Group will see the construction of a six-tower development on ..."
+   },
+   {
+    "tag": "ECONOMIC TIMES",
+    "text": "Building ship muscle to fortify energy security: IOC plans VLCC, VLGC buys after Hormuz crisis",
+    "source": "The Economic Times",
+    "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNT1NUbDhHUXI2RS0wT0k4eDkzc2dRa0FNTW42WnVpWlA0ZG5ITlN3Vk11MllDQ1h4MGQzVWN2M3ZtbUhLYldMVzNNaVRNTm8zWGhqSkRlTFhUUmM1d3R2cVVvSWlIcVljcGZaUkVlSTRTd0JfUFVVRU5LeXpfWEptclJ4SzNlT3BDYnFDZHN0LW1PcFM0SHZaQ0NMUm9oNV9RTHpWUkxtX084QlBQR0dZLThPZ2JVOXJpMWl4blNScVZYRHp6VDI2LWQwUlA2QkRGQ1NQMWVpcy1KTGJKU2EyV3ZQWnVwSWhOLWF6VVhwN3kyS0laRmtZMkE4YXJzb1XSAYQCQVVfeXFMTTNUOFg2SUJibmZmTlhBLUo2VHhXVUY5MURZQmlkNVJEcVdaRDBkZS1tcDdTQ0xSd0V0T2xfMFZnQVRRSXNPYWxFUWhPUXAxMXlMRTBFRjNkSUpIQmYtOWRpclpxbDFfVjFBTGplMVlXbkZLTzlQSXdDd1QtVGJmcWw1MG80Rm9nT1hOb2hiMTU3S00xcnd6bE56ZldoM1pObXdfWW9rbFlqbW9UTEs2cGVtckRZNVJPR2tiYUdLeUljNHpETzJyamQtVnJ3c3VCeWFjcWNySnBjMXIxUHZ4WGhoemNId1lHUnR3ZWhvelVHUHp6YjI3TzEtX3BGbEtzd2FEVXY?oc=5",
+    "date": "2026-12-22T04:30+04:00",
+    "topic": "shipping",
+    "summary": "Building ship muscle to fortify energy security: IOC plans VLCC, VLGC buys after Hormuz crisis The Economic Times"
+   },
+   {
+    "tag": "WAM",
+    "text": "Aldar generates AED5.5 billion in sales at launch of The Grounds in Dubai",
+    "source": "Emirates News Agency",
+    "url": "https://www.msn.com/en-ae/news/other/aldar-generates-aed5-5-billion-in-sales-at-launch-of-the-grounds-in-dubai/ar-AA2k61SU",
+    "date": "2026-12-22T03:06+04:00",
+    "topic": "property",
+    "summary": "ABU DHABI, 22nd December, 2026 (WAM) -- Aldar announced today it has sold 1,575 homes during the launch of The Grounds, Dubai’s first vitality-focused community, generating AED5.5 billion in ..."
+   },
+   {
+    "tag": "THE NATIONAL",
+    "text": "Mubadala Energy makes final investment decision on Indonesian gas project",
+    "source": "The National",
+    "url": "https://www.thenationalnews.com/business/energy/2026/12/21/mubadala-energy-makes-final-investment-decision-on-indonesian-gas-project/",
+    "date": "2026-12-21T09:31+04:00",
+    "topic": "projects",
+    "summary": ""
    },
    {
     "tag": "BIG PROJECT ME",
@@ -5891,22 +5864,49 @@
     "summary": "The investment includes approximately US $73.5mn to acquire land plots from Dubai Holding Land Estates The post Tecom Group to invest US $272mn in Dubai Science Park expansion appeared first on Big Project Middle East News ."
    },
    {
+    "tag": "ECONOMIC TIMES",
+    "text": "UAE employers can renew multiple work permits through AI assistant from March 2027",
+    "source": "The Economic Times",
+    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNUl9UMUFyUmRlSFl2ME5DbFJWMmlab2JXQVpnQzZISjVxbzdFZjA3Rlo4Z0ZPeENIQllPWTViNGtnTVVHbmpNVm1Wajd1SXlPcnhLZkhpQVVLR0gySzFLd2xTRnQ5OHFHX0JmcmxGMjJKMFp4MXV0WlY5LWlld1N1ZzRubTE0NFd6dEVvUGFKRVZ5RzJSQk50VHMwOVVkQmpiNzFJaENFak9NSzR4NjFCbndoQmF6WFp1NG5KLWs5V0RzN0wzTnJsTGw5WllBZzZkME55bmU3TGFwMUs0akHSAeMBQVVfeXFMT0VheE1nM1p5VzJHUXktU1E4Q0psWjI4aUljazJYRFRsX0NITjYzVXFqSTVFYkdQc24zdGNMUmRPMVBHNUZEYzBJbUVWZ0d3Tms2RnhwYWtPdnRlbDlia0ZyazF1OG16dmxKV0pWeG5LVmtaTXhjaWNTWGd2RDJCMDI1RHhKNEt5cklBaFdOZ0NnelVlN01tR0lDWTlXbE85bDlCWVRuQjhSWE01X2RFRk9BdHVsSE1sUjlxYXA2SmJVS19UZmY1Z3FKS0p3czhHZ1RiMW0yRXZpT0ItcHRWZHI3YXM?oc=5",
+    "date": "2026-12-10T12:00+04:00",
+    "topic": "travel",
+    "summary": "UAE employers can renew multiple work permits through AI assistant from March 2027 The Economic Times"
+   },
+   {
     "tag": "GULF BUSINESS",
-    "text": "US approves possible $12bn defence and satellite package for Saudi Arabia",
+    "text": "UAE makes key changes to e-invoicing rules: Businesses get new exemptions",
     "source": "Gulf Business",
-    "url": "https://gulfbusiness.com/en/2026/news/us-approves-possible-12bn-defence-and-satellite-package-for-saudi-arabia/",
-    "date": "2026-12-22T14:18+04:00",
+    "url": "https://gulfbusiness.com/en/2026/economy/uae-makes-key-changes-to-e-invoicing-rules-businesses-get-new-exemptions/",
+    "date": "2026-12-22T13:33+04:00",
     "topic": "economy",
-    "summary": "Proposed sale covers ballistic missile warning and satellite communications systems as the kingdom faces heightened regional security threats"
+    "summary": "Among the newly excluded transactions are duties performed by board members for the board or any committee, whether at a government entity or in the private sector"
+   },
+   {
+    "tag": "GULF BUSINESS",
+    "text": "Sharjah issues new law on lost property, requires finders to report items within 48 hours",
+    "source": "Gulf Business",
+    "url": "https://gulfbusiness.com/en/2026/sharjah/sharjah-issues-new-law-on-lost-property-requires-finders-to-report-items-within-48-hours/",
+    "date": "2026-12-21T16:05+04:00",
+    "topic": "property",
+    "summary": "The law outlines procedures for reporting, safeguarding, recovering and disposing of lost property and abandoned funds across the emirate"
    },
    {
     "tag": "KHALEEJ TIMES",
-    "text": "How private wellness is reshaping Dubai's property market",
+    "text": "Dubai property prices stabilise as four-month decline-free streak continues",
     "source": "Khaleej Times",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNT2RtUmVHa2dOekxXc2t6NVNRM0FyclE0Z2h2TTJrckQ5dHViZGZ0M2NoczVJZ1JQU0FfTXdUV1otcnpBOGx5VXdUVXdvWTRVQm9KbDZZWUt5aG42RWp1YnJha2ViUXo1LTlaa3h5ZUptUmZGMHYyaHRqY2puaXlHaU84c3lJcjFwb0pvUlFHSkRVaUxuVVV4MHV0NNIBowFBVV95cUxPWXlkWk4wT0xoU3J2NVVETTVwNndlSzFmUmdqQWFXZmNyV1RDOVhFbG1lSlVQcTBWc3I4QVFkT0ZNRWdoeFF3V2tYcHV2WElTalU2WXN6TjUxYmVVcnlaWTRCWHJGTjIzLUJGT2ZVdzBpZHNNSkJuX0xldF9yMUJsdHNmdC1aeHdDVFZUSXpnbXNNLUNOOGFBOW13STZhQlFqNWxv?oc=5",
-    "date": "2026-12-22T08:30+04:00",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSlZzTVpLMzR4X2lSV0FhT1c2d0pNVXBKSXVJbFM5T2ZKMTkzelVkdXQ4U1JyMHRybTdqeGd3RWhLaE1YQWFNOEFmWGRXRkctNHMzYjZTelZqMFp1bUNfRHJIVHpsRC01VUVvemZRSHFYajlZd0tTYUVoeXZBZElJTVBiU0xKbG1kY2lrdXZlQ3RFSUVvdlhULXE3blc3M01mT1JOVWdtLTFSYlRBdFJUZ2thONIBuwFBVV95cUxOOTNob1A4RkFnQmlZV0pLbTFnR0ozY1U5Q0F2UFNCbkRxVTlsS0JfWlhlTWJjVGNuR2ttVnBRa1dESzl3S0I2QlRfSVc4cXUzYjI2c20zanlIZV9wZFFPVkJQS2RLUHhIUHB6VEkyYU5fWE9hZmhhM0dOSHBKOGczVndpcVVKUEpVMVd3dFlXTTBIcGtYcENablNrVXc3LV9UOTFGOVI2MEN3bGM2MFYzbXduUlB1Ry1maVhn?oc=5",
+    "date": "2026-12-21T16:04+04:00",
     "topic": "property",
-    "summary": "How private wellness is reshaping Dubai's property market Khaleej Times"
+    "summary": "Dubai property prices stabilise as four-month decline-free streak continues Khaleej Times"
+   },
+   {
+    "tag": "KHALEEJ TIMES",
+    "text": "Dubai property market poised for strong 2027 as supply tightens, investors mature",
+    "source": "Khaleej Times",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdkdrbzUyclNSV2pBYWtHNlJWVTliS3V6X2RTTEx0RmwxV3VPcm5tWG1nRks0VmszQnY4ZldMMDhKZUI0RkpwWTF2WU10TTR3REVHQ0NDX1JDX1hvbnNUYU1WcnhkMV9BUndINXlWbjItMWZlRkwxVHVJWXBqUW82eEd6Z29OYVBsbHJhMmtzazBFSHJQRzV4eWo0ZGxORlNFc2ZJX2VzOGdBQktRaFlKbXZFODhBYVpUSWfSAcIBQVVfeXFMUDJvVG4yYjRuLU5qN1p4c2hocE9hc0plelRQLTZfNWpfTjNQV011VHRzMldOR3BtTFlEOTZsSHJaY2FlMlFNejEtYmJQUUZOQnQyR01OVDBFdkFnRUE4eWJzYUlzOXlfeUJGdlFjMGRtdklaN3dOUVRKbHpFaU1QRTRiTjFHVXdRWS1La3BOVS14T0g4VlZ0T0wxTEdLM3h3YVpjV3h6R0JTWS02UjJqM3ZzV0p0eGV0UU9FejlkTzFiMHc?oc=5",
+    "date": "2026-12-21T15:59+04:00",
+    "topic": "property",
+    "summary": "Dubai property market poised for strong 2027 as supply tightens, investors mature Khaleej Times"
    }
   ],
   "sources": [
@@ -5914,14 +5914,14 @@
     "name": "The National (business RSS)",
     "ok": true,
     "items": 100,
-    "kept": 4,
+    "kept": 6,
     "error": null
    },
    {
     "name": "Gulf Business (RSS)",
     "ok": true,
     "items": 20,
-    "kept": 3,
+    "kept": 5,
     "error": null
    },
    {
@@ -5949,56 +5949,56 @@
     "name": "Al Jazeera (all news RSS)",
     "ok": true,
     "items": 25,
-    "kept": 1,
+    "kept": 2,
     "error": null
    },
    {
     "name": "Google News: MEED",
     "ok": true,
-    "items": 5,
-    "kept": 4,
+    "items": 4,
+    "kept": 3,
     "error": null
    },
    {
     "name": "Google News: Reuters Gulf",
-    "ok": true,
-    "items": 100,
-    "kept": 6,
-    "error": null
+    "ok": false,
+    "items": 0,
+    "kept": 0,
+    "error": "HTTP 429"
    },
    {
     "name": "Google News: Bloomberg UAE",
     "ok": true,
     "items": 100,
-    "kept": 0,
+    "kept": 1,
     "error": null
    },
    {
     "name": "Google News: Zawya real estate and projects",
-    "ok": true,
-    "items": 100,
-    "kept": 6,
-    "error": null
+    "ok": false,
+    "items": 0,
+    "kept": 0,
+    "error": "HTTP 429"
    },
    {
     "name": "Google News: Dubai property",
     "ok": true,
     "items": 55,
-    "kept": 1,
+    "kept": 4,
     "error": null
    },
    {
     "name": "Google News: Strait of Hormuz shipping",
     "ok": true,
     "items": 100,
-    "kept": 1,
+    "kept": 2,
     "error": null
    },
    {
     "name": "Google News: Brent crude",
     "ok": true,
     "items": 100,
-    "kept": 2,
+    "kept": 3,
     "error": null
    },
    {
@@ -6012,7 +6012,7 @@
     "name": "Google News: UAE central bank interest rate",
     "ok": true,
     "items": 71,
-    "kept": 1,
+    "kept": 2,
     "error": null
    },
    {
@@ -6026,32 +6026,32 @@
     "name": "Google News: UAE visa rules",
     "ok": true,
     "items": 72,
-    "kept": 0,
+    "kept": 1,
     "error": null
    },
    {
     "name": "Google News: Al Jazeera Gulf",
-    "ok": true,
-    "items": 100,
-    "kept": 2,
-    "error": null
+    "ok": false,
+    "items": 0,
+    "kept": 0,
+    "error": "HTTP 429"
    },
    {
     "name": "Bing News: Dubai property",
     "ok": true,
-    "items": 11,
-    "kept": 0,
+    "items": 8,
+    "kept": 2,
     "error": null
    },
    {
     "name": "Bing News: MEED Dubai project",
     "ok": true,
-    "items": 5,
+    "items": 4,
     "kept": 0,
     "error": null
    }
   ],
-  "generated_at": "2026-12-22T18:25+04:00"
+  "generated_at": "2026-12-22T19:01+04:00"
  },
  "developers": {
   "items": [
@@ -6075,17 +6075,6 @@
     "url": "https://www.aldar.com/en/news-and-media/aldar-generates-aed-5-5-billion-in-sales-at-launch-of-the-grounds-in-dubai",
     "date": "2026-12-22T12:00+04:00",
     "kind": "launch"
-   },
-   {
-    "tag": "AZIZI",
-    "text": "Dubai Developer Azizi Said to Explore $900 Million in Financing",
-    "source": "Azizi",
-    "dev": "Azizi",
-    "via": "google_news:Bloomberg.com",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSGlEb0h3cWVCNXdaMzVvVndSa2dSZDZQZmdkMjQ4eFZyRkZBUkhEMm1yOWpKaUJWOUc3U2w3RlE4dWdFV0RFcjhDVzFkWGJWZVZzOGE0V3dreG9BTnpQaVdTRTRBMFNnc2JTb08tWjNBcUlUMDVDU1RPeFlQZ3JXN01jWTg0SHNlOUt1RjZadGV0UlR3ZVVXTW9EZDZPUm1FVlFPVXJPSnpobzlROHB1N3JzMA?oc=5",
-    "summary": "",
-    "date": "2026-12-22T11:45+04:00",
-    "kind": "developer"
    },
    {
     "tag": "WASL",
@@ -6165,6 +6154,17 @@
     "kind": "developer"
    },
    {
+    "tag": "MEYDAN",
+    "text": "The emerging new Dubai: Meydan Horizon brings a new dimension to urban living",
+    "source": "Meydan",
+    "dev": "Meydan",
+    "via": "google_news:Arabian Business",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPN1Q1MFV6cDZoRnc4Y2tiT2ZHajZSVVRzRW1PazhDRkc1R2JJTjJPYVFnNlRtN0NmcDdKOVVRQ3Jsc3pCdmU1TmtSUW01Ql9WWUhoRDBrcmtpblFna3A0ZV9IYjU2ZmVncjdlWFJGWm5PbTRwNzhuX3dUTjV1NHVzaFBWY1Q5TDhsMzhmNjRVbnR2V2tNWFZlSnFteGtiS0xuUVRjMkIwNjRnRnhEdnM5bURSYjlONDBrdm81YQ?oc=5",
+    "summary": "",
+    "date": "2026-12-16T16:10+04:00",
+    "kind": "developer"
+   },
+   {
     "tag": "BINGHATTI",
     "text": "Binghatti Starfall – Project Update – November 2026",
     "source": "Binghatti",
@@ -6174,17 +6174,6 @@
     "summary": "",
     "date": "2026-12-16T12:42+04:00",
     "kind": "developer"
-   },
-   {
-    "tag": "AZIZI",
-    "text": "Azizi breaks ground on US $1.28bn Mohammed bin Rashid Endowment District",
-    "source": "Azizi",
-    "dev": "Azizi",
-    "via": "google_news:Middle East Construction News",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQc2VKM0NEeG5EazAyMTdhd3BMZGFaN1JjZVctRm1ZMFVVSzdDdldXZzBCaXBPaXEta2hpbDZaVFZQWExSZk9ZcnF4SVZDU1hVRVdURUdBNDFCVWdSV1RBNmJIX2oxTnFCLVkyNHVFOENrZFY4VFhpTEtaOTdTalA4YzlCQ0tCV3AyeGlybG85aWJ2OUVrbW9nbEdQNG1ZRDlRSzFaSVQzekg?oc=5",
-    "summary": "",
-    "date": "2026-12-16T12:09+04:00",
-    "kind": "launch"
    },
    {
     "tag": "MAF",
@@ -6393,15 +6382,15 @@
     "name": "Azizi",
     "site_ok": null,
     "youtube_ok": null,
-    "items": 2,
-    "error": null
+    "items": 0,
+    "error": "google_news: HTTP 429"
    },
    {
     "name": "Sobha",
     "site_ok": null,
     "youtube_ok": true,
     "items": 0,
-    "error": null
+    "error": "google_news: HTTP 429"
    },
    {
     "name": "Danube",
@@ -6547,7 +6536,7 @@
     "name": "Meydan",
     "site_ok": null,
     "youtube_ok": null,
-    "items": 1,
+    "items": 2,
     "error": null
    },
    {
@@ -6660,7 +6649,7 @@
     "site_ok": null,
     "youtube_ok": null,
     "items": 0,
-    "error": null
+    "error": "google_news: HTTP 429"
    },
    {
     "name": "Riviera Vista",
@@ -6684,33 +6673,20 @@
     "error": null
    }
   ],
-  "generated_at": "2026-12-22T18:25+04:00"
+  "generated_at": "2026-12-22T19:01+04:00"
  },
  "lifestyle": {
   "items": [
    {
-    "tag": "FREEDOMONLINE.COM.NG",
-    "text": "Davido named best male artist at Dubai music awards",
-    "source": "freedomonline.com.ng",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQR2JBRkJhVmN4WTZIOGZvRGczanVibDYtV2lhZFVhVndLdFZKdUFYM253NkJuQ2l3UnNxTW0tN0dlRDFWOEVlWXBPdnNodHhkc1FOcHZQT1pZNk5PLWRVcVQySFg2UEZLb1V3eXJyUzdkMXZBNHQxV2pjYXRCaENNUFo4eXJFRVlx?oc=5",
-    "date": "2026-12-22T12:01+04:00",
+    "tag": "TIME OUT DUBAI",
+    "text": "FIX Dessert Chocolatier is opening its first-ever permanent store in Dubai",
+    "source": "Time Out Dubai",
+    "url": "https://www.timeoutdubai.com/news/fix-dessert-chocolatier-first-store",
+    "date": "2026-12-21T11:57+04:00",
     "topic": "life",
-    "theme": "rankings",
-    "via": "google_news:freedomonline.com.ng",
-    "summary": "Davido named best male artist at Dubai music awards freedomonline.com.ng",
-    "tone": 5,
-    "place": null
-   },
-   {
-    "tag": "CURLY TALES",
-    "text": "Dubai Named The World's Cleanest City For Seventh Year In A Row!",
-    "source": "Curly Tales",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOUt2Wk9OeW54dkpPeklRa2RoSFhCZlFEUW94MllRSk9PblJScnBGOERoN1pncjZ6bUhpX29YdEctVllqelU4bVR5VmxJZHdpMGVheVpUSzE3OFNZa0MzV1dLUWMxb1MzR1o0NmJlOXNJNmd1X19ua1J2b0ZfZHhWa3A4cnRmaVpQRTdXZ0lqUU9GaVk0N0lZdzFpT1FGWGZHVXBaeVBRVzVOazDSAbABQVVfeXFMTkFwZzVYRDhZQXB3a3JCcFlDaXVwcHJoWUE1MlVpcm1WeHQ4WDZBYXdQWU9hby1jRHRtXzZJSXl5WGdYUVpZZXctOVBTUGgwbTE3U2Vrak5qMzdZRlFCdlA1THZYQW5sRVNPTmtFZ3Y5NGsya1VIRkxTWUVOTC03ZER3YW1nOHNZYzJnOGZqMW9KeHdzMno2VEIyUFlrYURoTFVYbDh6UlZuWFRMSmcyWVI?oc=5",
-    "date": "2026-12-18T14:47+04:00",
-    "topic": "life",
-    "theme": "rankings",
-    "via": "google_news:Curly Tales",
-    "summary": "Dubai Named The World’s Cleanest City For Seventh Year In A Row! Curly Tales",
+    "theme": "food",
+    "via": "rss",
+    "summary": "The brand that started a global craze finally has a home",
     "tone": 5,
     "place": null
    },
@@ -6767,6 +6743,19 @@
     "place": null
    },
    {
+    "tag": "TIME OUT DUBAI",
+    "text": "Celebrate Christmas and New Year's Eve at the world's tallest hotel",
+    "source": "Time Out Dubai",
+    "url": "https://www.timeoutdubai.com/christmas/celebrate-christmas-and-new-years-eve-at-the-worlds-tallest-hotel",
+    "date": "2026-12-11T19:49+04:00",
+    "topic": "life",
+    "theme": "events",
+    "via": "rss",
+    "summary": "Partner content: Festive feasts, fireworks views and a party until 2am",
+    "tone": 5,
+    "place": null
+   },
+   {
     "tag": "WAM",
     "text": "Dubai Customs unveils 'Yusr', world's first stop-free customs arrival project",
     "source": "wam.ae",
@@ -6796,12 +6785,12 @@
     "tag": "TIME OUT DUBAI",
     "text": "Celebrate the festive season by the sea at Dubai's newly opened Six Senses resort",
     "source": "Time Out Dubai",
-    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNVU5rdUJ1VEdQRVlYZ09rZXhRNkwwQzhvVDlFM1BUUVdGY2l2bkd2b3NsaE8xZ25FWXcyNi13TkE3M0VNdm11SU5TMDFYcXRuQUJzRU91RS1PQXo5U2VYN05VLThqRGRycUVsbFQ2ZjFjb1ItQzB3NXBSNmVjbWhldXNBYW1Wb29pTDlUNS11ZW93OTdNaTQ5YlVXcXBSMjJwaW5LdEFMaDJCTGM0aHVVQ2lrV2pnMmRmdmV0a0Y0UzUwWnZZd3dQOU5rQ1N3blV6WFY4?oc=5",
+    "url": "https://www.timeoutdubai.com/new-years-eve-in-dubai-2026/celebrate-the-festive-season-by-the-sea-at-dubais-newly-opened-six-senses-resort",
     "date": "2026-12-21T16:45+04:00",
     "topic": "life",
     "theme": "events",
-    "via": "google_news:Time Out Dubai",
-    "summary": "Celebrate the festive season by the sea at Dubai’s newly opened Six Senses resort Time Out Dubai",
+    "via": "rss",
+    "summary": "Partner Content: From Christmas feasts and midnight fireworks to beachfront escapes and restorative spa experiences, here’s how to end 2026 on a high",
     "tone": 4,
     "place": null
    },
@@ -6819,19 +6808,6 @@
     "place": null
    },
    {
-    "tag": "GULF BUSINESS",
-    "text": "Dubai's Al Khawaneej gets a green makeover: 7 new parks open, with another coming in 2027",
-    "source": "Gulf Business",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPS09LUFRCUk1KdmdUMDhMQVZlX1pHRm5qY21ORlRhUUs5ellwYThyWFdCOFpuclhvVjcwa1hMNHpWVDZIOEs3WEROYUhlczVGU2NESVJBeVFqS3pDQlJjT2U2V1o2OUdMZkFSOFVMZ3NJWldFN2lhYjdDYWlaby10M3VpSXNyTDlqMnNDNHQ0S1pRd1N5VmhjbzRrOGtVOHJ5VWVTN2NoV2Y3SUlHRXBVaFJiUUpoNzhhYXpRUTZod2E?oc=5",
-    "date": "2026-12-21T10:09+04:00",
-    "topic": "life",
-    "theme": "outdoors",
-    "via": "google_news:Gulf Business",
-    "summary": "Dubai’s Al Khawaneej gets a green makeover: 7 new parks open, with another coming in 2027 Gulf Business",
-    "tone": 4,
-    "place": "Al Khawaneej"
-   },
-   {
     "tag": "WHAT'S ON",
     "text": "Dubai just opened 7 new parks to explore this winter",
     "source": "What's On",
@@ -6845,28 +6821,15 @@
     "place": null
    },
    {
-    "tag": "GULF NEWS",
-    "text": "Dubai New Year's Eve 2027: Best free viewing spots to watch Burj Khalifa fireworks",
-    "source": "Gulf News",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObmJnS2VUZWhfT0J4WGZrSkF1ZGdDZVUySkY0TWFMX2MzMjZucmdCX1BTejBQZGF5ZGlwRkVsR0NsZjZaNWtzTFNxUDZxcFhNR1h2aDZVVWxrdTlFSzUxVDVWakxsd3F2cGVYWjE3c0RuU1BuS0FNbjJ2WmlZRGJFNUVfVmhWRTVmeXZ5WjRQcDhHZmxfYVdFQkRBd2lXTzlsWDc5VGdQSklwdFY2aGfSAcABQVVfeXFMT0JFcFZOOXVNY1JKS2RzQ0I2OWpRTXhjR2hRYlUwcG9Hc0drVjAzQ2xqQ1hNa3ppcGoxbmRBMlk3T20xVEtFUHBrVFN0WUlNUFNGS2EwTUlNNFh3T2RXQm8tT1BselJub2tkTlRqYU1Yd3hQNnZnb291bFBST1lkZ3U4X0FISzFHWlZqTEhKall3MkVEa1Y1c3dZX1BlNW1kdXRLVUkwQ2YtNGJKNXZsMTlCZVRQY1ZRTWF0N29oV3Bo?oc=5",
-    "date": "2026-12-20T17:51+04:00",
-    "topic": "life",
-    "theme": "events",
-    "via": "google_news:Gulf News",
-    "summary": "Dubai New Year’s Eve 2027: Best free viewing spots to watch Burj Khalifa fireworks Gulf News",
-    "tone": 4,
-    "place": null
-   },
-   {
-    "tag": "KHALEEJ TIMES",
-    "text": "Dubai opens 7 new community parks in Al Khawaneej with 15 play areas, jogging tracks",
-    "source": "Khaleej Times",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZldOZk1QZDM0bTAzYWlwM3NkY3VRSEROV1NuZVQ4bW4tQTdJVTBvYkhsc3R4bjVVWk5EbmM5UGsxVUxJNEZFejI5XzItRk1EbS12Z3ZwTFdQeEhtTjlLc25nT3daTE15M1p2OVR6aEpNc0tONjE2Qm1IMklDODdkYVZoc2gwb1hvR0RzeE9fLUVyU0hHQ1BKUVg0SnRkS0h5LXh6WXN2RG95andEVVVvMDhibUJJUWPSAb8BQVVfeXFMT19ETjgtMlhiUnNLcDNkWDdNbzRnZWJkcTFNUHRacUhDUmU5azUxaEdhWWdYNjl4YWlFTlhUNzBmSVNhV1JnRTlMcmJ6ak9vUUxCSkFHTEgtZjBRUUM3SGIwWFlKejVlSGJtWWJZaG55WF9ubWFpR3gxLTZuNW1sNHJOU25uVmZpRk1PYkZzc2pOSEVZSW5aM3JkT1hHMU0xRW1IMVgtRmNNQnQ4RHJ6RU1TNHE2Y29vV0FnYnBZM1k?oc=5",
-    "date": "2026-12-20T17:23+04:00",
+    "tag": "THE NATIONAL",
+    "text": "Dubai opens seven new community parks in Al Khawaneej",
+    "source": "The National",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOTJxRGVOVDFXMi1ocnJxd2gzTkMzb3haQ0otb1otcjZsNG9vdTZJcHRvTVk2alFMZXpWMzVReUlPRWl4QTVrSkRuWmlxX1gxc1FqZy1UaUVfU0RpT1ZadU43VXhMaGM0SDNsU1NucDZTb1FQSmpON29CM2hWNnd4dXFYdDluYzNyTXpybTRodlNVMEJaTUdSNWNHXy1aNU9DU2MzalJJUnRsdw?oc=5",
+    "date": "2026-12-20T21:40+04:00",
     "topic": "life",
     "theme": "openings",
-    "via": "google_news:Khaleej Times",
-    "summary": "Dubai opens 7 new community parks in Al Khawaneej with 15 play areas, jogging tracks Khaleej Times",
+    "via": "google_news:The National",
+    "summary": "Dubai opens seven new community parks in Al Khawaneej The National",
     "tone": 4,
     "place": "Al Khawaneej"
    },
@@ -6884,15 +6847,67 @@
     "place": null
    },
    {
-    "tag": "THE NATIONAL",
-    "text": "New Year 2027 fireworks in the UAE: Where to watch displays in Dubai, Abu Dhabi and beyond",
-    "source": "The National",
-    "url": "https://www.thenationalnews.com/lifestyle/things-to-do/2026/12/22/dubai-fireworks-2027-abu-dhabi-nye-uae-locations-where-to-watch/",
-    "date": "2026-12-22T15:41+04:00",
+    "tag": "TIME OUT DUBAI",
+    "text": "Global Village announces seven fireworks and drone shows for New Year's Eve",
+    "source": "Time Out Dubai",
+    "url": "https://www.timeoutdubai.com/news/global-village-nye-fireworks-2027",
+    "date": "2026-12-18T16:04+04:00",
     "topic": "life",
     "theme": "events",
     "via": "rss",
-    "summary": "",
+    "summary": "Here's what you need to know",
+    "tone": 4,
+    "place": "Global Village"
+   },
+   {
+    "tag": "WHAT'S ON",
+    "text": "Dubai is hosting the world's biggest burger championship",
+    "source": "What's On",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMms1SW91M2FmSURMTi1Ga3l4N1A2akFsVjNwd2g0b0YzdEdOekJCcjJOUklZb0lFSVQ0VVR6TFc2dkRYeElqUGlBeHpyZUFMVEFQWWJHVm00b0ZvUmVnV0d5RW5WS2k3VEhQS1JPbnVPY0wwd0N3UHZqRU9TakZ5S1NiWWZoMy1XUlNn?oc=5",
+    "date": "2026-12-18T10:24+04:00",
+    "topic": "life",
+    "theme": "food",
+    "via": "google_news:What's On",
+    "summary": "Dubai is hosting the world’s biggest burger championship What's On",
+    "tone": 4,
+    "place": null
+   },
+   {
+    "tag": "WHAT'S ON",
+    "text": "ISHQ by Chef Bhatia is now open in Dubai with just 22 seats and up to 19 courses",
+    "source": "What's On",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVlhxTUM4dk9SZEswaWp6ODBRQ2RvR0VCVVhHbmtNVHNsR3h2QUNFUkhjc3JoWGsyMU9fMzRLQ1otMjhCZ2s4clBOMFNWRGItQU5CU01kcVRBeW1ja2ZicDVQMHBmd0JmUXB1NzM1RFQ5NjZYRVhuUFdjMGJscXVEQjFraWxvbklhTF9hbDZWcktaYmQzMG9IZHBCMWdZQzV2c2V0Z0FSd2ZEcFhB?oc=5",
+    "date": "2026-12-22T17:21+04:00",
+    "topic": "life",
+    "theme": "food",
+    "via": "google_news:What's On",
+    "summary": "ISHQ by Chef Bhatia is now open in Dubai with just 22 seats and up to 19 courses What's On",
+    "tone": 3,
+    "place": null
+   },
+   {
+    "tag": "LEGIT.NG",
+    "text": "Dubai Metro to Run Non-Stop for 45 Hours During New Year Celebrations",
+    "source": "Legit.ng",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQLXNkZVM2WnlfbVlGNkZ3WXJySnhfTl9QUDIzZHFSYmZLOUxZNEZ3TThBTkd5UEd4NW5MeVdLQWF1djEtMFFLa3NPTmNYLTVLSnZ4MEc1VkgyYV9mNFhxSzVwRUIwTE9LTmdrQWtreHc5UVpYRTNhakhwQm9pSURldzJOY2QtU3luUlJZ?oc=5",
+    "date": "2026-12-22T16:50+04:00",
+    "topic": "life",
+    "theme": "events",
+    "via": "google_news:Legit.ng",
+    "summary": "Dubai Metro to Run Non-Stop for 45 Hours During New Year Celebrations Legit.ng",
+    "tone": 3,
+    "place": null
+   },
+   {
+    "tag": "HOSPIBUZ",
+    "text": "Atlantis Dubai Unveils New Dining Packages Across Two Iconic Resorts",
+    "source": "HospiBuz",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNN2ZZeHhTdmJVRGZ0RmltcWRTazRYYWp6TTNqRkNIa0lmSVBtSHktVm0tR3Z6SmZ5UldIVldlLVRGanltbzM0U3laWVhGVHY3Nk1KWWRuMHZuczNlQWRMU2JLOVBLZjJheExKckJtelA5SGhwcHlaTUEyMFZkU2Q3WlVWWnBFdVlpR0RvS1k4akRXRC10NjJrU2ZRaXJmZ1NuMWRCd1ZRTkZvSTgtZ3h5azVld2kxUWFsVF9kY9IBvAFBVV95cUxNN2ZZeHhTdmJVRGZ0RmltcWRTazRYYWp6TTNqRkNIa0lmSVBtSHktVm0tR3Z6SmZ5UldIVldlLVRGanltbzM0U3laWVhGVHY3Nk1KWWRuMHZuczNlQWRMU2JLOVBLZjJheExKckJtelA5SGhwcHlaTUEyMFZkU2Q3WlVWWnBFdVlpR0RvS1k4akRXRC10NjJrU2ZRaXJmZ1NuMWRCd1ZRTkZvSTgtZ3h5azVld2kxUWFsVF9kYw?oc=5",
+    "date": "2026-12-22T13:18+04:00",
+    "topic": "life",
+    "theme": "food",
+    "via": "google_news:HospiBuz",
+    "summary": "Atlantis Dubai Unveils New Dining Packages Across Two Iconic Resorts HospiBuz",
     "tone": 3,
     "place": null
    },
@@ -6910,15 +6925,15 @@
     "place": null
    },
    {
-    "tag": "KHALEEJ TIMES",
-    "text": "Dubai's Burj Khalifa NYE 2027: Watch BTS of the 800-drone, 400kg fireworks show",
-    "source": "Khaleej Times",
-    "url": "https://www.khaleejtimes.com/entertainment/dubai-burj-khalifa-new-year-2027-celebration-behind-the-scenes",
-    "date": "2026-12-21T12:01+04:00",
+    "tag": "GULF NEWS",
+    "text": "Dubai opens new mosque in Al Qusais with space for 212 worshippers",
+    "source": "Gulf News",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcVhfY0pjNlhMTzZLbXlNeHYxaE5jRFhmWko0SmRQUjZQNzFQTjRCd1VrX2dnRkxONGxoWWI4ZmlnNzJydHd0QnhiUzVNcHN3QjhEUVYybXBQeWNNalIwMnI0YnRmOHFMbnlSX3duMF8xMlhoRXBEd1M3aHk0ZVY2WWlzekxTLUFuMS1rMjE4RGVobzdKZ05FbnBLRkZPRUFDZXNRaEEwMUhkaUxxNEHSAcABQVVfeXFMUGtaaWJGX1h5N0VETXo4b2ktazZ0eEJIU2JoeDhVRExETVZzLUs1ZFlCQXViT0cxWmJFU29QTDRDWVp0ZW44dm1aektibnN1LU5IWWtNcUNtSmF1X2ZldGZMVE9saV9ESFRWWFJWeE1URG1aMXZDZ1gxRmpxbDBqQ0VIcTI2eFAwaWFKWG1ubkk3bFpGMmlxM2FJNmh4TjdsVG5Zckdrbm5ZX1ZTLXB0cW5IRS1fSktJaHhfWE5KV204?oc=5",
+    "date": "2026-12-21T16:12+04:00",
     "topic": "life",
-    "theme": "events",
-    "via": "rss",
-    "summary": "",
+    "theme": "openings",
+    "via": "google_news:Gulf News",
+    "summary": "Dubai opens new mosque in Al Qusais with space for 212 worshippers Gulf News",
     "tone": 3,
     "place": null
    },
@@ -6945,19 +6960,6 @@
     "theme": "events",
     "via": "youtube",
     "summary": "Your festive plans just got a whole lot brighter! 🎄 We're lighting up the skies with spectacular drone shows EVERY NIGHT from 19 to 30 December at 8 PM! See you at Global Village! 💫 #GlobalVillage #AMoreWonderfulWorld",
-    "tone": 3,
-    "place": null
-   },
-   {
-    "tag": "EMAAR ENTERTAINMENT",
-    "text": "Make this festive season extra magical with Dubai Aquarium & Underwater Zoo!",
-    "source": "Emaar Entertainment",
-    "url": "https://www.youtube.com/shorts/8qfInHFy4KI",
-    "date": "2026-12-09T17:30+04:00",
-    "topic": "life",
-    "theme": "family",
-    "via": "youtube",
-    "summary": "",
     "tone": 3,
     "place": null
    },
@@ -7027,6 +7029,19 @@
     "place": null
    },
    {
+    "tag": "KHALEEJ TIMES",
+    "text": "Dubai New Year's Eve: Metro to run for 45 hours; Burj Khalifa station to close from 5pm",
+    "source": "Khaleej Times",
+    "url": "https://www.khaleejtimes.com/uae/dubai-new-years-eve-2027-metro-45-hours-burj-khalifa-station-close-from-5pm",
+    "date": "2026-12-22T12:25+04:00",
+    "topic": "life",
+    "theme": "transport",
+    "via": "rss",
+    "summary": "",
+    "tone": 2,
+    "place": null
+   },
+   {
     "tag": "VISIT DUBAI",
     "text": "Chef Gabriela Chamorro – Dubai Chefs' Favourites",
     "source": "Visit Dubai",
@@ -7051,42 +7066,16 @@
     "summary": "",
     "tone": 2,
     "place": null
-   },
-   {
-    "tag": "EMIRATES AMAZING",
-    "text": "First time on the Dubai Metro? Nol card tips",
-    "source": "EmiratesAmazing",
-    "url": "https://www.youtube.com/shorts/bwazb3yhOoI",
-    "date": "2026-12-17T18:06+04:00",
-    "topic": "life",
-    "theme": "transport",
-    "via": "youtube",
-    "summary": "First time on the Dubai Metro? 🚇 A Silver nol card is all you need to tap in at the gates and ride across the city. 💳 Silver nol card: AED 25, with AED 19 credit included 🎫 Trips cost from AED 3 to AED 7.50 ⚠️ Keep at least AED 7.50 on the card Save this reel and share it with a friend new to Dubai. Full details on EmiratesAmazing.com (link in bio) #EmiratesAmazing #DubaiMetro #Dubai #NolCard #DubaiTips #UAE",
-    "tone": 2,
-    "place": null
-   },
-   {
-    "tag": "TRAVEL ALGORITHM",
-    "text": "Dubai Marina, JBR Dubai's Best Beach Walk! Full Walking Tour - Marina Walk, JBR Beach",
-    "source": "Travel Algorithm",
-    "url": "https://www.youtube.com/watch?v=P02d8NRjj7U",
-    "date": "2026-12-16T21:15+04:00",
-    "topic": "life",
-    "theme": "outdoors",
-    "via": "youtube",
-    "summary": "Welcome to DUBAI MARINA & JBR - Dubai's Most Beautiful Waterfront! 🇦🇪🌊✨ This is Dubai's most famous beach & marina! 7KM Marina Walk, JBR - The Walk, JBR Beach, Ain Dubai World's Largest Observation Wheel, Luxury Yachts, Beach Clubs, Restaurants, and Dubai Marina Night Lights - ALL in ONE epic tour! In this 4K walking tour, I will walk the FULL Dubai Marina + JBR route tourists must do - Marina Walk, Marina Mall, JBR The Walk, JBR Beach, The Beach, Bluewaters Island, Ain Dubai - From Day to Sunset to Night, FREE to enter! *📍 TOURIST INFO - SAVE THIS, VERY IMPORTANT:* Location: Dubai Marina & JB",
-    "tone": 2,
-    "place": "Dubai Marina"
    }
   ],
   "sources": [
    {
     "name": "Time Out Dubai",
     "kind": "rss",
-    "ok": false,
-    "items": 0,
-    "kept": 0,
-    "error": "HTTP 405"
+    "ok": true,
+    "items": 150,
+    "kept": 4,
+    "error": null
    },
    {
     "name": "Lovin Dubai",
@@ -7133,7 +7122,7 @@
     "kind": "rss",
     "ok": true,
     "items": 99,
-    "kept": 1,
+    "kept": 0,
     "error": null
    },
    {
@@ -7181,7 +7170,7 @@
     "kind": "youtube",
     "ok": true,
     "items": 15,
-    "kept": 2,
+    "kept": 1,
     "error": null
    },
    {
@@ -7237,7 +7226,7 @@
     "kind": "youtube",
     "ok": true,
     "items": 15,
-    "kept": 1,
+    "kept": 0,
     "error": null
    },
    {
@@ -7261,7 +7250,7 @@
     "kind": "youtube",
     "ok": true,
     "items": 15,
-    "kept": 1,
+    "kept": 0,
     "error": null
    },
    {
@@ -7277,14 +7266,14 @@
     "kind": "google",
     "ok": true,
     "items": 34,
-    "kept": 2,
+    "kept": 3,
     "error": null
    },
    {
     "name": "Google News: world firsts and records",
     "kind": "google",
     "ok": true,
-    "items": 58,
+    "items": 57,
     "kept": 4,
     "error": null
    },
@@ -7292,16 +7281,16 @@
     "name": "Google News: rankings",
     "kind": "google",
     "ok": true,
-    "items": 73,
-    "kept": 2,
+    "items": 0,
+    "kept": 0,
     "error": null
    },
    {
     "name": "Google News: parks and beaches",
     "kind": "google",
     "ok": true,
-    "items": 78,
-    "kept": 3,
+    "items": 0,
+    "kept": 0,
     "error": null
    },
    {
@@ -7309,14 +7298,14 @@
     "kind": "google",
     "ok": true,
     "items": 100,
-    "kept": 1,
+    "kept": 2,
     "error": null
    },
    {
     "name": "Google News: festivals and events",
     "kind": "google",
     "ok": true,
-    "items": 55,
+    "items": 0,
     "kept": 0,
     "error": null
    },
@@ -7332,28 +7321,28 @@
     "name": "Google News: tourism records",
     "kind": "google",
     "ok": true,
-    "items": 68,
-    "kept": 0,
+    "items": 67,
+    "kept": 1,
     "error": null
    },
    {
     "name": "Google News: What's On (whatson.ae)",
     "kind": "google",
     "ok": true,
-    "items": 59,
-    "kept": 1,
+    "items": 62,
+    "kept": 3,
     "error": null
    }
   ],
-  "generated_at": "2026-12-22T18:25+04:00",
-  "seconds": 3.8
+  "generated_at": "2026-12-22T19:01+04:00",
+  "seconds": 11.4
  },
  "_updated": {
-  "markets": "2026-12-22T18:26+04:00",
-  "news": "2026-12-22T18:26+04:00",
-  "lifestyle": "2026-12-22T18:26+04:00",
-  "property": "2026-12-22T18:26+04:00",
-  "developers": "2026-12-22T18:26+04:00",
-  "top": "2026-12-22T18:26+04:00"
+  "markets": "2026-12-22T19:01+04:00",
+  "news": "2026-12-22T19:01+04:00",
+  "lifestyle": "2026-12-22T19:01+04:00",
+  "property": "2026-12-22T19:01+04:00",
+  "developers": "2026-12-22T19:01+04:00",
+  "top": "2026-12-22T19:01+04:00"
  }
 }
