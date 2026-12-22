@@ -18,10 +18,10 @@
   "news-07f4ede708",
   "life-f331b808f5",
   "surge-serenz-by-danube-jvc-2026-12-21",
-  "news-4c7d653c48",
+  "news-b24a753a93",
   "surge-dubai-south-2026-12-21",
   "news-5075f8a8dd",
-  "life-c741ebcb0e",
+  "life-2730c7ba9b",
   "dev-deb16113b1",
   "lead-the-woods-al-yufrah-2026-12-21",
   "lead-the-woods-al-yufrah-2026-12-21",
@@ -36,17 +36,17 @@
   "lead-the-woods-al-yufrah-2026-12-21",
   "lead-the-woods-al-yufrah-2026-12-21",
   "mover-business-bay-off-plan-2026-12-20",
+  "life-c741ebcb0e",
   "mover-al-jaddaf-off-plan-2026-12-20",
-  "mover-jaddaf-waterfront-off-plan-2026-12-20",
   "news-161d64fa8c",
-  "rents-al-nahda-first-2026-12-20",
+  "mover-jaddaf-waterfront-off-plan-2026-12-20",
   "dev-106088363e",
-  "rents-al-qusais-2026-12-20",
+  "rents-al-nahda-first-2026-12-20",
   "dev-33dc7d43ab",
+  "rents-al-qusais-2026-12-20",
   "project-coralis-2026-12-18",
   "dev-ec5de321b5",
   "dev-77359f455e",
-  "dev-bf8fbcde0b",
   "lead-the-woods-al-yufrah-2026-12-21",
   "lead-the-woods-al-yufrah-2026-12-21",
   "lead-the-woods-al-yufrah-2026-12-21"
@@ -112,7 +112,7 @@
    "icon": "d-buildings",
    "area": null,
    "photo_topic": "skyline",
-   "score": 85.1,
+   "score": 84.7,
    "summary": "ABU DHABI, 22nd December, 2026 (WAM) -- Aldar announced today it has sold 1,575 homes during the launch of The Grounds, Dubai’s first vitality-focused community, generating AED5.5 billion in…",
    "own_text": true,
    "photo": {
@@ -216,28 +216,41 @@
     "credit": "Photo: TheMapExplorer via Google Maps"
    }
   },
-  "news-4c7d653c48": {
-   "id": "news-4c7d653c48",
+  "news-b24a753a93": {
+   "id": "news-b24a753a93",
    "kind": "news",
-   "topic": "shipping",
+   "topic": "oil",
    "group": "energy",
-   "headline": "UKMTO says tanker hit off Iraq on Monday, Iraq says oil tanker struck by projectile",
+   "headline": "Oil prices rise as shipping risks offsets rising supply in Middle East",
    "source": "Reuters",
-   "published": "2026-12-22T13:14+04:00",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNOXRLdG1vaUM0NEpjT29ZZ1dyV0RXZFJLdkdrU3h6ODNpTFJOZzVlc3d2cDd5c2NaLWY3Y05TOTNhWVJGT3Z5dHFGdlRyWlNhTUtsdmctYlhNcVNqMnJMLWFfaV93alp2VDFZdHJSVWF3YVREWjJwb3BZVkU1cHl4T0haZUJpQ0I0blAzU2dPdEFLcTloX2dlbmhwY2JDLXJIRWZDaW5aN3Yzc3pCaFRYVjg5TU5nSFBtV19CX2doc1VGTFhWaEJPVkVFZ2xmQQ?oc=5",
-   "dek": "A tanker was struck by two unidentified projectiles on Monday 32 nautical miles southeast of Iraq's Faw port, British navy agency UKMTO said on Tuesday.",
-   "figs": [],
+   "published": "2026-12-22T13:54+04:00",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWmZZeFBxZ1VIQVVBSk1CLTk4eTVNWnBrRi1oX2JFLU5vYUVpbS12QmxFVHBSTklEcm9haFVjQ0tSa1JhaDNGMEFBUC1rdHdId0otTDJfVzJ1ZlNuNzRucEdCa1B0RHNkWXEzUjBSU0MyOEIyT0pPS2o5Z0ZiQ3F1QmVDSUhpQ0RyenlKV0MzcjIxUmVFYk9nX1BaOVNyREZhemFWNHhYaGF6ZGM?oc=5",
+   "dek": "By Seher Dareen LONDON, Dec 22 (Reuters) - Oil prices rose on Tuesday as markets weighed the impact of a surge in Saudi crude exports to their highest since February against persistent ship attacks in…",
+   "figs": [
+    {
+     "value": "$89.76",
+     "label": "Brent crude"
+    },
+    {
+     "value": "−0.9%",
+     "label": "Latest session"
+    },
+    {
+     "value": "+7.9%",
+     "label": "Past week"
+    }
+   ],
    "place_title": "Brent crude",
-   "place_sub": "SHIPPING NEWS",
+   "place_sub": "$89.76 · +7.9% THIS WEEK",
    "icon": "d-drop",
    "area": null,
-   "photo_topic": "port",
-   "score": 76.6,
-   "summary": "A tanker was struck by two unidentified projectiles on Monday 32 nautical miles southeast of Iraq's Faw port, British navy agency UKMTO said on Tuesday.",
+   "photo_topic": "oil",
+   "score": 76.5,
+   "summary": "By Seher Dareen LONDON, Dec 22 (Reuters) - Oil prices rose on Tuesday as markets weighed the impact of a surge in Saudi crude exports to their highest since February against persistent ship attacks in…",
    "own_text": true,
    "photo": {
-    "file": "img/topics/port.jpg",
-    "credit": "Photo: Shabeer Hydrod via Google Maps"
+    "file": "img/topics/oil.jpg",
+    "credit": "Photo: Nour Elmasry via Google Maps"
    }
   },
   "surge-dubai-south-2026-12-21": {
@@ -304,7 +317,7 @@
    "icon": "d-bank",
    "area": null,
    "photo_topic": "rates",
-   "score": 72.9,
+   "score": 72.5,
    "summary": "",
    "own_text": true,
    "photo": {
@@ -312,30 +325,30 @@
     "credit": "Photo: Jonny CH via Google Maps"
    }
   },
-  "life-c741ebcb0e": {
-   "id": "life-c741ebcb0e",
+  "life-2730c7ba9b": {
+   "id": "life-2730c7ba9b",
    "kind": "news",
    "topic": "life",
-   "group": "life:events",
-   "headline": "Christmas markets in Dubai & Abu Dhabi still open this week",
-   "source": "Explore AE on YouTube",
-   "published": "2026-12-21T18:00+04:00",
-   "url": "https://www.youtube.com/shorts/mpRGSjfPwoM",
-   "dek": "Madinat Jumeirah, Winter District and The Galleria are free; DXB Winter Festival (from AED 25) runs to 10 January and Winter City (AED 60) to 31 December.",
+   "group": "life:food",
+   "headline": "FIX Dessert Chocolatier is opening its first-ever permanent store in Dubai",
+   "source": "Time Out Dubai",
+   "published": "2026-12-21T11:57+04:00",
+   "url": "https://www.timeoutdubai.com/news/fix-dessert-chocolatier-first-store",
+   "dek": "The brand that started a global craze finally has a home.",
    "figs": [],
    "place_title": "Dubai life",
-   "place_sub": "WHAT'S ON",
+   "place_sub": "EAT AND DRINK",
    "icon": "d-sun-horizon",
    "area": null,
-   "photo_topic": "skyline",
-   "score": 62.8,
-   "summary": "Madinat Jumeirah, Winter District and The Galleria are free; DXB Winter Festival (from AED 25) runs to 10 January and Winter City (AED 60) to 31 December.",
-   "youtube": "https://www.youtube.com/shorts/mpRGSjfPwoM",
-   "developer": "Explore AE",
+   "photo_topic": "creek",
+   "score": 63.4,
+   "summary": "The brand that started a global craze finally has a home.",
+   "youtube": null,
+   "developer": "Time Out Dubai",
    "own_text": true,
    "photo": {
-    "file": "img/launches/mpRGSjfPwoM.jpg",
-    "credit": "Image: Explore AE on YouTube"
+    "file": "img/topics/creek.jpg",
+    "credit": "Photo: Karim Elzeky via Google Maps"
    }
   },
   "dev-deb16113b1": {
@@ -347,7 +360,7 @@
    "source": "Zawya",
    "published": "2026-12-22T12:59+04:00",
    "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQYVpGbXAyem1GTzRnVDNRSWw3MDJjYkw5dHZMcHNJYXlHcGJGakJndWJkNl9tWXBucFJ4b3ZNR1VtLVYwc3FkTnJxSDlTX0FldGRxV0RiSGVScXdoYjZ1ZkJIZi10empyS1VydGFaaXlqa0V6VUZELU1GcnhqUW4xeDNEUm9pRUI0UWZzempzTm9SVTkwSFptZkdVN2tudFZZYzJ4LVRUVHFnMmxmQTRCTTFpRmhCa0tMLW0zYkw1WkVFQXhPZkltV2p3MkdadWNRRXlZUTRWN0hmYU5adHlUeHRrZllna2RoUlVIQ1gzVTRscnNyNEhTQlpjZWxZcmRDaHNz?oc=5",
-   "dek": "Emaar sold AED 639M of property across 94 DLD-registered deals in the week to 20 Dec. Its shares are down 0.3% over the past week.",
+   "dek": "Emaar sold AED 639M of property across 94 DLD-registered deals in the week to 20 Dec. Its shares are down 0.8% over the past week.",
    "figs": [
     {
      "value": "639M",
@@ -358,7 +371,7 @@
      "label": "Emaar sales"
     },
     {
-     "value": "−0.3%",
+     "value": "−0.8%",
      "label": "Emaar shares, week"
     }
    ],
@@ -367,7 +380,7 @@
    "icon": "d-crane",
    "area": null,
    "photo_topic": "construction",
-   "score": 70.9,
+   "score": 70.8,
    "summary": "",
    "youtube": null,
    "developer": "Emaar",
@@ -412,6 +425,32 @@
     "credit": "Photo: Anna Khomenko via Google Maps"
    }
   },
+  "life-c741ebcb0e": {
+   "id": "life-c741ebcb0e",
+   "kind": "news",
+   "topic": "life",
+   "group": "life:events",
+   "headline": "Christmas markets in Dubai & Abu Dhabi still open this week",
+   "source": "Explore AE on YouTube",
+   "published": "2026-12-21T18:00+04:00",
+   "url": "https://www.youtube.com/shorts/mpRGSjfPwoM",
+   "dek": "Madinat Jumeirah, Winter District and The Galleria are free; DXB Winter Festival (from AED 25) runs to 10 January and Winter City (AED 60) to 31 December.",
+   "figs": [],
+   "place_title": "Dubai life",
+   "place_sub": "WHAT'S ON",
+   "icon": "d-sun-horizon",
+   "area": null,
+   "photo_topic": "skyline",
+   "score": 62.7,
+   "summary": "Madinat Jumeirah, Winter District and The Galleria are free; DXB Winter Festival (from AED 25) runs to 10 January and Winter City (AED 60) to 31 December.",
+   "youtube": "https://www.youtube.com/shorts/mpRGSjfPwoM",
+   "developer": "Explore AE",
+   "own_text": true,
+   "photo": {
+    "file": "img/launches/mpRGSjfPwoM.jpg",
+    "credit": "Image: Explore AE on YouTube"
+   }
+  },
   "mover-al-jaddaf-off-plan-2026-12-20": {
    "id": "mover-al-jaddaf-off-plan-2026-12-20",
    "kind": "mover",
@@ -445,6 +484,43 @@
    "photo": {
     "file": "img/areas/al-jaddaf.jpg",
     "credit": "Photo: BIJIN BOBAN via Google Maps"
+   }
+  },
+  "news-161d64fa8c": {
+   "id": "news-161d64fa8c",
+   "kind": "news",
+   "topic": "rates",
+   "group": "markets",
+   "headline": "Gulf stocks mixed as attacks, US rate hike concerns weigh",
+   "source": "Reuters",
+   "published": "2026-12-21T17:25+04:00",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQd3JFNHRNQV9FbWVLUFRFRTRqaXlXbU1PY0FWR1UwODlvWVhNamdYOUpFUXZZeFZmTzZzdEItbnNtQ0tTRjRsSGZnLWFic0VSQnhzZjN3aEtPenU3N1k3bk5GanRENlllX3FrZ0RHcF95dVRJekIxTTdOLXVzN3duVW1ZQU5BTDhUZjlEeHRGM1lmOVhFNUZxV2ZYdU5rcnAtd2hQMjgtY3F5cWdzd0E?oc=5",
+   "dek": "Most major Gulf markets fell in early trade on Monday as attacks by Yemen's Iran-aligned Houthis on Saudi energy sites and an increase in tanker strikes in the Middle East revived regional risk…",
+   "figs": [
+    {
+     "value": "6,798",
+     "label": "DFM index"
+    },
+    {
+     "value": "−0.7%",
+     "label": "Latest session"
+    },
+    {
+     "value": "−1.8%",
+     "label": "Past week"
+    }
+   ],
+   "place_title": "DFM Index",
+   "place_sub": "6,798 · −1.8% THIS WEEK",
+   "icon": "d-chart-line-up",
+   "area": null,
+   "photo_topic": "markets",
+   "score": 69.0,
+   "summary": "Most major Gulf markets fell in early trade on Monday as attacks by Yemen's Iran-aligned Houthis on Saudi energy sites and an increase in tanker strikes in the Middle East revived regional risk…",
+   "own_text": true,
+   "photo": {
+    "file": "img/topics/markets.jpg",
+    "credit": "Photo: M S M via Google Maps"
    }
   },
   "mover-jaddaf-waterfront-off-plan-2026-12-20": {
@@ -482,41 +558,39 @@
     "credit": "Photo: Messi via Google Maps"
    }
   },
-  "news-161d64fa8c": {
-   "id": "news-161d64fa8c",
+  "dev-106088363e": {
+   "id": "dev-106088363e",
    "kind": "news",
-   "topic": "rates",
-   "group": "markets",
-   "headline": "Gulf stocks mixed as attacks, US rate hike concerns weigh",
-   "source": "Reuters",
-   "published": "2026-12-21T17:25+04:00",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQd3JFNHRNQV9FbWVLUFRFRTRqaXlXbU1PY0FWR1UwODlvWVhNamdYOUpFUXZZeFZmTzZzdEItbnNtQ0tTRjRsSGZnLWFic0VSQnhzZjN3aEtPenU3N1k3bk5GanRENlllX3FrZ0RHcF95dVRJekIxTTdOLXVzN3duVW1ZQU5BTDhUZjlEeHRGM1lmOVhFNUZxV2ZYdU5rcnAtd2hQMjgtY3F5cWdzd0E?oc=5",
-   "dek": "Most major Gulf markets fell in early trade on Monday as attacks by Yemen's Iran-aligned Houthis on Saudi energy sites and an increase in tanker strikes in the Middle East revived regional risk…",
+   "topic": "launch",
+   "group": "dev:prestige one",
+   "headline": "Topping Out Ceremony of Golf Residences by Prestige One Developments",
+   "source": "Prestige One on YouTube",
+   "published": "2026-12-20T00:49+04:00",
+   "url": "https://www.youtube.com/shorts/jLVtLbNEjd0",
+   "dek": "A proud milestone for Prestige One Developments as we celebrate the Topping Out Ceremony of Golf Residences.",
    "figs": [
     {
-     "value": "6,809",
-     "label": "DFM index"
+     "value": "3.5M",
+     "label": "AED sold by Prestige One"
     },
     {
-     "value": "−0.6%",
-     "label": "Latest session"
-    },
-    {
-     "value": "−1.6%",
-     "label": "Past week"
+     "value": "3",
+     "label": "Prestige One sales"
     }
    ],
-   "place_title": "DFM Index",
-   "place_sub": "6,809 · −1.6% THIS WEEK",
-   "icon": "d-chart-line-up",
+   "place_title": "Prestige One",
+   "place_sub": "NEW LAUNCH",
+   "icon": "d-crane",
    "area": null,
-   "photo_topic": "markets",
-   "score": 69.4,
-   "summary": "Most major Gulf markets fell in early trade on Monday as attacks by Yemen's Iran-aligned Houthis on Saudi energy sites and an increase in tanker strikes in the Middle East revived regional risk…",
+   "photo_topic": "construction",
+   "score": 65.4,
+   "summary": "A proud milestone for Prestige One Developments as we celebrate the Topping Out Ceremony of Golf Residences.",
+   "youtube": "https://www.youtube.com/shorts/jLVtLbNEjd0",
+   "developer": "Prestige One",
    "own_text": true,
    "photo": {
-    "file": "img/topics/markets.jpg",
-    "credit": "Photo: M S M via Google Maps"
+    "file": "img/launches/jLVtLbNEjd0.jpg",
+    "credit": "Image: Prestige One on YouTube"
    }
   },
   "rents-al-nahda-first-2026-12-20": {
@@ -551,39 +625,39 @@
    "date": "2026-12-20",
    "photo": null
   },
-  "dev-106088363e": {
-   "id": "dev-106088363e",
+  "dev-33dc7d43ab": {
+   "id": "dev-33dc7d43ab",
    "kind": "news",
    "topic": "launch",
-   "group": "dev:prestige one",
-   "headline": "Topping Out Ceremony of Golf Residences by Prestige One Developments",
-   "source": "Prestige One on YouTube",
-   "published": "2026-12-20T00:49+04:00",
-   "url": "https://www.youtube.com/shorts/jLVtLbNEjd0",
-   "dek": "A proud milestone for Prestige One Developments as we celebrate the Topping Out Ceremony of Golf Residences.",
+   "group": "dev:imtiaz",
+   "headline": "Unveiling Our Latest Waterfront Development in Meydan – Chavelle by Imtiaz",
+   "source": "Imtiaz on YouTube",
+   "published": "2026-12-18T17:00+04:00",
+   "url": "https://www.youtube.com/watch?v=nNOAkaLhonY",
+   "dek": "The unveiling of Chavelle by Imtiaz, our latest waterfront development in Meydan, was met with great excitement.",
    "figs": [
     {
-     "value": "3.5M",
-     "label": "AED sold by Prestige One"
+     "value": "3.7M",
+     "label": "AED sold by Imtiaz"
     },
     {
-     "value": "3",
-     "label": "Prestige One sales"
+     "value": "4",
+     "label": "Imtiaz sales"
     }
    ],
-   "place_title": "Prestige One",
+   "place_title": "Imtiaz",
    "place_sub": "NEW LAUNCH",
    "icon": "d-crane",
    "area": null,
    "photo_topic": "construction",
-   "score": 65.5,
-   "summary": "A proud milestone for Prestige One Developments as we celebrate the Topping Out Ceremony of Golf Residences.",
-   "youtube": "https://www.youtube.com/shorts/jLVtLbNEjd0",
-   "developer": "Prestige One",
+   "score": 62.6,
+   "summary": "The unveiling of Chavelle by Imtiaz, our latest waterfront development in Meydan, was met with great excitement.",
+   "youtube": "https://www.youtube.com/watch?v=nNOAkaLhonY",
+   "developer": "Imtiaz",
    "own_text": true,
    "photo": {
-    "file": "img/launches/jLVtLbNEjd0.jpg",
-    "credit": "Image: Prestige One on YouTube"
+    "file": "img/launches/nNOAkaLhonY.jpg",
+    "credit": "Image: Imtiaz on YouTube"
    }
   },
   "rents-al-qusais-2026-12-20": {
@@ -617,41 +691,6 @@
    "score": 44.0,
    "date": "2026-12-20",
    "photo": null
-  },
-  "dev-33dc7d43ab": {
-   "id": "dev-33dc7d43ab",
-   "kind": "news",
-   "topic": "launch",
-   "group": "dev:imtiaz",
-   "headline": "Unveiling Our Latest Waterfront Development in Meydan – Chavelle by Imtiaz",
-   "source": "Imtiaz on YouTube",
-   "published": "2026-12-18T17:00+04:00",
-   "url": "https://www.youtube.com/watch?v=nNOAkaLhonY",
-   "dek": "The unveiling of Chavelle by Imtiaz, our latest waterfront development in Meydan, was met with great excitement.",
-   "figs": [
-    {
-     "value": "3.7M",
-     "label": "AED sold by Imtiaz"
-    },
-    {
-     "value": "4",
-     "label": "Imtiaz sales"
-    }
-   ],
-   "place_title": "Imtiaz",
-   "place_sub": "NEW LAUNCH",
-   "icon": "d-crane",
-   "area": null,
-   "photo_topic": "construction",
-   "score": 62.7,
-   "summary": "The unveiling of Chavelle by Imtiaz, our latest waterfront development in Meydan, was met with great excitement.",
-   "youtube": "https://www.youtube.com/watch?v=nNOAkaLhonY",
-   "developer": "Imtiaz",
-   "own_text": true,
-   "photo": {
-    "file": "img/launches/nNOAkaLhonY.jpg",
-    "credit": "Image: Imtiaz on YouTube"
-   }
   },
   "project-coralis-2026-12-18": {
    "id": "project-coralis-2026-12-18",
@@ -713,7 +752,7 @@
    "icon": "d-crane",
    "area": null,
    "photo_topic": "construction",
-   "score": 58.6,
+   "score": 58.5,
    "summary": "What if your favourite escape was also your address? The Tropics at DAMAC Islands. Coming soon.",
    "youtube": "https://www.youtube.com/shorts/omGODFUhKqM",
    "developer": "DAMAC",
@@ -748,36 +787,10 @@
    "icon": "d-crane",
    "area": null,
    "photo_topic": "construction",
-   "score": 58.0,
+   "score": 57.9,
    "summary": "Spanning 2m sqft, the development will comprise a cancer hospital, residential and commercial buildings, and educational facilities…",
    "youtube": null,
    "developer": "Azizi",
-   "own_text": true,
-   "photo": {
-    "file": "img/topics/skyline.jpg",
-    "credit": "Photo: Qsync via Google Maps"
-   }
-  },
-  "dev-bf8fbcde0b": {
-   "id": "dev-bf8fbcde0b",
-   "kind": "news",
-   "topic": "launch",
-   "group": "dev:meydan",
-   "headline": "Kasumigaseki Properties Development marks UAE debut with prime first-row residential project overlooking Ras Al Khor Wildlife Sanctuary at Meydan…",
-   "source": "Zawya",
-   "published": "2026-12-16T11:15+04:00",
-   "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxNVVJOby0xRTJVbmY5d1BYSmlHVk1Rc2xrOGFtd1oyU0RvQXZac0x4VDlZYnlpNTY0aE5oSVhKSmFWS0NrbG0zWjJiY2NBM2FfSEhyMkNNNVJuMG9XQWJvNFVwQzhXa2VaNlVoN3NsWkdvS3g3YWlMc2JrZzAwSGREOEl1S2FRU3g1bUJKc09PMlhVa3ZBbjB1a3ZvWlRMbzNHTnNqakd2WldCV21MeWFhbHhjc2VEa2lMMWZGbkxIdk01bktsd1pnMnlTYnlhcjlfVEtSYzItY09vdGtSY3RNZlF5TVU4UGgycXJVVWtuUjJ5RXNOMnhQU1BhQ3FrempmV1pmNDVoUTlmRHhSTTBtT2VrRlV1b0FobDVFLVdjX19TV25mdThMcjF3NDJfck9aWTFEd0FYUE1RMTA?oc=5",
-   "dek": "The Japanese developer’s first residential project, seven x seven Residences, will command unobstructed views of Ras Al Khor Wildlife Sanctuary and…",
-   "figs": [],
-   "place_title": "Meydan",
-   "place_sub": "NEW LAUNCH",
-   "icon": "d-crane",
-   "area": null,
-   "photo_topic": "construction",
-   "score": 57.9,
-   "summary": "The Japanese developer’s first residential project, seven x seven Residences, will command unobstructed views of Ras Al Khor Wildlife Sanctuary and…",
-   "youtube": null,
-   "developer": "Meydan",
    "own_text": true,
    "photo": {
     "file": "img/topics/skyline.jpg",
