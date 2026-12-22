@@ -35,18 +35,18 @@
   "lead-the-woods-al-yufrah-2026-12-21",
   "lead-the-woods-al-yufrah-2026-12-21",
   "lead-the-woods-al-yufrah-2026-12-21",
-  "life-2730c7ba9b",
+  "life-c741ebcb0e",
   "dev-deb16113b1",
   "mover-business-bay-off-plan-2026-12-20",
-  "life-c741ebcb0e",
   "mover-al-jaddaf-off-plan-2026-12-20",
-  "news-161d64fa8c",
   "mover-jaddaf-waterfront-off-plan-2026-12-20",
-  "dev-106088363e",
+  "news-161d64fa8c",
   "rents-al-nahda-first-2026-12-20",
-  "dev-33dc7d43ab",
+  "dev-106088363e",
   "rents-al-qusais-2026-12-20",
+  "dev-33dc7d43ab",
   "project-coralis-2026-12-18",
+  "dev-ec5de321b5",
   "lead-the-woods-al-yufrah-2026-12-21",
   "lead-the-woods-al-yufrah-2026-12-21",
   "lead-the-woods-al-yufrah-2026-12-21"
@@ -228,7 +228,7 @@
    "dek": "Oil rises more than 3 per cent as strikes on shipping outweigh rising Saudi crude exports…",
    "figs": [
     {
-     "value": "$91.35",
+     "value": "$91.38",
      "label": "Brent crude"
     },
     {
@@ -236,12 +236,12 @@
      "label": "Latest session"
     },
     {
-     "value": "+9.8%",
+     "value": "+9.9%",
      "label": "Past week"
     }
    ],
    "place_title": "Brent crude",
-   "place_sub": "$91.35 · +9.8% THIS WEEK",
+   "place_sub": "$91.38 · +9.9% THIS WEEK",
    "icon": "d-drop",
    "area": null,
    "photo_topic": "oil",
@@ -325,30 +325,30 @@
     "credit": "Photo: Jonny CH via Google Maps"
    }
   },
-  "life-2730c7ba9b": {
-   "id": "life-2730c7ba9b",
+  "life-c741ebcb0e": {
+   "id": "life-c741ebcb0e",
    "kind": "news",
    "topic": "life",
-   "group": "life:food",
-   "headline": "FIX Dessert Chocolatier is opening its first-ever permanent store in Dubai",
-   "source": "Time Out Dubai",
-   "published": "2026-12-21T11:57+04:00",
-   "url": "https://www.timeoutdubai.com/news/fix-dessert-chocolatier-first-store",
-   "dek": "The brand that started a global craze finally has a home.",
+   "group": "life:events",
+   "headline": "Christmas markets in Dubai & Abu Dhabi still open this week",
+   "source": "Explore AE on YouTube",
+   "published": "2026-12-21T18:00+04:00",
+   "url": "https://www.youtube.com/shorts/mpRGSjfPwoM",
+   "dek": "Madinat Jumeirah, Winter District and The Galleria are free; DXB Winter Festival (from AED 25) runs to 10 January and Winter City (AED 60) to 31 December.",
    "figs": [],
    "place_title": "Dubai life",
-   "place_sub": "EAT AND DRINK",
+   "place_sub": "WHAT'S ON",
    "icon": "d-sun-horizon",
    "area": null,
-   "photo_topic": "creek",
-   "score": 63.2,
-   "summary": "The brand that started a global craze finally has a home.",
-   "youtube": null,
-   "developer": "Time Out Dubai",
+   "photo_topic": "skyline",
+   "score": 62.5,
+   "summary": "Madinat Jumeirah, Winter District and The Galleria are free; DXB Winter Festival (from AED 25) runs to 10 January and Winter City (AED 60) to 31 December.",
+   "youtube": "https://www.youtube.com/shorts/mpRGSjfPwoM",
+   "developer": "Explore AE",
    "own_text": true,
    "photo": {
-    "file": "img/topics/creek.jpg",
-    "credit": "Photo: Karim Elzeky via Google Maps"
+    "file": "img/launches/mpRGSjfPwoM.jpg",
+    "credit": "Image: Explore AE on YouTube"
    }
   },
   "dev-deb16113b1": {
@@ -425,32 +425,6 @@
     "credit": "Photo: Anna Khomenko via Google Maps"
    }
   },
-  "life-c741ebcb0e": {
-   "id": "life-c741ebcb0e",
-   "kind": "news",
-   "topic": "life",
-   "group": "life:events",
-   "headline": "Christmas markets in Dubai & Abu Dhabi still open this week",
-   "source": "Explore AE on YouTube",
-   "published": "2026-12-21T18:00+04:00",
-   "url": "https://www.youtube.com/shorts/mpRGSjfPwoM",
-   "dek": "Madinat Jumeirah, Winter District and The Galleria are free; DXB Winter Festival (from AED 25) runs to 10 January and Winter City (AED 60) to 31 December.",
-   "figs": [],
-   "place_title": "Dubai life",
-   "place_sub": "WHAT'S ON",
-   "icon": "d-sun-horizon",
-   "area": null,
-   "photo_topic": "skyline",
-   "score": 62.5,
-   "summary": "Madinat Jumeirah, Winter District and The Galleria are free; DXB Winter Festival (from AED 25) runs to 10 January and Winter City (AED 60) to 31 December.",
-   "youtube": "https://www.youtube.com/shorts/mpRGSjfPwoM",
-   "developer": "Explore AE",
-   "own_text": true,
-   "photo": {
-    "file": "img/launches/mpRGSjfPwoM.jpg",
-    "credit": "Image: Explore AE on YouTube"
-   }
-  },
   "mover-al-jaddaf-off-plan-2026-12-20": {
    "id": "mover-al-jaddaf-off-plan-2026-12-20",
    "kind": "mover",
@@ -484,6 +458,41 @@
    "photo": {
     "file": "img/areas/al-jaddaf.jpg",
     "credit": "Photo: BIJIN BOBAN via Google Maps"
+   }
+  },
+  "mover-jaddaf-waterfront-off-plan-2026-12-20": {
+   "id": "mover-jaddaf-waterfront-off-plan-2026-12-20",
+   "kind": "mover",
+   "topic": "property",
+   "group": "area:Jaddaf Waterfront",
+   "headline": "Off-plan sales in Jaddaf Waterfront down 73% last week",
+   "source": null,
+   "kicker": "DLD · WEEK TO 20 DEC",
+   "dek": "Off-plan sales in Jaddaf Waterfront fell to 58 in the week to 20 Dec, from 214 in the week to 13 Dec. Binghatti Spectre had 210 of the sales in the week to 13 Dec.",
+   "figs": [
+    {
+     "value": "58",
+     "label": "Off-plan, last week"
+    },
+    {
+     "value": "214",
+     "label": "Week to 13 Dec"
+    },
+    {
+     "value": "-73%",
+     "label": "Change"
+    }
+   ],
+   "place_title": "Jaddaf Waterfront",
+   "place_sub": "OFF-PLAN · 58 DEALS · -73%",
+   "icon": "d-map-pin",
+   "area": "Jaddaf Waterfront",
+   "photo_topic": null,
+   "score": 49.0,
+   "date": "2026-12-20",
+   "photo": {
+    "file": "img/areas/jaddaf-waterfront.jpg",
+    "credit": "Photo: Messi via Google Maps"
    }
   },
   "news-161d64fa8c": {
@@ -523,40 +532,37 @@
     "credit": "Photo: M S M via Google Maps"
    }
   },
-  "mover-jaddaf-waterfront-off-plan-2026-12-20": {
-   "id": "mover-jaddaf-waterfront-off-plan-2026-12-20",
-   "kind": "mover",
+  "rents-al-nahda-first-2026-12-20": {
+   "id": "rents-al-nahda-first-2026-12-20",
+   "kind": "rents",
    "topic": "property",
-   "group": "area:Jaddaf Waterfront",
-   "headline": "Off-plan sales in Jaddaf Waterfront down 73% last week",
+   "group": "area:Al Nahda First",
+   "headline": "Al Nahda First rents ease 7.7% last week on like-for-like leases",
    "source": null,
    "kicker": "DLD · WEEK TO 20 DEC",
-   "dek": "Off-plan sales in Jaddaf Waterfront fell to 58 in the week to 20 Dec, from 214 in the week to 13 Dec. Binghatti Spectre had 210 of the sales in the week to 13 Dec.",
+   "dek": "Comparing like-for-like homes, median Ejari rents in Al Nahda First were 7.7% lower in the week to 20 Dec than in the week to 13 Dec, across 219 leases.",
    "figs": [
     {
-     "value": "58",
-     "label": "Off-plan, last week"
+     "value": "-7.7%",
+     "label": "Rent, like for like"
     },
     {
-     "value": "214",
+     "value": "219",
+     "label": "Leases last week"
+    },
+    {
+     "value": "229",
      "label": "Week to 13 Dec"
-    },
-    {
-     "value": "-73%",
-     "label": "Change"
     }
    ],
-   "place_title": "Jaddaf Waterfront",
-   "place_sub": "OFF-PLAN · 58 DEALS · -73%",
+   "place_title": "Al Nahda First",
+   "place_sub": "219 LEASES · -7.7%",
    "icon": "d-map-pin",
-   "area": "Jaddaf Waterfront",
+   "area": "Al Nahda First",
    "photo_topic": null,
-   "score": 49.0,
+   "score": 46.0,
    "date": "2026-12-20",
-   "photo": {
-    "file": "img/areas/jaddaf-waterfront.jpg",
-    "credit": "Photo: Messi via Google Maps"
-   }
+   "photo": null
   },
   "dev-106088363e": {
    "id": "dev-106088363e",
@@ -593,35 +599,35 @@
     "credit": "Image: Prestige One on YouTube"
    }
   },
-  "rents-al-nahda-first-2026-12-20": {
-   "id": "rents-al-nahda-first-2026-12-20",
+  "rents-al-qusais-2026-12-20": {
+   "id": "rents-al-qusais-2026-12-20",
    "kind": "rents",
    "topic": "property",
-   "group": "area:Al Nahda First",
-   "headline": "Al Nahda First rents ease 7.7% last week on like-for-like leases",
+   "group": "area:Al Qusais",
+   "headline": "Al Qusais rents ease 4.9% last week on like-for-like leases",
    "source": null,
    "kicker": "DLD · WEEK TO 20 DEC",
-   "dek": "Comparing like-for-like homes, median Ejari rents in Al Nahda First were 7.7% lower in the week to 20 Dec than in the week to 13 Dec, across 219 leases.",
+   "dek": "Comparing like-for-like homes, median Ejari rents in Al Qusais were 4.9% lower in the week to 20 Dec than in the week to 13 Dec, across 364 leases.",
    "figs": [
     {
-     "value": "-7.7%",
+     "value": "-4.9%",
      "label": "Rent, like for like"
     },
     {
-     "value": "219",
+     "value": "364",
      "label": "Leases last week"
     },
     {
-     "value": "229",
+     "value": "209",
      "label": "Week to 13 Dec"
     }
    ],
-   "place_title": "Al Nahda First",
-   "place_sub": "219 LEASES · -7.7%",
+   "place_title": "Al Qusais",
+   "place_sub": "364 LEASES · -4.9%",
    "icon": "d-map-pin",
-   "area": "Al Nahda First",
+   "area": "Al Qusais",
    "photo_topic": null,
-   "score": 46.0,
+   "score": 44.0,
    "date": "2026-12-20",
    "photo": null
   },
@@ -660,38 +666,6 @@
     "credit": "Image: Imtiaz on YouTube"
    }
   },
-  "rents-al-qusais-2026-12-20": {
-   "id": "rents-al-qusais-2026-12-20",
-   "kind": "rents",
-   "topic": "property",
-   "group": "area:Al Qusais",
-   "headline": "Al Qusais rents ease 4.9% last week on like-for-like leases",
-   "source": null,
-   "kicker": "DLD · WEEK TO 20 DEC",
-   "dek": "Comparing like-for-like homes, median Ejari rents in Al Qusais were 4.9% lower in the week to 20 Dec than in the week to 13 Dec, across 364 leases.",
-   "figs": [
-    {
-     "value": "-4.9%",
-     "label": "Rent, like for like"
-    },
-    {
-     "value": "364",
-     "label": "Leases last week"
-    },
-    {
-     "value": "209",
-     "label": "Week to 13 Dec"
-    }
-   ],
-   "place_title": "Al Qusais",
-   "place_sub": "364 LEASES · -4.9%",
-   "icon": "d-map-pin",
-   "area": "Al Qusais",
-   "photo_topic": null,
-   "score": 44.0,
-   "date": "2026-12-20",
-   "photo": null
-  },
   "project-coralis-2026-12-18": {
    "id": "project-coralis-2026-12-18",
    "kind": "project",
@@ -725,6 +699,41 @@
    "photo": {
     "file": "img/areas/sobha-heartland.jpg",
     "credit": "Photo: Zahid Rashid via Google Maps"
+   }
+  },
+  "dev-ec5de321b5": {
+   "id": "dev-ec5de321b5",
+   "kind": "news",
+   "topic": "launch",
+   "group": "dev:damac",
+   "headline": "The Tropics at DAMAC Islands. Coming soon",
+   "source": "DAMAC on YouTube",
+   "published": "2026-12-16T19:00+04:00",
+   "url": "https://www.youtube.com/shorts/omGODFUhKqM",
+   "dek": "What if your favourite escape was also your address? The Tropics at DAMAC Islands. Coming soon.",
+   "figs": [
+    {
+     "value": "118M",
+     "label": "AED sold by DAMAC"
+    },
+    {
+     "value": "64",
+     "label": "DAMAC sales"
+    }
+   ],
+   "place_title": "DAMAC",
+   "place_sub": "NEW LAUNCH",
+   "icon": "d-crane",
+   "area": null,
+   "photo_topic": "construction",
+   "score": 58.2,
+   "summary": "What if your favourite escape was also your address? The Tropics at DAMAC Islands. Coming soon.",
+   "youtube": "https://www.youtube.com/shorts/omGODFUhKqM",
+   "developer": "DAMAC",
+   "own_text": true,
+   "photo": {
+    "file": "img/launches/omGODFUhKqM.jpg",
+    "credit": "Image: DAMAC on YouTube"
    }
   },
   "lead-tilal-binghatti-al-rowaiyah-2026-12-18": {
