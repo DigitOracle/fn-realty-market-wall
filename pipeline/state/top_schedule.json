@@ -38,15 +38,15 @@
   "mover-al-jaddaf-off-plan-2026-12-20",
   "mover-al-jaddaf-off-plan-2026-12-20",
   "life-d29c8eff8c",
+  "life-d29c8eff8c",
   "rents-al-nahda-first-2026-12-20",
   "dev-106088363e",
   "mover-jebel-ali-off-plan-2026-12-20",
-  "news-5075f8a8dd",
-  "rents-al-qusais-2026-12-20",
   "dev-33dc7d43ab",
+  "rents-al-qusais-2026-12-20",
+  "news-5075f8a8dd",
   "project-coralis-2026-12-18",
   "area-dubai-south-2026-12-22",
-  "dev-00783fee6b",
   "lead-the-pulse-c-al-rowaiyah-2026-12-22",
   "lead-the-pulse-c-al-rowaiyah-2026-12-22",
   "lead-the-pulse-c-al-rowaiyah-2026-12-22"
@@ -116,7 +116,7 @@
    "icon": "d-map-pin",
    "area": "Dubai Hills",
    "photo_topic": null,
-   "score": 88.4,
+   "score": 88.0,
    "summary": "",
    "own_text": true,
    "photo": {
@@ -249,7 +249,7 @@
    "icon": "d-buildings",
    "area": null,
    "photo_topic": "skyline",
-   "score": 83.6,
+   "score": 83.2,
    "summary": "Royal Development Holding, a boutique premium real estate developer and subsidiary of Emirates Stallions Group, has marked a significant milestone in its growing portfolio of premium branded…",
    "own_text": true,
    "photo": {
@@ -297,31 +297,31 @@
    "kind": "news",
    "topic": "oil",
    "group": "energy",
-   "headline": "Oil prices fall after Trump rules out immediate military action against Iran",
+   "headline": "Oil prices drop about 3% after Trump rules out immediate military action against Iran",
    "source": "Reuters",
-   "published": "2026-12-23T18:36+04:00",
+   "published": "2026-12-23T21:28+04:00",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSm03RGZUdlRybC1fcC0tMmJPMzc4eTBkN1o5NFFWMlpXUHZKdncxQXdCcDRXWldyM2NkNmJjMFVPcmVCU0hhV1B5N09FNTFlOFpZZWtDcVFVTElDRGx4WGVaajZwcFFhYld3VG92TEVWblFfM2xNMUw1VURsVVQyYTNBc2p1ZmViMHlFY0ZCbXMzajZuNl9fU0lPWlFwQzNJaVdFMzkwc2xxbEN3d0JYRGE5dw?oc=5",
    "dek": "By Ahmad Ghaddar LONDON, Dec 23 (Reuters) - Oil fell over 2% on Wednesday after US President Donald Trump said there were no immediate plans for military action against Iran, while a stronger dollar…",
    "figs": [
     {
-     "value": "$88.70",
+     "value": "$88.58",
      "label": "Brent crude"
     },
     {
-     "value": "−5.5%",
+     "value": "−5.7%",
      "label": "Latest session"
     },
     {
-     "value": "+2.9%",
+     "value": "+2.8%",
      "label": "Past week"
     }
    ],
    "place_title": "Brent crude",
-   "place_sub": "$88.70 · +2.9% THIS WEEK",
+   "place_sub": "$88.58 · +2.8% THIS WEEK",
    "icon": "d-drop",
    "area": null,
    "photo_topic": "oil",
-   "score": 73.0,
+   "score": 73.7,
    "summary": "By Ahmad Ghaddar LONDON, Dec 23 (Reuters) - Oil fell over 2% on Wednesday after US President Donald Trump said there were no immediate plans for military action against Iran, while a stronger dollar…",
    "own_text": true,
    "photo": {
@@ -345,7 +345,7 @@
    "icon": "d-sun-horizon",
    "area": null,
    "photo_topic": "skyline",
-   "score": 63.7,
+   "score": 63.6,
    "summary": "The index is published yearly as a part of the Human Development Report issued by the United Nations Development Programme…",
    "youtube": null,
    "developer": "Khaleej Times",
@@ -384,7 +384,7 @@
    "icon": "d-crane",
    "area": null,
    "photo_topic": "construction",
-   "score": 69.2,
+   "score": 69.1,
    "summary": "Dubai: Dubai’s iconic Burj Khalifa provided a spectacular backdrop for the official launch and live tournament draw of the eighth edition of the Emaar…",
    "youtube": null,
    "developer": "Emaar",
@@ -445,7 +445,7 @@
    "icon": "d-sun-horizon",
    "area": null,
    "photo_topic": "skyline",
-   "score": 61.7,
+   "score": 61.6,
    "summary": "We'll have all the latest details on all the big New Year's Eve fireworks displays happening across the city when they're announced. Here are the ones we know so far.",
    "youtube": null,
    "developer": "Time Out Dubai",
@@ -512,7 +512,7 @@
    "icon": "d-crane",
    "area": null,
    "photo_topic": "construction",
-   "score": 62.8,
+   "score": 62.7,
    "summary": "A proud milestone for Prestige One Developments as we celebrate the Topping Out Ceremony of Golf Residences.",
    "youtube": "https://www.youtube.com/shorts/jLVtLbNEjd0",
    "developer": "Prestige One",
@@ -557,41 +557,39 @@
     "credit": "Photo: Rakesh Rai via Google Maps"
    }
   },
-  "news-5075f8a8dd": {
-   "id": "news-5075f8a8dd",
+  "dev-33dc7d43ab": {
+   "id": "dev-33dc7d43ab",
    "kind": "news",
-   "topic": "rates",
-   "group": "rates",
-   "headline": "How US Interest Rates Affect Emerging Markets And The Gulf",
-   "source": "Forbes Middle East",
-   "published": "2026-12-22T13:53+04:00",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaGxXY1pCYVEwV19mVHlkcTcyd2ZkSGI5UVVLZGN2T3poaUFyUTEzckNnVGRjODE2b1hTOEhaNnlLUG92YV9CUmV6bWxLRVlGc2wyT2tzUmQtcS05NHQtbnpLd2ZkZFRnaWhJbU5nNDQ5ci1fUDlnRzc0eEdyVVhZX2VaSzNKeXdINmZqVm5reEtYNmIyOVc5MmE2ZjhlZE1sTHlIQUkzZlpDempz?oc=5",
-   "dek": "Dubai buyers registered 909 mortgages in the week to 20 Dec, up 4.6% on the week before. The US 10-year Treasury yield is 5.04%, up 14 bp over the past week.",
+   "topic": "launch",
+   "group": "dev:imtiaz",
+   "headline": "Unveiling Our Latest Waterfront Development in Meydan – Chavelle by Imtiaz",
+   "source": "Imtiaz on YouTube",
+   "published": "2026-12-18T17:00+04:00",
+   "url": "https://www.youtube.com/watch?v=nNOAkaLhonY",
+   "dek": "The unveiling of Chavelle by Imtiaz, our latest waterfront development in Meydan, was met with great excitement.",
    "figs": [
     {
-     "value": "909",
-     "label": "Mortgages"
+     "value": "3.7M",
+     "label": "AED sold by Imtiaz"
     },
     {
-     "value": "+4.6%",
-     "label": "vs week before"
-    },
-    {
-     "value": "5.04%",
-     "label": "US 10-year yield"
+     "value": "4",
+     "label": "Imtiaz sales"
     }
    ],
-   "place_title": "Mortgages",
-   "place_sub": "909 · +4.6% ON THE WEEK",
-   "icon": "d-bank",
+   "place_title": "Imtiaz",
+   "place_sub": "NEW LAUNCH",
+   "icon": "d-crane",
    "area": null,
-   "photo_topic": "rates",
-   "score": 60.0,
-   "summary": "",
+   "photo_topic": "construction",
+   "score": 59.8,
+   "summary": "The unveiling of Chavelle by Imtiaz, our latest waterfront development in Meydan, was met with great excitement.",
+   "youtube": "https://www.youtube.com/watch?v=nNOAkaLhonY",
+   "developer": "Imtiaz",
    "own_text": true,
    "photo": {
-    "file": "img/topics/rates.jpg",
-    "credit": "Photo: Jonny CH via Google Maps"
+    "file": "img/launches/nNOAkaLhonY.jpg",
+    "credit": "Image: Imtiaz on YouTube"
    }
   },
   "rents-al-qusais-2026-12-20": {
@@ -626,39 +624,41 @@
    "date": "2026-12-20",
    "photo": null
   },
-  "dev-33dc7d43ab": {
-   "id": "dev-33dc7d43ab",
+  "news-5075f8a8dd": {
+   "id": "news-5075f8a8dd",
    "kind": "news",
-   "topic": "launch",
-   "group": "dev:imtiaz",
-   "headline": "Unveiling Our Latest Waterfront Development in Meydan – Chavelle by Imtiaz",
-   "source": "Imtiaz on YouTube",
-   "published": "2026-12-18T17:00+04:00",
-   "url": "https://www.youtube.com/watch?v=nNOAkaLhonY",
-   "dek": "The unveiling of Chavelle by Imtiaz, our latest waterfront development in Meydan, was met with great excitement.",
+   "topic": "rates",
+   "group": "rates",
+   "headline": "How US Interest Rates Affect Emerging Markets And The Gulf",
+   "source": "Forbes Middle East",
+   "published": "2026-12-22T13:53+04:00",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaGxXY1pCYVEwV19mVHlkcTcyd2ZkSGI5UVVLZGN2T3poaUFyUTEzckNnVGRjODE2b1hTOEhaNnlLUG92YV9CUmV6bWxLRVlGc2wyT2tzUmQtcS05NHQtbnpLd2ZkZFRnaWhJbU5nNDQ5ci1fUDlnRzc0eEdyVVhZX2VaSzNKeXdINmZqVm5reEtYNmIyOVc5MmE2ZjhlZE1sTHlIQUkzZlpDempz?oc=5",
+   "dek": "Dubai buyers registered 909 mortgages in the week to 20 Dec, up 4.6% on the week before. The US 10-year Treasury yield is 5.02%, up 13 bp over the past week.",
    "figs": [
     {
-     "value": "3.7M",
-     "label": "AED sold by Imtiaz"
+     "value": "909",
+     "label": "Mortgages"
     },
     {
-     "value": "4",
-     "label": "Imtiaz sales"
+     "value": "+4.6%",
+     "label": "vs week before"
+    },
+    {
+     "value": "5.02%",
+     "label": "US 10-year yield"
     }
    ],
-   "place_title": "Imtiaz",
-   "place_sub": "NEW LAUNCH",
-   "icon": "d-crane",
+   "place_title": "Mortgages",
+   "place_sub": "909 · +4.6% ON THE WEEK",
+   "icon": "d-bank",
    "area": null,
-   "photo_topic": "construction",
-   "score": 59.9,
-   "summary": "The unveiling of Chavelle by Imtiaz, our latest waterfront development in Meydan, was met with great excitement.",
-   "youtube": "https://www.youtube.com/watch?v=nNOAkaLhonY",
-   "developer": "Imtiaz",
+   "photo_topic": "rates",
+   "score": 59.6,
+   "summary": "",
    "own_text": true,
    "photo": {
-    "file": "img/launches/nNOAkaLhonY.jpg",
-    "credit": "Image: Imtiaz on YouTube"
+    "file": "img/topics/rates.jpg",
+    "credit": "Photo: Jonny CH via Google Maps"
    }
   },
   "project-coralis-2026-12-18": {
@@ -729,41 +729,6 @@
    "photo": {
     "file": "img/areas/dubai-south.jpg",
     "credit": "Photo: Amir Maljai via Google Maps"
-   }
-  },
-  "dev-00783fee6b": {
-   "id": "dev-00783fee6b",
-   "kind": "news",
-   "topic": "developer",
-   "group": "dev:binghatti",
-   "headline": "Binghatti Titania – Project Update – November 2026",
-   "source": "Binghatti on YouTube",
-   "published": "2026-12-23T11:28+04:00",
-   "url": "https://www.youtube.com/watch?v=Vbyo2ZLSQYo",
-   "dek": "Binghatti sold AED 847M of property across 274 DLD-registered deals in the week to 20 Dec.",
-   "figs": [
-    {
-     "value": "847M",
-     "label": "AED sold by Binghatti"
-    },
-    {
-     "value": "274",
-     "label": "Binghatti sales"
-    }
-   ],
-   "place_title": "Binghatti",
-   "place_sub": "BINGHATTI",
-   "icon": "d-buildings",
-   "area": null,
-   "photo_topic": "construction",
-   "score": 50.0,
-   "summary": "",
-   "youtube": "https://www.youtube.com/watch?v=Vbyo2ZLSQYo",
-   "developer": "Binghatti",
-   "own_text": true,
-   "photo": {
-    "file": "img/launches/Vbyo2ZLSQYo.jpg",
-    "credit": "Image: Binghatti on YouTube"
    }
   },
   "lead-the-woods-al-yufrah-2026-12-21": {
