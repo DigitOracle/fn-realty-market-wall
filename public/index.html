@@ -515,9 +515,10 @@ h2.head.s{font-size:33px;line-height:1.15}
   let slides = [], storyCount = 1, extraCount = 0, slot = 0, turn = null, onAir = null, slidesSig = '';
   function rotation(s) {
     const main = scheduled(s) || legacy(s);
-    if (!slides.length) return [main].filter(Boolean);
+    const live = slides.filter(x => !(Date.parse(x.until) <= Date.now()));      // a slide with an "until" time comes off by itself
+    if (!live.length) return [main].filter(Boolean);
     const [first, ...rest] = companions(s, main, storyCount), more = extras(s, [first, ...rest].filter(Boolean), extraCount);
-    return spread([first, ...spread(more, rest)].filter(Boolean), slides);
+    return spread([first, ...spread(more, rest)].filter(Boolean), live);
   }
   const warmed = new Map();
   function warm(s) {                 // every picture in the rotation is loaded before its turn
