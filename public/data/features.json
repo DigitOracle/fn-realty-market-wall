@@ -1,9 +1,27 @@
 {
-  "note": "FN Realty's own slides in the TOP STORY panel. The panel changes every `seconds` (5 is the shortest): the hourly top story, then these in order, with `stories` top stories in all (1 to 3) and `extra` hand-picked ones (pipeline/config/reach.json; 0 takes them off) spread between them. Delete a slide to drop it, or empty the list to turn the rotation off. Pictures live in img/fn: 922 x 988 beside the text, or 1280 x 629 for a slide with \"wide\": true, where the picture fills the panel and only headline and place_sub show.",
+  "note": "FN Realty's own slides in the TOP STORY panel. The panel changes every `seconds` (5 is the shortest): the hourly top story, then these in order, with `stories` top stories in all (1 to 3) and `extra` hand-picked ones (pipeline/config/reach.json; 0 takes them off) spread between them. Delete a slide to drop it, or empty the list to turn the rotation off. A slide can stay up longer with its own `seconds` (30 at most), and can show up to three numbered `steps` in place of its figures. Pictures live in img/fn: 922 x 988 beside the text, or 1280 x 629 for a slide with \"wide\": true, where the picture fills the panel and only headline and place_sub show.",
   "seconds": 5,
   "stories": 3,
   "extra": 10,
   "slides": [
+    {
+      "id": "broker-focus-jvc-1bed-2026-12-24",
+      "chip": "BROKER FOCUS",
+      "kicker": "IF I WERE A BROKER THIS WEEK",
+      "seconds": 15,
+      "headline": "I'd focus on ready one‑beds in JVC",
+      "dek": "34 sold in the week to 23 Dec, more than any other ready home in Dubai, across 25+ buildings.",
+      "steps": [
+        {"do": "WIN LISTINGS", "how": "Contact owners in Binghatti Phantom, Apex and Amber, and AB Cavalier: 23 sales in five weeks."},
+        {"do": "QUOTE REAL PRICES", "how": "Amber AED 1.0M, AB Cavalier 1.1M, Phantom 1.14M, Apex 1.17M."},
+        {"do": "PITCH INVESTORS", "how": "Rents there run AED 67K to 80K a year, about 7% of the price before costs."}
+      ],
+      "figs": [{"value": "34", "label": "Sold, 17–23 Dec"}, {"value": "25+", "label": "Buildings"}, {"value": "7%", "label": "Rent, before costs"}],
+      "place_title": "JVC",
+      "place_sub": "READY ONE-BEDS",
+      "icon": "d-key",
+      "photo": {"file": "img/areas/jvc-apartments.jpg", "credit": "Photo: Andri Asmara via Google Maps"}
+    },
     {
       "id": "fn-anniversary-cake",
       "chip": "FN REALTY",
