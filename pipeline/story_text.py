@@ -4,8 +4,10 @@
 
 The summary is the publisher's own: the description in its feed (or under its YouTube video), else the one Bing News
 carries for the same headline. No AI writes anything here, and nothing is guessed: a story with no summary keeps the
-text we make from our own data only when that data is what the story is about (a property, oil, rates or share-price
+text we make from our own data only when that data is what the story is about (a property, rates or share-price
 story). Any other story without a summary is left to the LATEST ticker.
+Oil news shows only the prices the story states: outlets and our price feed often quote different contracts, a few
+dollars apart, so our figure under their headline reads as a mistake.
 """
 from __future__ import annotations
 
@@ -103,6 +105,37 @@ def facts(text: str) -> list[dict]:
     return out[:3]
 
 
+_OIL = re.compile(r"(?:US ?)?\$ ?(\d{2,3}(?:\.\d+)?)(?![\d,.]*\d)(?!\s?(?:trillion|billion|million|trn|bln|mln|bn|mn|tn|m)\b)", re.I)
+_MOVE = re.compile(r"\b(?:(rise[sn]?|rose|up|gain(?:s|ed)?|climb(?:s|ed)?|jump(?:s|ed)?|surge[sd]?|higher|add(?:s|ed)?|rall(?:y|ies|ied))|"
+                   r"(fall(?:s|en)?|fell|down|drop(?:s|ped)?|slip(?:s|ped)?|slide[sd]?|slid|lose[sd]?|lost|lower|tumble[sd]?|plunge[sd]?|decline[sd]?|dip(?:s|ped)?))"
+                   r"\b(?:\s+(?:by|as much as|about|around|nearly|almost|over|some|a further))*(?:\s+\$?[\d.]+(?: cents?)?,? or)?\s+(more than\s+)?(\d+(?:\.\d+)?)\s?(?:%|per ?cent\b)", re.I)
+
+
+def oil_facts(text: str) -> list[dict]:
+    """The oil prices and the price move a story states: '$93' under Brent crude, '3%+' under Rise in oil price."""
+    out = []
+    def add(value, label):
+        if not any(o["value"] == value or o["label"] == label for o in out):
+            out.append({"value": value, "label": label})
+    for m in _OIL.finditer(text):
+        # the name nearest before the price in its sentence, else the first one after it
+        before = re.split(r"[.!?]\s", text[:m.start()])[-1]
+        names = re.findall(r"\b(brent|wti|west texas|murban|dubai crude)\b", before, re.I) or \
+            re.findall(r"^[^.!?]*?\b(brent|wti|west texas|murban|dubai crude)\b", text[m.end():], re.I)
+        name = (names[-1] if names else "").lower()
+        add("$" + m[1], {"brent": "Brent crude", "wti": "WTI crude", "west texas": "WTI crude", "murban": "Murban crude",
+                         "dubai crude": "Dubai crude"}.get(name, "Oil, a barrel"))
+    for m in _MOVE.finditer(text):
+        before = re.split(r"[.!?]\s", text[:m.start()])[-1]
+        what = re.findall(r"\b(brent|wti|west texas|oil|crude)\b", before, re.I)       # whose move it is; none named, not used
+        if what:
+            what = {"brent": "Brent", "wti": "WTI", "west texas": "WTI"}.get(what[-1].lower(), "oil price")
+            if what == "oil price" and re.search(r"\bbrent\b[^,;]*$", before, re.I):   # "Brent crude rose"
+                what = "Brent"
+            add(m[4] + "%" + ("+" if m[3] else ""), ("Rise in " if m[1] else "Fall in ") + what)
+    return out[:3]
+
+
 # ---------------------------------------------------------------- put it on the stories
 
 
@@ -130,11 +163,17 @@ def apply(stories: list[dict], known: dict, blocked: re.Pattern | None = None) -
         if text and blocked and blocked.search(text):
             text = ""
         s["summary"] = text
-        if not text and not about:
+        if not text and about in (None, "oil"):
             continue
-        if text and not (about == "oil" and "$" in text):      # an oil price in the text would differ from the live one in the figures
+        if text:
             s["dek"] = text
+            if about == "oil":
+                s["figs"], s["place_sub"] = oil_facts(f"{s['headline']}. {text}"), "OIL NEWS"
             named = facts(f"{s['headline']}. {text}")
+            if s.get("group") == "energy":         # the name over the picture: what the story is about
+                s["place_title"] = ("Fuel prices" if re.search(r"\b(fuel|petrol|diesel)\b", s["headline"], re.I) else
+                                    "Gulf shipping" if s["topic"] == "shipping" else
+                                    "Brent crude" if re.search(r"\bbrent\b", f"{s['headline']} {text}", re.I) else "Oil prices")
             if about is None or (about == "property" and named):
                 s["figs"] = named
                 s["place_sub"] = s["place_sub"].split(" · ")[0] if s["topic"] == "life" else _SUB.get(s["topic"], "NEWS")

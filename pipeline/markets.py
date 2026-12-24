@@ -8,6 +8,8 @@ with open.er-api.com as a latest-only fallback.
 
 Symbols, labels, tiers, groups and formats live in config/markets.json.
 Week on week = last close against the last close on or before (last date - 7 days).
+Futures (symbols ending =F): Yahoo's live price can be for a later contract than its daily closes, and its evening
+session carries the same date as the day session. See `_like_for_like`.
 A symbol whose last close is more than `stale_days` old is left out and reported
 in `sources`. All requests go through common.fetch (common.UA as User-Agent).
 """
@@ -139,6 +141,23 @@ def _yahoo(symbol: str, cfg: dict) -> list:
     return points
 
 
+def _like_for_like(symbol: str, cfg: dict) -> dict | None:
+    """For a futures symbol: the latest session's move and the factor that puts the live price on the same contract as
+    the daily closes. On 23 Dec 2026 Brent's daily closes were for one contract ($90.65) and the live price for the next
+    ($88.11, previous close $88.45), so a plain comparison read as a 6% fall on a day that was down 0.4%."""
+    ycfg, timeout = cfg["yahoo"], float(cfg.get("timeout", 12))
+    def result(rng, interval):
+        url = ycfg["url"].format(host=ycfg["hosts"][0], symbol=urllib.parse.quote(symbol, safe=""), range=rng, interval=interval)
+        return _get_json(url, timeout)["chart"]["result"][0]
+    meta, daily = result("1d", "5m")["meta"], result("5d", "1d")
+    closes = [c for c in daily["indicators"]["quote"][0]["close"] if c is not None]
+    price, prev = meta.get("regularMarketPrice"), meta.get("previousClose") or meta.get("chartPreviousClose")
+    if not price or not prev or len(closes) < 2:
+        return None
+    factor = closes[-2] / prev
+    return {"prev": float(prev), "price": float(price), "factor": factor if 0.75 < factor < 1.33 else 1.0}
+
+
 # ---------------------------------------------------------------- currency API
 
 def _currency_snapshot(urls: list[str], timeout: float, date: str | None = None) -> tuple[dt.date, dict]:
@@ -207,7 +226,7 @@ def _item(spec: dict, cfg: dict, symbol: str, last: float, week_ago: float, as_o
     return item
 
 
-def _from_yahoo(spec: dict, cfg: dict, points: list, now: dt.datetime) -> dict:
+def _from_yahoo(spec: dict, cfg: dict, points: list, now: dt.datetime, future: dict | None = None) -> dict:
     if len(points) < 2:
         raise ValueError(f"only {len(points)} close(s)")
     last_d, last_ts, last_c = points[-1]
@@ -219,6 +238,9 @@ def _from_yahoo(spec: dict, cfg: dict, points: list, now: dt.datetime) -> dict:
     prior = [p for p in points if p[0] <= target]
     if not prior:
         raise ValueError(f"no close on or before {target.isoformat()}")
+    if spec["symbol"].endswith("=F"):          # no session move without a like-for-like close
+        f = future or {"prev": None, "factor": 1.0}
+        return _item(spec, cfg, spec["symbol"], last_c, prior[-1][2] / f["factor"], as_of, f["prev"])
     return _item(spec, cfg, spec["symbol"], last_c, prior[-1][2], as_of, points[-2][2])
 
 
@@ -253,8 +275,9 @@ def collect() -> dict:
     pool = ThreadPoolExecutor(max_workers=int(cfg.get("workers", 8)), thread_name_prefix="markets")
     fx_future = pool.submit(_currency_rates, cfg)
     futures = {sym: pool.submit(_yahoo, sym, cfg) for sym in yahoo_syms}
+    contracts = {sym: pool.submit(_like_for_like, sym, cfg) for sym in yahoo_syms if sym.endswith("=F")}
     t0 = time.monotonic()
-    wait([fx_future, *futures.values()], timeout=deadline)
+    wait([fx_future, *futures.values(), *contracts.values()], timeout=deadline)
     pool.shutdown(wait=False, cancel_futures=True)
 
     def result(fut):
@@ -290,7 +313,7 @@ def collect() -> dict:
         item = None
         if points is not None:
             try:
-                item = _from_yahoo(spec, cfg, points, now)
+                item = _from_yahoo(spec, cfg, points, now, result(contracts[sym])[0] if sym in contracts else None)
             except Exception as e:
                 error = _err(e)
         if item:
