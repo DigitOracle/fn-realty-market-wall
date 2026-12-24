@@ -159,93 +159,93 @@
    },
    {
     "label": "BRENT",
-    "value": "$87.98",
-    "change": 0.6,
+    "value": "$88.22",
+    "change": 0.8,
     "unit": "%",
     "kind": "market",
     "tier": 4,
     "symbol": "BZ=F",
-    "last": 87.98,
+    "last": 88.22,
     "week_ago": 87.484,
-    "as_of": "2026-12-24T20:55+04:00",
-    "day_change": -0.5
+    "as_of": "2026-12-24T22:43+04:00",
+    "day_change": -0.3
    },
    {
     "label": "WTI",
-    "value": "$80.79",
-    "change": -0.9,
+    "value": "$80.93",
+    "change": -0.7,
     "unit": "%",
     "kind": "market",
     "tier": 4,
     "symbol": "CL=F",
-    "last": 80.79,
+    "last": 80.93,
     "week_ago": 81.51,
-    "as_of": "2026-12-24T20:55+04:00",
-    "day_change": -0.6
+    "as_of": "2026-12-24T22:44+04:00",
+    "day_change": -0.4
    },
    {
     "label": "NATURAL GAS",
-    "value": "$3.09",
-    "change": -4.5,
+    "value": "$3.12",
+    "change": -3.5,
     "unit": "%",
     "kind": "market",
     "tier": 4,
     "symbol": "NG=F",
-    "last": 3.093,
+    "last": 3.125,
     "week_ago": 3.2385,
-    "as_of": "2026-12-24T20:55+04:00",
-    "day_change": -2.8
+    "as_of": "2026-12-24T22:44+04:00",
+    "day_change": -1.8
    },
    {
     "label": "GOLD",
-    "value": "$3,646",
+    "value": "$3,647",
     "change": -2.4,
     "unit": "%",
     "kind": "market",
     "tier": 4,
     "symbol": "GC=F",
-    "last": 3645.9,
+    "last": 3646.7,
     "week_ago": 3734.6,
-    "as_of": "2026-12-24T20:55+04:00",
+    "as_of": "2026-12-24T22:44+04:00",
     "day_change": 0.8
    },
    {
     "label": "SILVER",
-    "value": "$42.77",
+    "value": "$42.75",
     "change": -2.1,
     "unit": "%",
     "kind": "market",
     "tier": 4,
     "symbol": "SI=F",
-    "last": 42.77,
+    "last": 42.753,
     "week_ago": 43.6835,
-    "as_of": "2026-12-24T20:55+04:00",
+    "as_of": "2026-12-24T22:44+04:00",
     "day_change": 2.3
    },
    {
     "label": "COPPER",
-    "value": "$5.52",
+    "value": "$5.51",
     "change": 0.8,
     "unit": "%",
     "kind": "market",
     "tier": 4,
     "symbol": "HG=F",
-    "last": 5.5155,
+    "last": 5.5135,
     "week_ago": 5.472,
-    "as_of": "2026-12-24T20:54+04:00",
+    "as_of": "2026-12-24T22:44+04:00",
     "day_change": 0.8
    },
    {
     "label": "DOLLAR INDEX",
-    "value": "106.08",
+    "value": "106.06",
     "change": 0.0,
     "unit": "%",
     "kind": "market",
     "tier": 4,
     "symbol": "DX-Y.NYB",
-    "last": 106.077,
+    "last": 106.064,
     "week_ago": 106.05,
-    "as_of": "2026-12-24T20:55+04:00",
+    "as_of": "2026-12-24T23:15+04:00",
     "day_change": -0.3
    },
    {
@@ -258,34 +258,34 @@
     "symbol": "AED=X",
     "last": 3.6728,
     "week_ago": 3.6715,
-    "as_of": "2026-12-24T21:05+04:00",
+    "as_of": "2026-12-24T23:25+04:00",
     "day_change": 0.04
    },
    {
     "label": "GBP/AED",
-    "value": "4.700",
-    "change": 0.34,
+    "value": "4.699",
+    "change": 0.32,
     "unit": "%",
     "kind": "market",
     "tier": 4,
     "symbol": "GBPAED=X",
-    "last": 4.7002,
+    "last": 4.6993,
     "week_ago": 4.68411,
-    "as_of": "2026-12-24T21:03+04:00",
-    "day_change": 0.07
+    "as_of": "2026-12-24T23:23+04:00",
+    "day_change": 0.05
    },
    {
     "label": "EUR/AED",
-    "value": "3.932",
-    "change": 0.41,
+    "value": "3.931",
+    "change": 0.38,
     "unit": "%",
     "kind": "market",
     "tier": 4,
     "symbol": "EURAED=X",
-    "last": 3.9325,
+    "last": 3.9313,
     "week_ago": 3.9163,
-    "as_of": "2026-12-24T21:03+04:00",
-    "day_change": 0.13
+    "as_of": "2026-12-24T23:23+04:00",
+    "day_change": 0.1
    },
    {
     "label": "INR/AED",
@@ -326,16 +326,16 @@
    },
    {
     "label": "S&P 500",
-    "value": "7,435",
+    "value": "7,431",
     "change": 3.3,
     "unit": "%",
     "kind": "market",
     "tier": 4,
     "symbol": "^GSPC",
-    "last": 7435.05,
+    "last": 7430.93,
     "week_ago": 7196.6,
-    "as_of": "2026-12-24T21:05+04:00",
-    "day_change": 0.8
+    "as_of": "2026-12-24T22:41+04:00",
+    "day_change": 0.7
    },
    {
     "label": "FTSE 100",
@@ -384,9 +384,9 @@
     "kind": "market",
     "tier": 4,
     "symbol": "^TNX",
-    "last": 5.028,
+    "last": 5.03,
     "week_ago": 4.971,
-    "as_of": "2026-12-24T20:50+04:00",
+    "as_of": "2026-12-24T23:10+04:00",
     "day_change": 0
    }
   ],
@@ -547,7 +547,7 @@
     "error": null
    }
   ],
-  "generated_at": "2026-12-24T21:05+04:00"
+  "generated_at": "2026-12-24T23:26+04:00"
  },
  "property": {
   "as_of": "2026-12-23",
@@ -668,18 +668,18 @@
     "vs_normal_pct": 433.3
    },
    {
-    "area": "Majan",
-    "deals": 15,
-    "offplan_share": 100,
-    "under_1m_share": 60,
-    "vs_normal_pct": 215.8
-   },
-   {
     "area": "Business Bay",
     "deals": 15,
     "offplan_share": 53,
     "under_1m_share": 20,
     "vs_normal_pct": -27.7
+   },
+   {
+    "area": "JVT",
+    "deals": 15,
+    "offplan_share": 53,
+    "under_1m_share": 47,
+    "vs_normal_pct": 106.9
    }
   ],
   "story": {
@@ -711,7 +711,7 @@
   "developers": [
    {
     "name": "Binghatti",
-    "aed": 130685374.05999999,
+    "aed": 130685374.06,
     "deals": 80,
     "initials": "BI",
     "logo": {
@@ -5466,13 +5466,22 @@
  "news": {
   "items": [
    {
+    "tag": "ZAWYA",
+    "text": "Saudi Arabia awards new Abha International Airport PPP project",
+    "source": "Zawya",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSkVJZElDc2pKM09yNV92QTM2cjF0elNpTG12TVJtWGpuTi1mVEFRNl9qQkpjLWlZQmEtYnY1NjRKTDl0Si1sdGxybHh6Wkp3a1czR2VlS3lBRTdYdFJiTmF3SGtuNHZ3bTgwZU9admF5LW5aTHpOUGVjMUxpTmVjV3VwazUzZVB4ZnNuMWN5SndjNkFzNTRsM2xZSXhoUXRpcGFXcWhEQUN0anh1Q0dZUHRmLUFJcVlPVkpOUTVoRUdCTFZoX1JVdXdRQmc?oc=5",
+    "date": "2026-12-24T20:34+04:00",
+    "topic": "projects",
+    "summary": "Saudi Arabia awards new Abha International Airport PPP project Zawya"
+   },
+   {
     "tag": "AL JAZEERA",
     "text": "Two Indian crew missing after tankers struck off Oman coast",
     "source": "Al Jazeera",
-    "url": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast?traffic_source=rss",
-    "date": "2026-12-24T20:04+04:00",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTXZsNDlaaHZ3TEgtN2N3N2VjQXZLTFY4UlV1ekRQNFhzQlNGM2V3ZVhGanZ2anRPUlYzQThwdVhYU0hmVTd1a2VtSkZMUlV5Q1lFREdYTnhtbzJEWWxUc1NiQnRWdlFOSEtLOTJZcVducjBYX1NhMkoyWVQ1RkoxeUpwU2JZVDYybzlSNjh0OU9rbVBXalB5UEJ5MGFZWHQ2Q1RR0gGoAUFVX3lxTE9KbDZLVlNXZktyYzdRVU1YTzYwLXNvc2c3Nk5FWmN6TE9LZGRDeDVLY1FSVnQtMHFScDA5bjZYRlU0QURyUWpjemJMcDVPYTFfSkNacXZYTFpjMjNjM1N6d2NYZ3cwT2lFdTFEUDJFbUNzU2VfZ1RIeDVLYmpDS1JPNnN1OEJIUnRGaUpVejlOazF0MXp3bkxleHY1THVhV1Bjb2tvQVAxWQ?oc=5",
+    "date": "2026-12-24T20:07+04:00",
     "topic": "shipping",
-    "summary": "Iran's military officials say at least three tankers struck naval mines in the Strait of Hormuz on Thursday."
+    "summary": "Two Indian crew missing after tankers struck off Oman coast Al Jazeera"
    },
    {
     "tag": "AL JAZEERA",
@@ -5482,24 +5491,6 @@
     "date": "2026-12-24T17:57+04:00",
     "topic": "region",
     "summary": "From ‘shareholder’ to mere neighbour? Why Iran is lashing out at Iraq Al Jazeera"
-   },
-   {
-    "tag": "ZAWYA",
-    "text": "UAE's GSU delivers six solar plants in Africa in 2026 despite supply chain disruptions",
-    "source": "Zawya",
-    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOaGRjZEtPXzV4ZlgtdUZZblBWeFUyQXdPdkU1M1M0T2VkdXl2c2lJb3dIZnZFMTJUY2NERWhueE1XNzVlQ3gwZDc1UVE5NVZRM0JucFN4R3BSM1dMSXgxTi10OTdlWXBHb0h4OVAyYjFLSlFlNXkxNDE3ZnRRUkYtUE52blVTNXpuQ3B5ZjdmbHNKazhaMUxWVTVTNVczWFpvYXZMRmZZM3VWZG54UC16bkU2Z0lraUxIS3A4QVllbHNQSGxQNXdqbVBKTGM2U2JMWGZKczJiVExkeU5fM1NqUQ?oc=5",
-    "date": "2026-12-24T17:12+04:00",
-    "topic": "projects",
-    "summary": "UAE’s GSU delivers six solar plants in Africa in 2026 despite supply chain disruptions Zawya"
-   },
-   {
-    "tag": "ZAWYA",
-    "text": "DAMAC awards over AED 15.8 billion in construction contracts, building strong momentum for 2027",
-    "source": "Zawya",
-    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPU1FSLUQweHVTVTVTYnZyVDB6U3daREJyS2VRaW5oblJWTV9wWnZZX3dGQ1hDOWkwalc3emlMWlNSVWtRUm9BVEJqamtiWWM2SEFmcFp1Tmk4b25SZDU0WGRvRDdPSFJ0RjNCNjFDdHNqbEZsZW1HMTlfR0RlNjdUYk03X3lCNVZlb3VfcC1kSlZCS0NxVi03LXVkWW9aODZzYTBGWHhYNTJOUkRtS3oySkJZeFNkQzFBZThVY3NtX2cyd3dLb3R2R2hzNjFpOW81a2lNd0M4bVZEbXpDMDBUcE9aMDlkNHVhYzNIcQ?oc=5",
-    "date": "2026-12-24T17:09+04:00",
-    "topic": "projects",
-    "summary": "DAMAC awards over AED 15.8 billion in construction contracts, building strong momentum for 2027 Zawya"
    },
    {
     "tag": "ZAWYA",
@@ -5538,6 +5529,15 @@
     "summary": "Ras Al Khaimah is set to deliver around 10,900 branded residences between 2027 and 2030, more than Abu Dhabi has scheduled for the same period, according to CBRE’s Branded Residences Market Review 2026, published on 16 December. The post ELEVATE’s Mondrian Records AED 127.5 Million Ras Al Khaimah Transaction appeared first on Construction Business News Middle East ."
    },
    {
+    "tag": "CBNME",
+    "text": "ALEC Unit Target Engineering Wins AED 1.08 Billion EPC Contracts In The UAE Energy Sector",
+    "source": "Construction Business News ME",
+    "url": "https://www.cbnme.com/news/alec-unit-target-engineering-wins-aed-1-08-billion-epc-contracts-in-the-uae-energy-sector/",
+    "date": "2026-12-24T11:08+04:00",
+    "topic": "projects",
+    "summary": "Target Engineering Construction Company, a unit of ALEC Holdings, has secured engineering, procurement and construction (EPC) contracts worth AED 1.076 billion across the UAE’s energy sector Target Engineering Construction Company, the EPC arm of Dubai-based contractor ALEC Holdings, has won energy-sector contracts worth AED 1.076 billion across the UAE, according to a disclosure to the […] The post ALEC Unit Target Engineering Wins AED 1.08 Billion EPC Contracts In The UAE Energy Sector appeared first on Construction Business News Middle East ."
+   },
+   {
     "tag": "GULF NEWS",
     "text": "UAE fuel prices in 2026: How much did you pay and will 2027 bring relief?",
     "source": "Gulf News",
@@ -5556,13 +5556,31 @@
     "summary": "How US Interest Rates Affect Emerging Markets And The Gulf Forbes Middle East"
    },
    {
+    "tag": "REUTERS",
+    "text": "Oil slips as Trump eases Iran fears, but set for big annual gain",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGNNWTJFb0VDQUZrQTJmYjJoQ0RGMUJSbU5ZQzliQXowcnpnMlRlWVk5dXhNaVEzaUluWkw2OExTSFdsVm91Tm0zZmx5dy1Valpxb1JzLWNQWVVQNk42M3JQTW41cjdveUg1ajJNb3hTRmxqc1YxRG1sU2ZJYnFxQnJEdTVJdU53UlhDbnNmZ1hNbTJDRXY1ZnM3U3daOWkyYUFoUTNOazhycDhhX2V5ZmRna1oySTUtc09XMVlDWDE1cF9oNlVKbnBpaw?oc=5",
+    "date": "2026-12-24T20:37+04:00",
+    "topic": "oil",
+    "summary": "Oil slips as Trump eases Iran fears, but set for big annual gain Reuters"
+   },
+   {
+    "tag": "KHALEEJ TIMES",
+    "text": "55,000 Damac homes in 2027 pipeline as construction contracts top Dh15.8 billion in 2026",
+    "source": "Khaleej Times",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOeHo2eEhOcjZvelNGYjhfNm9mMFhDSGdWZGFuTGFRMDY2eXczbnFPQURhX2pORWR1YW96dVNGb2ViWC1CZGk3MTV0TDBLN0JGazctTzRQdVo5amdRb3VCbGxXMUZpRkZrSFhOLWpseVE4am5rbDJ1YTl1X0ZuX3ExYXpLeEF1RkJmaDZ6czBTLXNuV2N2Rmh2b3hyZjNOZjZHVkRPRGhqVmN0aHV5WEFOSGJJQjFtbkY4aXfSAcIBQVVfeXFMTkNqTWtneUYtOFhiemFVdk5tQkRDTVVtZjRjaUhXdlFkdmVZOTdDMGFydDh1OWZIalozbE9uZ2k1WnExV0x1bHpxclh3QU5uRlBWZVQ2Qk05TlV5SEVKVS1jSFdOZ2d4YjlXeHRRWndJU2U2cmw1dnoxMlFaYkhrVndid1hFVi1GOFVKMmpZd003cnZoVWI5SzR3dlF2RmZYcnJ6aW9XM0RieE4zU3NiSGppUEFYSEFyd2VnTzFMeHl5c0E?oc=5",
+    "date": "2026-12-24T18:26+04:00",
+    "topic": "property",
+    "summary": "55,000 Damac homes in 2027 pipeline as construction contracts top Dh15.8 billion in 2026 Khaleej Times"
+   },
+   {
     "tag": "THE NATIONAL",
-    "text": "Iran steps up attacks on shipping in and around Gulf as year draws to close",
+    "text": "Iran steps up attacks on shipping as year draws to close",
     "source": "The National",
     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZmIxVkxuYUJqMzJqeW9GRENvQzB6dXRyR3A1dWJKSW5sQlpZbmkwT3czZTN0c2hmREJyRVFiRnlJaC1RMHEwRl9iZGI5dDJ0MXJheUJydkZnd0RJYk5jWFJmSkRFVEhPWEZRUDgtRmxQQ2lVYzlFM1RFVnNFR3dmaXpzVjBnZkZUMlhmc2JuV1hlbjM4aWE0RmVLUm5aNXFEeG5LX2tPTXBWUlFGeFlwVmFtUW1LMnl3aGU5Yi1xMU1iQ21vOWZldw?oc=5",
     "date": "2026-12-24T18:19+04:00",
     "topic": "shipping",
-    "summary": "Iran steps up attacks on shipping in and around Gulf as year draws to close The National"
+    "summary": "Iran steps up attacks on shipping as year draws to close The National"
    },
    {
     "tag": "REUTERS",
@@ -5575,12 +5593,21 @@
    },
    {
     "tag": "ZAWYA",
-    "text": "UAE's GSU completes six solar plants totalling 80 MW in Africa in 2026",
+    "text": "UAE's GSU delivers six solar plants in Africa in 2026 despite supply chain disruptions",
     "source": "Zawya",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYjV0TU45X3c4T19PRXBjTXllcG5zSGV5SE9iREVzNHdnMzVMY0xLZzFqM2RLVjlqa1dyLVE0dW90Z19udXdpR1BZTDc1cGlJclhxc0hTWHR2TGZ2SXJRY3FDS080azdGbXF4TFhseW9BUXJjejdFUmszTkZrVzAxV2JlMW9MQk9UbXRwSDUwWlRBcFFseUZSNktwMkVDd2hOY0s4dGNfV29vTlNwRWw3Yg?oc=5",
-    "date": "2026-12-24T16:30+04:00",
+    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOaGRjZEtPXzV4ZlgtdUZZblBWeFUyQXdPdkU1M1M0T2VkdXl2c2lJb3dIZnZFMTJUY2NERWhueE1XNzVlQ3gwZDc1UVE5NVZRM0JucFN4R3BSM1dMSXgxTi10OTdlWXBHb0h4OVAyYjFLSlFlNXkxNDE3ZnRRUkYtUE52blVTNXpuQ3B5ZjdmbHNKazhaMUxWVTVTNVczWFpvYXZMRmZZM3VWZG54UC16bkU2Z0lraUxIS3A4QVllbHNQSGxQNXdqbVBKTGM2U2JMWGZKczJiVExkeU5fM1NqUQ?oc=5",
+    "date": "2026-12-24T17:12+04:00",
     "topic": "projects",
-    "summary": "UAE’s GSU completes six solar plants totalling 80 MW in Africa in 2026 Zawya"
+    "summary": "UAE’s GSU delivers six solar plants in Africa in 2026 despite supply chain disruptions Zawya"
+   },
+   {
+    "tag": "ZAWYA",
+    "text": "DAMAC awards over AED 15.8 billion in construction contracts, building strong momentum for 2027",
+    "source": "Zawya",
+    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPU1FSLUQweHVTVTVTYnZyVDB6U3daREJyS2VRaW5oblJWTV9wWnZZX3dGQ1hDOWkwalc3emlMWlNSVWtRUm9BVEJqamtiWWM2SEFmcFp1Tmk4b25SZDU0WGRvRDdPSFJ0RjNCNjFDdHNqbEZsZW1HMTlfR0RlNjdUYk03X3lCNVZlb3VfcC1kSlZCS0NxVi03LXVkWW9aODZzYTBGWHhYNTJOUkRtS3oySkJZeFNkQzFBZThVY3NtX2cyd3dLb3R2R2hzNjFpOW81a2lNd0M4bVZEbXpDMDBUcE9aMDlkNHVhYzNIcQ?oc=5",
+    "date": "2026-12-24T17:09+04:00",
+    "topic": "projects",
+    "summary": "DAMAC awards over AED 15.8 billion in construction contracts, building strong momentum for 2027 Zawya"
    },
    {
     "tag": "GULF NEWS",
@@ -5590,33 +5617,6 @@
     "date": "2026-12-24T16:25+04:00",
     "topic": "property",
     "summary": "Azizi chairman refutes claims Dubai developer sought $900 million to complete projects Gulf News"
-   },
-   {
-    "tag": "KHALEEJ TIMES",
-    "text": "Dubai property market: Key trends that will shape real estate in 2027",
-    "source": "Khaleej Times",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOX3JOSkdhcTAzQWpJaUhHRnVxMkVtdldBdXBKNHFiRUdCd05Sb3JVV0YySkZ4VDhLRlhJb1ZzYkd5dDV1SVVvaU9BaTd3SnNPdkc1SE8xVXZxSnY1amc4NTU4c3A5YmhUcXM2QWU4R2lKYWtRazZHeXYxTTJjSFpsRG9mbW9YQ1VPVnV2V0NNVllZVGVqZlUwMmlLb0fSAaQBQVVfeXFMT2cyUm5SRTdreHJWVDZEeWFpQTZyMWNDSGZTZkJFN3k0R2R1M2d3NFRXWVlQbHJVeHIwQjlxZjV4emtlaEoyTC1OM0ZiVXZfR3M4Zkp1WllEb0c4YzY1dzR3VWtKZEVmSUpMcTVUWnk2M2JDelJqZGhWREJxcDYyVXhma1hDSXlRb05ReTZkdXFwZ2NpLXZjNHRPc0RBQUJIeEc4SE4?oc=5",
-    "date": "2026-12-24T16:21+04:00",
-    "topic": "property",
-    "summary": "Dubai property market: Key trends that will shape real estate in 2027 Khaleej Times"
-   },
-   {
-    "tag": "CBNME",
-    "text": "ALEC Unit Target Engineering Wins AED 1.08 Billion EPC Contracts In The UAE Energy Sector",
-    "source": "Construction Business News ME",
-    "url": "https://www.cbnme.com/news/alec-unit-target-engineering-wins-aed-1-08-billion-epc-contracts-in-the-uae-energy-sector/",
-    "date": "2026-12-24T11:08+04:00",
-    "topic": "projects",
-    "summary": "Target Engineering Construction Company, a unit of ALEC Holdings, has secured engineering, procurement and construction (EPC) contracts worth AED 1.076 billion across the UAE’s energy sector Target Engineering Construction Company, the EPC arm of Dubai-based contractor ALEC Holdings, has won energy-sector contracts worth AED 1.076 billion across the UAE, according to a disclosure to the […] The post ALEC Unit Target Engineering Wins AED 1.08 Billion EPC Contracts In The UAE Energy Sector appeared first on Construction Business News Middle East ."
-   },
-   {
-    "tag": "ECONOMIC TIMES",
-    "text": "Oil Price Today (December 24): Brent crude dips to $90 as Trump's latest comments ease fears. Here's what",
-    "source": "The Economic Times",
-    "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNRkR3Zm80dmtlRmJ6ZHI2Zm45TmtmZm1peng0TUp3M0t4bXNPOWQ4NHlYeElWVXprT3lQRE4wa0F6Q0VhWTY0NE16anhaNElQZW1vd3Z0eUFrRHI1QS1HM1A4Q0ZkbVBjRG94MU9oMFR1QXVIWTV1RjJpeEppM0JXdTM5YnJwNjVrV3BFTlFkNUNMU1prX1kzWktoa1htRFBzTUNWcEk5ejdFTWNhR3dYUjFqU2FpdEFmSXVySGZEeENzREF5WTNjQV9jM0FIZFVaUHV0UDd0eXpZcWJNcEZJeUZZYlI1eUZfR1ZmWFFtRDNzZS1JT0c1UmwzbDNSa1FCLUM3VlJQbFI2Sm8tR05GM2Rvd9IBmAJBVV95cUxQa25wQ2tvMW1SZUxhbkZyeXQtUWwxTjVYS0g4eHlWRUQ3Uy01VlRzdzM5SWpsM0tuUl9yaURjSmFGajZNb2xvV2RUSW93QUFlYW5qSE5fS1RtZGFRQmx3c3VIamRQeFQzdEZtbzZSTjlpVG9RaVVOZHRPMDZUellDcm5zQXQ5V0VhLXF6U0RpS2I2bjliaEFjQ1BYT09aT2NvbDFLNkViQTg5MGh6em1Fbm5ULW5mRXBVMHJfODRKNG5OdkFfd1J2UEUzS05VSjFoZlIxR2taWXJ5TFpRWjB5Tml3MlpmM3FLM1VRbFAzc1BHTnJVWEJqdzVZaG5CZzNKNEszZm5faVplSVdfR1FVMUpVWW5wZVdU?oc=5",
-    "date": "2026-12-24T06:16+04:00",
-    "topic": "oil",
-    "summary": "Oil Price Today (December 24): Brent crude dips to $90 as Trump’s latest comments ease fears. Here’s what The Economic Times"
    },
    {
     "tag": "REUTERS",
@@ -5650,27 +5650,27 @@
     "text": "Strait Of Hormuz Crisis: Uneven Gains And Rising Costs For Global Shipping Companies",
     "source": "Forbes Middle East",
     "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNdmlXR3ZRT1NwQk5fQk1PY1Q1ZDZZM2JMaFNGSDFuY0dkTC1Cak1BaFdoNS1UT29XU0RZUXhQdnZPaERadXZySDNWVUtLQW9UbE9EcmdtNGV2TXVsOG9MUzBOVFVGRWxiSEtSLXNuYy1BVUNFamtVVDV2TXlLTWVtS2dZaGIzbkRNTEJxbUdGblhxNFFnQTFUVDFmdWdQTGNpNUpPRkp2RkhQa3pjZlE2UnJmdzVOc0pXR0RuTk51UWE4dXdqcXNiYndwTmEwaW5pSVJvcWZudlI2Q3k5VVZDbG9oUGFicGk3X09DdmRoVXhYN01xbFQ2aA?oc=5",
-    "date": "2026-12-24T17:01+04:00",
+    "date": "2026-12-24T17:16+04:00",
     "topic": "shipping",
     "summary": "Strait Of Hormuz Crisis: Uneven Gains And Rising Costs For Global Shipping Companies Forbes Middle East"
    },
    {
     "tag": "ZAWYA",
-    "text": "Submer, Mindware team up on AI data centres",
+    "text": "UAE's GSU completes six solar plants totalling 80 MW in Africa in 2026",
     "source": "Zawya",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQR1IxZWRwX1RYYWtnZjM5aEtkSElPT0hxRGdfMmpOOHVERHJfR0I1Rm00a2hXcm1nUEdMQXUwbVZxMVJNT0RTWnNUMlVldE9yVHVBeTBJamxySFFGTmtXZG9DUTFwNGRlNE1wTFJ5cUVUTHFyS0dvRXNCSm1jQ0FBUjNCZmVPSTVxc1FxTWYxRlJrdnhTRGluSVVrcFBtd2Nydk5SUkFMSVlxSVJiQWdWOQ?oc=5",
-    "date": "2026-12-24T15:30+04:00",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYjV0TU45X3c4T19PRXBjTXllcG5zSGV5SE9iREVzNHdnMzVMY0xLZzFqM2RLVjlqa1dyLVE0dW90Z19udXdpR1BZTDc1cGlJclhxc0hTWHR2TGZ2SXJRY3FDS080azdGbXF4TFhseW9BUXJjejdFUmszTkZrVzAxV2JlMW9MQk9UbXRwSDUwWlRBcFFseUZSNktwMkVDd2hOY0s4dGNfV29vTlNwRWw3Yg?oc=5",
+    "date": "2026-12-24T16:30+04:00",
     "topic": "projects",
-    "summary": "Submer, Mindware team up on AI data centres Zawya"
+    "summary": "UAE’s GSU completes six solar plants totalling 80 MW in Africa in 2026 Zawya"
    },
    {
-    "tag": "GULF BUSINESS",
-    "text": "UAE tightens social media coverage rules: New permits, privacy safeguards and AI restrictions announced",
-    "source": "Gulf Business",
-    "url": "https://gulfbusiness.com/en/2026/uae/uae-tightens-social-media-coverage-rules-new-permits-privacy-safeguards-and-ai-restrictions-announced/",
-    "date": "2026-12-24T15:04+04:00",
-    "topic": "economy",
-    "summary": "Photographers, content creators, companies and all other parties involved in event coverage must also comply with the requirements of the relevant local authorities and secure the necessary permits"
+    "tag": "KHALEEJ TIMES",
+    "text": "Dubai property market: Key trends that will shape real estate in 2027",
+    "source": "Khaleej Times",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOX3JOSkdhcTAzQWpJaUhHRnVxMkVtdldBdXBKNHFiRUdCd05Sb3JVV0YySkZ4VDhLRlhJb1ZzYkd5dDV1SVVvaU9BaTd3SnNPdkc1SE8xVXZxSnY1amc4NTU4c3A5YmhUcXM2QWU4R2lKYWtRazZHeXYxTTJjSFpsRG9mbW9YQ1VPVnV2V0NNVllZVGVqZlUwMmlLb0fSAaQBQVVfeXFMT2cyUm5SRTdreHJWVDZEeWFpQTZyMWNDSGZTZkJFN3k0R2R1M2d3NFRXWVlQbHJVeHIwQjlxZjV4emtlaEoyTC1OM0ZiVXZfR3M4Zkp1WllEb0c4YzY1dzR3VWtKZEVmSUpMcTVUWnk2M2JDelJqZGhWREJxcDYyVXhma1hDSXlRb05ReTZkdXFwZ2NpLXZjNHRPc0RBQUJIeEc4SE4?oc=5",
+    "date": "2026-12-24T16:21+04:00",
+    "topic": "property",
+    "summary": "Dubai property market: Key trends that will shape real estate in 2027 Khaleej Times"
    },
    {
     "tag": "GULF NEWS",
@@ -5682,22 +5682,13 @@
     "summary": "Al Ghurair Development backs low-density living in Dubai South Gulf News"
    },
    {
-    "tag": "GULF NEWS",
-    "text": "World Realty Congress 2026 celebrates leaders shaping UAE real estate",
-    "source": "Gulf News",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVC0wRm16cm1KVVpDYjJhVVYyYjB0RmFud1VtTlNKS0NkV1Z1OVdtbzctanpMeUgtWDd5QWc3NDZMek9hNzIwUkNRTUYxVkg1RVo1dWk5bm9fUjg5MkZDS01ma3FzcDJaeERpZkM1UGNyWjhnVUcwbFlOdE5HZjV1NF8xRC1UOUVEZ0tGVTNZYnZwTk1yN0VKY0dUS3o2TWlQLTVaRGJLN0NPRkJGWnZqUUxDbWFscm1zNTl6UFlWcm5XeEs3eFkw0gHaAUFVX3lxTE8yUTU0OFZXT3RROGVLb3dmUG92Zk96WGptQmN4eWFkTWFDWUg1cnJqSlpzbkVObWwxN3BXVXdiQ1J4S014bWpUNnFCZTUyTzN6QmtpbHhoakh3V2x4VmNSaU9KaTRGM0NGd0JRamswckxRdnBtVG1aT3hqRnJSU2wyWGIwYWNHeVNQUVFqZWY1LUpHd2hEWWdhSTNsOWRWYlB4ZG1uRDFXV0pZVk5zdGNuZXlVOHVRa01EYlRhX1ZfWlRXRlc3bjFQamNyd0J1Vm0yYUFTd21xdlln?oc=5",
-    "date": "2026-12-24T13:07+04:00",
-    "topic": "property",
-    "summary": "World Realty Congress 2026 celebrates leaders shaping UAE real estate Gulf News"
-   },
-   {
-    "tag": "NDTV PROFIT",
-    "text": "Oil Prices Today: Brent Holds Above $90 Despite Trump's Iran De-Escalation Signals",
-    "source": "NDTV Profit",
-    "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxONWtfdl9DTUZqRlJIMS0wa3FnTGpKRkgxQ0hWVEpnc0ZadXZCdFJ3ZWk5amozNDAxU0tHTUJxV2pkV0ZrVG5fMW13MUxINXJGVnphbkZOVzViUm4wNm1yVGtPVDNpUlBCQXJFY1ExSi1ncWVqNVhpWTlkcWxmbnJOWDJKS2NHMDRIRmpHYmFEZ19oVzRoRjRlQ3BhTVpLTWJScXVsRkpLeDlMVkpLX0k1ZGpYSmxwVWVqbFBSZGczRURQdl8tNEN3MUFDcU8wTFNqVC1MYzlaRnBTQlkzSEVVZGZqaW55dW9IUjNZMlZjem42cXJVY1ozUWVLOURCb2szeEFKTERTMTlsWTDSAZMCQVVfeXFMTlE0LVUybTVZRmNXT0pDWFZ1Z2ozOVFOWmEwTkZjZ0Q0eGRka0RBUjhTZXdRNVBseG1tOVo2RFRVTnBKaWZ6dTBLaVpDMXZ6U1FBclNfOWlCX3dpN05GWXlQRk9ybTk2WkVsOVBUR3F6QTJqUXZNRFhMRmpWQlh2VVNZUlJXWUkwbTR1bW9oVXhlWXBzYUE0MnpmMTNlc3g4M0ZfVVVRaEp1N0V3N2R6LTdfWXNIaXFvNDQ3MzBCb0V1aDNDQlRUMXNwNk5qdWJOdDh1M05IOTBfYV9XaE03UVh0RmlMLVFfOUhoN0FvUmdCanpnNk9BclhtY3owbmVFczFOTkdyc1A4MTA3bTJvQk4tbWM?oc=5",
-    "date": "2026-12-24T04:39+04:00",
+    "tag": "BLOOMBERG",
+    "text": "Abu Dhabi's XRG Extends Australian LNG Push With Browse Deal",
+    "source": "Bloomberg.com",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQmg5Wm5qRURaX2lNcFI2MkRsTm5Ma2Nfa0pMREU1ZEh5YVpvc3RnLUhpci00TVhsdVFkcnRqM05nVlBMeDVKemZ3cTZWcmhkMHdrNjlXV18zbGdfd2d0T0ZjV0lZNW02VVkwekxoSS1FWTVqaHA0VGNaNUFUMGRBcWRTY1ZmUEl2bzREQjdoaDJCRGMtbG1nMXBPVzlRTjhCaHRRNkpMNml6NGlZcjFURg?oc=5",
+    "date": "2026-12-24T04:00+04:00",
     "topic": "oil",
-    "summary": "Oil Prices Today: Brent Holds Above $90 Despite Trump's Iran De-Escalation Signals NDTV Profit"
+    "summary": "Abu Dhabi’s XRG Extends Australian LNG Push With Browse Deal Bloomberg.com"
    },
    {
     "tag": "AL JAZEERA",
@@ -5719,6 +5710,15 @@
    },
    {
     "tag": "CBNME",
+    "text": "Shamal's Naïa Island Hits AED 11 Billion In Sales",
+    "source": "Construction Business News ME",
+    "url": "https://www.cbnme.com/news/shamals-naia-island-hits-aed-11-billion-in-sales/",
+    "date": "2026-12-23T10:13+04:00",
+    "topic": "economy",
+    "summary": "Naïa Island is designed as a new expression of luxury living in Dubai, combining privacy, nature and curated experiences The post Shamal’s Naïa Island Hits AED 11 Billion In Sales appeared first on Construction Business News Middle East ."
+   },
+   {
+    "tag": "CBNME",
     "text": "ALEC FITOUT Secures AED400 Million in Q4 2026 as Demand for Iconic Hospitality and Entertainment Attractions Holds Strong",
     "source": "Construction Business News ME",
     "url": "https://www.cbnme.com/news/alec-fitout-secures-aed400-million-q4-2026/",
@@ -5727,13 +5727,31 @@
     "summary": "Fit-out, theming & museum specialist ALEC FITOUT has been awarded approximately AED400 million across two significant projects in the UAE in the fourth quarter of 2026, reflecting the core sectors and strategy that will shape the business moving forward. ALEC FITOUT has been awarded the refurbishment scope at an iconic luxury hotel, and has also […] The post ALEC FITOUT Secures AED400 Million in Q4 2026 as Demand for Iconic Hospitality and Entertainment Attractions Holds Strong appeared first on Construction Business News Middle East ."
    },
    {
+    "tag": "GULF BUSINESS",
+    "text": "UAE tightens social media coverage rules: New permits, privacy safeguards and AI restrictions announced",
+    "source": "Gulf Business",
+    "url": "https://gulfbusiness.com/en/2026/uae/uae-tightens-social-media-coverage-rules-new-permits-privacy-safeguards-and-ai-restrictions-announced/",
+    "date": "2026-12-24T15:04+04:00",
+    "topic": "economy",
+    "summary": "Photographers, content creators, companies and all other parties involved in event coverage must also comply with the requirements of the relevant local authorities and secure the necessary permits"
+   },
+   {
+    "tag": "GULF NEWS",
+    "text": "World Realty Congress 2026 celebrates leaders shaping UAE real estate",
+    "source": "Gulf News",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVC0wRm16cm1KVVpDYjJhVVYyYjB0RmFud1VtTlNKS0NkV1Z1OVdtbzctanpMeUgtWDd5QWc3NDZMek9hNzIwUkNRTUYxVkg1RVo1dWk5bm9fUjg5MkZDS01ma3FzcDJaeERpZkM1UGNyWjhnVUcwbFlOdE5HZjV1NF8xRC1UOUVEZ0tGVTNZYnZwTk1yN0VKY0dUS3o2TWlQLTVaRGJLN0NPRkJGWnZqUUxDbWFscm1zNTl6UFlWcm5XeEs3eFkw0gHaAUFVX3lxTE8yUTU0OFZXT3RROGVLb3dmUG92Zk96WGptQmN4eWFkTWFDWUg1cnJqSlpzbkVObWwxN3BXVXdiQ1J4S014bWpUNnFCZTUyTzN6QmtpbHhoakh3V2x4VmNSaU9KaTRGM0NGd0JRamswckxRdnBtVG1aT3hqRnJSU2wyWGIwYWNHeVNQUVFqZWY1LUpHd2hEWWdhSTNsOWRWYlB4ZG1uRDFXV0pZVk5zdGNuZXlVOHVRa01EYlRhX1ZfWlRXRlc3bjFQamNyd0J1Vm0yYUFTd21xdlln?oc=5",
+    "date": "2026-12-24T13:07+04:00",
+    "topic": "property",
+    "summary": "World Realty Congress 2026 celebrates leaders shaping UAE real estate Gulf News"
+   },
+   {
     "tag": "REUTERS",
-    "text": "Oil steadies as Trump eases Iran fears amid tanker attacks",
+    "text": "Saudi-led coalition intercepts Houthi missile as group claims attacks on kingdom",
     "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGNNWTJFb0VDQUZrQTJmYjJoQ0RGMUJSbU5ZQzliQXowcnpnMlRlWVk5dXhNaVEzaUluWkw2OExTSFdsVm91Tm0zZmx5dy1Valpxb1JzLWNQWVVQNk42M3JQTW41cjdveUg1ajJNb3hTRmxqc1YxRG1sU2ZJYnFxQnJEdTVJdU53UlhDbnNmZ1hNbTJDRXY1ZnM3U3daOWkyYUFoUTNOazhycDhhX2V5ZmRna1oySTUtc09XMVlDWDE1cF9oNlVKbnBpaw?oc=5",
-    "date": "2026-12-24T16:11+04:00",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRXJqVjlmTUJzWjZXOHBjeDZjLVB1SF9aTkk5R2sySmF1cEdfZU5pRmxnWmxhSHJQVDYwNWRxRjJyVkpWN2UxWGV5S0IwVDJoQnVyV1p1NmsyUVpqZFBxckt5MWFsV1hFMldhOU9paEdwazJOSUFVUE93d2lYSHJqbUNyUEFkNFZmUERlUHI2SktKdy1jMXlsVUdsZ0xEelBIbVZPMHM1b0lYV3lPbjh4S2k5ZTJKYjVxeE52a01iSHBuU0hKU2NF?oc=5",
+    "date": "2026-12-24T11:14+04:00",
     "topic": "shipping",
-    "summary": "Oil steadies as Trump eases Iran fears amid tanker attacks Reuters"
+    "summary": "Saudi-led coalition intercepts Houthi missile as group claims attacks on kingdom Reuters"
    },
    {
     "tag": "ARABIAN BUSINESS",
@@ -5745,21 +5763,21 @@
     "summary": "Dubai property market 2027: Six trends buyers and sellers should watch out for next year Arabian Business"
    },
    {
+    "tag": "CNBC",
+    "text": "Oil steadies as Trump eases Iran fears amid tanker attacks",
+    "source": "CNBC",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5QNnF2blFxaXlkRkxQdlhfb0NTNlR2SXZGc3k1ZFpNUnVvaW9iUTUtN2tvOVdRN0VDajNhakFkanliY1dDakdRdDc3R05oV293dVpoYkZZRnFMdE85ZUFHUmdzdWpUQ0U2LUQxMDJKWXBFX3gzNFNpZNIBfkFVX3lxTE5KY0dpOXlyQ29TRG90WW9KTlhSSE8xZWFnTlpLZkw1RmZrVXRIZld2V3M5SUFtM1FodlgyemdBdGpGT2g3d09CeDdRWFV4dDlqLVVQdHRnQWV0RVZqVWFubWV0eEUtaHhwTTlTMjVNZ3gxV3pObEN2b1lvVjFjQQ?oc=5",
+    "date": "2026-12-24T08:29+04:00",
+    "topic": "oil",
+    "summary": "Oil steadies as Trump eases Iran fears amid tanker attacks CNBC"
+   },
+   {
     "tag": "THE NATIONAL",
     "text": "Abu Dhabi's XRG to acquire stake in Browse gas project as it boosts Australia portfolio",
     "source": "The National",
     "url": "https://www.thenationalnews.com/business/2026/12/24/abu-dhabis-xrg-to-acquire-stake-in-browse-gas-project-as-it-boosts-australia-portfolio/",
     "date": "2026-12-24T08:20+04:00",
     "topic": "projects",
-    "summary": ""
-   },
-   {
-    "tag": "THE NATIONAL",
-    "text": "What UAE's latest interest rate rise means for mortgages, savings and business",
-    "source": "The National",
-    "url": "https://www.thenationalnews.com/business/money/2026/12/24/what-uaes-latest-interest-rate-rise-means-for-mortgages-savings-and-business/",
-    "date": "2026-12-24T07:00+04:00",
-    "topic": "property",
     "summary": ""
    },
    {
@@ -5770,24 +5788,6 @@
     "date": "2026-12-23T19:48+04:00",
     "topic": "region",
     "summary": "Iran’s strategy for a wider war and building economic resilience Al Jazeera"
-   },
-   {
-    "tag": "CBNME",
-    "text": "Shamal's Naïa Island Hits AED 11 Billion In Sales",
-    "source": "Construction Business News ME",
-    "url": "https://www.cbnme.com/news/shamals-naia-island-hits-aed-11-billion-in-sales/",
-    "date": "2026-12-23T10:13+04:00",
-    "topic": "economy",
-    "summary": "Naïa Island is designed as a new expression of luxury living in Dubai, combining privacy, nature and curated experiences The post Shamal’s Naïa Island Hits AED 11 Billion In Sales appeared first on Construction Business News Middle East ."
-   },
-   {
-    "tag": "REUTERS",
-    "text": "Oil prices settle 3% lower after Trump rules out immediate military action against Iran",
-    "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSm03RGZUdlRybC1fcC0tMmJPMzc4eTBkN1o5NFFWMlpXUHZKdncxQXdCcDRXWldyM2NkNmJjMFVPcmVCU0hhV1B5N09FNTFlOFpZZWtDcVFVTElDRGx4WGVaajZwcFFhYld3VG92TEVWblFfM2xNMUw1VURsVVQyYTNBc2p1ZmViMHlFY0ZCbXMzajZuNl9fU0lPWlFwQzNJaVdFMzkwc2xxbEN3d0JYRGE5dw?oc=5",
-    "date": "2026-12-23T05:57+04:00",
-    "topic": "oil",
-    "summary": "Oil prices settle 3% lower after Trump rules out immediate military action against Iran Reuters"
    },
    {
     "tag": "GULF BUSINESS",
@@ -5817,13 +5817,13 @@
     "summary": "The bank would hold approximately 51.4 per cent of Dubai Islamic Bank after two linked transactions, while ICD’s stake in Emirates NBD would rise to 45 per cent"
    },
    {
-    "tag": "REUTERS",
-    "text": "Britain formally accuses Iran of arbitrary detention of British couple",
-    "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPN09HdHVVcmgtMWRWUnNxamxoMUtBRWE3aU1zQVNJZ3VjNk1fekxBLTEwMHhvRm40S29tZGNGM2Z2SWJIMFU0dnYzNTZZZ1NYaFg0S200OU9QZWNPaVJmYlNUQkcwQWhGaHlzZUtWY0djcjZWQTMyc0pPbEM4SmhKZ092YlNtbHJ1NF9iMGtFdE5IeHVZYlMxM1VEV1I0eGFYT1p6S1B1dnJMbFRrNEQ5Mm4xanNDOWhCSWc?oc=5",
-    "date": "2026-12-23T15:48+04:00",
-    "topic": "region",
-    "summary": "Britain formally accuses Iran of arbitrary detention of British couple Reuters"
+    "tag": "THE NATIONAL",
+    "text": "What UAE's latest interest rate rise means for mortgages, savings and business",
+    "source": "The National",
+    "url": "https://www.thenationalnews.com/business/money/2026/12/24/what-uaes-latest-interest-rate-rise-means-for-mortgages-savings-and-business/",
+    "date": "2026-12-24T07:00+04:00",
+    "topic": "property",
+    "summary": ""
    }
   ],
   "sources": [
@@ -5866,7 +5866,7 @@
     "name": "Al Jazeera (all news RSS)",
     "ok": true,
     "items": 25,
-    "kept": 1,
+    "kept": 0,
     "error": null
    },
    {
@@ -5880,14 +5880,14 @@
     "name": "Google News: Reuters Gulf",
     "ok": true,
     "items": 100,
-    "kept": 5,
+    "kept": 4,
     "error": null
    },
    {
     "name": "Google News: Bloomberg UAE",
     "ok": true,
     "items": 100,
-    "kept": 0,
+    "kept": 1,
     "error": null
    },
    {
@@ -5900,8 +5900,8 @@
    {
     "name": "Google News: Dubai property",
     "ok": true,
-    "items": 61,
-    "kept": 5,
+    "items": 59,
+    "kept": 6,
     "error": null
    },
    {
@@ -5915,13 +5915,13 @@
     "name": "Google News: Brent crude",
     "ok": true,
     "items": 100,
-    "kept": 2,
+    "kept": 1,
     "error": null
    },
    {
     "name": "Google News: UAE fuel prices",
     "ok": true,
-    "items": 70,
+    "items": 71,
     "kept": 1,
     "error": null
    },
@@ -5950,7 +5950,7 @@
     "name": "Google News: Al Jazeera Gulf",
     "ok": true,
     "items": 100,
-    "kept": 3,
+    "kept": 4,
     "error": null
    },
    {
@@ -5968,7 +5968,7 @@
     "error": null
    }
   ],
-  "generated_at": "2026-12-24T21:05+04:00"
+  "generated_at": "2026-12-24T23:25+04:00"
  },
  "developers": {
   "items": [
@@ -6321,10 +6321,10 @@
    },
    {
     "name": "Deyaar",
-    "site_ok": true,
+    "site_ok": false,
     "youtube_ok": true,
     "items": 0,
-    "error": null
+    "error": "site: TimeoutError: The read operation timed out"
    },
    {
     "name": "Majid Al Futtaim",
@@ -6537,7 +6537,7 @@
     "error": null
    }
   ],
-  "generated_at": "2026-12-24T21:05+04:00"
+  "generated_at": "2026-12-24T23:25+04:00"
  },
  "lifestyle": {
   "items": [
@@ -6650,7 +6650,7 @@
     "text": "St. Mary's Church in Dubai opens five-day Christmas Festival with parade, live music",
     "source": "The Global Filipino Magazine",
     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNnZpcm8tRUVGYWpCbFQxVVE0dmlLemthV3FuYmd2eTJtZ3JFeFNUVWVCY1Zyemt6SHhnazBXUWt6d2pzS1pITzVUUXdscElCajBEZk9aNmpGRG5xUk1mSmtHMHVZMGlyaUZzeDR5SVltbFhIZHB0aWxaVmUwRnktSVhOckxhNHUwdWE4ekNzNktDOFJwczRPV19nWE1GR2V2bkt6ckhQNjNjMHJQSXZ5YkE0b3dmRlNvUUM0ag?oc=5",
-    "date": "2026-12-24T14:41+04:00",
+    "date": "2026-12-24T14:46+04:00",
     "topic": "life",
     "theme": "events",
     "via": "google_news:The Global Filipino Magazine",
@@ -7153,7 +7153,7 @@
     "name": "Google News: parks and beaches",
     "kind": "google",
     "ok": true,
-    "items": 78,
+    "items": 81,
     "kept": 3,
     "error": null
    },
@@ -7161,7 +7161,7 @@
     "name": "Google News: Metro and transport",
     "kind": "google",
     "ok": true,
-    "items": 89,
+    "items": 91,
     "kept": 1,
     "error": null
    },
@@ -7169,7 +7169,7 @@
     "name": "Google News: festivals and events",
     "kind": "google",
     "ok": true,
-    "items": 53,
+    "items": 54,
     "kept": 0,
     "error": null
    },
@@ -7177,7 +7177,7 @@
     "name": "Google News: food and dining",
     "kind": "google",
     "ok": true,
-    "items": 64,
+    "items": 63,
     "kept": 2,
     "error": null
    },
@@ -7185,7 +7185,7 @@
     "name": "Google News: tourism records",
     "kind": "google",
     "ok": true,
-    "items": 68,
+    "items": 66,
     "kept": 0,
     "error": null
    },
@@ -7198,15 +7198,15 @@
     "error": null
    }
   ],
-  "generated_at": "2026-12-24T21:05+04:00",
-  "seconds": 3.7
+  "generated_at": "2026-12-24T23:25+04:00",
+  "seconds": 5.8
  },
  "_updated": {
-  "markets": "2026-12-24T21:05+04:00",
-  "news": "2026-12-24T21:05+04:00",
-  "lifestyle": "2026-12-24T21:05+04:00",
-  "property": "2026-12-24T21:05+04:00",
-  "developers": "2026-12-24T21:05+04:00",
-  "top": "2026-12-24T21:05+04:00"
+  "markets": "2026-12-24T23:26+04:00",
+  "news": "2026-12-24T23:26+04:00",
+  "lifestyle": "2026-12-24T23:26+04:00",
+  "property": "2026-12-24T23:26+04:00",
+  "developers": "2026-12-24T23:26+04:00",
+  "top": "2026-12-24T23:26+04:00"
  }
 }
