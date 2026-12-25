@@ -258,21 +258,21 @@
     "symbol": "AED=X",
     "last": 3.6728,
     "week_ago": 3.6729,
-    "as_of": "2026-12-25T09:05+04:00",
+    "as_of": "2026-12-25T09:57+04:00",
     "day_change": 0.04
    },
    {
     "label": "GBP/AED",
-    "value": "4.694",
-    "change": 0.07,
+    "value": "4.696",
+    "change": 0.1,
     "unit": "%",
     "kind": "market",
     "tier": 4,
     "symbol": "GBPAED=X",
-    "last": 4.6943,
+    "last": 4.6956,
     "week_ago": 4.6911,
-    "as_of": "2026-12-25T09:03+04:00",
-    "day_change": -0.02
+    "as_of": "2026-12-25T10:03+04:00",
+    "day_change": 0.01
    },
    {
     "label": "EUR/AED",
@@ -282,9 +282,9 @@
     "kind": "market",
     "tier": 4,
     "symbol": "EURAED=X",
-    "last": 3.9299,
+    "last": 3.93,
     "week_ago": 3.9382,
-    "as_of": "2026-12-25T09:03+04:00",
+    "as_of": "2026-12-25T10:03+04:00",
     "day_change": 0.29
    },
    {
@@ -547,7 +547,7 @@
     "error": null
    }
   ],
-  "generated_at": "2026-12-25T09:05+04:00"
+  "generated_at": "2026-12-25T10:05+04:00"
  },
  "property": {
   "as_of": "2026-12-24",
@@ -675,11 +675,11 @@
     "vs_normal_pct": 72.3
    },
    {
-    "area": "Jaddaf Waterfront",
+    "area": "JVT",
     "deals": 17,
-    "offplan_share": 100,
-    "under_1m_share": 12,
-    "vs_normal_pct": 257.9
+    "offplan_share": 76,
+    "under_1m_share": 24,
+    "vs_normal_pct": 51.1
    }
   ],
   "story": {
@@ -711,7 +711,7 @@
   "developers": [
    {
     "name": "Binghatti",
-    "aed": 190846761.74999997,
+    "aed": 190846761.75000003,
     "deals": 143,
     "initials": "BI",
     "logo": {
@@ -5106,33 +5106,6 @@
     }
    },
    "city": {
-    "base": {
-     "deals": 2697,
-     "offplan": 1596,
-     "aed": 7155061597.620025,
-     "ppsf": 1734,
-     "mortgages": 869,
-     "segments": {
-      "villa": {
-       "deals": 237,
-       "ppsf": 2019
-      },
-      "flat": {
-       "deals": 2126,
-       "ppsf": 1719
-      },
-      "ready": {
-       "deals": 854,
-       "ppsf": 1373
-      },
-      "offplan": {
-       "deals": 1509,
-       "ppsf": 1842
-      }
-     },
-     "new_leases": 5859,
-     "leases": 12993
-    },
     "cur": {
      "deals": 2134,
      "offplan": 1205,
@@ -5159,6 +5132,33 @@
      },
      "new_leases": 5892,
      "leases": 13756
+    },
+    "base": {
+     "deals": 2697,
+     "offplan": 1596,
+     "aed": 7155061597.620025,
+     "ppsf": 1734,
+     "mortgages": 869,
+     "segments": {
+      "villa": {
+       "deals": 237,
+       "ppsf": 2019
+      },
+      "flat": {
+       "deals": 2126,
+       "ppsf": 1719
+      },
+      "ready": {
+       "deals": 854,
+       "ppsf": 1373
+      },
+      "offplan": {
+       "deals": 1509,
+       "ppsf": 1842
+      }
+     },
+     "new_leases": 5859,
+     "leases": 12993
     }
    }
   },
@@ -5546,6 +5546,15 @@
   "items": [
    {
     "tag": "ZAWYA",
+    "text": "Saudi Steel Pipe seals major Aramco supply order",
+    "source": "Zawya",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPX2Yxb2swTGM4ZXk4NW1OaVhGTjRLRUR5MGpiOVc0aHEyM0JndjZxTDd0WWpjME9kMTVsbjJLa1R0WnFQc0JURThFS3dMZTdfVHpUblM0eHN1T0dZajZhUkk0TUhhc1I4V0lSQ3JGYUFEOS1qR1c3LVZPVXNSTUZjeE00YUZDdWtuQW51UTdLVEl6Z1du?oc=5",
+    "date": "2026-12-25T09:15+04:00",
+    "topic": "property",
+    "summary": "Saudi Steel Pipe seals major Aramco supply order Zawya"
+   },
+   {
+    "tag": "ZAWYA",
     "text": "Saudi stock market eyes 2027 rebound amid geopolitical risks",
     "source": "Zawya",
     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUnpmanpfc0lXLURFMGpjWFRDLTlfTUVhbHJ3Tk5oQUNUNzl0QjJ4VVJFTHFMY0tUYjI1RzZGdVdNN2dQZnRJdHIxQkZKRWRBb1BCSDl2NFA3d18xbXJ2OWkxVldaQ2phTkFZeFNEMWhBUktmNF9nM3ZvaUNJbDdSdVRnYnJERnQzUTFPa1BlOEpVWDFGV1BrQlVqV1JhTktER3kwVGNPZk52b0hjelZF?oc=5",
@@ -5555,12 +5564,12 @@
    },
    {
     "tag": "KHALEEJ TIMES",
-    "text": "Dubai developers want air taxi stops at their properties, says RTA",
+    "text": "Some Dubai developers want air taxi stops at their properties, says RTA",
     "source": "Khaleej Times",
     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTnpBdzdaUXZtSzZSdHBWQmxuWXBNZ01uaUZnWUtaVjMtRWd2d1BFOG5ONEdjYzR0ckVET0xLU3BGZGVhOHI2VEdCVkRxdVFnN1RXcHNCMHBnTzR2WjB4ME1ySHJidVJ0UXNkYzE3RXlXWVEtTW53Uk1tUVkzZ3hVWm5ZTnhVdHN3a2syWTNjVU5VbkHSAZsBQVVfeXFMTWpFZmY4eUIzNXpXMlZiR3JzZ2NEOTg0SUVtVEpfYTZjQi13d1RpLXo5dllWbVJUWGFHMTBRTFFZTGxqbHNUQnpKLVZwZnk1SzJPRGl4MkhBOHMyQy1qaHlGZlF5Q2RUa25Hd1VIVnE2UkdJNGRzaWpjelZyOFM2QWNtd0twNENyYllIYWhYc3NDVGJaSjlpdzByM2M?oc=5",
     "date": "2026-12-25T06:00+04:00",
     "topic": "property",
-    "summary": "Dubai developers want air taxi stops at their properties, says RTA Khaleej Times"
+    "summary": "Some Dubai developers want air taxi stops at their properties, says RTA Khaleej Times"
    },
    {
     "tag": "AL JAZEERA",
@@ -5588,15 +5597,6 @@
     "date": "2026-12-24T20:34+04:00",
     "topic": "projects",
     "summary": "Saudi Arabia awards new Abha International Airport PPP project Zawya"
-   },
-   {
-    "tag": "ZAWYA",
-    "text": "Dubai Finance announces official start of operations at Dubai Government Unified Contact Centre",
-    "source": "Zawya",
-    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOUWhlVVhPOWRmS1daMURyd0FpMXV5bmFqVjJtNlVyaDItOGpsbUkweDZMQ3BWNGJJUVdscDdnQURCQzZzaHRDZmZpTm10TXczUUQwdDUtdlBwbjh3YTF6bzFfdDlQcXVrRktlMk8wU3dNVTVrNHlGVFl3Ml9FZElLZ3g2c3dWLVdjODhWZnIwTS15R1dLWjg1Rk5zUm4wVVV3by1vZEU2RkkwOTFhZXJ4S3RmSXRIa0FUdkV4UWUteldBZVRyUDBpVmZ3YWRSSkc1R1E?oc=5",
-    "date": "2026-12-24T20:07+04:00",
-    "topic": "property",
-    "summary": "Dubai Finance announces official start of operations at Dubai Government Unified Contact Centre Zawya"
    },
    {
     "tag": "CBNME",
@@ -5662,6 +5662,15 @@
     "summary": "Oil steady as Iran fears ease; crude set for 40% annual gain Reuters"
    },
    {
+    "tag": "ZAWYA",
+    "text": "Dubai Finance announces official start of operations at Dubai Government Unified Contact Centre",
+    "source": "Zawya",
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOUWhlVVhPOWRmS1daMURyd0FpMXV5bmFqVjJtNlVyaDItOGpsbUkweDZMQ3BWNGJJUVdscDdnQURCQzZzaHRDZmZpTm10TXczUUQwdDUtdlBwbjh3YTF6bzFfdDlQcXVrRktlMk8wU3dNVTVrNHlGVFl3Ml9FZElLZ3g2c3dWLVdjODhWZnIwTS15R1dLWjg1Rk5zUm4wVVV3by1vZEU2RkkwOTFhZXJ4S3RmSXRIa0FUdkV4UWUteldBZVRyUDBpVmZ3YWRSSkc1R1E?oc=5",
+    "date": "2026-12-24T20:07+04:00",
+    "topic": "property",
+    "summary": "Dubai Finance announces official start of operations at Dubai Government Unified Contact Centre Zawya"
+   },
+   {
     "tag": "KHALEEJ TIMES",
     "text": "55,000 Damac homes in 2027 pipeline as construction contracts top Dh15.8 billion in 2026",
     "source": "Khaleej Times",
@@ -5689,24 +5698,6 @@
     "summary": "UAE’s GSU delivers six solar plants in Africa in 2026 despite supply chain disruptions Zawya"
    },
    {
-    "tag": "ZAWYA",
-    "text": "DAMAC awards over AED 15.8 billion in construction contracts, building strong momentum for 2027",
-    "source": "Zawya",
-    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPU1FSLUQweHVTVTVTYnZyVDB6U3daREJyS2VRaW5oblJWTV9wWnZZX3dGQ1hDOWkwalc3emlMWlNSVWtRUm9BVEJqamtiWWM2SEFmcFp1Tmk4b25SZDU0WGRvRDdPSFJ0RjNCNjFDdHNqbEZsZW1HMTlfR0RlNjdUYk03X3lCNVZlb3VfcC1kSlZCS0NxVi03LXVkWW9aODZzYTBGWHhYNTJOUkRtS3oySkJZeFNkQzFBZThVY3NtX2cyd3dLb3R2R2hzNjFpOW81a2lNd0M4bVZEbXpDMDBUcE9aMDlkNHVhYzNIcQ?oc=5",
-    "date": "2026-12-24T17:09+04:00",
-    "topic": "projects",
-    "summary": "DAMAC awards over AED 15.8 billion in construction contracts, building strong momentum for 2027 Zawya"
-   },
-   {
-    "tag": "GULF NEWS",
-    "text": "Azizi chairman refutes claims Dubai developer sought $900 million to complete projects",
-    "source": "Gulf News",
-    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQSkVlZWhjR1dNTWpQdEROY2NhT0hKbEoyTkNIaW1GQm9GRG84WVdUdk9vYnFsQmtCcFJ4SU5WNlh1VHhpSzItMkhmY2JteHRQeFJ1TTFTWWhRV1U5UkhMVmJKeWVXcTZpcUI1Z3NXdHppRjFsTXdNazJyNjNwTnIwSTZGWVI5VDQ4NFhmeDVZQ0lUcjk2R3pSdFNXMFZEVmxIQXMwSkpQZVNhcG5oY1RsWjJiNlR2ZVpBNHFJNXlBMmJremRXRWpLM2UtVXJwbG1XUUHSAeQBQVVfeXFMTzdXNU51cFFyTlpkMXFscHNNZDB2djNIa2pXN2lyMWtQSE1pV0dQWFdsS1lMRTdweV92MXVHVUh4VVVKZEVWRWdvMEJYV2xXVkN3dFNibm9Od2JIbWEtOWJmZ1Ryd0JpbUtSaW90OFAyYzlSZWdGeEtQMENGcjNUaWtRSDQzanpZNHgzMDlaOU1FS1lqbjhBWEJpRlhCU2I2UVlvbVNJU25aUzZjSnpGWXhjLTlnU3RMWDFXVkJDa0x3Zlk3aV9OMHkyTGJsc2d1eWFYTG5SREhtclMwUXRjYWdCNGlY?oc=5",
-    "date": "2026-12-24T16:25+04:00",
-    "topic": "property",
-    "summary": "Azizi chairman refutes claims Dubai developer sought $900 million to complete projects Gulf News"
-   },
-   {
     "tag": "GULF BUSINESS",
     "text": "India's PM Modi meets flydubai's Smit Machchhar, calls him a 'HERO' in special tribute",
     "source": "Gulf Business",
@@ -5714,6 +5705,15 @@
     "date": "2026-12-24T16:21+04:00",
     "topic": "travel",
     "summary": "The Mumbai-origin pilot had received widespread recognition following the September incident involving flydubai flight FZ1073, which was travelling from Dubai to Tel Aviv with 174 people on board"
+   },
+   {
+    "tag": "MEED",
+    "text": "QatarEnergy allows more time for engineering framework bids",
+    "source": "MEED",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQYVZKb3VXTThDUXJRMFVmMm52QVhnbWxQdHpXeS1JYTludWY3MEtramhtSnUtOUtkOXJGTnNIWXVUeXhmMllFejd1MFZUNUdjQmRVaWZvTHlIajJ0M1lhWnR3OGJsSHZNM2VETE9POXFBZGt3eldYdUFlRVJ1dS1rQlZSYXAyT0k?oc=5",
+    "date": "2026-12-23T18:42+04:00",
+    "topic": "projects",
+    "summary": "QatarEnergy allows more time for engineering framework bids MEED"
    },
    {
     "tag": "KHALEEJ TIMES",
@@ -5743,6 +5743,15 @@
     "summary": "Two Indian crew missing after tankers struck off Oman coast Al Jazeera"
    },
    {
+    "tag": "GULF NEWS",
+    "text": "Azizi chairman refutes claims Dubai developer sought $900 million to complete projects",
+    "source": "Gulf News",
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQSkVlZWhjR1dNTWpQdEROY2NhT0hKbEoyTkNIaW1GQm9GRG84WVdUdk9vYnFsQmtCcFJ4SU5WNlh1VHhpSzItMkhmY2JteHRQeFJ1TTFTWWhRV1U5UkhMVmJKeWVXcTZpcUI1Z3NXdHppRjFsTXdNazJyNjNwTnIwSTZGWVI5VDQ4NFhmeDVZQ0lUcjk2R3pSdFNXMFZEVmxIQXMwSkpQZVNhcG5oY1RsWjJiNlR2ZVpBNHFJNXlBMmJremRXRWpLM2UtVXJwbG1XUUHSAeQBQVVfeXFMTzdXNU51cFFyTlpkMXFscHNNZDB2djNIa2pXN2lyMWtQSE1pV0dQWFdsS1lMRTdweV92MXVHVUh4VVVKZEVWRWdvMEJYV2xXVkN3dFNibm9Od2JIbWEtOWJmZ1Ryd0JpbUtSaW90OFAyYzlSZWdGeEtQMENGcjNUaWtRSDQzanpZNHgzMDlaOU1FS1lqbjhBWEJpRlhCU2I2UVlvbVNJU25aUzZjSnpGWXhjLTlnU3RMWDFXVkJDa0x3Zlk3aV9OMHkyTGJsc2d1eWFYTG5SREhtclMwUXRjYWdCNGlY?oc=5",
+    "date": "2026-12-24T16:25+04:00",
+    "topic": "property",
+    "summary": "Azizi chairman refutes claims Dubai developer sought $900 million to complete projects Gulf News"
+   },
+   {
     "tag": "KHALEEJ TIMES",
     "text": "Dubai property market: Key trends that will shape real estate in 2027",
     "source": "Khaleej Times",
@@ -5759,15 +5768,6 @@
     "date": "2026-12-24T15:22+04:00",
     "topic": "economy",
     "summary": "Ras Al Khaimah is set to deliver around 10,900 branded residences between 2027 and 2030, more than Abu Dhabi has scheduled for the same period, according to CBRE’s Branded Residences Market Review 2026, published on 16 December. The post ELEVATE’s Mondrian Records AED 127.5 Million Ras Al Khaimah Transaction appeared first on Construction Business News Middle East ."
-   },
-   {
-    "tag": "GULF NEWS",
-    "text": "Al Ghurair Development backs low-density living in Dubai South",
-    "source": "Gulf News",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTDUzNDZEV0JNWlhtUDdsRzRTZnZ2cEU1TkJyNW5maVdhT3lWTVYyRUsyUTYzSGZmYzRTRzQ0V0NDN1hMMEZRbFNIY1FFUVZmSXJnbC1VTktTXzU0OVQ5OE44UE9nT2VKSlhubXdSczQ0a0lGLUFoRnRFQllmaUpqSzRqVDU4X2NtM2dxTVZoSWNKMzdqTFVpQUNVZ0UwNmFKQ0xKODFuZFROc0xibm9iOTc2c9IBxgFBVV95cUxQSDh2S3dsUUk4VGxPWGFuUzNmTUs0WWNsLTlWQlJXLVJZQjk3QkRoX1ZLcEIzU2hfM1NiSW94VkVIeGEtNWtvTkp3bXF1d0hQNjc3ZU0tTXU5T0dxczRINEV2WlRkakhUcEcxeXpXRkI1d2ZJMTZKQ1RFcEc2WmpDcWxvMW5rMlNxTHFtc05kOGgtbmJLWUFwNzBNYnRnR3owbkF3VWtSZnRVRTJFTkhwbGhVMWFxMnJ0N1h1RERZZXRnd3Y2dWc?oc=5",
-    "date": "2026-12-24T14:49+04:00",
-    "topic": "property",
-    "summary": "Al Ghurair Development backs low-density living in Dubai South Gulf News"
    },
    {
     "tag": "THE NATIONAL",
@@ -5788,15 +5788,6 @@
     "summary": "Bahrain says threat has passed after issuing security alert Reuters"
    },
    {
-    "tag": "MEED",
-    "text": "QatarEnergy allows more time for engineering framework bids",
-    "source": "MEED",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQYVZKb3VXTThDUXJRMFVmMm52QVhnbWxQdHpXeS1JYTludWY3MEtramhtSnUtOUtkOXJGTnNIWXVUeXhmMllFejd1MFZUNUdjQmRVaWZvTHlIajJ0M1lhWnR3OGJsSHZNM2VETE9POXFBZGt3eldYdUFlRVJ1dS1rQlZSYXAyT0k?oc=5",
-    "date": "2026-12-23T18:42+04:00",
-    "topic": "projects",
-    "summary": "QatarEnergy allows more time for engineering framework bids MEED"
-   },
-   {
     "tag": "CBNME",
     "text": "ALEC FITOUT Secures AED400 Million in Q4 2026 as Demand for Iconic Hospitality and Entertainment Attractions Holds Strong",
     "source": "Construction Business News ME",
@@ -5804,6 +5795,15 @@
     "date": "2026-12-21T15:15+04:00",
     "topic": "travel",
     "summary": "Fit-out, theming & museum specialist ALEC FITOUT has been awarded approximately AED400 million across two significant projects in the UAE in the fourth quarter of 2026, reflecting the core sectors and strategy that will shape the business moving forward. ALEC FITOUT has been awarded the refurbishment scope at an iconic luxury hotel, and has also […] The post ALEC FITOUT Secures AED400 Million in Q4 2026 as Demand for Iconic Hospitality and Entertainment Attractions Holds Strong appeared first on Construction Business News Middle East ."
+   },
+   {
+    "tag": "MEED",
+    "text": "Dubai begins prequalification for Warsan treatment plant",
+    "source": "MEED",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeTRvc0RucmZUSmZ3YkZ5eE1sbXVSNUxvMmlNT1d6Y3VGQVZiNE9wV1VCenRPall3Q2JxT05XeG1vemdYQVVjVEdNQWM1enNpdzl4YmlpMzVDMlBRUFVkSnN6cFJ3ZkdiSzF2cC05SkV1a29tQ3lqcXdXZkVNWldUU2tRSQ?oc=5",
+    "date": "2026-12-18T17:05+04:00",
+    "topic": "projects",
+    "summary": "Dubai begins prequalification for Warsan treatment plant MEED"
    },
    {
     "tag": "ZAWYA",
@@ -5822,6 +5822,15 @@
     "date": "2026-12-24T18:19+04:00",
     "topic": "shipping",
     "summary": "Iran steps up attacks on shipping as year draws to close The National"
+   },
+   {
+    "tag": "GULF NEWS",
+    "text": "Al Ghurair Development backs low-density living in Dubai South",
+    "source": "Gulf News",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTDUzNDZEV0JNWlhtUDdsRzRTZnZ2cEU1TkJyNW5maVdhT3lWTVYyRUsyUTYzSGZmYzRTRzQ0V0NDN1hMMEZRbFNIY1FFUVZmSXJnbC1VTktTXzU0OVQ5OE44UE9nT2VKSlhubXdSczQ0a0lGLUFoRnRFQllmaUpqSzRqVDU4X2NtM2dxTVZoSWNKMzdqTFVpQUNVZ0UwNmFKQ0xKODFuZFROc0xibm9iOTc2c9IBxgFBVV95cUxQSDh2S3dsUUk4VGxPWGFuUzNmTUs0WWNsLTlWQlJXLVJZQjk3QkRoX1ZLcEIzU2hfM1NiSW94VkVIeGEtNWtvTkp3bXF1d0hQNjc3ZU0tTXU5T0dxczRINEV2WlRkakhUcEcxeXpXRkI1d2ZJMTZKQ1RFcEc2WmpDcWxvMW5rMlNxTHFtc05kOGgtbmJLWUFwNzBNYnRnR3owbkF3VWtSZnRVRTJFTkhwbGhVMWFxMnJ0N1h1RERZZXRnd3Y2dWc?oc=5",
+    "date": "2026-12-24T14:49+04:00",
+    "topic": "property",
+    "summary": "Al Ghurair Development backs low-density living in Dubai South Gulf News"
    },
    {
     "tag": "AL JAZEERA",
@@ -5851,15 +5860,6 @@
     "summary": "From being raised by a single mother in Delhi to leading a UAE real estate enterprise with over 750 professionals, Indian entrepreneur Dr. (CA) Ankur Aggarwal’s journey reflects personal determination, financial discipline, and entrepreneurial ambition. With a Gross Development Value (GDV) exceeding AED 32 billion, a portfolio of 23 projects and over 750 professionals representing […] The post Three Years of Mammoth Growth: How Dr. (CA) Ankur Aggarwal Built an AED 32 Billion Real Estate Portfolio in the UAE appeared first on Construction Business News Middle East ."
    },
    {
-    "tag": "ME CONSTRUCTION",
-    "text": "Grovy Developers begins superstructure works at RIVO residential project in Dubai",
-    "source": "ME Construction News",
-    "url": "https://meconstructionnews.com/70019/grovy-developers-begins-superstructure-works-at-rivo-residential-project-in-dubai",
-    "date": "2026-12-21T12:26+04:00",
-    "topic": "property",
-    "summary": "The milestone marks the transition from substructure to superstructure construction, with ground floor slab casting now underway"
-   },
-   {
     "tag": "GULF BUSINESS",
     "text": "Dubai residents can renew residence visas via WhatsApp in one minute from December 7",
     "source": "Gulf Business",
@@ -5867,15 +5867,6 @@
     "date": "2026-12-20T18:33+04:00",
     "topic": "travel",
     "summary": "Dubai residents can renew residence visas via WhatsApp in one minute from December 7 Gulf Business"
-   },
-   {
-    "tag": "MEED",
-    "text": "Dubai begins prequalification for Warsan treatment plant",
-    "source": "MEED",
-    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeTRvc0RucmZUSmZ3YkZ5eE1sbXVSNUxvMmlNT1d6Y3VGQVZiNE9wV1VCenRPall3Q2JxT05XeG1vemdYQVVjVEdNQWM1enNpdzl4YmlpMzVDMlBRUFVkSnN6cFJ3ZkdiSzF2cC05SkV1a29tQ3lqcXdXZkVNWldUU2tRSQ?oc=5",
-    "date": "2026-12-18T17:05+04:00",
-    "topic": "projects",
-    "summary": "Dubai begins prequalification for Warsan treatment plant MEED"
    },
    {
     "tag": "MEED",
@@ -5887,6 +5878,15 @@
     "summary": "Dubai tenders Gold Line metro MEED"
    },
    {
+    "tag": "MEED",
+    "text": "Khazna secures $1.33bn financing for UAE data centres",
+    "source": "MEED",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5FbUd2X2xqd05jTGc4eGxCWHBUUHhSQzJYV3dPT3l5b3Uzc1Q4WHZsMXI4X3FiMmlmTXFyc3A4XzdJLUJXSU5XTUZaWTRadU9hQ1kzWF9qQVB3b1RLdmpBaWc2YXRXM2FEVEE2NklERE1uZEF1d0VvSUdSTEc?oc=5",
+    "date": "2026-12-18T12:25+04:00",
+    "topic": "projects",
+    "summary": "Khazna secures $1.33bn financing for UAE data centres MEED"
+   },
+   {
     "tag": "GULF NEWS",
     "text": "World Realty Congress 2026 celebrates leaders shaping UAE real estate",
     "source": "Gulf News",
@@ -5896,20 +5896,20 @@
     "summary": "World Realty Congress 2026 celebrates leaders shaping UAE real estate Gulf News"
    },
    {
-    "tag": "ARABIAN BUSINESS",
-    "text": "Dubai property market 2027: Six trends buyers and sellers should watch out for next year",
-    "source": "Arabian Business",
-    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVXo2UEJpTG5uYl9KUGdINnF4Y1czY0FUdXlMbVBTMktSRFdJUHRzbTY1X2ZkY1hmVlNlZ3hBRnpPZUIzOWc3ci0tS0NCMTBfcUVrcnNEMlA5aWlLaWVGTWp4WE5XX0paVi1abDRDVnNIYVB1YkNzWWJ6ck1KR1VYVUFTWEY?oc=5",
-    "date": "2026-12-24T10:35+04:00",
-    "topic": "property",
-    "summary": "Dubai property market 2027: Six trends buyers and sellers should watch out for next year Arabian Business"
+    "tag": "AL JAZEERA",
+    "text": "Iran's strategy for a wider war and building economic resilience",
+    "source": "Al Jazeera",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZmxJQS1maHlUYTRJcGxoaGhQN0tjM0NibGp3cGRCeHVTRXZUaG5CRUU2MUp3YTAyQzRjbmtSNy1meWNZRUstdkZCejFwTHNzeDBCZ2FmTVc4SkVyQ1pDTFlfdy11RHZYYWhqbjREOEZ5bThLQ0VWdVE2QUhzeUhXLVBmQ2lVUEdnUUdLVFRmQkJIbzU1OWFEN1pyNXZrYmM0NVBNTGgza1VRcE9vN3fSAbMBQVVfeXFMTm0ydmp0Y0x6LXluV0xkdFZJNjczMnlwSUNiOWt4a2JfRnU4c1hPSy1IUHZFV0ZuWWJac0pjclBDRkdCenBaTWdPSlpjOHRyZTA0R2lya1JVUkJ3WUZzSTBTbkNEZTg4MmdZTGhrUlByc0lEZVFfYjQ0dnFGanpZRUllYS12d2ZKTkRHeUdMVDZ0Z0Z4UEVyMzBuTm5lcEdsaVBSMlU0WWhjWVZtN3c0LXFUdVk?oc=5",
+    "date": "2026-12-23T19:48+04:00",
+    "topic": "region",
+    "summary": "Iran’s strategy for a wider war and building economic resilience Al Jazeera"
    }
   ],
   "sources": [
    {
     "name": "The National (business RSS)",
     "ok": true,
-    "items": 16,
+    "items": 17,
     "kept": 2,
     "error": null
    },
@@ -5924,7 +5924,7 @@
     "name": "ME Construction News (RSS)",
     "ok": true,
     "items": 10,
-    "kept": 1,
+    "kept": 0,
     "error": null
    },
    {
@@ -5952,7 +5952,7 @@
     "name": "Google News: MEED",
     "ok": true,
     "items": 4,
-    "kept": 3,
+    "kept": 4,
     "error": null
    },
    {
@@ -5979,8 +5979,8 @@
    {
     "name": "Google News: Dubai property",
     "ok": true,
-    "items": 58,
-    "kept": 7,
+    "items": 56,
+    "kept": 6,
     "error": null
    },
    {
@@ -6029,25 +6029,25 @@
     "name": "Google News: Al Jazeera Gulf",
     "ok": true,
     "items": 100,
-    "kept": 4,
+    "kept": 5,
     "error": null
    },
    {
     "name": "Bing News: Dubai property",
     "ok": true,
-    "items": 11,
+    "items": 10,
     "kept": 0,
     "error": null
    },
    {
     "name": "Bing News: MEED Dubai project",
     "ok": true,
-    "items": 7,
+    "items": 6,
     "kept": 0,
     "error": null
    }
   ],
-  "generated_at": "2026-12-25T09:05+04:00"
+  "generated_at": "2026-12-25T10:05+04:00"
  },
  "developers": {
   "items": [
@@ -6220,16 +6220,6 @@
     "kind": "developer"
    },
    {
-    "tag": "IMAN",
-    "text": "Element by IMAN in Dubai Science Park sells out in one hour",
-    "source": "Iman Developers",
-    "dev": "Iman Developers",
-    "via": "site",
-    "url": "https://www.imandevelopers.com/media-centers/element-by-iman-in-dubai-science-park-sells-out-in-one-hour",
-    "date": "2026-11-28T12:00+04:00",
-    "kind": "launch"
-   },
-   {
     "tag": "NAKHEEL",
     "text": "Nakheel awards contract worth over AED 1.4 billion to deliver 176 villas on Palm Jebel Ali",
     "source": "Nakheel",
@@ -6356,9 +6346,9 @@
    {
     "name": "Samana",
     "site_ok": true,
-    "youtube_ok": false,
+    "youtube_ok": true,
     "items": 0,
-    "error": "youtube: HTTP 503"
+    "error": null
    },
    {
     "name": "Object 1",
@@ -6425,17 +6415,17 @@
    },
    {
     "name": "Iman Developers",
-    "site_ok": true,
+    "site_ok": false,
     "youtube_ok": false,
-    "items": 1,
-    "error": "youtube: HTTP 503"
+    "items": 0,
+    "error": "site: URLError: timed out; youtube: HTTP 503"
    },
    {
     "name": "Palma Holding",
-    "site_ok": true,
+    "site_ok": false,
     "youtube_ok": null,
     "items": 0,
-    "error": null
+    "error": "site: URLError: timed out"
    },
    {
     "name": "Beyond Developments",
@@ -6516,10 +6506,10 @@
    },
    {
     "name": "Vincitore",
-    "site_ok": true,
+    "site_ok": false,
     "youtube_ok": null,
     "items": 0,
-    "error": null
+    "error": "site: URLError: timed out"
    },
    {
     "name": "Grid",
@@ -6550,7 +6540,7 @@
     "error": "youtube: HTTP 503"
    }
   ],
-  "generated_at": "2026-12-25T09:05+04:00"
+  "generated_at": "2026-12-25T10:05+04:00"
  },
  "lifestyle": {
   "items": [
@@ -6672,19 +6662,6 @@
     "place": null
    },
    {
-    "tag": "THE GLOBAL FILIPINO",
-    "text": "Filipino chef in UAE wins top culinary leadership award at Dubai hospitality event",
-    "source": "The Global Filipino Magazine",
-    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMUpwemdhWFZRUl9OT1RWREVvaDZIeVZqbmJSVTNjNFdwX3dZaUZSNE1JeEtTdjlnaHpmdUZwQVFmV0ZRZ1Uwdi1KRFBSS0MwYmMxZ3g3YURsR3d3UG5ySWVyaEV0a1Q0MlJYTHVxUVVPeFRJQzlMVGZVTVpUTU1zcVBoYUkxcTRwbTVadEdrN3pkcEdnLUNhVEJ4dUM0MVpSREZZY01vb0l5aXh2elgweGJGR3gwRTRFd0hLRU13?oc=5",
-    "date": "2026-12-24T14:16+04:00",
-    "topic": "life",
-    "theme": "food",
-    "via": "google_news:The Global Filipino Magazine",
-    "summary": "Filipino chef in UAE wins top culinary leadership award at Dubai hospitality event The Global Filipino Magazine",
-    "tone": 4,
-    "place": null
-   },
-   {
     "tag": "TIME OUT DUBAI",
     "text": "Where to watch New Year's Eve fireworks in Dubai this year: Every display, free spot and gala",
     "source": "Time Out Dubai",
@@ -6748,6 +6725,19 @@
     "summary": "Dubai’s Al Khawaneej gets a green makeover: 7 new parks open, with another coming in 2027 Gulf Business",
     "tone": 4,
     "place": "Al Khawaneej"
+   },
+   {
+    "tag": "WHAT'S ON",
+    "text": "Dubai just opened 7 new parks to explore this winter",
+    "source": "What's On",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQT2VsTEJsSWdCRmg2SGtEaGoyQmloRGxGTTNpZ2tRQ2hYVXBXU2wyNmVTT09yZmNVb1JvUmg4SFNMdFVCSFNiaTk5dlR0Sk0zbmFjOGZwdVhVdUlwNXhrSWVpamxfWEZHUGZpczlWeEt5UDNsQ0I1ODMxWXJGaW0yNWVVVnhRZHc?oc=5",
+    "date": "2026-12-21T09:40+04:00",
+    "topic": "life",
+    "theme": "outdoors",
+    "via": "google_news:What's On",
+    "summary": "Dubai just opened 7 new parks to explore this winter What's On",
+    "tone": 4,
+    "place": null
    },
    {
     "tag": "KHALEEJ TIMES",
@@ -6933,7 +6923,7 @@
     "name": "The National: Lifestyle",
     "kind": "rss",
     "ok": true,
-    "items": 10,
+    "items": 9,
     "kept": 2,
     "error": null
    },
@@ -7078,7 +7068,7 @@
     "kind": "google",
     "ok": true,
     "items": 43,
-    "kept": 4,
+    "kept": 3,
     "error": null
    },
    {
@@ -7093,7 +7083,7 @@
     "name": "Google News: rankings",
     "kind": "google",
     "ok": true,
-    "items": 66,
+    "items": 67,
     "kept": 2,
     "error": null
    },
@@ -7101,7 +7091,7 @@
     "name": "Google News: parks and beaches",
     "kind": "google",
     "ok": true,
-    "items": 82,
+    "items": 83,
     "kept": 3,
     "error": null
    },
@@ -7125,7 +7115,7 @@
     "name": "Google News: food and dining",
     "kind": "google",
     "ok": true,
-    "items": 64,
+    "items": 65,
     "kept": 2,
     "error": null
    },
@@ -7141,20 +7131,20 @@
     "name": "Google News: What's On (whatson.ae)",
     "kind": "google",
     "ok": true,
-    "items": 86,
-    "kept": 0,
+    "items": 85,
+    "kept": 1,
     "error": null
    }
   ],
-  "generated_at": "2026-12-25T09:05+04:00",
-  "seconds": 16.6
+  "generated_at": "2026-12-25T10:05+04:00",
+  "seconds": 15.6
  },
  "_updated": {
-  "markets": "2026-12-25T09:05+04:00",
-  "news": "2026-12-25T09:05+04:00",
-  "property": "2026-12-25T09:05+04:00",
-  "lifestyle": "2026-12-25T09:05+04:00",
-  "developers": "2026-12-25T09:05+04:00",
-  "top": "2026-12-25T09:05+04:00"
+  "markets": "2026-12-25T10:05+04:00",
+  "news": "2026-12-25T10:05+04:00",
+  "property": "2026-12-25T10:05+04:00",
+  "lifestyle": "2026-12-25T10:05+04:00",
+  "developers": "2026-12-25T10:05+04:00",
+  "top": "2026-12-25T10:05+04:00"
  }
 }
