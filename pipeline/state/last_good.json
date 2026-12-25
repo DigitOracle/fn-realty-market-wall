@@ -250,16 +250,16 @@
    },
    {
     "label": "USD/AED",
-    "value": "3.6724",
+    "value": "3.6726",
     "change": -0.01,
     "unit": "%",
     "kind": "market",
     "tier": 4,
     "symbol": "AED=X",
-    "last": 3.6724,
+    "last": 3.6726,
     "week_ago": 3.6729,
-    "as_of": "2026-12-25T20:57+04:00",
-    "day_change": 0.02
+    "as_of": "2026-12-25T22:21+04:00",
+    "day_change": 0.03
    },
    {
     "label": "GBP/AED",
@@ -269,9 +269,9 @@
     "kind": "market",
     "tier": 4,
     "symbol": "GBPAED=X",
-    "last": 4.6998,
+    "last": 4.7001,
     "week_ago": 4.6911,
-    "as_of": "2026-12-25T21:03+04:00",
+    "as_of": "2026-12-25T22:23+04:00",
     "day_change": 0.1
    },
    {
@@ -547,7 +547,7 @@
     "error": null
    }
   ],
-  "generated_at": "2026-12-25T21:05+04:00"
+  "generated_at": "2026-12-25T22:25+04:00"
  },
  "property": {
   "as_of": "2026-12-24",
@@ -711,7 +711,7 @@
   "developers": [
    {
     "name": "Binghatti",
-    "aed": 190846761.74999994,
+    "aed": 190846761.7499999,
     "deals": 143,
     "initials": "BI",
     "logo": {
@@ -1127,9 +1127,9 @@
     "kind": "rent"
    },
    {
-    "label": "OFF-PLAN · INTERNATIONAL CITY 2",
+    "label": "READY · DUBAI MARINA",
     "value": "36 deals",
-    "change": 24.1,
+    "change": -14.3,
     "unit": "%",
     "tier": 1,
     "kind": "property"
@@ -1143,9 +1143,9 @@
     "kind": "rent"
    },
    {
-    "label": "READY · DUBAI MARINA",
+    "label": "OFF-PLAN · INTERNATIONAL CITY 2",
     "value": "36 deals",
-    "change": -14.3,
+    "change": 24.1,
     "unit": "%",
     "tier": 1,
     "kind": "property"
@@ -1159,9 +1159,9 @@
     "kind": "rent"
    },
    {
-    "label": "OFF-PLAN · DOWNTOWN JEBEL ALI",
+    "label": "READY · DOWNTOWN DUBAI",
     "value": "35 deals",
-    "change": -5.4,
+    "change": 6.1,
     "unit": "%",
     "tier": 1,
     "kind": "property"
@@ -1175,9 +1175,9 @@
     "kind": "rent"
    },
    {
-    "label": "READY · DOWNTOWN DUBAI",
+    "label": "OFF-PLAN · DOWNTOWN JEBEL ALI",
     "value": "35 deals",
-    "change": 6.1,
+    "change": -5.4,
     "unit": "%",
     "tier": 1,
     "kind": "property"
@@ -5545,6 +5545,24 @@
  "news": {
   "items": [
    {
+    "tag": "GULF BUSINESS",
+    "text": "UAE-Saudi travel alert: Etihad cancels Riyadh and Dammam flights as IndiGo extends suspension",
+    "source": "Gulf Business",
+    "url": "https://gulfbusiness.com/en/2026/travel/uae-saudi-travel-alert-etihad-cancels-riyadh-and-dammam-flights-as-indigo-extends-suspension/",
+    "date": "2026-12-25T21:45+04:00",
+    "topic": "travel",
+    "summary": "Etihad Airways and IndiGo have issued fresh travel advisories, announcing flight cancellations, extended suspensions and revised operating schedules for key Saudi destinations"
+   },
+   {
+    "tag": "REUTERS",
+    "text": "Drone attacks on Kuwait were launched from Iraqi territory, Kuwait foreign ministry says",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdUdhU2ZWYVBfMmlIZ1NxTGgzMkxSZ0dMVnI3MFpSeVhEVUYtMDVXVlY4SUlKcmVLMVhqSmNOMUlMeVBSMVFtd3B5S0Vad2M5dUIzZXRrZEc1clQxUGdkblJUUTZOV0hNejdHb3RWOU5WX3pBN2Yzb0pzaGdxdVo2b3NWVG9sTVMwOVFKQ0VUV09LVkFzRVh6Q3VnZjFLQlYtZnRnNHp4YnBQOUZtaDFjQWhfODh1ckY4UDJYcE5yUGJIMk1XU1VicHhVNy1HUQ?oc=5",
+    "date": "2026-12-25T21:15+04:00",
+    "topic": "region",
+    "summary": "Drone attacks on Kuwait were launched from Iraqi territory, Kuwait foreign ministry says Reuters"
+   },
+   {
     "tag": "THE NATIONAL",
     "text": "UAE firms shouldn't be paying staff based on nationality, recruiters stress",
     "source": "The National",
@@ -5552,15 +5570,6 @@
     "date": "2026-12-25T20:47+04:00",
     "topic": "economy",
     "summary": ""
-   },
-   {
-    "tag": "ARABIAN BUSINESS",
-    "text": "Landlords must give tenants three-month eviction notice under new Dubai law",
-    "source": "Arabian Business",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQ1pkelRzTDYwVk15WndoZWdkZl9ieks1UGoycjdyZUY4WnNVT3Nibk5Cc1AyVHQ2Y3JFaWJZU1NEUW1kZmpiN2tzTkRIZVlvV1V6dTlwUExfLTdUUlFpN0Z3SjhJU0l4c0JzMWdLc2dIa3lhNU9kT3VRNXhfdlZ0c29KMHkxbWYzU3ZWbG1QaTNfdzR3a0diaklsaE1FMWd5eFRIUmZPYnhvWHdWMm9tNXVnc19JUDg?oc=5",
-    "date": "2026-12-25T16:56+04:00",
-    "topic": "property",
-    "summary": "Landlords must give tenants three-month eviction notice under new Dubai law Arabian Business"
    },
    {
     "tag": "THE NATIONAL",
@@ -5581,13 +5590,13 @@
     "summary": "Eisalat UAE launches National AI Programme to develop Emirati talent Zawya"
    },
    {
-    "tag": "AL JAZEERA",
-    "text": "In call with Macron, Iranian president rejects cyberattack accusations",
-    "source": "Al Jazeera",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVnlycUFxWXd4cE0zczFkOHJSclBQNU5lSDdlSE1DWnhUTjlGTG9NU1RfSVFTdG1ManZBQW0yQ1pvZ3VpVEFGX2VKeHF0aV9yM2l2UEc5VmYtRHktOXpVcUhpbEwxSFlnS01WRi1xeUsxQ3hDYW5aWjlWellmbFNXaHFXYklVdlY5UG43TU81LUxTVi1KbWNUWFJkTlFPa2kzRXo3cVliekRnVFNST1E5dtIBtgFBVV95cUxPd3N6RXY4QXgzbGZYUzJhakFQRWxWY0Yxamp2dlNqd1ExWU9WemtZZ0tMRXFRdExkX2pyLTBXSEZNUVdLUjR4cEdHMXJtS21oVnVhS0pzQnBJV2lzTENBdkR2WmR3UEZISGFyM2xudWRzT0N1MXhLSy0xOFc0YnE4MHF0RzY0UEUtNFhFM19pOGVhWWtvZXJ6WVJwY09ZenN2cDlQdUJEcHdVVV8tZEU2WmpaQUJFUQ?oc=5",
-    "date": "2026-12-25T04:04+04:00",
-    "topic": "region",
-    "summary": "In call with Macron, Iranian president rejects cyberattack accusations Al Jazeera"
+    "tag": "ZAWYA",
+    "text": "UAE: Ministry of Energy and Infrastructure launches 'Housing Pulse' platform",
+    "source": "Zawya",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWUo3MXlKd0h1QjhRMnZhaDRHZjAtbWRnODFJS2EySnFMcjNsTEVhS1FMWTRtSmZ3U0FYYUs2amNvWG9TcVlmYjczM1AyU2Q3X1ZMMkx6TVNNclQ5TkN1NmR0WkVyc09LWFlRMm93V1hyX2t3N1UzVjY1c0RvbmxyTFkybjNUbFNlSzdNLWZRektIUFAtN1kycGg3eGhLQXNzNUQ3SFBIb0lDVlRfREMwYmw0MDUydw?oc=5",
+    "date": "2026-12-25T10:23+04:00",
+    "topic": "property",
+    "summary": "UAE: Ministry of Energy and Infrastructure launches ‘Housing Pulse’ platform Zawya"
    },
    {
     "tag": "MEED",
@@ -5618,21 +5627,21 @@
    },
    {
     "tag": "FORBES ME",
-    "text": "Schneider Electric, Outsight Target Gulf Airports With Passenger Flow Technology",
-    "source": "Forbes Middle East",
-    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTkZqbFp6YjRwcnprSEpkcXUtTXpXSFZoaU9jMmpzRVpPNkkya0RYMG1wbXR4YkN1QXI0ZlY3UnpfM29SUUFKOHBldkFaS0FZNnRFbk9sRS1YenpDTlg5MEZOZUI5a05hbnB1eHJfQXBrSVAxYnE2M1JhMmU1RWlLTUNuWWZvWjVTbl8xaXFHNVRHN3Zwc3IwdlVVOWNJX3ZVZ2NLOVY4WUZDUXJMWlE5bkVOUTFibHN1NlZzc2xJOWpKTEQ1?oc=5",
-    "date": "2026-12-22T14:28+04:00",
-    "topic": "travel",
-    "summary": "Schneider Electric, Outsight Target Gulf Airports With Passenger Flow Technology Forbes Middle East"
-   },
-   {
-    "tag": "FORBES ME",
     "text": "How US Interest Rates Affect Emerging Markets And The Gulf",
     "source": "Forbes Middle East",
     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaGxXY1pCYVEwV19mVHlkcTcyd2ZkSGI5UVVLZGN2T3poaUFyUTEzckNnVGRjODE2b1hTOEhaNnlLUG92YV9CUmV6bWxLRVlGc2wyT2tzUmQtcS05NHQtbnpLd2ZkZFRnaWhJbU5nNDQ5ci1fUDlnRzc0eEdyVVhZX2VaSzNKeXdINmZqVm5reEtYNmIyOVc5MmE2ZjhlZE1sTHlIQUkzZlpDempz?oc=5",
     "date": "2026-12-22T13:53+04:00",
     "topic": "rates",
     "summary": "How US Interest Rates Affect Emerging Markets And The Gulf Forbes Middle East"
+   },
+   {
+    "tag": "ARABIAN BUSINESS",
+    "text": "Landlords must give tenants three-month eviction notice under new Dubai law",
+    "source": "Arabian Business",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQ1pkelRzTDYwVk15WndoZWdkZl9ieks1UGoycjdyZUY4WnNVT3Nibk5Cc1AyVHQ2Y3JFaWJZU1NEUW1kZmpiN2tzTkRIZVlvV1V6dTlwUExfLTdUUlFpN0Z3SjhJU0l4c0JzMWdLc2dIa3lhNU9kT3VRNXhfdlZ0c29KMHkxbWYzU3ZWbG1QaTNfdzR3a0diaklsaE1FMWd5eFRIUmZPYnhvWHdWMm9tNXVnc19JUDg?oc=5",
+    "date": "2026-12-25T16:56+04:00",
+    "topic": "property",
+    "summary": "Landlords must give tenants three-month eviction notice under new Dubai law Arabian Business"
    },
    {
     "tag": "REUTERS",
@@ -5653,13 +5662,13 @@
     "summary": "Rental returns, Golden Visa: What's driving American investors to Dubai? Khaleej Times"
    },
    {
-    "tag": "ZAWYA",
-    "text": "UAE: Ministry of Energy and Infrastructure launches 'Housing Pulse' platform",
-    "source": "Zawya",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWUo3MXlKd0h1QjhRMnZhaDRHZjAtbWRnODFJS2EySnFMcjNsTEVhS1FMWTRtSmZ3U0FYYUs2amNvWG9TcVlmYjczM1AyU2Q3X1ZMMkx6TVNNclQ5TkN1NmR0WkVyc09LWFlRMm93V1hyX2t3N1UzVjY1c0RvbmxyTFkybjNUbFNlSzdNLWZRektIUFAtN1kycGg3eGhLQXNzNUQ3SFBIb0lDVlRfREMwYmw0MDUydw?oc=5",
-    "date": "2026-12-25T10:23+04:00",
-    "topic": "property",
-    "summary": "UAE: Ministry of Energy and Infrastructure launches ‘Housing Pulse’ platform Zawya"
+    "tag": "AL JAZEERA",
+    "text": "In call with Macron, Iranian president rejects cyberattack accusations",
+    "source": "Al Jazeera",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVnlycUFxWXd4cE0zczFkOHJSclBQNU5lSDdlSE1DWnhUTjlGTG9NU1RfSVFTdG1ManZBQW0yQ1pvZ3VpVEFGX2VKeHF0aV9yM2l2UEc5VmYtRHktOXpVcUhpbEwxSFlnS01WRi1xeUsxQ3hDYW5aWjlWellmbFNXaHFXYklVdlY5UG43TU81LUxTVi1KbWNUWFJkTlFPa2kzRXo3cVliekRnVFNST1E5dtIBtgFBVV95cUxPd3N6RXY4QXgzbGZYUzJhakFQRWxWY0Yxamp2dlNqd1ExWU9WemtZZ0tMRXFRdExkX2pyLTBXSEZNUVdLUjR4cEdHMXJtS21oVnVhS0pzQnBJV2lzTENBdkR2WmR3UEZISGFyM2xudWRzT0N1MXhLSy0xOFc0YnE4MHF0RzY0UEUtNFhFM19pOGVhWWtvZXJ6WVJwY09ZenN2cDlQdUJEcHdVVV8tZEU2WmpaQUJFUQ?oc=5",
+    "date": "2026-12-25T04:04+04:00",
+    "topic": "region",
+    "summary": "In call with Macron, Iranian president rejects cyberattack accusations Al Jazeera"
    },
    {
     "tag": "GULF NEWS",
@@ -5669,24 +5678,6 @@
     "date": "2026-12-25T03:12+04:00",
     "topic": "shipping",
     "summary": "IRGC Navy claims 3 oil tankers suffered after 'striking naval mines' in Hormuz Gulf News"
-   },
-   {
-    "tag": "REUTERS",
-    "text": "Oil steady as Iran fears ease; crude set for 40% annual gain",
-    "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGNNWTJFb0VDQUZrQTJmYjJoQ0RGMUJSbU5ZQzliQXowcnpnMlRlWVk5dXhNaVEzaUluWkw2OExTSFdsVm91Tm0zZmx5dy1Valpxb1JzLWNQWVVQNk42M3JQTW41cjdveUg1ajJNb3hTRmxqc1YxRG1sU2ZJYnFxQnJEdTVJdU53UlhDbnNmZ1hNbTJDRXY1ZnM3U3daOWkyYUFoUTNOazhycDhhX2V5ZmRna1oySTUtc09XMVlDWDE1cF9oNlVKbnBpaw?oc=5",
-    "date": "2026-12-25T00:01+04:00",
-    "topic": "oil",
-    "summary": "Oil steady as Iran fears ease; crude set for 40% annual gain Reuters"
-   },
-   {
-    "tag": "AL JAZEERA",
-    "text": "From 'shareholder' to mere neighbour? Why Iran is lashing out at Iraq",
-    "source": "Al Jazeera",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNV1l2VEdPTDdHOTM1UGk0TUVyVjdqaUtLeFptTXpNRnVpeUUtMUtna3ByWG9VNjBlT1Z6ck9LeEFTOTFKdmUzaGdHTFRIcVZhU3J2X1VkU1VjLWJqWFNUU1JzZWRHVGlVQmRFTFhlOFJxcW84ZlZWRXNaeEpVUVpGeUVsMDlfTE5BUlRydXFlQ2RWazhJd09jVFFiaFA5MVpOQTRJNS1naVhULUNSODJ5MUx3?oc=5",
-    "date": "2026-12-24T17:57+04:00",
-    "topic": "region",
-    "summary": "From ‘shareholder’ to mere neighbour? Why Iran is lashing out at Iraq Al Jazeera"
    },
    {
     "tag": "CBNME",
@@ -5707,6 +5698,15 @@
     "summary": "RTA has issued the main contract tender for the AED 34 billion Dubai Metro Gold Line, a fully underground 42km line with 18 stations, with six contractor groups expected to bid The post RTA Issues Main Tender For AED 34 Billion Dubai Metro Gold Line appeared first on Construction Business News Middle East ."
    },
    {
+    "tag": "REUTERS",
+    "text": "Oil steady as Iran fears ease; crude set for 40% annual gain",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGNNWTJFb0VDQUZrQTJmYjJoQ0RGMUJSbU5ZQzliQXowcnpnMlRlWVk5dXhNaVEzaUluWkw2OExTSFdsVm91Tm0zZmx5dy1Valpxb1JzLWNQWVVQNk42M3JQTW41cjdveUg1ajJNb3hTRmxqc1YxRG1sU2ZJYnFxQnJEdTVJdU53UlhDbnNmZ1hNbTJDRXY1ZnM3U3daOWkyYUFoUTNOazhycDhhX2V5ZmRna1oySTUtc09XMVlDWDE1cF9oNlVKbnBpaw?oc=5",
+    "date": "2026-12-24T05:49+04:00",
+    "topic": "oil",
+    "summary": "Oil steady as Iran fears ease; crude set for 40% annual gain Reuters"
+   },
+   {
     "tag": "MEED",
     "text": "QatarEnergy allows more time for engineering framework bids",
     "source": "MEED",
@@ -5716,13 +5716,13 @@
     "summary": "QatarEnergy allows more time for engineering framework bids MEED"
    },
    {
-    "tag": "CBNME",
-    "text": "ALEC FITOUT Secures AED400 Million in Q4 2026 as Demand for Iconic Hospitality and Entertainment Attractions Holds Strong",
-    "source": "Construction Business News ME",
-    "url": "https://www.cbnme.com/news/alec-fitout-secures-aed400-million-q4-2026/",
-    "date": "2026-12-21T15:15+04:00",
+    "tag": "FORBES ME",
+    "text": "Schneider Electric, Outsight Target Gulf Airports With Passenger Flow Technology",
+    "source": "Forbes Middle East",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTkZqbFp6YjRwcnprSEpkcXUtTXpXSFZoaU9jMmpzRVpPNkkya0RYMG1wbXR4YkN1QXI0ZlY3UnpfM29SUUFKOHBldkFaS0FZNnRFbk9sRS1YenpDTlg5MEZOZUI5a05hbnB1eHJfQXBrSVAxYnE2M1JhMmU1RWlLTUNuWWZvWjVTbl8xaXFHNVRHN3Zwc3IwdlVVOWNJX3ZVZ2NLOVY4WUZDUXJMWlE5bkVOUTFibHN1NlZzc2xJOWpKTEQ1?oc=5",
+    "date": "2026-12-22T14:28+04:00",
     "topic": "travel",
-    "summary": "Fit-out, theming & museum specialist ALEC FITOUT has been awarded approximately AED400 million across two significant projects in the UAE in the fourth quarter of 2026, reflecting the core sectors and strategy that will shape the business moving forward. ALEC FITOUT has been awarded the refurbishment scope at an iconic luxury hotel, and has also […] The post ALEC FITOUT Secures AED400 Million in Q4 2026 as Demand for Iconic Hospitality and Entertainment Attractions Holds Strong appeared first on Construction Business News Middle East ."
+    "summary": "Schneider Electric, Outsight Target Gulf Airports With Passenger Flow Technology Forbes Middle East"
    },
    {
     "tag": "THE NATIONAL",
@@ -5734,13 +5734,13 @@
     "summary": ""
    },
    {
-    "tag": "GULF TODAY",
-    "text": "Mohammed issues law on Rental Disputes Centre, regulates landlord-tenant relations in Dubai",
-    "source": "Gulf Today",
-    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPeUhQVHZySHlPcFpydFJVNnlRSG9ORHQ2bWlTc0NWSE80S1NveGJzUG1NZHVNX1pWUEZJcGlFZi1Db1N0M3N4eGVFeVl1YzQ4R1lGYkhqcU9oWjlNOGswN2Y3bVdZWkdlcmFyM3NEZXdwSmNPOWNsaEQ1NFFuN1l3SHdoOEhLRHpzWi1GRkNwc21Ra3VkLTFVYUJZM1gxd0lwYUFvajhrX3FOSGRrZzdpS2pnMnBZTmhSWFh1N3QwOU1NQlgzSS1XQkNMSQ?oc=5",
-    "date": "2026-12-25T15:32+04:00",
+    "tag": "KHALEEJ TIMES",
+    "text": "Dubai mandates lease registration, shifts rental disputes to judges under new laws",
+    "source": "Khaleej Times",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQXJLMDhETFpSQjRGMXZaX3ZQaE9CWkNxTmxadUprSDloUGNqNFNiNjlRUTB1STZGS3BsTVBkaWJmT0JIWnVBeUVRbWhZTVhUR2ptd1VROE1hNklmcTBXNmh4NTcyRHVSdTlmb0FiZ0Y2cUN1YzNSMW92TnZvUGlHejFTWVlmdERuWl9kRVhrYl81OVRZdW1RUdIBoAFBVV95cUxONVR6S3pzQldRQkI1Uk1sQmcxMXRXVWl3YU9ReGdheHlQcDZqYm81ODVCSXpyUFdQY0h0X2dDd2I0VHJpMDVIMFNlUXBkcmYzUjNXV25sYmR1RTVpYnpTWGdRODM2YVdVVnplVzIxVnI0dnJUalVUUHlHZ0tGNGJzWjhfQTkyYkprVlEteGV4TjE5cU9taU9RcjFOODVMaGJ2?oc=5",
+    "date": "2026-12-25T15:12+04:00",
     "topic": "property",
-    "summary": "Mohammed issues law on Rental Disputes Centre, regulates landlord-tenant relations in Dubai Gulf Today"
+    "summary": "Dubai mandates lease registration, shifts rental disputes to judges under new laws Khaleej Times"
    },
    {
     "tag": "BLOOMBERG",
@@ -5759,6 +5759,15 @@
     "date": "2026-12-24T21:31+04:00",
     "topic": "economy",
     "summary": "Alkhorayef Petroleum in talks with advisors to list on Saudi bourse: Report Zawya"
+   },
+   {
+    "tag": "AL JAZEERA",
+    "text": "From 'shareholder' to mere neighbour? Why Iran is lashing out at Iraq",
+    "source": "Al Jazeera",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNV1l2VEdPTDdHOTM1UGk0TUVyVjdqaUtLeFptTXpNRnVpeUUtMUtna3ByWG9VNjBlT1Z6ck9LeEFTOTFKdmUzaGdHTFRIcVZhU3J2X1VkU1VjLWJqWFNUU1JzZWRHVGlVQmRFTFhlOFJxcW84ZlZWRXNaeEpVUVpGeUVsMDlfTE5BUlRydXFlQ2RWazhJd09jVFFiaFA5MVpOQTRJNS1naVhULUNSODJ5MUx30gG3AUFVX3lxTE5MVmdVZUhSOVpzUEltbzlXaDBRSVFsSlkyZDRtdDZpMkVnY2pjcUlBS3NzVTFCbmZkYndXdElOb1RxbGNUNW5hRTEwcWpFU2tEZUExcm1xMlQ2aWpkY0wyMW1DMUR2eFpVUjR1ZlZndmk0OS1NYnA3eFVaTEE5Vk5CUU1yU3AzNzM5ZnVUOFRteHJVNDYydkhfVVRIVnJUTllhdzV2WFV2V0taN0tFUHRDSGUwMGozaw?oc=5",
+    "date": "2026-12-24T17:57+04:00",
+    "topic": "region",
+    "summary": "From ‘shareholder’ to mere neighbour? Why Iran is lashing out at Iraq Al Jazeera"
    },
    {
     "tag": "ZAWYA",
@@ -5780,15 +5789,6 @@
    },
    {
     "tag": "REUTERS",
-    "text": "Bahrain says threat has passed after issuing security alert",
-    "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQeG1vMEFsbm53TUFmdFpZalhFa0t5djNrTXZaRDk5a0JnUWNZZU1NMWVnZmM2cFNCQ0R1ZE54a1Fxa2RPZVFiZ2ViSkZwVWFnX3Itd0tDQVRDMFBEWE9BbnNwb2g2MUphOFFBb0x5YmJQN1dRS2dKLXliM2xuRlQxbm9xam1Vdmw2cDJvdWoxNGlERGtFVWVRekRRTU9aaW9jdl91Z3FFdEVJMXd2c2lmYWNmOA?oc=5",
-    "date": "2026-12-24T05:00+04:00",
-    "topic": "region",
-    "summary": "Bahrain says threat has passed after issuing security alert Reuters"
-   },
-   {
-    "tag": "REUTERS",
     "text": "Oil prices settle 3% lower after Trump rules out immediate military action against Iran",
     "source": "Reuters",
     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSm03RGZUdlRybC1fcC0tMmJPMzc4eTBkN1o5NFFWMlpXUHZKdncxQXdCcDRXWldyM2NkNmJjMFVPcmVCU0hhV1B5N09FNTFlOFpZZWtDcVFVTElDRGx4WGVaajZwcFFhYld3VG92TEVWblFfM2xNMUw1VURsVVQyYTNBc2p1ZmViMHlFY0ZCbXMzajZuNl9fU0lPWlFwQzNJaVdFMzkwc2xxbEN3d0JYRGE5dw?oc=5",
@@ -5797,22 +5797,22 @@
     "summary": "Oil prices settle 3% lower after Trump rules out immediate military action against Iran Reuters"
    },
    {
-    "tag": "GULF BUSINESS",
-    "text": "Dubai residents can renew residence visas via WhatsApp in one minute from December 7",
-    "source": "Gulf Business",
-    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTTRTS3RJZWFFbGxNQXVlTEZLeklGeFIxbzJ0bkJ1ellLYkUxdnJwUU5xMFh3UVRsYUxaZllOOE1TQ0QwZWRJcmJ0dGZwMVc1Vnk4cTE1S2w2OWd4emdRSnBNX0g3cktXYkVWRldqM244WGdXVUF5amJDS0ZGeVBnZWdEX1REcXc1WEc0Mi03aFlsd2NmV2RmbWRzX0Z1a1RUMDZSM3RSOFdYRW92RWdDTTlOYjZLeXNCTjA4UFpR?oc=5",
-    "date": "2026-12-20T18:33+04:00",
+    "tag": "CBNME",
+    "text": "ALEC FITOUT Secures AED400 Million in Q4 2026 as Demand for Iconic Hospitality and Entertainment Attractions Holds Strong",
+    "source": "Construction Business News ME",
+    "url": "https://www.cbnme.com/news/alec-fitout-secures-aed400-million-q4-2026/",
+    "date": "2026-12-21T15:15+04:00",
     "topic": "travel",
-    "summary": "Dubai residents can renew residence visas via WhatsApp in one minute from December 7 Gulf Business"
+    "summary": "Fit-out, theming & museum specialist ALEC FITOUT has been awarded approximately AED400 million across two significant projects in the UAE in the fourth quarter of 2026, reflecting the core sectors and strategy that will shape the business moving forward. ALEC FITOUT has been awarded the refurbishment scope at an iconic luxury hotel, and has also […] The post ALEC FITOUT Secures AED400 Million in Q4 2026 as Demand for Iconic Hospitality and Entertainment Attractions Holds Strong appeared first on Construction Business News Middle East ."
    },
    {
-    "tag": "KHALEEJ TIMES",
-    "text": "Dubai mandates lease registration, shifts rental disputes to judges under new laws",
-    "source": "Khaleej Times",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQXJLMDhETFpSQjRGMXZaX3ZQaE9CWkNxTmxadUprSDloUGNqNFNiNjlRUTB1STZGS3BsTVBkaWJmT0JIWnVBeUVRbWhZTVhUR2ptd1VROE1hNklmcTBXNmh4NTcyRHVSdTlmb0FiZ0Y2cUN1YzNSMW92TnZvUGlHejFTWVlmdERuWl9kRVhrYl81OVRZdW1RUdIBoAFBVV95cUxONVR6S3pzQldRQkI1Uk1sQmcxMXRXVWl3YU9ReGdheHlQcDZqYm81ODVCSXpyUFdQY0h0X2dDd2I0VHJpMDVIMFNlUXBkcmYzUjNXV25sYmR1RTVpYnpTWGdRODM2YVdVVnplVzIxVnI0dnJUalVUUHlHZ0tGNGJzWjhfQTkyYkprVlEteGV4TjE5cU9taU9RcjFOODVMaGJ2?oc=5",
-    "date": "2026-12-25T15:12+04:00",
+    "tag": "DUBAI EYE",
+    "text": "Dubai announces new laws on rental disputes, landlord-tenant relations",
+    "source": "Dubai Eye 103.8",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUzVzSlJLcHJ0X3RfcDJBaVpxa3ZZcG5FbjRmbkxCSkVzSUZDS1B1OFlfdVh4SlpXVWlObTlKdmk3a3ZQWldhVkZzOXFKbmVEaDNXVHZQMC1JaG5GNnRDRkhablJhM3RzblNSMUJwN0pOMERjNVZJMU9TbjlIMGFOdFEtLVh5aGx4eTFRVV9IeXNNdUhsUnBhU29idmlmeUd4TU1KMVZqVmxCa1VFZm1J?oc=5",
+    "date": "2026-12-25T15:02+04:00",
     "topic": "property",
-    "summary": "Dubai mandates lease registration, shifts rental disputes to judges under new laws Khaleej Times"
+    "summary": "Dubai announces new laws on rental disputes, landlord-tenant relations Dubai Eye 103.8"
    },
    {
     "tag": "EMIRATES 24|7",
@@ -5833,15 +5833,6 @@
     "summary": "Two Indian crew missing after tankers struck off Oman coast Al Jazeera"
    },
    {
-    "tag": "GULF BUSINESS",
-    "text": "India's PM Modi meets flydubai's Smit Machchhar, calls him a 'HERO' in special tribute",
-    "source": "Gulf Business",
-    "url": "https://gulfbusiness.com/en/2026/news/indias-pm-modi-meets-flydubais-smit-machchhar-calls-him-a-hero-in-special-tribute/",
-    "date": "2026-12-24T16:21+04:00",
-    "topic": "travel",
-    "summary": "The Mumbai-origin pilot had received widespread recognition following the September incident involving flydubai flight FZ1073, which was travelling from Dubai to Tel Aviv with 174 people on board"
-   },
-   {
     "tag": "ARAB NEWS",
     "text": "Oil falls on Trump comments ruling out immediate Iran action",
     "source": "Arab News",
@@ -5860,13 +5851,13 @@
     "summary": ""
    },
    {
-    "tag": "AL JAZEERA",
-    "text": "Is Iran's influence in the Middle East waning?",
-    "source": "Al Jazeera",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOLXU3b3RDM0ZiUVRmRkkwSWJVNzhrWkNRdUxGMzk4OFZ0ekNCZV9oemphTGJ3MFVJTDlDb1hWTnJ2MGhkRnpaNUxlQVU5N1I3dTFfci1KaVBXUHgwTVFSUlpiVkExTm1XeWRvaXhvdS1FbGpPdW80YWNUV21NWG9rX0FuWW96VDNZbVZjc2ppRjRGc21hMGpDYUtUU1dWSEZVUWfSAacBQVVfeXFMTUw5Wng1b0UwOHNKNXFITkh1VURzeUhhOGNjaWdTcE5IdFlaTnRQWXprNzJlV0VMeGxWT0txTDlNUmFsRkVqSVdkWjJpeUxzNDZyX0NVVC1PRjBFUnJQX2Rad1RxTzJjX1FfeDlDMDRYY2M4RS1SaXc3anU4bWE3VE12STU1ZkNzMVRUQ3BGWnhLV2hfU1Atd2hyY3M5TUJ4cGxCcmViZjA?oc=5",
-    "date": "2026-12-24T00:29+04:00",
+    "tag": "REUTERS",
+    "text": "Bahrain says threat has passed after issuing security alert",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQeG1vMEFsbm53TUFmdFpZalhFa0t5djNrTXZaRDk5a0JnUWNZZU1NMWVnZmM2cFNCQ0R1ZE54a1Fxa2RPZVFiZ2ViSkZwVWFnX3Itd0tDQVRDMFBEWE9BbnNwb2g2MUphOFFBb0x5YmJQN1dRS2dKLXliM2xuRlQxbm9xam1Vdmw2cDJvdWoxNGlERGtFVWVRekRRTU9aaW9jdl91Z3FFdEVJMXd2c2lmYWNmOA?oc=5",
+    "date": "2026-12-24T05:00+04:00",
     "topic": "region",
-    "summary": "Is Iran’s influence in the Middle East waning? Al Jazeera"
+    "summary": "Bahrain says threat has passed after issuing security alert Reuters"
    },
    {
     "tag": "CBNME",
@@ -5876,6 +5867,15 @@
     "date": "2026-12-23T10:13+04:00",
     "topic": "economy",
     "summary": "Naïa Island is designed as a new expression of luxury living in Dubai, combining privacy, nature and curated experiences The post Shamal’s Naïa Island Hits AED 11 Billion In Sales appeared first on Construction Business News Middle East ."
+   },
+   {
+    "tag": "GULF BUSINESS",
+    "text": "Dubai residents can renew residence visas via WhatsApp in one minute from December 7",
+    "source": "Gulf Business",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTTRTS3RJZWFFbGxNQXVlTEZLeklGeFIxbzJ0bkJ1ellLYkUxdnJwUU5xMFh3UVRsYUxaZllOOE1TQ0QwZWRJcmJ0dGZwMVc1Vnk4cTE1S2w2OWd4emdRSnBNX0g3cktXYkVWRldqM244WGdXVUF5amJDS0ZGeVBnZWdEX1REcXc1WEc0Mi03aFlsd2NmV2RmbWRzX0Z1a1RUMDZSM3RSOFdYRW92RWdDTTlOYjZLeXNCTjA4UFpR?oc=5",
+    "date": "2026-12-20T18:33+04:00",
+    "topic": "travel",
+    "summary": "Dubai residents can renew residence visas via WhatsApp in one minute from December 7 Gulf Business"
    },
    {
     "tag": "ME CONSTRUCTION",
@@ -5959,7 +5959,7 @@
     "name": "Google News: Reuters Gulf",
     "ok": true,
     "items": 100,
-    "kept": 4,
+    "kept": 5,
     "error": null
    },
    {
@@ -5979,14 +5979,14 @@
    {
     "name": "Google News: Dubai property",
     "ok": true,
-    "items": 55,
+    "items": 51,
     "kept": 6,
     "error": null
    },
    {
     "name": "Google News: Strait of Hormuz shipping",
     "ok": true,
-    "items": 81,
+    "items": 83,
     "kept": 2,
     "error": null
    },
@@ -6029,13 +6029,13 @@
     "name": "Google News: Al Jazeera Gulf",
     "ok": true,
     "items": 100,
-    "kept": 4,
+    "kept": 3,
     "error": null
    },
    {
     "name": "Bing News: Dubai property",
     "ok": true,
-    "items": 12,
+    "items": 11,
     "kept": 0,
     "error": null
    },
@@ -6047,7 +6047,7 @@
     "error": null
    }
   ],
-  "generated_at": "2026-12-25T21:05+04:00"
+  "generated_at": "2026-12-25T22:25+04:00"
  },
  "developers": {
   "items": [
@@ -6071,17 +6071,6 @@
     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOeHo2eEhOcjZvelNGYjhfNm9mMFhDSGdWZGFuTGFRMDY2eXczbnFPQURhX2pORWR1YW96dVNGb2ViWC1CZGk3MTV0TDBLN0JGazctTzRQdVo5amdRb3VCbGxXMUZpRkZrSFhOLWpseVE4am5rbDJ1YTl1X0ZuX3ExYXpLeEF1RkJmaDZ6czBTLXNuV2N2Rmh2b3hyZjNOZjZHVkRPRGhqVmN0aHV5WEFOSGJJQjFtbkY4aXfSAcIBQVVfeXFMTkNqTWtneUYtOFhiemFVdk5tQkRDTVVtZjRjaUhXdlFkdmVZOTdDMGFydDh1OWZIalozbE9uZ2k1WnExV0x1bHpxclh3QU5uRlBWZVQ2Qk05TlV5SEVKVS1jSFdOZ2d4YjlXeHRRWndJU2U2cmw1dnoxMlFaYkhrVndid1hFVi1GOFVKMmpZd003cnZoVWI5SzR3dlF2RmZYcnJ6aW9XM0RieE4zU3NiSGppUEFYSEFyd2VnTzFMeHl5c0E?oc=5",
     "summary": "",
     "date": "2026-12-24T18:26+04:00",
-    "kind": "developer"
-   },
-   {
-    "tag": "WASL",
-    "text": "Emirates, Wasl Group ink agreement to build homes for 6,000 cabin crew in Dubai",
-    "source": "Wasl",
-    "dev": "Wasl",
-    "via": "google_news:Gulf Business",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPeGFOVzFTTll3aWljcEFScUhGTEZoVWdQbnFYeTJ4Tm84OURmdFFiN0RtYlhPYU1QaGxINWN5b0dxd1V5cHlLRVdwZ1drc0V4TUhRT1pfZFFHSWljR0piSkpqMlVWb2NWNVlfZGotdGNLTFFtUVFqSjkzTEhCaWxNUW4tVHVzbUs1RklGeWlheTJsVEhWWTB2TFpIb3VRUFA0VzhfdzBpNmVCYnFyUTBVYllDdFU3MGJpQjRHbThNM0E?oc=5",
-    "summary": "",
-    "date": "2026-12-23T12:18+04:00",
     "kind": "developer"
    },
    {
@@ -6213,6 +6202,17 @@
     "summary": "An extraordinary evening marking a new chapter in Object 1’s history. On 10 December 2026, we unveiled our largest and most ambitious project yet, O1 DISTRICT: THE WORLD IS HOME, at the iconic Emirates Palace Mandarin Oriental in Abu Dhabi. Located on Al Reem Island, O1 DISTRICT comprises four towers and introduces 45+ exclusive five-star services provided by our own hospitality company, alongside over 20 culturally inspired amenities that allow residents to experience the world without leaving home. Together with leading real estate agencies and brokers, we celebrated this remarkable mileston",
     "date": "2026-12-15T13:56+04:00",
     "kind": "launch"
+   },
+   {
+    "tag": "MERAAS",
+    "text": "Meraas Awards Contracts Worth Over AED 1.5 billion To Deliver 402 Homes At Nad Al Sheba Gardens",
+    "source": "Meraas",
+    "dev": "Meraas",
+    "via": "google_news:Construction Business News Middle East",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9CemltVms1Zm9RRUJ5YU5yWnVVeE5qRGVEaHZlS3dKd29OZ3lJWHIwd0hVVjByM2NqQ0xDVV9xU2ZWT3hMRTNjc3AzNTBHNHo2akRJUzQ1a0loYndDcXE5Q0I5YjM3aXN3VzNlLXljSktRcXhMb1JSRndVTEc?oc=5",
+    "summary": "",
+    "date": "2026-12-14T12:00+04:00",
+    "kind": "developer"
    },
    {
     "tag": "ALDAR",
@@ -6349,7 +6349,7 @@
     "name": "Meraas",
     "site_ok": null,
     "youtube_ok": null,
-    "items": 0,
+    "items": 1,
     "error": null
    },
    {
@@ -6461,8 +6461,8 @@
     "name": "Wasl",
     "site_ok": null,
     "youtube_ok": null,
-    "items": 1,
-    "error": null
+    "items": 0,
+    "error": "google_news: HTTP 429"
    },
    {
     "name": "Meydan",
@@ -6605,7 +6605,7 @@
     "error": null
    }
   ],
-  "generated_at": "2026-12-25T21:05+04:00"
+  "generated_at": "2026-12-25T22:25+04:00"
  },
  "lifestyle": {
   "items": [
@@ -6740,19 +6740,6 @@
     "place": null
    },
    {
-    "tag": "TIME OUT DUBAI",
-    "text": "Where to watch New Year's Eve fireworks in Dubai this year: Every display, free spot and gala",
-    "source": "Time Out Dubai",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9uOUM3bk8td25zSFc0T19mNzVid3dPOUl6RWxBTVBRZ1k0ZFZ6WlBCWFR5eFZsenBYQ2MzaE1TeUhUVElwaXdZS05UaTVsdU1xc3ZralR1QUhsOG80M2dDdDJlekdkdF9WYUxkcGhWMkhldDRpbU42VlJYSVp2bGc?oc=5",
-    "date": "2026-12-24T10:15+04:00",
-    "topic": "life",
-    "theme": "events",
-    "via": "google_news:Time Out Dubai",
-    "summary": "Where to watch New Year’s Eve fireworks in Dubai this year: Every display, free spot and gala Time Out Dubai",
-    "tone": 4,
-    "place": null
-   },
-   {
     "tag": "THE DAILY SCRUM NEWS",
     "text": "Dubai Opens Sixth Hatta Cultural Nights At Heritage Village With Free Entry",
     "source": "The Daily Scrum News",
@@ -6805,6 +6792,19 @@
     "place": null
    },
    {
+    "tag": "NAMPA",
+    "text": "FIVB launches new Beach World Series, with Dubai to host inaugural event in 2027 - www.nampa.org",
+    "source": "nampa.org",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5LNnhUdFU3Y3FMQzhjMFU0ZFBtOUdXRmlRVVlZX1U0emVrN2N1Z1BjM3Y1dlZlVHY2ZVd2QldxSUFVZTFxdGE1MXhTcw?oc=5",
+    "date": "2026-12-15T07:06+04:00",
+    "topic": "life",
+    "theme": "outdoors",
+    "via": "google_news:nampa.org",
+    "summary": "FIVB launches new Beach World Series, with Dubai to host inaugural event in 2027 www.nampa.org",
+    "tone": 4,
+    "place": null
+   },
+   {
     "tag": "LOVIN DUBAI",
     "text": "Catch Bessan Ismail live for FREE this weekend at etisalat DSF Nights!",
     "source": "Lovin Dubai",
@@ -6845,16 +6845,29 @@
    },
    {
     "tag": "LOVIN DUBAI",
-    "text": "Karama residents turned the streets into a Christmas dance floor!",
+    "text": "Dubai supermarket staff made sure Christmas shopping came with a side of dancing",
     "source": "Lovin Dubai",
-    "url": "https://www.youtube.com/shorts/3QPisyAI0gI",
-    "date": "2026-12-25T20:57+04:00",
+    "url": "https://www.youtube.com/shorts/U3UDLUzcKI0",
+    "date": "2026-12-25T21:57+04:00",
     "topic": "life",
     "theme": "events",
     "via": "youtube",
-    "summary": "Karama really said it’s the most wonderful time of the year and meant EVERY word 😂🎄 The Christmas spirit hit the streets and nobody was staying off the dance floor! 💃❤️ via @itsmy_daybook @arafath_kunnicode #lovin",
+    "summary": "Santa’s not the only one spreading Christmas cheer in Dubai 😂🎄 Supermarket staff and shoppers turned an ordinary grocery run into a festive dance party, and honestly, the vibes are immaculate 💃❤️ via @katherin_zz @katyakovtunovich #lovin",
     "tone": 2,
-    "place": "Karama"
+    "place": null
+   },
+   {
+    "tag": "4K WALKING",
+    "text": "Christmas Dubai Jumeirah",
+    "source": "4K Walking Experience",
+    "url": "https://www.youtube.com/watch?v=0MNIVmk08GY",
+    "date": "2026-12-25T21:33+04:00",
+    "topic": "life",
+    "theme": "events",
+    "via": "youtube",
+    "summary": "youtube liveStream Description",
+    "tone": 2,
+    "place": "Jumeirah"
    },
    {
     "tag": "THE NATIONAL",
@@ -6985,19 +6998,6 @@
     "summary": "We may create the experiences, but you're the ones who make them unforgettable. The screams, the laughter, the cheers and the memories. None of it would be possible without you. Thank you for being part of our journey. We look forward to welcoming you back for more laughter, more adventures and more unforgettable memories in 2027! ❤️ نحن نبتكر التجارب، وأنتم من يمنحها أثراً يبقى. الصرخات والضحكات والهتافات، وتلك الذكريات التي نحملها معنا. لولاكم، لما عشنا شيئًا من ذلك. شكراً لأنكم جزء من رحلتنا. نتطلّع إلى استقبالكم في عام 2027، لنخوض معاً مغامرات جديدة ونعيش حكايات تستحق أن تُروى. ❤️ #DubaiPa",
     "tone": 2,
     "place": null
-   },
-   {
-    "tag": "VISIT DUBAI",
-    "text": "Chef Gabriela Chamorro – Dubai Chefs' Favourites",
-    "source": "Visit Dubai",
-    "url": "https://www.youtube.com/watch?v=r4cPo9MF4oI",
-    "date": "2026-12-21T16:25+04:00",
-    "topic": "life",
-    "theme": "food",
-    "via": "youtube",
-    "summary": "Three restaurants, three different experiences, and a look at where Chef Gabriela Chamorro loves to eat in Dubai. In this episode of Dubai Chefs' Favourites, we join Chef Gabriela as she visits piehaus, Mythos and Al Hallab, sharing what makes each restaurant one of her favourite spots in the city. Discover her picks and get inspired for your next dining experience around Dubai!",
-    "tone": 2,
-    "place": null
    }
   ],
   "sources": [
@@ -7062,7 +7062,7 @@
     "kind": "youtube",
     "ok": true,
     "items": 15,
-    "kept": 1,
+    "kept": 0,
     "error": null
    },
    {
@@ -7174,7 +7174,7 @@
     "kind": "youtube",
     "ok": true,
     "items": 15,
-    "kept": 0,
+    "kept": 1,
     "error": null
    },
    {
@@ -7197,7 +7197,7 @@
     "name": "Google News: openings",
     "kind": "google",
     "ok": true,
-    "items": 42,
+    "items": 41,
     "kept": 4,
     "error": null
    },
@@ -7205,7 +7205,7 @@
     "name": "Google News: world firsts and records",
     "kind": "google",
     "ok": true,
-    "items": 62,
+    "items": 61,
     "kept": 4,
     "error": null
    },
@@ -7229,7 +7229,7 @@
     "name": "Google News: Metro and transport",
     "kind": "google",
     "ok": true,
-    "items": 92,
+    "items": 91,
     "kept": 1,
     "error": null
    },
@@ -7237,7 +7237,7 @@
     "name": "Google News: festivals and events",
     "kind": "google",
     "ok": true,
-    "items": 52,
+    "items": 49,
     "kept": 0,
     "error": null
    },
@@ -7245,7 +7245,7 @@
     "name": "Google News: food and dining",
     "kind": "google",
     "ok": true,
-    "items": 62,
+    "items": 63,
     "kept": 2,
     "error": null
    },
@@ -7253,7 +7253,7 @@
     "name": "Google News: tourism records",
     "kind": "google",
     "ok": true,
-    "items": 63,
+    "items": 64,
     "kept": 0,
     "error": null
    },
@@ -7261,20 +7261,20 @@
     "name": "Google News: What's On (whatson.ae)",
     "kind": "google",
     "ok": true,
-    "items": 74,
+    "items": 75,
     "kept": 0,
     "error": null
    }
   ],
-  "generated_at": "2026-12-25T21:05+04:00",
-  "seconds": 5.2
+  "generated_at": "2026-12-25T22:25+04:00",
+  "seconds": 3.9
  },
  "_updated": {
-  "markets": "2026-12-25T21:05+04:00",
-  "news": "2026-12-25T21:05+04:00",
-  "lifestyle": "2026-12-25T21:05+04:00",
-  "property": "2026-12-25T21:05+04:00",
-  "developers": "2026-12-25T21:05+04:00",
-  "top": "2026-12-25T21:05+04:00"
+  "markets": "2026-12-25T22:26+04:00",
+  "lifestyle": "2026-12-25T22:26+04:00",
+  "news": "2026-12-25T22:26+04:00",
+  "property": "2026-12-25T22:26+04:00",
+  "developers": "2026-12-25T22:26+04:00",
+  "top": "2026-12-25T22:26+04:00"
  }
 }
