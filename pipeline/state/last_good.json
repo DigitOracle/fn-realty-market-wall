@@ -17,13 +17,13 @@
    {
     "label": "ADX INDEX",
     "value": "10,116",
-    "change": -0.4,
+    "change": -1.7,
     "unit": "%",
     "kind": "market",
     "tier": 3,
     "symbol": "FADGI.FGI",
     "last": 10116.2,
-    "week_ago": 10160.01,
+    "week_ago": 10292.18,
     "as_of": "2026-12-25T14:59+04:00",
     "day_change": 0.0
    },
@@ -250,16 +250,16 @@
    },
    {
     "label": "USD/AED",
-    "value": "3.6726",
-    "change": -0.01,
+    "value": "3.6728",
+    "change": 0.0,
     "unit": "%",
     "kind": "market",
     "tier": 4,
     "symbol": "AED=X",
-    "last": 3.6726,
+    "last": 3.6728,
     "week_ago": 3.6729,
-    "as_of": "2026-12-25T15:56+04:00",
-    "day_change": 0.03
+    "as_of": "2026-12-25T17:05+04:00",
+    "day_change": 0.04
    },
    {
     "label": "GBP/AED",
@@ -269,9 +269,9 @@
     "kind": "market",
     "tier": 4,
     "symbol": "GBPAED=X",
-    "last": 4.7001,
+    "last": 4.7002,
     "week_ago": 4.6911,
-    "as_of": "2026-12-25T15:58+04:00",
+    "as_of": "2026-12-25T17:03+04:00",
     "day_change": 0.1
    },
    {
@@ -302,27 +302,27 @@
    },
    {
     "label": "CNY/AED",
-    "value": "0.5495",
-    "change": 0.49,
+    "value": "0.5494",
+    "change": 0.32,
     "unit": "%",
     "kind": "market",
     "tier": 4,
     "symbol": "currency-api:CNY",
-    "last": 0.5495,
-    "week_ago": 0.546818,
-    "as_of": "2026-12-24T04:00+04:00"
+    "last": 0.549411,
+    "week_ago": 0.547649,
+    "as_of": "2026-12-25T04:00+04:00"
    },
    {
     "label": "RUB/AED",
-    "value": "0.0444",
-    "change": 1.26,
+    "value": "0.0448",
+    "change": 1.77,
     "unit": "%",
     "kind": "market",
     "tier": 4,
     "symbol": "currency-api:RUB",
-    "last": 0.044374,
-    "week_ago": 0.043823,
-    "as_of": "2026-12-24T04:00+04:00"
+    "last": 0.044758,
+    "week_ago": 0.04398,
+    "as_of": "2026-12-25T04:00+04:00"
    },
    {
     "label": "S&P 500",
@@ -547,7 +547,7 @@
     "error": null
    }
   ],
-  "generated_at": "2026-12-25T15:58+04:00"
+  "generated_at": "2026-12-25T17:05+04:00"
  },
  "property": {
   "as_of": "2026-12-24",
@@ -675,11 +675,11 @@
     "vs_normal_pct": 72.3
    },
    {
-    "area": "JVT",
+    "area": "Jaddaf Waterfront",
     "deals": 17,
-    "offplan_share": 76,
-    "under_1m_share": 24,
-    "vs_normal_pct": 51.1
+    "offplan_share": 100,
+    "under_1m_share": 12,
+    "vs_normal_pct": 257.9
    }
   ],
   "story": {
@@ -711,7 +711,7 @@
   "developers": [
    {
     "name": "Binghatti",
-    "aed": 190846761.75000006,
+    "aed": 190846761.75000003,
     "deals": 143,
     "initials": "BI",
     "logo": {
@@ -5106,33 +5106,6 @@
     }
    },
    "city": {
-    "base": {
-     "deals": 2697,
-     "offplan": 1596,
-     "aed": 7155061597.620025,
-     "ppsf": 1734,
-     "mortgages": 869,
-     "segments": {
-      "villa": {
-       "deals": 237,
-       "ppsf": 2019
-      },
-      "flat": {
-       "deals": 2126,
-       "ppsf": 1719
-      },
-      "ready": {
-       "deals": 854,
-       "ppsf": 1373
-      },
-      "offplan": {
-       "deals": 1509,
-       "ppsf": 1842
-      }
-     },
-     "new_leases": 5859,
-     "leases": 12993
-    },
     "cur": {
      "deals": 2134,
      "offplan": 1205,
@@ -5159,6 +5132,33 @@
      },
      "new_leases": 5892,
      "leases": 13756
+    },
+    "base": {
+     "deals": 2697,
+     "offplan": 1596,
+     "aed": 7155061597.620025,
+     "ppsf": 1734,
+     "mortgages": 869,
+     "segments": {
+      "villa": {
+       "deals": 237,
+       "ppsf": 2019
+      },
+      "flat": {
+       "deals": 2126,
+       "ppsf": 1719
+      },
+      "ready": {
+       "deals": 854,
+       "ppsf": 1373
+      },
+      "offplan": {
+       "deals": 1509,
+       "ppsf": 1842
+      }
+     },
+     "new_leases": 5859,
+     "leases": 12993
     }
    }
   },
@@ -5545,19 +5545,19 @@
  "news": {
   "items": [
    {
-    "tag": "SHARJAH24",
-    "text": "Mohammed bin Rashid issues 2 laws regulating Dubai's rental market",
-    "source": "Sharjah24",
-    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE13MFVJZkg3TXBaWVNHdHBkTzVZLV9GOVN6NnJrQUVtOVRDMUcwS0k2Z0QyNnpldmtTMzZ4dHZNU0RIRDJDVGpBSGtQb01McjktTXFvS3dJUnpxS1No?oc=5",
-    "date": "2026-12-25T15:50+04:00",
+    "tag": "KHALEEJ TIMES",
+    "text": "Rental returns, Golden Visa: What's driving American investors to Dubai?",
+    "source": "Khaleej Times",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMEV3MloyazRkVkVqSHE3SF9SNVFLNzVObWR3ZzlYTGdWRS0xUi0zb2ttQ1lNbUMzTGVoVVN3b3pJczNOem5Bc0dJQnFhSDMtS3Q3WWl3TTlyNnZJU0g3R0JKbC00aUdsMy1LZEhRbjNaYTlINF9wSFZZY0pIWHJwSk9CbGt3TDRONTdMUnFLRXpqN3VjWU1tOVNPLXnSAaQBQVVfeXFMUGJhZUZ2TnBqbFFUSWxtRmZfTkNzcTRmR3B2RHp1RXhQbmk0aTVjQTloVUdRdHJWMHJJZ25wUnhxVmxFWHJBX1FCR0VpWml1dzhTUFhJSzMwUXZQRzNoVVgwc1BhblNvVHlQNHI3bG1lLVdUckw3REhhem9Lc1ZqUzhRWW5oVzNVdzc1Sms3Qml2U3ZhMnBPWFRPSmRGT1RmMW9VXzU?oc=5",
+    "date": "2026-12-25T15:54+04:00",
     "topic": "property",
-    "summary": "Mohammed bin Rashid issues 2 laws regulating Dubai’s rental market Sharjah24"
+    "summary": "Rental returns, Golden Visa: What's driving American investors to Dubai? Khaleej Times"
    },
    {
     "tag": "THE NATIONAL",
-    "text": "Landlords must give three months eviction notice to tenants under new Dubai law",
+    "text": "Dubai landlords must give three months eviction notice to tenants under new law",
     "source": "The National",
-    "url": "https://www.thenationalnews.com/business/property/2026/12/25/landlords-must-give-three-months-eviction-notice-to-tenants-under-new-dubai-law/",
+    "url": "https://www.thenationalnews.com/business/property/2026/12/25/dubai-landlords-three-month-rent-eviction-notice/",
     "date": "2026-12-25T15:46+04:00",
     "topic": "property",
     "summary": ""
@@ -5735,12 +5735,12 @@
    },
    {
     "tag": "ZAWYA",
-    "text": "Saudi Arabia, China discuss expanding defence cooperation",
+    "text": "UAE: Ministry of Energy and Infrastructure launches 'Housing Pulse' platform",
     "source": "Zawya",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOLVp4d0lacWFRVTlVZ0wtaGx6VWJIS2Z4V1diYklOSEQxZTBNUV9wZ0pxMXUtaHl2Q3hSUG9pRG9FTDl2YWlkOTU1ZlBDbUlqY0VNVkhMNUZQMG1ocTl3bFZhTTdEVXgycTVVSFlPd25ING14SzNXaU1renJSXy15bHg0am10OTc0aTNEalZ5TnpMNE5mZDM0QjhJUQ?oc=5",
-    "date": "2026-12-25T10:28+04:00",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWUo3MXlKd0h1QjhRMnZhaDRHZjAtbWRnODFJS2EySnFMcjNsTEVhS1FMWTRtSmZ3U0FYYUs2amNvWG9TcVlmYjczM1AyU2Q3X1ZMMkx6TVNNclQ5TkN1NmR0WkVyc09LWFlRMm93V1hyX2t3N1UzVjY1c0RvbmxyTFkybjNUbFNlSzdNLWZRektIUFAtN1kycGg3eGhLQXNzNUQ3SFBIb0lDVlRfREMwYmw0MDUydw?oc=5",
+    "date": "2026-12-25T10:23+04:00",
     "topic": "property",
-    "summary": "Saudi Arabia, China discuss expanding defence cooperation Zawya"
+    "summary": "UAE: Ministry of Energy and Infrastructure launches ‘Housing Pulse’ platform Zawya"
    },
    {
     "tag": "THE NATIONAL",
@@ -5770,6 +5770,15 @@
     "summary": "Two Indian crew missing after tankers struck off Oman coast Al Jazeera"
    },
    {
+    "tag": "ZAWYA",
+    "text": "DAMAC awards over AED 15.8 billion in construction contracts, building strong momentum for 2027",
+    "source": "Zawya",
+    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPU1FSLUQweHVTVTVTYnZyVDB6U3daREJyS2VRaW5oblJWTV9wWnZZX3dGQ1hDOWkwalc3emlMWlNSVWtRUm9BVEJqamtiWWM2SEFmcFp1Tmk4b25SZDU0WGRvRDdPSFJ0RjNCNjFDdHNqbEZsZW1HMTlfR0RlNjdUYk03X3lCNVZlb3VfcC1kSlZCS0NxVi03LXVkWW9aODZzYTBGWHhYNTJOUkRtS3oySkJZeFNkQzFBZThVY3NtX2cyd3dLb3R2R2hzNjFpOW81a2lNd0M4bVZEbXpDMDBUcE9aMDlkNHVhYzNIcQ?oc=5",
+    "date": "2026-12-24T17:09+04:00",
+    "topic": "projects",
+    "summary": "DAMAC awards over AED 15.8 billion in construction contracts, building strong momentum for 2027 Zawya"
+   },
+   {
     "tag": "GULF BUSINESS",
     "text": "India's PM Modi meets flydubai's Smit Machchhar, calls him a 'HERO' in special tribute",
     "source": "Gulf Business",
@@ -5777,15 +5786,6 @@
     "date": "2026-12-24T16:21+04:00",
     "topic": "travel",
     "summary": "The Mumbai-origin pilot had received widespread recognition following the September incident involving flydubai flight FZ1073, which was travelling from Dubai to Tel Aviv with 174 people on board"
-   },
-   {
-    "tag": "THE NATIONAL",
-    "text": "Abu Dhabi's XRG to acquire stake in Browse gas project as it boosts Australia portfolio",
-    "source": "The National",
-    "url": "https://www.thenationalnews.com/business/2026/12/24/abu-dhabis-xrg-to-acquire-stake-in-browse-gas-project-as-it-boosts-australia-portfolio/",
-    "date": "2026-12-24T08:20+04:00",
-    "topic": "projects",
-    "summary": ""
    },
    {
     "tag": "REUTERS",
@@ -5806,6 +5806,15 @@
     "summary": "Enppi wins Algerian refinery contract MEED"
    },
    {
+    "tag": "EMIRATES 24|7",
+    "text": "Mohammed bin Rashid issues two new laws regulating Dubai's rental market",
+    "source": "Emirates 24|7",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNVRpZk5ic3N0RU5jYXZxRGtFYTRvVGVhdmJ0dE12UkI2dGRiTDBzckQtbDlKWVU3U3ZZLV9ZOVVkdGstS0tneVpWS1dTQ000ZkVCRHM5NGctQmtHTEFMZVV6d0oyQUxSOXhOS1FpVW1jb1FaSGl5dDZZdXJ5X295c3A4YTE0d2JPbUFCamIzOXJxdy1HckdVZlgySU1YOVB1NGlZV29GeEhXdE160gHHAUFVX3lxTE11YnFuVzRzQ25MTzNoZ05kSG5PZ2FjVVZ3YWZ5RmhtRFVPeXdZVmw4Vm1GV240Y0ZBNF9QdmpVcnM3bV9zN2pfSV9vSjlaRkJLWHVWbmdrNXN6S3VncU56S1I0ZVJOMzVFVmNJUkdGRmtrMFp3UE1fZFRSZ1c3N3RtMVNwS1Ywd090SHF5bTEtNHFUMGdGeHY1ZmVONmQzUF9UYmZzM2t5bWRxczN0TzY4ZmdrSS1CYUJwNVBzbnJUeU5yYU9tMlk?oc=5",
+    "date": "2026-12-25T14:09+04:00",
+    "topic": "property",
+    "summary": "Mohammed bin Rashid issues two new laws regulating Dubai’s rental market Emirates 24|7"
+   },
+   {
     "tag": "CONSTRUCTION WEEK",
     "text": "6 trends that will shape Dubai real estate in 2027",
     "source": "Construction Week Online",
@@ -5813,15 +5822,6 @@
     "date": "2026-12-25T11:09+04:00",
     "topic": "property",
     "summary": "6 trends that will shape Dubai real estate in 2027 Construction Week Online"
-   },
-   {
-    "tag": "ZAWYA",
-    "text": "UAE: Ministry of Energy and Infrastructure launches 'Housing Pulse' platform",
-    "source": "Zawya",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWUo3MXlKd0h1QjhRMnZhaDRHZjAtbWRnODFJS2EySnFMcjNsTEVhS1FMWTRtSmZ3U0FYYUs2amNvWG9TcVlmYjczM1AyU2Q3X1ZMMkx6TVNNclQ5TkN1NmR0WkVyc09LWFlRMm93V1hyX2t3N1UzVjY1c0RvbmxyTFkybjNUbFNlSzdNLWZRektIUFAtN1kycGg3eGhLQXNzNUQ3SFBIb0lDVlRfREMwYmw0MDUydw?oc=5",
-    "date": "2026-12-25T10:23+04:00",
-    "topic": "property",
-    "summary": "UAE: Ministry of Energy and Infrastructure launches ‘Housing Pulse’ platform Zawya"
    },
    {
     "tag": "THE NATIONAL",
@@ -5840,6 +5840,15 @@
     "date": "2026-12-24T10:50+04:00",
     "topic": "oil",
     "summary": "Oil falls on Trump comments ruling out immediate Iran action Arab News"
+   },
+   {
+    "tag": "THE NATIONAL",
+    "text": "Abu Dhabi's XRG to acquire stake in Browse gas project as it boosts Australia portfolio",
+    "source": "The National",
+    "url": "https://www.thenationalnews.com/business/2026/12/24/abu-dhabis-xrg-to-acquire-stake-in-browse-gas-project-as-it-boosts-australia-portfolio/",
+    "date": "2026-12-24T08:20+04:00",
+    "topic": "projects",
+    "summary": ""
    },
    {
     "tag": "AL JAZEERA",
@@ -5878,15 +5887,6 @@
     "summary": "The contracts cover Rotana Residences North, Rotana Residences South and Radisson Residences Al Reem Island"
    },
    {
-    "tag": "BIG PROJECT ME",
-    "text": "Tecom Group to invest US $272mn in Dubai Science Park expansion",
-    "source": "Big Project ME",
-    "url": "https://bigprojectme.com/69682/tecom-group-to-invest-272m-in-dubai-science-park-expansion",
-    "date": "2026-12-16T11:27+04:00",
-    "topic": "projects",
-    "summary": "The investment includes approximately US $73.5mn to acquire land plots from Dubai Holding Land Estates The post Tecom Group to invest US $272mn in Dubai Science Park expansion appeared first on Big Project Middle East News ."
-   },
-   {
     "tag": "KHALEEJ TIMES",
     "text": "Some Dubai developers want air taxi stops at their properties, says RTA",
     "source": "Khaleej Times",
@@ -5909,7 +5909,7 @@
    {
     "name": "The National (business RSS)",
     "ok": true,
-    "items": 16,
+    "items": 15,
     "kept": 4,
     "error": null
    },
@@ -5938,7 +5938,7 @@
     "name": "Big Project ME (RSS)",
     "ok": true,
     "items": 10,
-    "kept": 1,
+    "kept": 0,
     "error": null
    },
    {
@@ -5980,13 +5980,13 @@
     "name": "Google News: Dubai property",
     "ok": true,
     "items": 49,
-    "kept": 5,
+    "kept": 6,
     "error": null
    },
    {
     "name": "Google News: Strait of Hormuz shipping",
     "ok": true,
-    "items": 80,
+    "items": 78,
     "kept": 2,
     "error": null
    },
@@ -6007,7 +6007,7 @@
    {
     "name": "Google News: UAE central bank interest rate",
     "ok": true,
-    "items": 71,
+    "items": 70,
     "kept": 2,
     "error": null
    },
@@ -6047,7 +6047,7 @@
     "error": null
    }
   ],
-  "generated_at": "2026-12-25T15:58+04:00"
+  "generated_at": "2026-12-25T17:05+04:00"
  },
  "developers": {
   "items": [
@@ -6605,7 +6605,7 @@
     "error": null
    }
   ],
-  "generated_at": "2026-12-25T15:58+04:00"
+  "generated_at": "2026-12-25T17:05+04:00"
  },
  "lifestyle": {
   "items": [
@@ -6649,6 +6649,19 @@
     "place": null
    },
    {
+    "tag": "TIME OUT DUBAI",
+    "text": "FIX Dessert Chocolatier is opening its first-ever permanent store in Dubai",
+    "source": "Time Out Dubai",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9ScmZlTDFMa1pLU2FwaVFSZlB5Y2stZnlXZ2NNM0NJbW9DWVQ4bUpWQUNNdnZZMXRHeFoyRU01UkgtX2pCVF8yN08zRkswaHlJam1Oc3ZsbDZQa040cDExcTdhMlZDQUN2dE9oNzZ5MjhrNUxDazdqWA?oc=5",
+    "date": "2026-12-21T11:57+04:00",
+    "topic": "life",
+    "theme": "food",
+    "via": "google_news:Time Out Dubai",
+    "summary": "FIX Dessert Chocolatier is opening its first-ever permanent store in Dubai Time Out Dubai",
+    "tone": 5,
+    "place": null
+   },
+   {
     "tag": "CURLY TALES",
     "text": "Dubai Named The World's Cleanest City For Seventh Year In A Row!",
     "source": "Curly Tales",
@@ -6688,15 +6701,15 @@
     "place": null
    },
    {
-    "tag": "CURLY TALES",
-    "text": "Dubai Earns Guinness World Record For World's Biggest Sporting Event For Seniors",
-    "source": "Curly Tales",
-    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOOG9vLUVGZ0daazlOMGJZRmk3ZDVIT0doU0g1UHhZaFdDazRXMWNJMEFiQ05tUXBncGtuWWlLbXFWcG1HS3ZsbU9uSHBTcF9fNFQycnItY2JRVWlkNTNGaUtQR1oxOFFEZy1aR0YwNEc1c2JPSkp3YjFYUGFWQVdRQWpzTklpZ3lxS1lIVW9KdExKSk5COENZVFhLMko3VFNzQ2RGTVhKNThTaXh4d2xVbHJxcV93bm1VTlhscUdJUkxJOHBraWfSAcsBQVVfeXFMT1hLYl96Z0g2WFVWb0lray11RlNTci1Wa3kzWFRfcExIMlpQREh1S09iU21YSC1BTkRIX0xLOGdQY2hmaGNIUXE1N3BFOXdKbTk0WTFXZ2FkdXROLXVEUzlDb1dhYUNVYlpPWHVzMEowVXA2aUNpaDk2UThqYWpwd0lqd1NrMlBJVmhyemRLbVUyRTFOaFo3UnlwTXduRzlpRVZwVzdrYWg5VFZpWTVkWHFqQzR1QXVrVkdMWEpmaGxxS2t0aTZrdXNJY3c?oc=5",
-    "date": "2026-12-13T16:35+04:00",
+    "tag": "EMIRATES 24|7",
+    "text": "Dubai Stays Young sets Guinness World Record for largest sports gathering of senior citizens",
+    "source": "Emirates 24|7",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZXZ6cElzeS1kWEtEU3EwbHkyNFZxbkdybHpwdUZPMVpPM1Q1OGJUS1VfNV9FY1B3OXVLVDFYV20zQ0E4eDh4N3NreXI3M3RmeGVpdFZsbktzUHhXT2FqbGNmcU56Z3ZtTmd6R3phUmQ4Vy14dXZrZ0twZ2JBRXhEVml0S2V3LXBLNEZIUDczdEQ3dWoxQmx2bThBdV9NbGRnRjRyLVlkMG1hQWhWWlllNnBwQjNVX2pHYXVrZmJ0ZjNlQnZwakkxa2xJZErSAecBQVVfeXFMUHhQWm41aldNZmgwMG1FWlU3dlRwdC1sOUY4WDVndGVhYXJtRFJEQ1d5Ni1JcWF3MkRXWFRuMVRaallndjB1cGVraXQtOUNGblRZdDItYXktZzk4RHhCUTFGX2tCcjhYMVM3dlRhOXloaDZPU0NzVlFtcFZnV01FZ2VVS1U1LU9nVDJZSHVHYWlRM0dXT0dfMkJXaEVXY1pldC0yeDhacy1QdTg2ems5MEhCaGtkS1dHeXJpT3E5U1p4ODREd0VOTlF4Nno0NjlFRlc1bVNmVlkzMnZCQkhmU19ueW9WdE9Z?oc=5",
+    "date": "2026-12-13T12:00+04:00",
     "topic": "life",
-    "theme": "openings",
-    "via": "google_news:Curly Tales",
-    "summary": "Dubai Earns Guinness World Record For World’s Biggest Sporting Event For Seniors Curly Tales",
+    "theme": "sport",
+    "via": "google_news:Emirates 24|7",
+    "summary": "Dubai Stays Young sets Guinness World Record for largest sports gathering of senior citizens Emirates 24|7",
     "tone": 5,
     "place": null
    },
@@ -6723,6 +6736,19 @@
     "theme": "events",
     "via": "google_news:The Global Filipino Magazine",
     "summary": "St. Mary’s Church in Dubai opens five-day Christmas Festival with parade, live music The Global Filipino Magazine",
+    "tone": 4,
+    "place": null
+   },
+   {
+    "tag": "THE GLOBAL FILIPINO",
+    "text": "Filipino chef in UAE wins top culinary leadership award at Dubai hospitality event",
+    "source": "The Global Filipino Magazine",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMUpwemdhWFZRUl9OT1RWREVvaDZIeVZqbmJSVTNjNFdwX3dZaUZSNE1JeEtTdjlnaHpmdUZwQVFmV0ZRZ1Uwdi1KRFBSS0MwYmMxZ3g3YURsR3d3UG5ySWVyaEV0a1Q0MlJYTHVxUVVPeFRJQzlMVGZVTVpUTU1zcVBoYUkxcTRwbTVadEdrN3pkcEdnLUNhVEJ4dUM0MVpSREZZY01vb0l5aXh2elgweGJGR3gwRTRFd0hLRU13?oc=5",
+    "date": "2026-12-24T14:16+04:00",
+    "topic": "life",
+    "theme": "food",
+    "via": "google_news:The Global Filipino Magazine",
+    "summary": "Filipino chef in UAE wins top culinary leadership award at Dubai hospitality event The Global Filipino Magazine",
     "tone": 4,
     "place": null
    },
@@ -6779,32 +6805,6 @@
     "place": null
    },
    {
-    "tag": "GULF BUSINESS",
-    "text": "Dubai's Al Khawaneej gets a green makeover: 7 new parks open, with another coming in 2027",
-    "source": "Gulf Business",
-    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNMlZXa1UtdkR2UWNnNDRlSXMwUk1uUGg3ZU5mZW05Y3AwTWxUX3dQbGh5S1ZISUY4Q0RxcW43TTE5RmRJOUpjQnVIRFhSLURLQU85bUdYem04d1pJcEMzNHd4Tnc0VXotYWt3NHhORzRFX3NlM3dGQXBrQ2l2N29mSHpHVmdhSnFIb0x2VkVqc1pvTnhvM0dzdWZMcmRybkFmbUd2WkZLNnRrRkZ2VnBuaXBXYjFTdnMyTnRFS2FCSTFtYkwz?oc=5",
-    "date": "2026-12-21T10:09+04:00",
-    "topic": "life",
-    "theme": "outdoors",
-    "via": "google_news:Gulf Business",
-    "summary": "Dubai’s Al Khawaneej gets a green makeover: 7 new parks open, with another coming in 2027 Gulf Business",
-    "tone": 4,
-    "place": "Al Khawaneej"
-   },
-   {
-    "tag": "KHALEEJ TIMES",
-    "text": "Dubai opens 7 new community parks in Al Khawaneej with 15 play areas, jogging tracks",
-    "source": "Khaleej Times",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZldOZk1QZDM0bTAzYWlwM3NkY3VRSEROV1NuZVQ4bW4tQTdJVTBvYkhsc3R4bjVVWk5EbmM5UGsxVUxJNEZFejI5XzItRk1EbS12Z3ZwTFdQeEhtTjlLc25nT3daTE15M1p2OVR6aEpNc0tONjE2Qm1IMklDODdkYVZoc2gwb1hvR0RzeE9fLUVyU0hHQ1BKUVg0SnRkS0h5LXh6WXN2RG95andEVVVvMDhibUJJUWPSAb8BQVVfeXFMT19ETjgtMlhiUnNLcDNkWDdNbzRnZWJkcTFNUHRacUhDUmU5azUxaEdhWWdYNjl4YWlFTlhUNzBmSVNhV1JnRTlMcmJ6ak9vUUxCSkFHTEgtZjBRUUM3SGIwWFlKejVlSGJtWWJZaG55WF9ubWFpR3gxLTZuNW1sNHJOU25uVmZpRk1PYkZzc2pOSEVZSW5aM3JkT1hHMU0xRW1IMVgtRmNNQnQ4RHJ6RU1TNHE2Y29vV0FnYnBZM1k?oc=5",
-    "date": "2026-12-20T17:23+04:00",
-    "topic": "life",
-    "theme": "openings",
-    "via": "google_news:Khaleej Times",
-    "summary": "Dubai opens 7 new community parks in Al Khawaneej with 15 play areas, jogging tracks Khaleej Times",
-    "tone": 4,
-    "place": "Al Khawaneej"
-   },
-   {
     "tag": "EXPLORE AE",
     "text": "Christmas markets in Dubai & Abu Dhabi still open this week",
     "source": "Explore AE",
@@ -6831,6 +6831,32 @@
     "place": null
    },
    {
+    "tag": "KHALEEJ TIMES",
+    "text": "Forget the Birkin: Is the luxury bicycle Dubai's new It bag?",
+    "source": "Khaleej Times",
+    "url": "https://www.khaleejtimes.com/lifestyle/fashion/dubai-luxury-cycling-trend-louis-vuitton-bicycles",
+    "date": "2026-12-25T16:10+04:00",
+    "topic": "life",
+    "theme": "openings",
+    "via": "rss",
+    "summary": "",
+    "tone": 2,
+    "place": null
+   },
+   {
+    "tag": "KHALEEJ TIMES",
+    "text": "New UAE platform lets Emiratis track home construction, loans in one place",
+    "source": "Khaleej Times",
+    "url": "https://www.khaleejtimes.com/uae/housing-pulse-emiratis-track-home-construction-loans-service-time-cut",
+    "date": "2026-12-25T16:01+04:00",
+    "topic": "life",
+    "theme": "openings",
+    "via": "rss",
+    "summary": "",
+    "tone": 2,
+    "place": null
+   },
+   {
     "tag": "THE NATIONAL",
     "text": "How winning Blind Date in 1994 brought me a new life in Dubai",
     "source": "The National",
@@ -6849,19 +6875,6 @@
     "source": "Khaleej Times",
     "url": "https://www.khaleejtimes.com/sports/local-sports/riyan-malhan-a-familys-sacrifices-and-uaes-golden-hope",
     "date": "2026-12-24T21:08+04:00",
-    "topic": "life",
-    "theme": "family",
-    "via": "rss",
-    "summary": "",
-    "tone": 2,
-    "place": null
-   },
-   {
-    "tag": "KHALEEJ TIMES",
-    "text": "UAE schools winter break: How to keep your kids busy",
-    "source": "Khaleej Times",
-    "url": "https://www.khaleejtimes.com/uae/schools-and-parents/uae-schools-winter-break-activities-keep-kids-busy",
-    "date": "2026-12-24T14:39+04:00",
     "topic": "life",
     "theme": "family",
     "via": "rss",
@@ -6985,19 +6998,6 @@
     "summary": "Every chef has their go-to spots outside the kitchen. For Chef Hadrien Villedieu, three of them are BRIX Café, Lana Lusa and Middle Child. In this episode of Dubai Chefs' Favourites, we hit the city with Chef Hadrien to explore the restaurants he loves, the food that keeps him coming back and what makes these places stand out. Get to know some of his favourite food spots around Dubai, one stop at a time.",
     "tone": 2,
     "place": null
-   },
-   {
-    "tag": "GULF NEWS",
-    "text": "Hatta winter guide 2026-2027: Things to do, places to visit and where to stay",
-    "source": "Gulf News",
-    "url": "https://gulfnews.com/living-in-uae/ask-us/hatta-winter-travel-guide-things-to-do-places-to-visit-1.500783275",
-    "date": "2026-12-14T17:12+04:00",
-    "topic": "life",
-    "theme": "outdoors",
-    "via": "rss",
-    "summary": "",
-    "tone": 2,
-    "place": "Hatta"
    }
   ],
   "sources": [
@@ -7030,7 +7030,7 @@
     "kind": "rss",
     "ok": true,
     "items": 40,
-    "kept": 1,
+    "kept": 0,
     "error": null
    },
    {
@@ -7038,7 +7038,7 @@
     "kind": "rss",
     "ok": true,
     "items": 40,
-    "kept": 0,
+    "kept": 1,
     "error": null
    },
    {
@@ -7053,7 +7053,7 @@
     "name": "The National: Lifestyle",
     "kind": "rss",
     "ok": true,
-    "items": 9,
+    "items": 7,
     "kept": 1,
     "error": null
    },
@@ -7197,7 +7197,7 @@
     "name": "Google News: openings",
     "kind": "google",
     "ok": true,
-    "items": 42,
+    "items": 43,
     "kept": 4,
     "error": null
    },
@@ -7205,7 +7205,7 @@
     "name": "Google News: world firsts and records",
     "kind": "google",
     "ok": true,
-    "items": 60,
+    "items": 59,
     "kept": 3,
     "error": null
    },
@@ -7222,7 +7222,7 @@
     "kind": "google",
     "ok": true,
     "items": 79,
-    "kept": 3,
+    "kept": 2,
     "error": null
    },
    {
@@ -7237,7 +7237,7 @@
     "name": "Google News: festivals and events",
     "kind": "google",
     "ok": true,
-    "items": 54,
+    "items": 52,
     "kept": 0,
     "error": null
    },
@@ -7245,8 +7245,8 @@
     "name": "Google News: food and dining",
     "kind": "google",
     "ok": true,
-    "items": 63,
-    "kept": 2,
+    "items": 62,
+    "kept": 3,
     "error": null
    },
    {
@@ -7266,15 +7266,15 @@
     "error": null
    }
   ],
-  "generated_at": "2026-12-25T15:58+04:00",
-  "seconds": 4.1
+  "generated_at": "2026-12-25T17:05+04:00",
+  "seconds": 3.9
  },
  "_updated": {
-  "markets": "2026-12-25T15:58+04:00",
-  "news": "2026-12-25T15:58+04:00",
-  "lifestyle": "2026-12-25T15:58+04:00",
-  "property": "2026-12-25T15:58+04:00",
-  "developers": "2026-12-25T15:58+04:00",
-  "top": "2026-12-25T15:58+04:00"
+  "markets": "2026-12-25T17:05+04:00",
+  "news": "2026-12-25T17:05+04:00",
+  "lifestyle": "2026-12-25T17:05+04:00",
+  "property": "2026-12-25T17:05+04:00",
+  "developers": "2026-12-25T17:05+04:00",
+  "top": "2026-12-25T17:05+04:00"
  }
 }
