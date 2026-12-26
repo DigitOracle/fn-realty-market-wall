@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T09:05+04:00",
+ "generated_at": "2026-12-26T11:05+04:00",
  "tier": 4,
  "as_of": "2026-12-24",
  "weekday": "Thursday",
@@ -172,7 +172,7 @@
    },
    {
     "start": "2026-12-26T20:00+04:00",
-    "id": "life-d29c8eff8c"
+    "id": "rents-al-nahda-first-2026-12-20"
    },
    {
     "start": "2026-12-26T21:00+04:00",
@@ -220,11 +220,11 @@
    },
    {
     "start": "2026-12-27T19:00+04:00",
-    "id": "life-d29c8eff8c"
+    "id": "rents-al-nahda-first-2026-12-20"
    },
    {
     "start": "2026-12-27T20:00+04:00",
-    "id": "rents-al-nahda-first-2026-12-20"
+    "id": "mover-jebel-ali-off-plan-2026-12-20"
    },
    {
     "start": "2026-12-27T21:00+04:00",
@@ -296,7 +296,7 @@
     "icon": "d-buildings",
     "area": null,
     "photo_topic": "skyline",
-    "score": 83.3,
+    "score": 82.4,
     "summary": "Landlords must notify tenants of the reasons for eviction at least three months before the scheduled eviction date, unless otherwise agreed by both parties…",
     "own_text": true,
     "photo": {
@@ -355,7 +355,7 @@
     "icon": "d-sun-horizon",
     "area": null,
     "photo_topic": "skyline",
-    "score": 60.9,
+    "score": 60.8,
     "summary": "DUBAI,22nd December, 2026 (WAM) -- The Dubai Longevity Authority (DLA), the world’s first dedicated regulator for Longevity, Wellness and Advanced Health (LWAH), will launch its inaugural regulatory…",
     "youtube": null,
     "developer": "Fast Company Middle East",
@@ -416,7 +416,7 @@
     "icon": "d-drop",
     "area": null,
     "photo_topic": "road",
-    "score": 75.7,
+    "score": 74.9,
     "summary": "The UAE is set to announce petrol prices for January 2027 on Thursday. Reflecting movements in global oil prices, fuel prices are expected to ease in the first month of next year.",
     "own_text": true,
     "photo": {
@@ -488,7 +488,7 @@
     "icon": "d-bank",
     "area": null,
     "photo_topic": "rates",
-    "score": 74.2,
+    "score": 73.4,
     "summary": "United Arab Emirates stock markets were subdued on Friday after US inflation data on Wednesday raised the prospect of higher interest rates in January.",
     "own_text": true,
     "photo": {
@@ -512,7 +512,7 @@
     "icon": "d-sun-horizon",
     "area": null,
     "photo_topic": "skyline",
-    "score": 59.9,
+    "score": 59.8,
     "summary": "Nigerian music superstar David Adeleke, popularly known as Davido, has won the Best International Male Artist award at the 2026 Dubai Urban Music Awards (DUMA).",
     "youtube": null,
     "developer": "Freedom Online",
@@ -551,7 +551,7 @@
     "icon": "d-crane",
     "area": null,
     "photo_topic": "construction",
-    "score": 65.3,
+    "score": 65.1,
     "summary": "Dubai’s iconic Burj Khalifa provided a spectacular backdrop for the official launch and live tournament draw of the eighth edition of the Emaar Polo Cup, marking the beginning of another exciting…",
     "youtube": null,
     "developer": "Emaar",
@@ -596,32 +596,6 @@
      "credit": "Photo: Messi via Google Maps"
     }
    },
-   "life-d29c8eff8c": {
-    "id": "life-d29c8eff8c",
-    "kind": "news",
-    "topic": "life",
-    "group": "life:events",
-    "headline": "Where to watch New Year's Eve fireworks in Dubai this year: Every display, free spot and gala",
-    "source": "Time Out Dubai",
-    "published": "2026-12-24T10:15+04:00",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9uOUM3bk8td25zSFc0T19mNzVid3dPOUl6RWxBTVBRZ1k0ZFZ6WlBCWFR5eFZsenBYQ2MzaE1TeUhUVElwaXdZS05UaTVsdU1xc3ZralR1QUhsOG80M2dDdDJlekdkdF9WYUxkcGhWMkhldDRpbU42VlJYSVp2bGc?oc=5",
-    "dek": "We'll have all the latest details on all the big New Year's Eve fireworks displays happening across the city when they're announced. Here are the ones we know so far.",
-    "figs": [],
-    "place_title": "Dubai life",
-    "place_sub": "WHAT'S ON",
-    "icon": "d-sun-horizon",
-    "area": null,
-    "photo_topic": "skyline",
-    "score": 59.2,
-    "summary": "We'll have all the latest details on all the big New Year's Eve fireworks displays happening across the city when they're announced. Here are the ones we know so far.",
-    "youtube": null,
-    "developer": "Time Out Dubai",
-    "own_text": true,
-    "photo": {
-     "file": "img/topics/skyline.jpg",
-     "credit": "Photo: Qsync via Google Maps"
-    }
-   },
    "rents-al-nahda-first-2026-12-20": {
     "id": "rents-al-nahda-first-2026-12-20",
     "kind": "rents",
@@ -654,6 +628,41 @@
     "date": "2026-12-20",
     "photo": null
    },
+   "mover-jebel-ali-off-plan-2026-12-20": {
+    "id": "mover-jebel-ali-off-plan-2026-12-20",
+    "kind": "mover",
+    "topic": "property",
+    "group": "area:Jebel Ali",
+    "headline": "Off-plan sales in Jebel Ali up 88% last week",
+    "source": null,
+    "kicker": "DLD · WEEK TO 20 DEC",
+    "dek": "Off-plan sales in Jebel Ali rose to 45 in the week to 20 Dec, from 24 in the week to 13 Dec.",
+    "figs": [
+     {
+      "value": "45",
+      "label": "Off-plan, last week"
+     },
+     {
+      "value": "24",
+      "label": "Week to 13 Dec"
+     },
+     {
+      "value": "+88%",
+      "label": "Change"
+     }
+    ],
+    "place_title": "Jebel Ali",
+    "place_sub": "OFF-PLAN · 45 DEALS · +88%",
+    "icon": "d-map-pin",
+    "area": "Jebel Ali",
+    "photo_topic": null,
+    "score": 44.0,
+    "date": "2026-12-20",
+    "photo": {
+     "file": "img/areas/jebel-ali.jpg",
+     "credit": "Photo: Rakesh Rai via Google Maps"
+    }
+   },
    "life-15e54c597b": {
     "id": "life-15e54c597b",
     "kind": "news",
@@ -681,7 +690,7 @@
     }
    }
   },
-  "pool": 16,
+  "pool": 15,
   "today": 14
  },
  "reach": [
@@ -1089,11 +1098,11 @@
    "vs_normal_pct": 72.3
   },
   {
-   "area": "JVT",
+   "area": "Jaddaf Waterfront",
    "deals": 17,
-   "offplan_share": 76,
-   "under_1m_share": 24,
-   "vs_normal_pct": 51.1
+   "offplan_share": 100,
+   "under_1m_share": 12,
+   "vs_normal_pct": 257.9
   }
  ],
  "deal": {
@@ -1106,7 +1115,7 @@
  "developers": [
   {
    "name": "Binghatti",
-   "aed": 190846761.7499999,
+   "aed": 190846761.75000015,
    "deals": 143,
    "initials": "BI",
    "logo": {
@@ -1305,14 +1314,14 @@
  },
  "latest": [
   {
-   "tag": "THE NATIONAL",
-   "text": "How an Abu Dhabi-backed energy project is set to transform life in a corner of Argentina",
-   "kind": "projects",
-   "date": "2026-12-26T08:00+04:00",
+   "tag": "GULF NEWS",
+   "text": "Weekend Digest: UAE rules for 2027, Canada immigration crackdown",
+   "kind": "travel",
+   "date": "2026-12-26T10:28+04:00",
    "via": null,
    "theme": null,
    "dev": null,
-   "url": "https://www.thenationalnews.com/business/economy/2026/12/26/how-an-abu-dhabi-backed-energy-project-is-set-to-transform-life-in-a-corner-of-argentina/"
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPY2xYMkRqZnBtUGFkcnlQNFpSeGVmMDFFUHB3T1pMOGdmcDNhbWF2Y1NNbE1FWDB3M0FKMU9CNXpTQzNRNDBsLUV0MFI1ZDdXclJIendGLTRlMm9YendUeFlhMmNIXzFjaHdkMFhZR1ZtNXN0Ymk4MVNYR1VLcnIzcjl0SXVkbUpkQ0JpYjdvTXdhM2NpSjhSVW1Cd0ZCTUNz0gGwAUFVX3lxTE53cEJiSERXY2ZZNUFoSnRVbTJ2S3p5amJqd1JCcWFELUVCUUhLZV9hNU55TUxUbFhRNDdLQ2cyelFQeTJpNS0tN1o1YzZoSXppa3NkczA5cVFXTm1ac29QRUF2Q0kwai1oSjR2bU1nME1sNzFLZ2YtQmNmemwxZnVVcVJDS3locWN4cW55OXc4WVJoaHNfNkpGUTN4NTZwTElvLW5vdGQyWUhxQlNfTHV6?oc=5"
   },
   {
    "tag": "FAST COMPANY ME",
@@ -1325,14 +1334,14 @@
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQ0txdE8tbUR1UDlLWS1NcWpNV1N3dEpod0ZEeXg2bzRuWUR0d3VtX0ctRktWemZpemc0SVlTNExKdFVkX05GY3NrVlM1bmxvVE1mbUV6cWMwamRrOVlEeEh6YjY0UXFRazJmTmRscG1nRTJXYml2bE9TTzRZWUllb3VMS1BVTGNLRXpzZi1jTDZOdU1TSGkzUWx3bU5TMnlRaWRuUTRB?oc=5"
   },
   {
-   "tag": "NDTV PROFIT",
-   "text": "US-Iran War: IRGC Claims Two More Oil Tankers Exploded After Hitting Mines Near Hormuz",
-   "kind": "shipping",
-   "date": "2026-12-26T06:18+04:00",
+   "tag": "AL JAZEERA",
+   "text": "War and inflation define uncertain future prospects for Iranians",
+   "kind": "region",
+   "date": "2026-12-26T10:26+04:00",
    "via": null,
    "theme": null,
    "dev": null,
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNZE5nR1pJRmJSSUhJaWlHd3pUME1aNl8yM0x2bl9raTgweTFMR2hGREJoNHhoUUtTcm81dmtDUmx0dXJ0b202VlNBMEJnRmZ0aDlmU3ZOUmlzRWVjckVsMmgwc3pJRHMzR1JGcDRKeGJnT2tOLU9iMzNndWVmSVBnYWhBc2poYWJfR3JESWFHbXE4ZHRncFcwdmVnTUUzakYwNVliSkJSaEhNMDRGbFBJQXBQbEVFcWtmdGozRlFSREs5bmlBTHc?oc=5"
+   "url": "https://www.aljazeera.com/news-analysis/2026/12/26/war-and-inflation-define-uncertain-future-prospects-for-iranians?traffic_source=rss"
   },
   {
    "tag": "AZIZI",
@@ -1349,14 +1358,14 @@
    }
   },
   {
-   "tag": "EXPLORE AE",
-   "text": "Christmas markets in Dubai & Abu Dhabi still open this week",
+   "tag": "GULF NEWS",
+   "text": "Dubai unveils world's first digital system for valuing rough diamonds",
    "kind": "life",
-   "date": "2026-12-21T18:00+04:00",
-   "via": "youtube",
-   "theme": "events",
+   "date": "2026-12-22T20:14+04:00",
+   "via": "google_news:Gulf News",
+   "theme": "openings",
    "dev": null,
-   "url": "https://www.youtube.com/shorts/mpRGSjfPwoM"
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTWYxbzFmTWlGMm9UN0ZOMGJDejFjVVVwVGpvMHpTQjhOeTAtR3JvUWhsdDdsNkxBZWlyLWNNVmQzbHpPdkI1UzQ3LVd6WjF3N3ZWTlltZkM1dzl1T181VE5rNllSb3l3RnJEZzJxRWI2Y2ZUTDF1ai03X2k0UlBqODlZR1NteGt0VU9nZUgwdU9vZFRoUXlTMTROdWZNdzRvU3lIMkdLQlVYRlJkWU5R0gG_AUFVX3lxTE1KWkt3SExzcFk5ekNKeUw5YWhqSWI2eEI1c2tyM05BU1ZKU1NHeDNPTUNEendhS1V6VTZZeG1yN0hobldHR3AtZFBIaXU1cGM1MmNYYUNTb3d0YU9HVzlkejRpRUI2VjI2eElIOVlJNmNNdWgzdk1kMUh5ZzdmVWxHemxMeTQ1ZHpvSVhrcllkaWI5S29rREpVcTF0b1Y2emtpOHhyQ3l1NUxwQ1ZGb2o4X2dtbV9zYUs5ekpKOGlv?oc=5"
   },
   {
    "tag": "NEW PROJECT",
@@ -1373,34 +1382,34 @@
    }
   },
   {
-   "tag": "KHALEEJ TIMES",
-   "text": "UAE petrol prices: Will fuel become cheaper in January 2027?",
-   "kind": "oil",
-   "date": "2026-12-26T05:59+04:00",
+   "tag": "THE NATIONAL",
+   "text": "How an Abu Dhabi-backed energy project is set to transform life in a corner of Argentina",
+   "kind": "projects",
+   "date": "2026-12-26T08:00+04:00",
    "via": null,
    "theme": null,
    "dev": null,
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZnZTQ0x4MjdlcmxPMFlSMnhkMzUyQ3ZYY3drbW9ucjluX3NNdFZVRlZtNW43VlE3azFDcDlSVF90UEZ2bzdLaXF2VnVGWEx2TXNvbm80V3R1Yl9LbFljZGFwQy1ka0xCLWlGd0RiS1JRNEpTR0Y2U2RHRmh2ZW42WG91dkRadGpYYWNhbHFqMmpzNG9Qd3hTeDBZQk7SAaQBQVVfeXFMUE92ZHg3VW5LUWdzWkV0MGNNOEcwdVp3WHdkd1dMQ3luWHh4cE9HWlJ0SDdkVVo3UjVHeC00ejBBYUJ6T3lLQXFKRzBWU0d4OUFHMldRX0xma2tUbzBMY2Nyci1odERwbUNYYktJTjJhcC1kZkJOMERtZ3lkejlQUUdsWGVzS3l0VmtaaUo0ZnpSNkRLMGY0NmF0ODdoNGFHdGFuaUY?oc=5"
+   "url": "https://www.thenationalnews.com/business/economy/2026/12/26/how-an-abu-dhabi-backed-energy-project-is-set-to-transform-life-in-a-corner-of-argentina/"
   },
   {
-   "tag": "GULF NEWS",
-   "text": "Dubai unveils world's first digital system for valuing rough diamonds",
+   "tag": "FREEDOM ONLINE",
+   "text": "Davido named best male artist at Dubai music awards",
    "kind": "life",
-   "date": "2026-12-22T20:14+04:00",
-   "via": "google_news:Gulf News",
-   "theme": "openings",
+   "date": "2026-12-22T18:57+04:00",
+   "via": "google_news:Freedom Online",
+   "theme": "rankings",
    "dev": null,
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTWYxbzFmTWlGMm9UN0ZOMGJDejFjVVVwVGpvMHpTQjhOeTAtR3JvUWhsdDdsNkxBZWlyLWNNVmQzbHpPdkI1UzQ3LVd6WjF3N3ZWTlltZkM1dzl1T181VE5rNllSb3l3RnJEZzJxRWI2Y2ZUTDF1ai03X2k0UlBqODlZR1NteGt0VU9nZUgwdU9vZFRoUXlTMTROdWZNdzRvU3lIMkdLQlVYRlJkWU5R0gG_AUFVX3lxTE1KWkt3SExzcFk5ekNKeUw5YWhqSWI2eEI1c2tyM05BU1ZKU1NHeDNPTUNEendhS1V6VTZZeG1yN0hobldHR3AtZFBIaXU1cGM1MmNYYUNTb3d0YU9HVzlkejRpRUI2VjI2eElIOVlJNmNNdWgzdk1kMUh5ZzdmVWxHemxMeTQ1ZHpvSVhrcllkaWI5S29rREpVcTF0b1Y2emtpOHhyQ3l1NUxwQ1ZGb2o4X2dtbV9zYUs5ekpKOGlv?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQR2JBRkJhVmN4WTZIOGZvRGczanVibDYtV2lhZFVhVndLdFZKdUFYM253NkJuQ2l3UnNxTW0tN0dlRDFWOEVlWXBPdnNodHhkc1FOcHZQT1pZNk5PLWRVcVQySFg2UEZLb1V3eXJyUzdkMXZBNHQxV2pjYXRCaENNUFo4eXJFRVlx?oc=5"
   },
   {
-   "tag": "AL JAZEERA",
-   "text": "Iranians mark Christmas amid war and economic hardship",
-   "kind": "region",
-   "date": "2026-12-26T05:01+04:00",
+   "tag": "NDTV PROFIT",
+   "text": "US-Iran War: IRGC Claims Two More Oil Tankers Exploded After Hitting Mines Near Hormuz",
+   "kind": "shipping",
+   "date": "2026-12-26T06:18+04:00",
    "via": null,
    "theme": null,
    "dev": null,
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-msv-iranian-christmas?traffic_source=rss"
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNZE5nR1pJRmJSSUhJaWlHd3pUME1aNl8yM0x2bl9raTgweTFMR2hGREJoNHhoUUtTcm81dmtDUmx0dXJ0b202VlNBMEJnRmZ0aDlmU3ZOUmlzRWVjckVsMmgwc3pJRHMzR1JGcDRKeGJnT2tOLU9iMzNndWVmSVBnYWhBc2poYWJfR3JESWFHbXE4ZHRncFcwdmVnTUUzakYwNVliSkJSaEhNMDRGbFBJQXBQbEVFcWtmdGozRlFSREs5bmlBTHc?oc=5"
   },
   {
    "tag": "DAMAC",
@@ -1417,14 +1426,14 @@
    }
   },
   {
-   "tag": "GLOBAL VILLAGE",
-   "text": "Festive Daily Drone Show",
+   "tag": "TIME OUT DUBAI",
+   "text": "FIX Dessert Chocolatier is opening its first-ever permanent store in Dubai",
    "kind": "life",
-   "date": "2026-12-17T12:30+04:00",
-   "via": "youtube",
-   "theme": "events",
+   "date": "2026-12-21T11:57+04:00",
+   "via": "google_news:Time Out Dubai",
+   "theme": "food",
    "dev": null,
-   "url": "https://www.youtube.com/watch?v=DEMNeo-sD8E"
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9ScmZlTDFMa1pLU2FwaVFSZlB5Y2stZnlXZ2NNM0NJbW9DWVQ4bUpWQUNNdnZZMXRHeFoyRU01UkgtX2pCVF8yN08zRkswaHlJam1Oc3ZsbDZQa040cDExcTdhMlZDQUN2dE9oNzZ5MjhrNUxDazdqWA?oc=5"
   },
   {
    "tag": "NEW PROJECT",
@@ -1441,34 +1450,34 @@
    }
   },
   {
-   "tag": "AL JAZEERA",
-   "text": "Iran threatens US AI infrastructure if war resumes. What is at stake?",
-   "kind": "projects",
-   "date": "2026-12-26T02:19+04:00",
+   "tag": "KHALEEJ TIMES",
+   "text": "UAE petrol prices: Will fuel become cheaper in January 2027?",
+   "kind": "oil",
+   "date": "2026-12-26T05:59+04:00",
    "via": null,
    "theme": null,
    "dev": null,
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPS3pSU18zb0c0a0o4cmhia1IzSl9kQmNaZWl6TkttcXh5MnhMUlVqZmlzZThWMEQ0c0tCZFNldFF3VXJTcE1sTV91TWpOOHVMb25oMEFTT0FiZHgyWWpwRlJxX2otNnJNTzI2M2ZXb18zd1dXNUVUd2FTS2QzeUh5b2tITURwZUlGYlZxcGtIc293Q0Z5dVdoVFY2UC11b3ZjbWRKalpqeGowaXN4VHfSAbMBQVVfeXFMUEYzUF9oNEo0VjZITlIzQjN6VHd2WHlyblZPcU52M2NVbUdjcDF0bS16M1ZHbUYzTHlHR2t5Z3o5SGtIQnRkWWEyQXdrNEItSmJBRkdwVHFmNEdpNHNWeHZpYU9feFFPX0JsZi1XNkxrVnhJeG52bFB2NnR2SDdmTjhaUEZUbnN1Tkg1Z3U5NnRZOXZhdTVtOHU5VWRERjE0ZXlnWDNvYlROeWc0dG9uN2JhTTA?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZnZTQ0x4MjdlcmxPMFlSMnhkMzUyQ3ZYY3drbW9ucjluX3NNdFZVRlZtNW43VlE3azFDcDlSVF90UEZ2bzdLaXF2VnVGWEx2TXNvbm80V3R1Yl9LbFljZGFwQy1ka0xCLWlGd0RiS1JRNEpTR0Y2U2RHRmh2ZW42WG91dkRadGpYYWNhbHFqMmpzNG9Qd3hTeDBZQk7SAaQBQVVfeXFMUE92ZHg3VW5LUWdzWkV0MGNNOEcwdVp3WHdkd1dMQ3luWHh4cE9HWlJ0SDdkVVo3UjVHeC00ejBBYUJ6T3lLQXFKRzBWU0d4OUFHMldRX0xma2tUbzBMY2Nyci1odERwbUNYYktJTjJhcC1kZkJOMERtZ3lkejlQUUdsWGVzS3l0VmtaaUo0ZnpSNkRLMGY0NmF0ODdoNGFHdGFuaUY?oc=5"
   },
   {
-   "tag": "FREEDOM ONLINE",
-   "text": "Davido named best male artist at Dubai music awards",
+   "tag": "CURLY TALES",
+   "text": "Dubai Named The World's Cleanest City For Seventh Year In A Row!",
    "kind": "life",
-   "date": "2026-12-22T18:57+04:00",
-   "via": "google_news:Freedom Online",
+   "date": "2026-12-18T14:47+04:00",
+   "via": "google_news:Curly Tales",
    "theme": "rankings",
    "dev": null,
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQR2JBRkJhVmN4WTZIOGZvRGczanVibDYtV2lhZFVhVndLdFZKdUFYM253NkJuQ2l3UnNxTW0tN0dlRDFWOEVlWXBPdnNodHhkc1FOcHZQT1pZNk5PLWRVcVQySFg2UEZLb1V3eXJyUzdkMXZBNHQxV2pjYXRCaENNUFo4eXJFRVlx?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOUt2Wk9OeW54dkpPeklRa2RoSFhCZlFEUW94MllRSk9PblJScnBGOERoN1pncjZ6bUhpX29YdEctVllqelU4bVR5VmxJZHdpMGVheVpUSzE3OFNZa0MzV1dLUWMxb1MzR1o0NmJlOXNJNmd1X19ua1J2b0ZfZHhWa3A4cnRmaVpQRTdXZ0lqUU9GaVk0N0lZdzFpT1FGWGZHVXBaeVBRVzVOazDSAbABQVVfeXFMTkFwZzVYRDhZQXB3a3JCcFlDaXVwcHJoWUE1MlVpcm1WeHQ4WDZBYXdQWU9hby1jRHRtXzZJSXl5WGdYUVpZZXctOVBTUGgwbTE3U2Vrak5qMzdZRlFCdlA1THZYQW5sRVNPTmtFZ3Y5NGsya1VIRkxTWUVOTC03ZER3YW1nOHNZYzJnOGZqMW9KeHdzMno2VEIyUFlrYURoTFVYbDh6UlZuWFRMSmcyWVI?oc=5"
   },
   {
-   "tag": "GULF BUSINESS",
-   "text": "UAE-Saudi travel alert: Etihad cancels Riyadh and Dammam flights as IndiGo extends suspension",
-   "kind": "travel",
-   "date": "2026-12-25T21:45+04:00",
+   "tag": "ZAWYA",
+   "text": "Eisalat UAE launches National AI Programme to develop Emirati talent",
+   "kind": "property",
+   "date": "2026-12-25T11:48+04:00",
    "via": null,
    "theme": null,
    "dev": null,
-   "url": "https://gulfbusiness.com/en/2026/travel/uae-saudi-travel-alert-etihad-cancels-riyadh-and-dammam-flights-as-indigo-extends-suspension/"
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSVFFSVFXZkVEc0l4T2ZBaV8xRFFsMXc1Y09pTEFiM3g4RlVTendkRnhVeWp0d3NXZmRVaHdBNUt2SW94OEp6d25QR3g1NkQzR3hZcHFVTXR2cXIxR3kxQ2tHSHRtVkw1VUkxSDQ0MklvODBUd2Z3clotYkhWNDJTZC11b1hmcGNCczgzZWZna3Z1dTZGSFlsd0ZqVlpzZnpwSk16UkF6RzRsbzI4aXBzR2QtUkRhak5sSm1rTQ?oc=5"
   },
   {
    "tag": "EMAAR",
@@ -1485,14 +1494,14 @@
    }
   },
   {
-   "tag": "DUBAI PARKS",
-   "text": "We create the experiences, you make them unforgettable: Dubai Parks and Resorts",
+   "tag": "LOGISTICS MIDDLE EAST",
+   "text": "RTA oversees world's first air taxi flight in Dubai",
    "kind": "life",
-   "date": "2026-12-22T15:51+04:00",
-   "via": "youtube",
-   "theme": "outdoors",
+   "date": "2026-12-14T15:41+04:00",
+   "via": "google_news:Logistics Middle East",
+   "theme": "transport",
    "dev": null,
-   "url": "https://www.youtube.com/watch?v=W6GGB1PA_6A"
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeUNvcUtPSkRSSVQ4TDlKaV9QN3QxaHVSbDhfUEtXX21HcmR2bF9RZzNVNTEzQUE4WElUV3ZjaTQ4cHlqa0VtYV9RQnJMRzN1bk95cG9aYVdySzZBVzVlZ1pRRFBlV29QemRxRUt6YjJDMVZ6eUZ1djRaejBsLTRHeUpLV29sWmZqRV9PNXF5WGZSSUI4Y2RnT0VNYnhfcEhuMDJid1NMZzJOczJQ?oc=5"
   },
   {
    "tag": "NEW PROJECT",
@@ -1510,26 +1519,6 @@
   },
   {
    "tag": "ZAWYA",
-   "text": "Eisalat UAE launches National AI Programme to develop Emirati talent",
-   "kind": "property",
-   "date": "2026-12-25T11:48+04:00",
-   "via": null,
-   "theme": null,
-   "dev": null,
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSVFFSVFXZkVEc0l4T2ZBaV8xRFFsMXc1Y09pTEFiM3g4RlVTendkRnhVeWp0d3NXZmRVaHdBNUt2SW94OEp6d25QR3g1NkQzR3hZcHFVTXR2cXIxR3kxQ2tHSHRtVkw1VUkxSDQ0MklvODBUd2Z3clotYkhWNDJTZC11b1hmcGNCczgzZWZna3Z1dTZGSFlsd0ZqVlpzZnpwSk16UkF6RzRsbzI4aXBzR2QtUkRhak5sSm1rTQ?oc=5"
-  },
-  {
-   "tag": "TIME OUT DUBAI",
-   "text": "FIX Dessert Chocolatier is opening its first-ever permanent store in Dubai",
-   "kind": "life",
-   "date": "2026-12-21T11:57+04:00",
-   "via": "google_news:Time Out Dubai",
-   "theme": "food",
-   "dev": null,
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9ScmZlTDFMa1pLU2FwaVFSZlB5Y2stZnlXZ2NNM0NJbW9DWVQ4bUpWQUNNdnZZMXRHeFoyRU01UkgtX2pCVF8yN08zRkswaHlJam1Oc3ZsbDZQa040cDExcTdhMlZDQUN2dE9oNzZ5MjhrNUxDazdqWA?oc=5"
-  },
-  {
-   "tag": "ZAWYA",
    "text": "UAE: Ministry of Energy and Infrastructure launches 'Housing Pulse' platform",
    "kind": "property",
    "date": "2026-12-25T10:23+04:00",
@@ -1537,6 +1526,26 @@
    "theme": null,
    "dev": null,
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWUo3MXlKd0h1QjhRMnZhaDRHZjAtbWRnODFJS2EySnFMcjNsTEVhS1FMWTRtSmZ3U0FYYUs2amNvWG9TcVlmYjczM1AyU2Q3X1ZMMkx6TVNNclQ5TkN1NmR0WkVyc09LWFlRMm93V1hyX2t3N1UzVjY1c0RvbmxyTFkybjNUbFNlSzdNLWZRektIUFAtN1kycGg3eGhLQXNzNUQ3SFBIb0lDVlRfREMwYmw0MDUydw?oc=5"
+  },
+  {
+   "tag": "GULF BUSINESS",
+   "text": "New Year's Eve 2027: Dubai Frame to host its biggest-ever celebration with fireworks, drones and laser shows",
+   "kind": "life",
+   "date": "2026-12-14T15:26+04:00",
+   "via": "google_news:Gulf Business",
+   "theme": "events",
+   "dev": null,
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQeG9td1ExNGhPeTV6UFNNQlVpbG16UWtnU25Kc3c0LWdDVzlvLXhxN2NSYnUzRWVhclRBZjFGQ2dEcWJxRHByNzhRaG9GRWlHTG1Cc3dhWEhvampnRVNQMmM2aFZEQzFFTDViNjR6d0h3TUV5S2hoRGtVd0l6Tl9LbkwxYkpDbGVZS1hKSkJtQ3dDQ01ONi10Z1hoTW5YUzQxeXhpR1lTdDU4Vlh6cmJlZ29IY0xfdnlULUpzd25SQVVhcHFOTXZ2cDZEQXExVDlmUUVZNHM4OA?oc=5"
+  },
+  {
+   "tag": "MEED",
+   "text": "Adnoc Drilling wins onshore contracts worth $1.2bn",
+   "kind": "projects",
+   "date": "2026-12-24T20:23+04:00",
+   "via": null,
+   "theme": null,
+   "dev": null,
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5kbGx6bjNDNjQtTTIzbEM0bF90X3QzQ0xONDNnT3c1dWVXWU1pQU11LXlDcnZCVHNCczJzbTZYcVBGZE90eXBNaGZpSVp5Y1JSUFBZbWV1RTYxeTRBNUtUX2lkWUlUWGVFOXRPUnVkeG9uM3AwbVNwMw?oc=5"
   },
   {
    "tag": "WASL",
@@ -1549,14 +1558,14 @@
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPeGFOVzFTTll3aWljcEFScUhGTEZoVWdQbnFYeTJ4Tm84OURmdFFiN0RtYlhPYU1QaGxINWN5b0dxd1V5cHlLRVdwZ1drc0V4TUhRT1pfZFFHSWljR0piSkpqMlVWb2NWNVlfZGotdGNLTFFtUVFqSjkzTEhCaWxNUW4tVHVzbUs1RklGeWlheTJsVEhWWTB2TFpIb3VRUFA0VzhfdzBpNmVCYnFyUTBVYllDdFU3MGJpQjRHbThNM0E?oc=5"
   },
   {
-   "tag": "VISIT DUBAI",
-   "text": "Chef Gabriela Chamorro – Dubai Chefs' Favourites",
+   "tag": "CURLY TALES",
+   "text": "Dubai Earns Guinness World Record For World's Biggest Sporting Event For Seniors",
    "kind": "life",
-   "date": "2026-12-21T16:25+04:00",
-   "via": "youtube",
-   "theme": "food",
+   "date": "2026-12-13T16:35+04:00",
+   "via": "google_news:Curly Tales",
+   "theme": "openings",
    "dev": null,
-   "url": "https://www.youtube.com/watch?v=r4cPo9MF4oI"
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOOG9vLUVGZ0daazlOMGJZRmk3ZDVIT0doU0g1UHhZaFdDazRXMWNJMEFiQ05tUXBncGtuWWlLbXFWcG1HS3ZsbU9uSHBTcF9fNFQycnItY2JRVWlkNTNGaUtQR1oxOFFEZy1aR0YwNEc1c2JPSkp3YjFYUGFWQVdRQWpzTklpZ3lxS1lIVW9KdExKSk5COENZVFhLMko3VFNzQ2RGTVhKNThTaXh4d2xVbHJxcV93bm1VTlhscUdJUkxJOHBraWfSAcsBQVVfeXFMT1hLYl96Z0g2WFVWb0lray11RlNTci1Wa3kzWFRfcExIMlpQREh1S09iU21YSC1BTkRIX0xLOGdQY2hmaGNIUXE1N3BFOXdKbTk0WTFXZ2FkdXROLXVEUzlDb1dhYUNVYlpPWHVzMEowVXA2aUNpaDk2UThqYWpwd0lqd1NrMlBJVmhyemRLbVUyRTFOaFo3UnlwTXduRzlpRVZwVzdrYWg5VFZpWTVkWHFqQzR1QXVrVkdMWEpmaGxxS2t0aTZrdXNJY3c?oc=5"
   },
   {
    "tag": "NEW PROJECT",
@@ -1583,14 +1592,14 @@
    "url": "https://www.cbnme.com/news/elevates-mondrian-ras-al-khaimah-transaction/"
   },
   {
-   "tag": "CURLY TALES",
-   "text": "Dubai Named The World's Cleanest City For Seventh Year In A Row!",
+   "tag": "GULF NEWS",
+   "text": "UAE air taxis: Archer secures first-of-its-kind GCAA approval",
    "kind": "life",
-   "date": "2026-12-18T14:47+04:00",
-   "via": "google_news:Curly Tales",
-   "theme": "rankings",
+   "date": "2026-12-12T12:00+04:00",
+   "via": "google_news:Gulf News",
+   "theme": "transport",
    "dev": null,
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOUt2Wk9OeW54dkpPeklRa2RoSFhCZlFEUW94MllRSk9PblJScnBGOERoN1pncjZ6bUhpX29YdEctVllqelU4bVR5VmxJZHdpMGVheVpUSzE3OFNZa0MzV1dLUWMxb1MzR1o0NmJlOXNJNmd1X19ua1J2b0ZfZHhWa3A4cnRmaVpQRTdXZ0lqUU9GaVk0N0lZdzFpT1FGWGZHVXBaeVBRVzVOazDSAbABQVVfeXFMTkFwZzVYRDhZQXB3a3JCcFlDaXVwcHJoWUE1MlVpcm1WeHQ4WDZBYXdQWU9hby1jRHRtXzZJSXl5WGdYUVpZZXctOVBTUGgwbTE3U2Vrak5qMzdZRlFCdlA1THZYQW5sRVNPTmtFZ3Y5NGsya1VIRkxTWUVOTC03ZER3YW1nOHNZYzJnOGZqMW9KeHdzMno2VEIyUFlrYURoTFVYbDh6UlZuWFRMSmcyWVI?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQN2lWR2NMMnJWd2VDTmRPcGtsalJYR3N5M2E1aWlsV1Vhb0UzNEhsWnR0Rkl2MVQ5RmlQSWI2WmZyd2pkVXZ6THZ6WFNmUS14T0hlUlRacHRlU3dKUC1YSGRyQjJ6aGk4clBUWjJMVmZIZjgxOXVoZlRUMzdMemF6NTYzOUpwNTlHUEFrdzhVaDZOUFlxYlpTOWZjdzNxaW5abW8za2VUblVGSXBTY1dBMtIBwwFBVV95cUxNMmo2Z3FyMlBYeFpjekxoTHFUNnNqNGlkT21SOFVRa1VrLTZTeVJpT3RMb1J4TlJsSVZZMFh5N0FNSktTM1JBZENCbWdfODlDMGxiOXQ5bW00ZmloT3loeExtWVVOcFRRMUxROF9QR2dlS1diRmhKUmRjbVBxYzVBNU93RFU3MTNHV0xtQVpTdjN2eUdIM1IyRFpxdlNKYkVBRjRjVGUwWF93WGdWMFhic00tWHFFd3JIQXF4UjNoMVJIRW8?oc=5"
   },
   {
    "tag": "FORBES ME",
@@ -1617,14 +1626,14 @@
    }
   },
   {
-   "tag": "LOGISTICS MIDDLE EAST",
-   "text": "RTA oversees world's first air taxi flight in Dubai",
+   "tag": "THE GLOBAL FILIPINO",
+   "text": "St. Mary's Church in Dubai opens five-day Christmas Festival with parade, live music",
    "kind": "life",
-   "date": "2026-12-14T15:41+04:00",
-   "via": "google_news:Logistics Middle East",
-   "theme": "transport",
+   "date": "2026-12-24T14:46+04:00",
+   "via": "google_news:The Global Filipino Magazine",
+   "theme": "events",
    "dev": null,
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeUNvcUtPSkRSSVQ4TDlKaV9QN3QxaHVSbDhfUEtXX21HcmR2bF9RZzNVNTEzQUE4WElUV3ZjaTQ4cHlqa0VtYV9RQnJMRzN1bk95cG9aYVdySzZBVzVlZ1pRRFBlV29QemRxRUt6YjJDMVZ6eUZ1djRaejBsLTRHeUpLV29sWmZqRV9PNXF5WGZSSUI4Y2RnT0VNYnhfcEhuMDJid1NMZzJOczJQ?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNnZpcm8tRUVGYWpCbFQxVVE0dmlLemthV3FuYmd2eTJtZ3JFeFNUVWVCY1Zyemt6SHhnazBXUWt6d2pzS1pITzVUUXdscElCajBEZk9aNmpGRG5xUk1mSmtHMHVZMGlyaUZzeDR5SVltbFhIZHB0aWxaVmUwRnktSVhOckxhNHUwdWE4ekNzNktDOFJwczRPV19nWE1GR2V2bkt6ckhQNjNjMHJQSXZ5YkE0b3dmRlNvUUM0ag?oc=5"
   },
   {
    "tag": "NEW PROJECT",
@@ -1651,14 +1660,14 @@
    "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOTlFoMzFGakVjemRQMzRaQzFWZ19WU0FMUGNJcmFudzAzb2diR2ZjeENLMHF0MmxoczE2d2pOMUsyUjE1S1ZaMzJuc2hobkZWTnVRbENUMTBiU01ZVWt2WTBKWHEtQ2pMN2sybXg5Qm8xazRnNDRfVFA5QmxZTEY4N0xkWlRKRkdJRm9GZV9PczdHbFpGTzVRcFBrX0RqYzg4WUI5aDRGcWtKWDlod1o0b1dSQ1Jyc3F6SzA2YUN3QUR5Q2ZSUFFRU3o1SngxaTJnSm9sQktydi1VLWVZNnhVVWNBNklrMGtOVWRrRFJQYjJVVF9NM1Q0eEsxYjVyWmdxYzZiQjk2dUXSAY4CQVVfeXFMTWpVT2pCdzZEdUJwbEExUEwwd2VGLWFsLUtHUm5pUzBrNzdJOVRpVDl2NkdKZTFKY3Y1c2pSci03d0FTWUROeWp4cTdOTlBvQ3cxQWFBQ2FzUVRkX093TUJERzZ5LUtDdXBQMnNZSHlVUkYtV1RKNzhQSDF3ME9jejl1Nkg1RTRrQmtseU1jRlpGdEFhUGM4VmpDV1pxOEhaaUpaa3hmRi1mWUVsSXB3ZXprZEZkc2dCZENERUh2dlVGNGdHSFEzaVFaYklyTHNjTTlCaDUwemNibmNxRFA2V1YzSWdrQVpSY1ZLNmRlbU0wNkl2b1JaX1NNT0ZMeFVxa2VCLWZGRWl0NjJ3SU5n?oc=5"
   },
   {
-   "tag": "GULF BUSINESS",
-   "text": "New Year's Eve 2027: Dubai Frame to host its biggest-ever celebration with fireworks, drones and laser shows",
+   "tag": "TIME OUT DUBAI",
+   "text": "Where to watch New Year's Eve fireworks in Dubai this year: Every display, free spot and gala",
    "kind": "life",
-   "date": "2026-12-14T15:26+04:00",
-   "via": "google_news:Gulf Business",
+   "date": "2026-12-24T10:15+04:00",
+   "via": "google_news:Time Out Dubai",
    "theme": "events",
    "dev": null,
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQeG9td1ExNGhPeTV6UFNNQlVpbG16UWtnU25Kc3c0LWdDVzlvLXhxN2NSYnUzRWVhclRBZjFGQ2dEcWJxRHByNzhRaG9GRWlHTG1Cc3dhWEhvampnRVNQMmM2aFZEQzFFTDViNjR6d0h3TUV5S2hoRGtVd0l6Tl9LbkwxYkpDbGVZS1hKSkJtQ3dDQ01ONi10Z1hoTW5YUzQxeXhpR1lTdDU4Vlh6cmJlZ29IY0xfdnlULUpzd25SQVVhcHFOTXZ2cDZEQXExVDlmUUVZNHM4OA?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9uOUM3bk8td25zSFc0T19mNzVid3dPOUl6RWxBTVBRZ1k0ZFZ6WlBCWFR5eFZsenBYQ2MzaE1TeUhUVElwaXdZS05UaTVsdU1xc3ZralR1QUhsOG80M2dDdDJlekdkdF9WYUxkcGhWMkhldDRpbU42VlJYSVp2bGc?oc=5"
   },
   {
    "tag": "BUSINESS STANDARD",
@@ -1685,14 +1694,14 @@
    }
   },
   {
-   "tag": "CURLY TALES",
-   "text": "Dubai Earns Guinness World Record For World's Biggest Sporting Event For Seniors",
+   "tag": "THE DAILY SCRUM NEWS",
+   "text": "Dubai Opens Sixth Hatta Cultural Nights At Heritage Village With Free Entry",
    "kind": "life",
-   "date": "2026-12-13T16:35+04:00",
-   "via": "google_news:Curly Tales",
-   "theme": "openings",
+   "date": "2026-12-22T10:09+04:00",
+   "via": "google_news:The Daily Scrum News",
+   "theme": "culture",
    "dev": null,
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOOG9vLUVGZ0daazlOMGJZRmk3ZDVIT0doU0g1UHhZaFdDazRXMWNJMEFiQ05tUXBncGtuWWlLbXFWcG1HS3ZsbU9uSHBTcF9fNFQycnItY2JRVWlkNTNGaUtQR1oxOFFEZy1aR0YwNEc1c2JPSkp3YjFYUGFWQVdRQWpzTklpZ3lxS1lIVW9KdExKSk5COENZVFhLMko3VFNzQ2RGTVhKNThTaXh4d2xVbHJxcV93bm1VTlhscUdJUkxJOHBraWfSAcsBQVVfeXFMT1hLYl96Z0g2WFVWb0lray11RlNTci1Wa3kzWFRfcExIMlpQREh1S09iU21YSC1BTkRIX0xLOGdQY2hmaGNIUXE1N3BFOXdKbTk0WTFXZ2FkdXROLXVEUzlDb1dhYUNVYlpPWHVzMEowVXA2aUNpaDk2UThqYWpwd0lqd1NrMlBJVmhyemRLbVUyRTFOaFo3UnlwTXduRzlpRVZwVzdrYWg5VFZpWTVkWHFqQzR1QXVrVkdMWEpmaGxxS2t0aTZrdXNJY3c?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOLUxZbWtlTl8yLWljVkV6YjVjc21ILXB4Rl9wdjZWeW1kYndVaE1leWNTQ25SbmtsbFo2MzNCaWh3ZUdnU1E1NFhxdC1PcHIzbkFxZHR0MXhyMUpLWHV3ZFN1Y2RDUzByM21hOTJFUmEzQU5fdVNZSm9tX3dubjdpMzY4NC1LZXpZbGozUzNjUzY5YmJOOG4yOG1RT3ZNNHBEVmhjNG5QZDd6dktrVVBZ?oc=5"
   },
   {
    "tag": "NEW PROJECT",
@@ -1709,98 +1718,34 @@
    }
   },
   {
-   "tag": "REUTERS",
-   "text": "Iran-backed Iraq militia says it attacked US base in Kuwait",
+   "tag": "AL JAZEERA",
+   "text": "Iranians mark Christmas amid war and economic hardship",
    "kind": "region",
-   "date": "2026-12-26T04:34+04:00",
+   "date": "2026-12-26T05:01+04:00",
    "via": null,
    "theme": null,
    "dev": null,
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdUdhU2ZWYVBfMmlIZ1NxTGgzMkxSZ0dMVnI3MFpSeVhEVUYtMDVXVlY4SUlKcmVLMVhqSmNOMUlMeVBSMVFtd3B5S0Vad2M5dUIzZXRrZEc1clQxUGdkblJUUTZOV0hNejdHb3RWOU5WX3pBN2Yzb0pzaGdxdVo2b3NWVG9sTVMwOVFKQ0VUV09LVkFzRVh6Q3VnZjFLQlYtZnRnNHp4YnBQOUZtaDFjQWhfODh1ckY4UDJYcE5yUGJIMk1XU1VicHhVNy1HUQ?oc=5"
-  },
-  {
-   "tag": "GULF NEWS",
-   "text": "UAE air taxis: Archer secures first-of-its-kind GCAA approval",
-   "kind": "life",
-   "date": "2026-12-12T12:00+04:00",
-   "via": "google_news:Gulf News",
-   "theme": "transport",
-   "dev": null,
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQN2lWR2NMMnJWd2VDTmRPcGtsalJYR3N5M2E1aWlsV1Vhb0UzNEhsWnR0Rkl2MVQ5RmlQSWI2WmZyd2pkVXZ6THZ6WFNmUS14T0hlUlRacHRlU3dKUC1YSGRyQjJ6aGk4clBUWjJMVmZIZjgxOXVoZlRUMzdMemF6NTYzOUpwNTlHUEFrdzhVaDZOUFlxYlpTOWZjdzNxaW5abW8za2VUblVGSXBTY1dBMtIBwwFBVV95cUxNMmo2Z3FyMlBYeFpjekxoTHFUNnNqNGlkT21SOFVRa1VrLTZTeVJpT3RMb1J4TlJsSVZZMFh5N0FNSktTM1JBZENCbWdfODlDMGxiOXQ5bW00ZmloT3loeExtWVVOcFRRMUxROF9QR2dlS1diRmhKUmRjbVBxYzVBNU93RFU3MTNHV0xtQVpTdjN2eUdIM1IyRFpxdlNKYkVBRjRjVGUwWF93WGdWMFhic00tWHFFd3JIQXF4UjNoMVJIRW8?oc=5"
-  },
-  {
-   "tag": "THE NATIONAL",
-   "text": "UAE firms shouldn't be paying staff based on nationality, recruiters stress",
-   "kind": "economy",
-   "date": "2026-12-25T20:47+04:00",
-   "via": null,
-   "theme": null,
-   "dev": null,
-   "url": "https://www.thenationalnews.com/business/money/2026/12/25/uae-firms-shouldnt-be-paying-staff-based-on-nationality-recruiters-stress/"
-  },
-  {
-   "tag": "EXPO CITY",
-   "text": "VFS Global Launch Strategic Partnership",
-   "kind": "launch",
-   "date": "2026-12-21T14:56+04:00",
-   "via": "youtube",
-   "theme": null,
-   "dev": "Expo City Dubai",
-   "url": "https://www.youtube.com/shorts/ZbHeLtMlyWs",
-   "logo": {
-    "file": "img/logos/expo-city-dubai.png",
-    "ar": 2.11
-   }
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-msv-iranian-christmas?traffic_source=rss"
   },
   {
    "tag": "TIME OUT DUBAI",
-   "text": "Where to watch New Year's Eve fireworks in Dubai this year: Every display, free spot and gala",
+   "text": "Celebrate the festive season by the sea at Dubai's newly opened Six Senses resort",
    "kind": "life",
-   "date": "2026-12-24T10:15+04:00",
+   "date": "2026-12-21T16:45+04:00",
    "via": "google_news:Time Out Dubai",
    "theme": "events",
    "dev": null,
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9uOUM3bk8td25zSFc0T19mNzVid3dPOUl6RWxBTVBRZ1k0ZFZ6WlBCWFR5eFZsenBYQ2MzaE1TeUhUVElwaXdZS05UaTVsdU1xc3ZralR1QUhsOG80M2dDdDJlekdkdF9WYUxkcGhWMkhldDRpbU42VlJYSVp2bGc?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNVU5rdUJ1VEdQRVlYZ09rZXhRNkwwQzhvVDlFM1BUUVdGY2l2bkd2b3NsaE8xZ25FWXcyNi13TkE3M0VNdm11SU5TMDFYcXRuQUJzRU91RS1PQXo5U2VYN05VLThqRGRycUVsbFQ2ZjFjb1ItQzB3NXBSNmVjbWhldXNBYW1Wb29pTDlUNS11ZW93OTdNaTQ5YlVXcXBSMjJwaW5LdEFMaDJCTGM0aHVVQ2lrV2pnMmRmdmV0a0Y0UzUwWnZZd3dQOU5rQ1N3blV6WFY4?oc=5"
   },
   {
-   "tag": "COMING SOON",
-   "text": "Haus 99 Residences by Hausen, 100 units, expected Dec 2026",
-   "kind": "project",
-   "date": null,
-   "via": null,
-   "theme": null,
-   "dev": "Hausen",
-   "url": null
-  },
-  {
-   "tag": "ARABIAN BUSINESS",
-   "text": "Landlords must give tenants three-month eviction notice under new Dubai law",
-   "kind": "property",
-   "date": "2026-12-25T16:56+04:00",
+   "tag": "AL JAZEERA",
+   "text": "Iran threatens US AI infrastructure if war resumes. What is at stake?",
+   "kind": "projects",
+   "date": "2026-12-26T02:19+04:00",
    "via": null,
    "theme": null,
    "dev": null,
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQ1pkelRzTDYwVk15WndoZWdkZl9ieks1UGoycjdyZUY4WnNVT3Nibk5Cc1AyVHQ2Y3JFaWJZU1NEUW1kZmpiN2tzTkRIZVlvV1V6dTlwUExfLTdUUlFpN0Z3SjhJU0l4c0JzMWdLc2dIa3lhNU9kT3VRNXhfdlZ0c29KMHkxbWYzU3ZWbG1QaTNfdzR3a0diaklsaE1FMWd5eFRIUmZPYnhvWHdWMm9tNXVnc19JUDg?oc=5"
-  },
-  {
-   "tag": "THE DAILY SCRUM NEWS",
-   "text": "Dubai Opens Sixth Hatta Cultural Nights At Heritage Village With Free Entry",
-   "kind": "life",
-   "date": "2026-12-22T10:09+04:00",
-   "via": "google_news:The Daily Scrum News",
-   "theme": "culture",
-   "dev": null,
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOLUxZbWtlTl8yLWljVkV6YjVjc21ILXB4Rl9wdjZWeW1kYndVaE1leWNTQ25SbmtsbFo2MzNCaWh3ZUdnU1E1NFhxdC1PcHIzbkFxZHR0MXhyMUpLWHV3ZFN1Y2RDUzByM21hOTJFUmEzQU5fdVNZSm9tX3dubjdpMzY4NC1LZXpZbGozUzNjUzY5YmJOOG4yOG1RT3ZNNHBEVmhjNG5QZDd6dktrVVBZ?oc=5"
-  },
-  {
-   "tag": "REUTERS",
-   "text": "UAE markets subdued as US interest rate expectations weigh",
-   "kind": "rates",
-   "date": "2026-12-25T16:46+04:00",
-   "via": null,
-   "theme": null,
-   "dev": null,
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbzBjXzNIZW9QSDhKMFc4aFRQSlYwRm5rdXE5dVJYQ09WN19aVWd3dm0zYVpqQlFvd3ZWUHpMdEc5UnRCYnJiMnlwcm4zWFZVRjZFcFFJM0dVYjh6WFpUUXNqY2dqeWJVZmFTMWFZSFA1WmhWWFRnQTlTRFZuMDhxV2dPQmtzRmVwald4a2p2S1JVOVZEMnc0bVFjVXVpSHI5VWJjeEpGenQzVmUya0E?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPS3pSU18zb0c0a0o4cmhia1IzSl9kQmNaZWl6TkttcXh5MnhMUlVqZmlzZThWMEQ0c0tCZFNldFF3VXJTcE1sTV91TWpOOHVMb25oMEFTT0FiZHgyWWpwRlJxX2otNnJNTzI2M2ZXb18zd1dXNUVUd2FTS2QzeUh5b2tITURwZUlGYlZxcGtIc293Q0Z5dVdoVFY2UC11b3ZjbWRKalpqeGowaXN4VHfSAbMBQVVfeXFMUEYzUF9oNEo0VjZITlIzQjN6VHd2WHlyblZPcU52M2NVbUdjcDF0bS16M1ZHbUYzTHlHR2t5Z3o5SGtIQnRkWWEyQXdrNEItSmJBRkdwVHFmNEdpNHNWeHZpYU9feFFPX0JsZi1XNkxrVnhJeG52bFB2NnR2SDdmTjhaUEZUbnN1Tkg1Z3U5NnRZOXZhdTVtOHU5VWRERjE0ZXlnWDNvYlROeWc0dG9uN2JhTTA?oc=5"
   },
   {
    "tag": "EMAAR",
@@ -1817,78 +1762,54 @@
    }
   },
   {
+   "tag": "CATERER ME",
+   "text": "GAYA to unveil its first Dubai fine dining guide in January at Atlantis The Royal",
+   "kind": "life",
+   "date": "2026-12-21T12:50+04:00",
+   "via": "google_news:Caterer Middle East",
+   "theme": "food",
+   "dev": null,
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOY1NnSThYWUp5bVVJVmI5VFJjVWd0V18xblFLVXlnb0lJWFEtSm5OQm1teHcxRzNwTEF5cWtYUWJ0N2FWT1BpckQwdDd5T1dlMG53OV9INkd1b21oMlVWd291N3BFNDlabFpLdU9XVFlmLWRQZzU1cjBScWhhSVRjMUFkSE1Zdmx3MzdTbndhdk92RVdEeUc1Y2lJRnA0NnNyM05KRi16MUY5ZjBseHVfMjBNMHRwSTk4enZj?oc=5"
+  },
+  {
    "tag": "COMING SOON",
-   "text": "Darah Residence by Darah South, 40 units, expected Dec 2026",
+   "text": "Haus 99 Residences by Hausen, 100 units, expected Dec 2026",
    "kind": "project",
    "date": null,
    "via": null,
    "theme": null,
-   "dev": "Darah South",
+   "dev": "Hausen",
    "url": null
   },
   {
-   "tag": "MEED",
-   "text": "Adnoc Drilling wins onshore contracts worth $1.2bn",
-   "kind": "projects",
-   "date": "2026-12-24T20:23+04:00",
-   "via": null,
-   "theme": null,
-   "dev": null,
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5kbGx6bjNDNjQtTTIzbEM0bF90X3QzQ0xONDNnT3c1dWVXWU1pQU11LXlDcnZCVHNCczJzbTZYcVBGZE90eXBNaGZpSVp5Y1JSUFBZbWV1RTYxeTRBNUtUX2lkWUlUWGVFOXRPUnVkeG9uM3AwbVNwMw?oc=5"
-  },
-  {
-   "tag": "ZAWYA",
-   "text": "Dubai Finance announces official start of operations at Dubai Government Unified Contact Centre",
-   "kind": "property",
-   "date": "2026-12-24T20:07+04:00",
-   "via": null,
-   "theme": null,
-   "dev": null,
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOUWhlVVhPOWRmS1daMURyd0FpMXV5bmFqVjJtNlVyaDItOGpsbUkweDZMQ3BWNGJJUVdscDdnQURCQzZzaHRDZmZpTm10TXczUUQwdDUtdlBwbjh3YTF6bzFfdDlQcXVrRktlMk8wU3dNVTVrNHlGVFl3Ml9FZElLZ3g2c3dWLVdjODhWZnIwTS15R1dLWjg1Rk5zUm4wVVV3by1vZEU2RkkwOTFhZXJ4S3RmSXRIa0FUdkV4UWUteldBZVRyUDBpVmZ3YWRSSkc1R1E?oc=5"
-  },
-  {
-   "tag": "DAMAC",
-   "text": "The Tropics at DAMAC Islands. Coming soon",
-   "kind": "launch",
-   "date": "2026-12-16T19:00+04:00",
-   "via": "youtube",
-   "theme": null,
-   "dev": "DAMAC",
-   "url": "https://www.youtube.com/shorts/omGODFUhKqM",
-   "logo": {
-    "file": "img/logos/damac.png",
-    "ar": 4.27
-   }
-  },
-  {
-   "tag": "COMING SOON",
-   "text": "Shione by Lunai, expected Dec 2026",
-   "kind": "project",
-   "date": null,
-   "via": null,
-   "theme": null,
-   "dev": "Lunai",
-   "url": null
-  },
-  {
-   "tag": "CBNME",
-   "text": "ALEC Unit Target Engineering Wins AED 1.08 Billion EPC Contracts In The UAE Energy Sector",
-   "kind": "projects",
-   "date": "2026-12-24T11:08+04:00",
-   "via": null,
-   "theme": null,
-   "dev": null,
-   "url": "https://www.cbnme.com/news/alec-unit-target-engineering-wins-aed-1-08-billion-epc-contracts-in-the-uae-energy-sector/"
-  },
-  {
-   "tag": "FORBES ME",
-   "text": "Schneider Electric, Outsight Target Gulf Airports With Passenger Flow Technology",
+   "tag": "GULF BUSINESS",
+   "text": "UAE-Saudi travel alert: Etihad cancels Riyadh and Dammam flights as IndiGo extends suspension",
    "kind": "travel",
-   "date": "2026-12-22T14:28+04:00",
+   "date": "2026-12-25T21:45+04:00",
    "via": null,
    "theme": null,
    "dev": null,
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTkZqbFp6YjRwcnprSEpkcXUtTXpXSFZoaU9jMmpzRVpPNkkya0RYMG1wbXR4YkN1QXI0ZlY3UnpfM29SUUFKOHBldkFaS0FZNnRFbk9sRS1YenpDTlg5MEZOZUI5a05hbnB1eHJfQXBrSVAxYnE2M1JhMmU1RWlLTUNuWWZvWjVTbl8xaXFHNVRHN3Zwc3IwdlVVOWNJX3ZVZ2NLOVY4WUZDUXJMWlE5bkVOUTFibHN1NlZzc2xJOWpKTEQ1?oc=5"
+   "url": "https://gulfbusiness.com/en/2026/travel/uae-saudi-travel-alert-etihad-cancels-riyadh-and-dammam-flights-as-indigo-extends-suspension/"
+  },
+  {
+   "tag": "GULF BUSINESS",
+   "text": "Dubai's Al Khawaneej gets a green makeover: 7 new parks open, with another coming in 2027",
+   "kind": "life",
+   "date": "2026-12-21T10:09+04:00",
+   "via": "google_news:Gulf Business",
+   "theme": "outdoors",
+   "dev": null,
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPS09LUFRCUk1KdmdUMDhMQVZlX1pHRm5qY21ORlRhUUs5ellwYThyWFdCOFpuclhvVjcwa1hMNHpWVDZIOEs3WEROYUhlczVGU2NESVJBeVFqS3pDQlJjT2U2V1o2OUdMZkFSOFVMZ3NJWldFN2lhYjdDYWlaby10M3VpSXNyTDlqMnNDNHQ0S1pRd1N5VmhjbzRrOGtVOHJ5VWVTN2NoV2Y3SUlHRXBVaFJiUUpoNzhhYXpRUTZod2E?oc=5"
+  },
+  {
+   "tag": "THE NATIONAL",
+   "text": "UAE firms shouldn't be paying staff based on nationality, recruiters stress",
+   "kind": "economy",
+   "date": "2026-12-25T20:47+04:00",
+   "via": null,
+   "theme": null,
+   "dev": null,
+   "url": "https://www.thenationalnews.com/business/money/2026/12/25/uae-firms-shouldnt-be-paying-staff-based-on-nationality-recruiters-stress/"
   },
   {
    "tag": "AZIZI",
@@ -1902,6 +1823,94 @@
    "logo": {
     "file": "img/logos/azizi.png",
     "ar": 1.67
+   }
+  },
+  {
+   "tag": "COMING SOON",
+   "text": "Darah Residence by Darah South, 40 units, expected Dec 2026",
+   "kind": "project",
+   "date": null,
+   "via": null,
+   "theme": null,
+   "dev": "Darah South",
+   "url": null
+  },
+  {
+   "tag": "REUTERS",
+   "text": "UAE markets subdued as US interest rate expectations weigh",
+   "kind": "rates",
+   "date": "2026-12-25T16:46+04:00",
+   "via": null,
+   "theme": null,
+   "dev": null,
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbzBjXzNIZW9QSDhKMFc4aFRQSlYwRm5rdXE5dVJYQ09WN19aVWd3dm0zYVpqQlFvd3ZWUHpMdEc5UnRCYnJiMnlwcm4zWFZVRjZFcFFJM0dVYjh6WFpUUXNqY2dqeWJVZmFTMWFZSFA1WmhWWFRnQTlTRFZuMDhxV2dPQmtzRmVwald4a2p2S1JVOVZEMnc0bVFjVXVpSHI5VWJjeEpGenQzVmUya0E?oc=5"
+  },
+  {
+   "tag": "ZAWYA",
+   "text": "Dubai Finance announces official start of operations at Dubai Government Unified Contact Centre",
+   "kind": "property",
+   "date": "2026-12-24T20:07+04:00",
+   "via": null,
+   "theme": null,
+   "dev": null,
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOUWhlVVhPOWRmS1daMURyd0FpMXV5bmFqVjJtNlVyaDItOGpsbUkweDZMQ3BWNGJJUVdscDdnQURCQzZzaHRDZmZpTm10TXczUUQwdDUtdlBwbjh3YTF6bzFfdDlQcXVrRktlMk8wU3dNVTVrNHlGVFl3Ml9FZElLZ3g2c3dWLVdjODhWZnIwTS15R1dLWjg1Rk5zUm4wVVV3by1vZEU2RkkwOTFhZXJ4S3RmSXRIa0FUdkV4UWUteldBZVRyUDBpVmZ3YWRSSkc1R1E?oc=5"
+  },
+  {
+   "tag": "MAF",
+   "text": "Tilal Al Ghaf Residents Create ‘The Art of Togetherness’, Permanent Community Mosaic",
+   "kind": "developer",
+   "date": "2026-12-16T12:00+04:00",
+   "via": "site",
+   "theme": null,
+   "dev": "Majid Al Futtaim",
+   "url": "https://www.majidalfuttaim.com/en/media-centre/press-releases/detail/2026/12/tilal-al-ghaf-residents-create--the-art-of-togetherness----permanent-community-mosaic",
+   "logo": {
+    "file": "img/logos/majid-al-futtaim.png",
+    "ar": 1.2
+   }
+  },
+  {
+   "tag": "COMING SOON",
+   "text": "Shione by Lunai, expected Dec 2026",
+   "kind": "project",
+   "date": null,
+   "via": null,
+   "theme": null,
+   "dev": "Lunai",
+   "url": null
+  },
+  {
+   "tag": "ZAWYA",
+   "text": "UAE President visits Ruler of Sharjah",
+   "kind": "property",
+   "date": "2026-12-24T16:58+04:00",
+   "via": null,
+   "theme": null,
+   "dev": null,
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMHBzcl9odEdDcHA3Vi1qeHJSMURvNmR5dzA5RHlEU2NDRTZzQWVOLWV4RTc4Wk0xSlp1Yk9RYnhPc3owSXl1Wl9sOEpWSkhyMHhQREl5Z3VHZlhlVFo4bmxoZS10eEFtamZpSHlKMUxOYjRvYTNIaXFoaldLeXNIVmNaUTk?oc=5"
+  },
+  {
+   "tag": "CBNME",
+   "text": "ALEC Unit Target Engineering Wins AED 1.08 Billion EPC Contracts In The UAE Energy Sector",
+   "kind": "projects",
+   "date": "2026-12-24T11:08+04:00",
+   "via": null,
+   "theme": null,
+   "dev": null,
+   "url": "https://www.cbnme.com/news/alec-unit-target-engineering-wins-aed-1-08-billion-epc-contracts-in-the-uae-energy-sector/"
+  },
+  {
+   "tag": "MERAAS",
+   "text": "Meraas Awards Contracts Worth Over AED 1.5 billion To Deliver 402 Homes At Nad Al Sheba Gardens",
+   "kind": "developer",
+   "date": "2026-12-14T12:00+04:00",
+   "via": "google_news:Construction Business News Middle East",
+   "theme": null,
+   "dev": "Meraas",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9CemltVms1Zm9RRUJ5YU5yWnVVeE5qRGVEaHZlS3dKd29OZ3lJWHIwd0hVVjByM2NqQ0xDVV9xU2ZWT3hMRTNjc3AzNTBHNHo2akRJUzQ1a0loYndDcXE5Q0I5YjM3aXN3VzNlLXljSktRcXhMb1JSRndVTEc?oc=5",
+   "logo": {
+    "file": "img/logos/meraas.png",
+    "ar": 3.65
    }
   },
   {
@@ -1925,28 +1934,38 @@
    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZU00c0RQNFp1UlQxV0h2ZTB4Y2RaTTd0ZzdNdHFrcmxlQWg3cXRVN3VQOUtpYXpqSjBtZFo4WlhlX0VQYTdoWG14NG1fT3BURXZBb2NobEMtM0dBTThoMVRWemhSVW9fYy1CVVJiS09HWll3ZTh4VF9iem96S0U2c014R1RhcFhtclU0Ui1uRFJxcnBlWXVjZ3FJd01faHV6SUFUTTFaNjQtdE5JMUNWTUZmS3BseXJrMUxNaXhGOXc2TWZybUFfZV85N1NLR2k4UF9ROGRUdG1FLWlfR0UtUdIB5gFBVV95cUxQTlMxWmUwbWI5MTJaVFV4RV9Gal8yMTh3WlFSakMtTm96bXNvbzVLOGhLc3VZR2tDOFhzTHI4Ni1EMFRWSFJRSXpyeDU5VkMya2dhMWRxdDdNNDRpd29kcUVucHVCZGgzTkpMYmI4bWZiRXJaOEwtYmVncVg3VjVKQ0NUbGNjLXJoU2xuaXA1OGtITm1wTEdTWHVhMGZmSDljdENiTWJKTlZFOXJwOHV0bGY2TFRGd0ZQWERBRnFPRzJIZGxzZ1J1ZVBIUXg4dzNTcHNWQzJhRm1hUWhyZ29JQmlhT1Q1Zw?oc=5"
   },
   {
-   "tag": "AL JAZEERA",
-   "text": "Iran war live: Tehran sees no serious US moves on ceasefire talks",
+   "tag": "REUTERS",
+   "text": "Iran-backed Iraq militia says it attacked US base in Kuwait",
    "kind": "region",
-   "date": "2026-12-26T04:00+04:00",
+   "date": "2026-12-26T04:34+04:00",
    "via": null,
    "theme": null,
    "dev": null,
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port?traffic_source=rss"
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdUdhU2ZWYVBfMmlIZ1NxTGgzMkxSZ0dMVnI3MFpSeVhEVUYtMDVXVlY4SUlKcmVLMVhqSmNOMUlMeVBSMVFtd3B5S0Vad2M5dUIzZXRrZEc1clQxUGdkblJUUTZOV0hNejdHb3RWOU5WX3pBN2Yzb0pzaGdxdVo2b3NWVG9sTVMwOVFKQ0VUV09LVkFzRVh6Q3VnZjFLQlYtZnRnNHp4YnBQOUZtaDFjQWhfODh1ckY4UDJYcE5yUGJIMk1XU1VicHhVNy1HUQ?oc=5"
   },
   {
-   "tag": "MAF",
-   "text": "Tilal Al Ghaf Residents Create ‘The Art of Togetherness’, Permanent Community Mosaic",
-   "kind": "developer",
-   "date": "2026-12-16T12:00+04:00",
+   "tag": "ALDAR",
+   "text": "Aldar Launches The Grounds Marking Its Largest Dubai Masterplan",
+   "kind": "launch",
+   "date": "2026-12-14T12:00+04:00",
    "via": "site",
    "theme": null,
-   "dev": "Majid Al Futtaim",
-   "url": "https://www.majidalfuttaim.com/en/media-centre/press-releases/detail/2026/12/tilal-al-ghaf-residents-create--the-art-of-togetherness----permanent-community-mosaic",
+   "dev": "Aldar",
+   "url": "https://www.aldar.com/en/news-and-media/aldar-launches-the-grounds-marking-its-largest-dubai-masterplan",
    "logo": {
-    "file": "img/logos/majid-al-futtaim.png",
-    "ar": 1.2
+    "file": "img/logos/aurora-spv-1.png",
+    "ar": 1.0
    }
+  },
+  {
+   "tag": "ARABIAN BUSINESS",
+   "text": "Landlords must give tenants three-month eviction notice under new Dubai law",
+   "kind": "property",
+   "date": "2026-12-25T16:56+04:00",
+   "via": null,
+   "theme": null,
+   "dev": null,
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQ1pkelRzTDYwVk15WndoZWdkZl9ieks1UGoycjdyZUY4WnNVT3Nibk5Cc1AyVHQ2Y3JFaWJZU1NEUW1kZmpiN2tzTkRIZVlvV1V6dTlwUExfLTdUUlFpN0Z3SjhJU0l4c0JzMWdLc2dIa3lhNU9kT3VRNXhfdlZ0c29KMHkxbWYzU3ZWbG1QaTNfdzR3a0diaklsaE1FMWd5eFRIUmZPYnhvWHdWMm9tNXVnc19JUDg?oc=5"
   },
   {
    "tag": "KHALEEJ TIMES",
@@ -1957,16 +1976,6 @@
    "theme": null,
    "dev": null,
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMEV3MloyazRkVkVqSHE3SF9SNVFLNzVObWR3ZzlYTGdWRS0xUi0zb2ttQ1lNbUMzTGVoVVN3b3pJczNOem5Bc0dJQnFhSDMtS3Q3WWl3TTlyNnZJU0g3R0JKbC00aUdsMy1LZEhRbjNaYTlINF9wSFZZY0pIWHJwSk9CbGt3TDRONTdMUnFLRXpqN3VjWU1tOVNPLXnSAaQBQVVfeXFMUGJhZUZ2TnBqbFFUSWxtRmZfTkNzcTRmR3B2RHp1RXhQbmk0aTVjQTloVUdRdHJWMHJJZ25wUnhxVmxFWHJBX1FCR0VpWml1dzhTUFhJSzMwUXZQRzNoVVgwc1BhblNvVHlQNHI3bG1lLVdUckw3REhhem9Lc1ZqUzhRWW5oVzNVdzc1Sms3Qml2U3ZhMnBPWFRPSmRGT1RmMW9VXzU?oc=5"
-  },
-  {
-   "tag": "REUTERS",
-   "text": "Oil steady as Iran fears ease; crude set for 40% annual gain",
-   "kind": "oil",
-   "date": "2026-12-24T20:20+04:00",
-   "via": null,
-   "theme": null,
-   "dev": null,
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGNNWTJFb0VDQUZrQTJmYjJoQ0RGMUJSbU5ZQzliQXowcnpnMlRlWVk5dXhNaVEzaUluWkw2OExTSFdsVm91Tm0zZmx5dy1Valpxb1JzLWNQWVVQNk42M3JQTW41cjdveUg1ajJNb3hTRmxqc1YxRG1sU2ZJYnFxQnJEdTVJdU53UlhDbnNmZ1hNbTJDRXY1ZnM3U3daOWkyYUFoUTNOazhycDhhX2V5ZmRna1oySTUtc09XMVlDWDE1cF9oNlVKbnBpaw?oc=5"
   }
  ],
  "markets": [
@@ -2632,7 +2641,7 @@
    "symbol": "GBPAED=X",
    "last": 4.7001,
    "week_ago": 4.6911,
-   "as_of": "2026-12-26T04:28+04:00",
+   "as_of": "2026-12-26T09:48+04:00",
    "day_change": 0.1
   },
   {
@@ -2786,44 +2795,44 @@
  "status": {
   "markets": {
    "ok": true,
-   "seconds": 0.9,
+   "seconds": 1.5,
    "error": null,
    "from_previous": false,
-   "updated_at": "2026-12-26T09:05+04:00"
+   "updated_at": "2026-12-26T11:05+04:00"
   },
   "news": {
    "ok": true,
-   "seconds": 2.0,
+   "seconds": 2.1,
    "error": null,
    "from_previous": false,
-   "updated_at": "2026-12-26T09:05+04:00"
+   "updated_at": "2026-12-26T11:05+04:00"
   },
   "property": {
    "ok": true,
-   "seconds": 5.7,
+   "seconds": 6.5,
    "error": null,
    "from_previous": false,
-   "updated_at": "2026-12-26T09:05+04:00"
+   "updated_at": "2026-12-26T11:05+04:00"
   },
   "lifestyle": {
    "ok": true,
-   "seconds": 10.0,
+   "seconds": 14.5,
    "error": null,
    "from_previous": false,
-   "updated_at": "2026-12-26T09:05+04:00"
+   "updated_at": "2026-12-26T11:05+04:00"
   },
   "developers": {
    "ok": true,
-   "seconds": 19.9,
+   "seconds": 19.8,
    "error": null,
    "from_previous": false,
-   "updated_at": "2026-12-26T09:05+04:00"
+   "updated_at": "2026-12-26T11:05+04:00"
   },
   "top": {
    "ok": true,
    "error": null,
-   "stories": 16,
-   "updated_at": "2026-12-26T09:05+04:00"
+   "stories": 15,
+   "updated_at": "2026-12-26T11:05+04:00"
   }
  },
  "build_seconds": 20.2
