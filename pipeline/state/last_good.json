@@ -302,27 +302,27 @@
    },
    {
     "label": "CNY/AED",
-    "value": "0.5494",
-    "change": 0.32,
+    "value": "0.5476",
+    "change": 0.0,
     "unit": "%",
     "kind": "market",
     "tier": 4,
     "symbol": "currency-api:CNY",
-    "last": 0.549411,
-    "week_ago": 0.547649,
-    "as_of": "2026-12-25T04:00+04:00"
+    "last": 0.547649,
+    "week_ago": 0.547668,
+    "as_of": "2026-12-26T04:00+04:00"
    },
    {
     "label": "RUB/AED",
     "value": "0.0448",
-    "change": 1.77,
+    "change": 1.56,
     "unit": "%",
     "kind": "market",
     "tier": 4,
     "symbol": "currency-api:RUB",
-    "last": 0.044758,
-    "week_ago": 0.04398,
-    "as_of": "2026-12-25T04:00+04:00"
+    "last": 0.044786,
+    "week_ago": 0.0441,
+    "as_of": "2026-12-26T04:00+04:00"
    },
    {
     "label": "S&P 500",
@@ -547,7 +547,7 @@
     "error": null
    }
   ],
-  "generated_at": "2026-12-26T16:05+04:00"
+  "generated_at": "2026-12-26T20:50+04:00"
  },
  "property": {
   "as_of": "2026-12-25",
@@ -711,7 +711,7 @@
   "developers": [
    {
     "name": "Binghatti",
-    "aed": 154992250.12000003,
+    "aed": 154992250.11999995,
     "deals": 67,
     "initials": "BI",
     "logo": {
@@ -5466,6 +5466,15 @@
  "news": {
   "items": [
    {
+    "tag": "AL JAZEERA",
+    "text": "Iraq tightens security across Baghdad as Iran-backed fighters issue threats",
+    "source": "Al Jazeera",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVzJrcndMSWd3Tmc2M2xhY2NlUlVDQ3dMMGdja0I5cWtLamZQZC1kOTR0WkZyNUtTbG9nd1JSM1Z4dk0zeVBUWEhxb05ZelhmZjNYSXBjUlJlS0VEbmwwTFE2LU8ySFdHUnMyUVNXdWs4eERUWVFmZGF5R05XWm9IQUJTVFdTVnJBXzVoZFJZV1IzRnNpM3ZRZ0hGQ01XbkREWHVKN3FnZ2V0elZRdUVFZHRxS2RsV1lz0gG-AUFVX3lxTFBXSnhZb1FmdjF3V25DcFQwQmdMRnUzVk1TNjU2c3ROelBqRnZTZXVZV3VCVndxYVZrRElYTnFBSk4yRnZJUnJPaURjeEFacHdiWFRsZWdKWnhYRGQtWFVtM2tiWjNsUEdiZHZoMFhQV2VIYnpBQ0NvZWgzaVIwWFBBTU9CUmRFNzMyU3Vpa0FVcFdQTWZWcFVKUkxqZlRpNFFjM3BoNVZ6RzYtNHVEWkEwbHMwcGZuMWRueDIwTnc?oc=5",
+    "date": "2026-12-26T17:14+04:00",
+    "topic": "region",
+    "summary": "Iraq tightens security across Baghdad as Iran-backed fighters issue threats Al Jazeera"
+   },
+   {
     "tag": "THE NATIONAL",
     "text": "Companies from Qatar, Turkey and Egypt to build $26bn Damascus Gateway project",
     "source": "The National",
@@ -5493,15 +5502,6 @@
     "summary": ""
    },
    {
-    "tag": "AL JAZEERA",
-    "text": "War and inflation define uncertain future prospects for Iranians",
-    "source": "Al Jazeera",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNaTREYnllVXdzVU96QWJJdGpJOE1NY1A3endVNHN6cWJXRXRFZ0dQc0cxVjVybjRzLTBMNktwOUVOd01vVC1kaG5NR3EwcENwUkd0ZzhPRElXbWROVFF4UVBKdFNKRFN5NGIyS01HWlRfa05mNUVWd1FuU2RLMFEyakxEUXpDOTBhRUp1cTRfb09BNzJaajkwVldKQ3hTcTRuTVJGM0U2R0Vsd1ZlejRGTGJJM3hEZ9IBuwFBVV95cUxNZWlRRnhPSDhpejhOSmtveEJOX3A5TjJCNWJkZmc4VzgyMDQteTlqQzlaMW5sOVVwNDZxeWFLSE1XSTRodmVXX204alNpSHpTNE0xUGlobHhCSFVHT055cjUwQThMb0Z6UlQ3cWVyMlpScXdDWDJMMC01NU5fRWFTZlhBNnVBMkc0aG4tTGNpZFIyaUZrSTlubGpFaDZROXNEbWYzR0ZxOTlucTFyamtNUlhkXzRQTWs0MXg4?oc=5",
-    "date": "2026-12-26T10:30+04:00",
-    "topic": "region",
-    "summary": "War and inflation define uncertain future prospects for Iranians Al Jazeera"
-   },
-   {
     "tag": "GULF NEWS",
     "text": "Weekend Digest: UAE rules for 2027, Canada immigration crackdown",
     "source": "Gulf News",
@@ -5509,15 +5509,6 @@
     "date": "2026-12-26T10:28+04:00",
     "topic": "travel",
     "summary": "Weekend Digest: UAE rules for 2027, Canada immigration crackdown Gulf News"
-   },
-   {
-    "tag": "THE NATIONAL",
-    "text": "How an Abu Dhabi-backed energy project is set to transform life in a corner of Argentina",
-    "source": "The National",
-    "url": "https://www.thenationalnews.com/business/economy/2026/12/26/how-an-abu-dhabi-backed-energy-project-is-set-to-transform-life-in-a-corner-of-argentina/",
-    "date": "2026-12-26T08:00+04:00",
-    "topic": "projects",
-    "summary": ""
    },
    {
     "tag": "NDTV PROFIT",
@@ -5529,6 +5520,15 @@
     "summary": "US-Iran War: IRGC Claims Two More Oil Tankers Exploded After Hitting Mines Near Hormuz NDTV Profit"
    },
    {
+    "tag": "MEED",
+    "text": "Adnoc Drilling wins onshore contracts worth $1.2bn",
+    "source": "MEED",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5kbGx6bjNDNjQtTTIzbEM0bF90X3QzQ0xONDNnT3c1dWVXWU1pQU11LXlDcnZCVHNCczJzbTZYcVBGZE90eXBNaGZpSVp5Y1JSUFBZbWV1RTYxeTRBNUtUX2lkWUlUWGVFOXRPUnVkeG9uM3AwbVNwMw?oc=5",
+    "date": "2026-12-24T20:23+04:00",
+    "topic": "projects",
+    "summary": "Adnoc Drilling wins onshore contracts worth $1.2bn MEED"
+   },
+   {
     "tag": "CBNME",
     "text": "ELEVATE's Mondrian Records AED 127.5 Million Ras Al Khaimah Transaction",
     "source": "Construction Business News ME",
@@ -5536,6 +5536,15 @@
     "date": "2026-12-24T15:22+04:00",
     "topic": "economy",
     "summary": "Ras Al Khaimah is set to deliver around 10,900 branded residences between 2027 and 2030, more than Abu Dhabi has scheduled for the same period, according to CBRE’s Branded Residences Market Review 2026, published on 16 December. The post ELEVATE’s Mondrian Records AED 127.5 Million Ras Al Khaimah Transaction appeared first on Construction Business News Middle East ."
+   },
+   {
+    "tag": "THE NATIONAL",
+    "text": "What UAE's latest interest rate rise means for mortgages, savings and business",
+    "source": "The National",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQT2czX2xYb1lJdjVWMnJmTG1aQ1ZDcVFCMkl2dk8ta0Jfb3ZOcmo0WTN0LUNOQlNrZVRNVzhmcTBKUUhtVTFnQ1hnczFoX1lObEVEUGl2MXVDTHN0MnJ6Q3N0OWpCYU1OUjZMQk1teVRVVXEwdDQ0MllsQUxQTExhaXVLNm14dG5jSkp2bUVXUXhFdHFTWl9aVklhdExxTVZZSTFfZFNaY0ZjU21lOE5JUDRXS1g4aGNhbmFkT2NzMjJnZlU4Z2VNM0JFMm9oVVNh?oc=5",
+    "date": "2026-12-24T07:47+04:00",
+    "topic": "rates",
+    "summary": "What UAE’s latest interest rate rise means for mortgages, savings and business The National"
    },
    {
     "tag": "GULF NEWS",
@@ -5547,15 +5556,6 @@
     "summary": "UAE fuel prices in 2026: How much did you pay and will 2027 bring relief? Gulf News"
    },
    {
-    "tag": "FORBES ME",
-    "text": "How US Interest Rates Affect Emerging Markets And The Gulf",
-    "source": "Forbes Middle East",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaGxXY1pCYVEwV19mVHlkcTcyd2ZkSGI5UVVLZGN2T3poaUFyUTEzckNnVGRjODE2b1hTOEhaNnlLUG92YV9CUmV6bWxLRVlGc2wyT2tzUmQtcS05NHQtbnpLd2ZkZFRnaWhJbU5nNDQ5ci1fUDlnRzc0eEdyVVhZX2VaSzNKeXdINmZqVm5reEtYNmIyOVc5MmE2ZjhlZE1sTHlIQUkzZlpDempz?oc=5",
-    "date": "2026-12-22T13:53+04:00",
-    "topic": "rates",
-    "summary": "How US Interest Rates Affect Emerging Markets And The Gulf Forbes Middle East"
-   },
-   {
     "tag": "GULF BUSINESS",
     "text": "UAE petrol prices for January 2027: Could fuel costs fall again?",
     "source": "Gulf Business",
@@ -5565,6 +5565,15 @@
     "summary": "Global oil prices have eased, raising the prospect of further relief for motorists, but January’s official UAE fuel rates have yet to be announced"
    },
    {
+    "tag": "AL JAZEERA",
+    "text": "War and inflation define uncertain future prospects for Iranians",
+    "source": "Al Jazeera",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNaTREYnllVXdzVU96QWJJdGpJOE1NY1A3endVNHN6cWJXRXRFZ0dQc0cxVjVybjRzLTBMNktwOUVOd01vVC1kaG5NR3EwcENwUkd0ZzhPRElXbWROVFF4UVBKdFNKRFN5NGIyS01HWlRfa05mNUVWd1FuU2RLMFEyakxEUXpDOTBhRUp1cTRfb09BNzJaajkwVldKQ3hTcTRuTVJGM0U2R0Vsd1ZlejRGTGJJM3hEZ9IBuwFBVV95cUxNZWlRRnhPSDhpejhOSmtveEJOX3A5TjJCNWJkZmc4VzgyMDQteTlqQzlaMW5sOVVwNDZxeWFLSE1XSTRodmVXX204alNpSHpTNE0xUGlobHhCSFVHT055cjUwQThMb0Z6UlQ3cWVyMlpScXdDWDJMMC01NU5fRWFTZlhBNnVBMkc0aG4tTGNpZFIyaUZrSTlubGpFaDZROXNEbWYzR0ZxOTlucTFyamtNUlhkXzRQTWs0MXg4?oc=5",
+    "date": "2026-12-26T10:30+04:00",
+    "topic": "region",
+    "summary": "War and inflation define uncertain future prospects for Iranians Al Jazeera"
+   },
+   {
     "tag": "BUSINESS STANDARD",
     "text": "Iran reports 4 tanker explosions near Strait of Hormuz, blames naval mines",
     "source": "Business Standard",
@@ -5572,24 +5581,6 @@
     "date": "2026-12-26T06:08+04:00",
     "topic": "shipping",
     "summary": "Iran reports 4 tanker explosions near Strait of Hormuz, blames naval mines Business Standard"
-   },
-   {
-    "tag": "REUTERS",
-    "text": "Iran-backed Iraq militia says it attacked US base in Kuwait",
-    "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdUdhU2ZWYVBfMmlIZ1NxTGgzMkxSZ0dMVnI3MFpSeVhEVUYtMDVXVlY4SUlKcmVLMVhqSmNOMUlMeVBSMVFtd3B5S0Vad2M5dUIzZXRrZEc1clQxUGdkblJUUTZOV0hNejdHb3RWOU5WX3pBN2Yzb0pzaGdxdVo2b3NWVG9sTVMwOVFKQ0VUV09LVkFzRVh6Q3VnZjFLQlYtZnRnNHp4YnBQOUZtaDFjQWhfODh1ckY4UDJYcE5yUGJIMk1XU1VicHhVNy1HUQ?oc=5",
-    "date": "2026-12-26T04:34+04:00",
-    "topic": "region",
-    "summary": "Iran-backed Iraq militia says it attacked US base in Kuwait Reuters"
-   },
-   {
-    "tag": "GULF BUSINESS",
-    "text": "UAE-Saudi travel alert: Etihad cancels Riyadh and Dammam flights as IndiGo extends suspension",
-    "source": "Gulf Business",
-    "url": "https://gulfbusiness.com/en/2026/travel/uae-saudi-travel-alert-etihad-cancels-riyadh-and-dammam-flights-as-indigo-extends-suspension/",
-    "date": "2026-12-25T21:45+04:00",
-    "topic": "travel",
-    "summary": "Etihad Airways and IndiGo have issued fresh travel advisories, announcing flight cancellations, extended suspensions and revised operating schedules for key Saudi destinations"
    },
    {
     "tag": "REUTERS",
@@ -5619,15 +5610,6 @@
     "summary": "UAE: Ministry of Energy and Infrastructure launches ‘Housing Pulse’ platform Zawya"
    },
    {
-    "tag": "MEED",
-    "text": "Adnoc Drilling wins onshore contracts worth $1.2bn",
-    "source": "MEED",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5kbGx6bjNDNjQtTTIzbEM0bF90X3QzQ0xONDNnT3c1dWVXWU1pQU11LXlDcnZCVHNCczJzbTZYcVBGZE90eXBNaGZpSVp5Y1JSUFBZbWV1RTYxeTRBNUtUX2lkWUlUWGVFOXRPUnVkeG9uM3AwbVNwMw?oc=5",
-    "date": "2026-12-24T20:23+04:00",
-    "topic": "projects",
-    "summary": "Adnoc Drilling wins onshore contracts worth $1.2bn MEED"
-   },
-   {
     "tag": "CBNME",
     "text": "ALEC Unit Target Engineering Wins AED 1.08 Billion EPC Contracts In The UAE Energy Sector",
     "source": "Construction Business News ME",
@@ -5635,6 +5617,15 @@
     "date": "2026-12-24T11:08+04:00",
     "topic": "projects",
     "summary": "Target Engineering Construction Company, a unit of ALEC Holdings, has secured engineering, procurement and construction (EPC) contracts worth AED 1.076 billion across the UAE’s energy sector Target Engineering Construction Company, the EPC arm of Dubai-based contractor ALEC Holdings, has won energy-sector contracts worth AED 1.076 billion across the UAE, according to a disclosure to the […] The post ALEC Unit Target Engineering Wins AED 1.08 Billion EPC Contracts In The UAE Energy Sector appeared first on Construction Business News Middle East ."
+   },
+   {
+    "tag": "CBNME",
+    "text": "RTA Issues Main Tender For AED 34 Billion Dubai Metro Gold Line",
+    "source": "Construction Business News ME",
+    "url": "https://www.cbnme.com/news/rta-issues-main-tender-for-aed-34-billion-dubai-metro-gold-line/",
+    "date": "2026-12-24T10:57+04:00",
+    "topic": "projects",
+    "summary": "RTA has issued the main contract tender for the AED 34 billion Dubai Metro Gold Line, a fully underground 42km line with 18 stations, with six contractor groups expected to bid The post RTA Issues Main Tender For AED 34 Billion Dubai Metro Gold Line appeared first on Construction Business News Middle East ."
    },
    {
     "tag": "CBNME",
@@ -5646,6 +5637,15 @@
     "summary": "Naïa Island is designed as a new expression of luxury living in Dubai, combining privacy, nature and curated experiences The post Shamal’s Naïa Island Hits AED 11 Billion In Sales appeared first on Construction Business News Middle East ."
    },
    {
+    "tag": "FORBES ME",
+    "text": "Schneider Electric, Outsight Target Gulf Airports With Passenger Flow Technology",
+    "source": "Forbes Middle East",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVWFkU3dKeUM5Z2FZNDh5V0RpMGloQWlIN2xMTFVTejFhVDY1OW5DbEpxaU8wSmdPZGN1SmFEank2MEY5bDVWaV9uNmpMSlN2LUdrZmNydE5YUE1SZ2xaWlVsSGVuaUhKbTkxUE95NUpPNUVQc2o4SmZ2djZQR3ZyMlE1TkFUc3BYSlhyRDM5S3ZYRHlIWmlwR1N6LVlUVEQ0bDhuQVAtYjk5UUVxRHlhOWhxLW16VjRDdFNkd1lsNjlPNDY4emt3RklR?oc=5",
+    "date": "2026-12-22T14:28+04:00",
+    "topic": "travel",
+    "summary": "Schneider Electric, Outsight Target Gulf Airports With Passenger Flow Technology Forbes Middle East"
+   },
+   {
     "tag": "ECONOMIC TIMES",
     "text": "Crude oil's 40% rally set for biggest gain since 2021 thanks to Iran war. What experts expect in 2027?",
     "source": "The Economic Times",
@@ -5653,6 +5653,15 @@
     "date": "2026-12-26T08:50+04:00",
     "topic": "oil",
     "summary": "Crude oil's 40% rally set for biggest gain since 2021 thanks to Iran war. What experts expect in 2027? The Economic Times"
+   },
+   {
+    "tag": "THE NATIONAL",
+    "text": "How an Abu Dhabi-backed energy project is set to transform life in a corner of Argentina",
+    "source": "The National",
+    "url": "https://www.thenationalnews.com/business/economy/2026/12/26/how-an-abu-dhabi-backed-energy-project-is-set-to-transform-life-in-a-corner-of-argentina/",
+    "date": "2026-12-26T08:00+04:00",
+    "topic": "projects",
+    "summary": ""
    },
    {
     "tag": "ECONOMIC TIMES",
@@ -5664,31 +5673,22 @@
     "summary": "Iran claims four oil tankers hit naval mines in Strait of Hormuz in a single day The Economic Times"
    },
    {
-    "tag": "AL JAZEERA",
-    "text": "Iran threatens US AI infrastructure if war resumes. What is at stake?",
-    "source": "Al Jazeera",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPS3pSU18zb0c0a0o4cmhia1IzSl9kQmNaZWl6TkttcXh5MnhMUlVqZmlzZThWMEQ0c0tCZFNldFF3VXJTcE1sTV91TWpOOHVMb25oMEFTT0FiZHgyWWpwRlJxX2otNnJNTzI2M2ZXb18zd1dXNUVUd2FTS2QzeUh5b2tITURwZUlGYlZxcGtIc293Q0Z5dVdoVFY2UC11b3ZjbWRKalpqeGowaXN4VHfSAbMBQVVfeXFMUEYzUF9oNEo0VjZITlIzQjN6VHd2WHlyblZPcU52M2NVbUdjcDF0bS16M1ZHbUYzTHlHR2t5Z3o5SGtIQnRkWWEyQXdrNEItSmJBRkdwVHFmNEdpNHNWeHZpYU9feFFPX0JsZi1XNkxrVnhJeG52bFB2NnR2SDdmTjhaUEZUbnN1Tkg1Z3U5NnRZOXZhdTVtOHU5VWRERjE0ZXlnWDNvYlROeWc0dG9uN2JhTTA?oc=5",
-    "date": "2026-12-26T02:19+04:00",
-    "topic": "projects",
-    "summary": "Iran threatens US AI infrastructure if war resumes. What is at stake? Al Jazeera"
-   },
-   {
-    "tag": "AL JAZEERA",
-    "text": "As Trump again threatens Iran, what are the war's prospects in 2027?",
-    "source": "Al Jazeera",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQR19MSzBPNHoxQ3ROZ0NuWUdyQ0h5RVF3dlY2d3lna2xITGFuU1A0WlFZSVlrdDUzdHFhSTlzYUs4VlRZUVY0eDVkTW9HT0JmcUd5YkJlMmMyMVFWRmU2bjFYd25yb04wSUQyV1FhVUVjQ0M5SDhpeWVBOFFLZWNfYkRNWXgySi1iQmpLaHhGX2tQczdpUmQ1SE4wdVJlTVNKWktFOGZqR2pxeGvSAbABQVVfeXFMT2d4QXhHY1NQRl8zMWZYUjQ3MGZndkNzTVFVYTVvMkt6MHhjd2l4R1lTX0RYMHVoNjBERkd3Zm51MXlsd2V2bGFJUmtRYktFNDVHM2hlaFR5QWRQMTR3Z3hqNnlJcE4xblRHeHlNN3FsOHJvYkQyRGFWdEFWdnZodmkwc3UwOEpacERuV19SckpaWGtjMWRrWEViNmdpelBiUWV2UExhWVZLcExtNEVkWmU?oc=5",
-    "date": "2026-12-26T00:37+04:00",
+    "tag": "REUTERS",
+    "text": "Iran-backed Iraq militia says it attacked US base in Kuwait",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdUdhU2ZWYVBfMmlIZ1NxTGgzMkxSZ0dMVnI3MFpSeVhEVUYtMDVXVlY4SUlKcmVLMVhqSmNOMUlMeVBSMVFtd3B5S0Vad2M5dUIzZXRrZEc1clQxUGdkblJUUTZOV0hNejdHb3RWOU5WX3pBN2Yzb0pzaGdxdVo2b3NWVG9sTVMwOVFKQ0VUV09LVkFzRVh6Q3VnZjFLQlYtZnRnNHp4YnBQOUZtaDFjQWhfODh1ckY4UDJYcE5yUGJIMk1XU1VicHhVNy1HUQ?oc=5",
+    "date": "2026-12-26T04:34+04:00",
     "topic": "region",
-    "summary": "As Trump again threatens Iran, what are the war’s prospects in 2027? Al Jazeera"
+    "summary": "Iran-backed Iraq militia says it attacked US base in Kuwait Reuters"
    },
    {
-    "tag": "THE NATIONAL",
-    "text": "UAE firms shouldn't be paying staff based on nationality, recruiters stress",
-    "source": "The National",
-    "url": "https://www.thenationalnews.com/business/money/2026/12/25/uae-firms-shouldnt-be-paying-staff-based-on-nationality-recruiters-stress/",
-    "date": "2026-12-25T20:47+04:00",
-    "topic": "economy",
-    "summary": ""
+    "tag": "GULF BUSINESS",
+    "text": "UAE-Saudi travel alert: Etihad cancels Riyadh and Dammam flights as IndiGo extends suspension",
+    "source": "Gulf Business",
+    "url": "https://gulfbusiness.com/en/2026/travel/uae-saudi-travel-alert-etihad-cancels-riyadh-and-dammam-flights-as-indigo-extends-suspension/",
+    "date": "2026-12-25T21:45+04:00",
+    "topic": "travel",
+    "summary": "Etihad Airways and IndiGo have issued fresh travel advisories, announcing flight cancellations, extended suspensions and revised operating schedules for key Saudi destinations"
    },
    {
     "tag": "ZAWYA",
@@ -5709,22 +5709,31 @@
     "summary": "UAE President visits Ruler of Sharjah Zawya"
    },
    {
-    "tag": "CBNME",
-    "text": "RTA Issues Main Tender For AED 34 Billion Dubai Metro Gold Line",
-    "source": "Construction Business News ME",
-    "url": "https://www.cbnme.com/news/rta-issues-main-tender-for-aed-34-billion-dubai-metro-gold-line/",
-    "date": "2026-12-24T10:57+04:00",
+    "tag": "MEED",
+    "text": "QatarEnergy allows more time for engineering framework bids",
+    "source": "MEED",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQYVZKb3VXTThDUXJRMFVmMm52QVhnbWxQdHpXeS1JYTludWY3MEtramhtSnUtOUtkOXJGTnNIWXVUeXhmMllFejd1MFZUNUdjQmRVaWZvTHlIajJ0M1lhWnR3OGJsSHZNM2VETE9POXFBZGt3eldYdUFlRVJ1dS1rQlZSYXAyT0k?oc=5",
+    "date": "2026-12-23T18:42+04:00",
     "topic": "projects",
-    "summary": "RTA has issued the main contract tender for the AED 34 billion Dubai Metro Gold Line, a fully underground 42km line with 18 stations, with six contractor groups expected to bid The post RTA Issues Main Tender For AED 34 Billion Dubai Metro Gold Line appeared first on Construction Business News Middle East ."
+    "summary": "QatarEnergy allows more time for engineering framework bids MEED"
    },
    {
-    "tag": "FORBES ME",
-    "text": "Schneider Electric, Outsight Target Gulf Airports With Passenger Flow Technology",
-    "source": "Forbes Middle East",
-    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTkZqbFp6YjRwcnprSEpkcXUtTXpXSFZoaU9jMmpzRVpPNkkya0RYMG1wbXR4YkN1QXI0ZlY3UnpfM29SUUFKOHBldkFaS0FZNnRFbk9sRS1YenpDTlg5MEZOZUI5a05hbnB1eHJfQXBrSVAxYnE2M1JhMmU1RWlLTUNuWWZvWjVTbl8xaXFHNVRHN3Zwc3IwdlVVOWNJX3ZVZ2NLOVY4WUZDUXJMWlE5bkVOUTFibHN1NlZzc2xJOWpKTEQ1?oc=5",
-    "date": "2026-12-22T14:28+04:00",
-    "topic": "travel",
-    "summary": "Schneider Electric, Outsight Target Gulf Airports With Passenger Flow Technology Forbes Middle East"
+    "tag": "ME CONSTRUCTION",
+    "text": "BNW Developments strengthens UAE presence through strategic growth",
+    "source": "ME Construction News",
+    "url": "https://meconstructionnews.com/70023/bnw-developments-strengthens-uae-presence-through-strategic-growth",
+    "date": "2026-12-22T13:56+04:00",
+    "topic": "economy",
+    "summary": "The year reflects an organisational ambition extending beyond new project launches, with an emphasis on execution, financial discipline and long-term value creation"
+   },
+   {
+    "tag": "AL JAZEERA",
+    "text": "Iran threatens US AI infrastructure if war resumes. What is at stake?",
+    "source": "Al Jazeera",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPS3pSU18zb0c0a0o4cmhia1IzSl9kQmNaZWl6TkttcXh5MnhMUlVqZmlzZThWMEQ0c0tCZFNldFF3VXJTcE1sTV91TWpOOHVMb25oMEFTT0FiZHgyWWpwRlJxX2otNnJNTzI2M2ZXb18zd1dXNUVUd2FTS2QzeUh5b2tITURwZUlGYlZxcGtIc293Q0Z5dVdoVFY2UC11b3ZjbWRKalpqeGowaXN4VHfSAbMBQVVfeXFMUEYzUF9oNEo0VjZITlIzQjN6VHd2WHlyblZPcU52M2NVbUdjcDF0bS16M1ZHbUYzTHlHR2t5Z3o5SGtIQnRkWWEyQXdrNEItSmJBRkdwVHFmNEdpNHNWeHZpYU9feFFPX0JsZi1XNkxrVnhJeG52bFB2NnR2SDdmTjhaUEZUbnN1Tkg1Z3U5NnRZOXZhdTVtOHU5VWRERjE0ZXlnWDNvYlROeWc0dG9uN2JhTTA?oc=5",
+    "date": "2026-12-26T02:19+04:00",
+    "topic": "projects",
+    "summary": "Iran threatens US AI infrastructure if war resumes. What is at stake? Al Jazeera"
    },
    {
     "tag": "AL JAZEERA",
@@ -5736,6 +5745,24 @@
     "summary": "Air strike hits Yemen fuel port as Houthis claim gains in Taiz Al Jazeera"
    },
    {
+    "tag": "AL JAZEERA",
+    "text": "As Trump again threatens Iran, what are the war's prospects in 2027?",
+    "source": "Al Jazeera",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQR19MSzBPNHoxQ3ROZ0NuWUdyQ0h5RVF3dlY2d3lna2xITGFuU1A0WlFZSVlrdDUzdHFhSTlzYUs4VlRZUVY0eDVkTW9HT0JmcUd5YkJlMmMyMVFWRmU2bjFYd25yb04wSUQyV1FhVUVjQ0M5SDhpeWVBOFFLZWNfYkRNWXgySi1iQmpLaHhGX2tQczdpUmQ1SE4wdVJlTVNKWktFOGZqR2pxeGvSAbABQVVfeXFMT2d4QXhHY1NQRl8zMWZYUjQ3MGZndkNzTVFVYTVvMkt6MHhjd2l4R1lTX0RYMHVoNjBERkd3Zm51MXlsd2V2bGFJUmtRYktFNDVHM2hlaFR5QWRQMTR3Z3hqNnlJcE4xblRHeHlNN3FsOHJvYkQyRGFWdEFWdnZodmkwc3UwOEpacERuV19SckpaWGtjMWRrWEViNmdpelBiUWV2UExhWVZLcExtNEVkWmU?oc=5",
+    "date": "2026-12-26T00:37+04:00",
+    "topic": "region",
+    "summary": "As Trump again threatens Iran, what are the war’s prospects in 2027? Al Jazeera"
+   },
+   {
+    "tag": "THE NATIONAL",
+    "text": "UAE firms shouldn't be paying staff based on nationality, recruiters stress",
+    "source": "The National",
+    "url": "https://www.thenationalnews.com/business/money/2026/12/25/uae-firms-shouldnt-be-paying-staff-based-on-nationality-recruiters-stress/",
+    "date": "2026-12-25T20:47+04:00",
+    "topic": "economy",
+    "summary": ""
+   },
+   {
     "tag": "ARABIAN BUSINESS",
     "text": "Landlords must give tenants three-month eviction notice under new Dubai law",
     "source": "Arabian Business",
@@ -5743,24 +5770,6 @@
     "date": "2026-12-25T16:56+04:00",
     "topic": "property",
     "summary": "Landlords must give tenants three-month eviction notice under new Dubai law Arabian Business"
-   },
-   {
-    "tag": "KHALEEJ TIMES",
-    "text": "Rental returns, Golden Visa: What's driving American investors to Dubai?",
-    "source": "Khaleej Times",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMEV3MloyazRkVkVqSHE3SF9SNVFLNzVObWR3ZzlYTGdWRS0xUi0zb2ttQ1lNbUMzTGVoVVN3b3pJczNOem5Bc0dJQnFhSDMtS3Q3WWl3TTlyNnZJU0g3R0JKbC00aUdsMy1LZEhRbjNaYTlINF9wSFZZY0pIWHJwSk9CbGt3TDRONTdMUnFLRXpqN3VjWU1tOVNPLXnSAaQBQVVfeXFMUGJhZUZ2TnBqbFFUSWxtRmZfTkNzcTRmR3B2RHp1RXhQbmk0aTVjQTloVUdRdHJWMHJJZ25wUnhxVmxFWHJBX1FCR0VpWml1dzhTUFhJSzMwUXZQRzNoVVgwc1BhblNvVHlQNHI3bG1lLVdUckw3REhhem9Lc1ZqUzhRWW5oVzNVdzc1Sms3Qml2U3ZhMnBPWFRPSmRGT1RmMW9VXzU?oc=5",
-    "date": "2026-12-25T15:54+04:00",
-    "topic": "property",
-    "summary": "Rental returns, Golden Visa: What's driving American investors to Dubai? Khaleej Times"
-   },
-   {
-    "tag": "AL JAZEERA",
-    "text": "In call with Macron, Iranian president rejects cyberattack accusations",
-    "source": "Al Jazeera",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVnlycUFxWXd4cE0zczFkOHJSclBQNU5lSDdlSE1DWnhUTjlGTG9NU1RfSVFTdG1ManZBQW0yQ1pvZ3VpVEFGX2VKeHF0aV9yM2l2UEc5VmYtRHktOXpVcUhpbEwxSFlnS01WRi1xeUsxQ3hDYW5aWjlWellmbFNXaHFXYklVdlY5UG43TU81LUxTVi1KbWNUWFJkTlFPa2kzRXo3cVliekRnVFNST1E5dtIBtgFBVV95cUxPd3N6RXY4QXgzbGZYUzJhakFQRWxWY0Yxamp2dlNqd1ExWU9WemtZZ0tMRXFRdExkX2pyLTBXSEZNUVdLUjR4cEdHMXJtS21oVnVhS0pzQnBJV2lzTENBdkR2WmR3UEZISGFyM2xudWRzT0N1MXhLSy0xOFc0YnE4MHF0RzY0UEUtNFhFM19pOGVhWWtvZXJ6WVJwY09ZenN2cDlQdUJEcHdVVV8tZEU2WmpaQUJFUQ?oc=5",
-    "date": "2026-12-25T04:04+04:00",
-    "topic": "region",
-    "summary": "In call with Macron, Iranian president rejects cyberattack accusations Al Jazeera"
    },
    {
     "tag": "REUTERS",
@@ -5781,24 +5790,6 @@
     "summary": "UAE’s GSU delivers six solar plants in Africa in 2026 despite supply chain disruptions Zawya"
    },
    {
-    "tag": "MEED",
-    "text": "QatarEnergy allows more time for engineering framework bids",
-    "source": "MEED",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQYVZKb3VXTThDUXJRMFVmMm52QVhnbWxQdHpXeS1JYTludWY3MEtramhtSnUtOUtkOXJGTnNIWXVUeXhmMllFejd1MFZUNUdjQmRVaWZvTHlIajJ0M1lhWnR3OGJsSHZNM2VETE9POXFBZGt3eldYdUFlRVJ1dS1rQlZSYXAyT0k?oc=5",
-    "date": "2026-12-23T18:42+04:00",
-    "topic": "projects",
-    "summary": "QatarEnergy allows more time for engineering framework bids MEED"
-   },
-   {
-    "tag": "ME CONSTRUCTION",
-    "text": "BNW Developments strengthens UAE presence through strategic growth",
-    "source": "ME Construction News",
-    "url": "https://meconstructionnews.com/70023/bnw-developments-strengthens-uae-presence-through-strategic-growth",
-    "date": "2026-12-22T13:56+04:00",
-    "topic": "economy",
-    "summary": "The year reflects an organisational ambition extending beyond new project launches, with an emphasis on execution, financial discipline and long-term value creation"
-   },
-   {
     "tag": "CBNME",
     "text": "ALEC FITOUT Secures AED400 Million in Q4 2026 as Demand for Iconic Hospitality and Entertainment Attractions Holds Strong",
     "source": "Construction Business News ME",
@@ -5808,6 +5799,24 @@
     "summary": "Fit-out, theming & museum specialist ALEC FITOUT has been awarded approximately AED400 million across two significant projects in the UAE in the fourth quarter of 2026, reflecting the core sectors and strategy that will shape the business moving forward. ALEC FITOUT has been awarded the refurbishment scope at an iconic luxury hotel, and has also […] The post ALEC FITOUT Secures AED400 Million in Q4 2026 as Demand for Iconic Hospitality and Entertainment Attractions Holds Strong appeared first on Construction Business News Middle East ."
    },
    {
+    "tag": "ME CONSTRUCTION",
+    "text": "Grovy Developers begins superstructure works at RIVO residential project in Dubai",
+    "source": "ME Construction News",
+    "url": "https://meconstructionnews.com/70019/grovy-developers-begins-superstructure-works-at-rivo-residential-project-in-dubai",
+    "date": "2026-12-21T12:26+04:00",
+    "topic": "property",
+    "summary": "The milestone marks the transition from substructure to superstructure construction, with ground floor slab casting now underway"
+   },
+   {
+    "tag": "KHALEEJ TIMES",
+    "text": "Rental returns, Golden Visa: What's driving American investors to Dubai?",
+    "source": "Khaleej Times",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMEV3MloyazRkVkVqSHE3SF9SNVFLNzVObWR3ZzlYTGdWRS0xUi0zb2ttQ1lNbUMzTGVoVVN3b3pJczNOem5Bc0dJQnFhSDMtS3Q3WWl3TTlyNnZJU0g3R0JKbC00aUdsMy1LZEhRbjNaYTlINF9wSFZZY0pIWHJwSk9CbGt3TDRONTdMUnFLRXpqN3VjWU1tOVNPLXnSAaQBQVVfeXFMUGJhZUZ2TnBqbFFUSWxtRmZfTkNzcTRmR3B2RHp1RXhQbmk0aTVjQTloVUdRdHJWMHJJZ25wUnhxVmxFWHJBX1FCR0VpWml1dzhTUFhJSzMwUXZQRzNoVVgwc1BhblNvVHlQNHI3bG1lLVdUckw3REhhem9Lc1ZqUzhRWW5oVzNVdzc1Sms3Qml2U3ZhMnBPWFRPSmRGT1RmMW9VXzU?oc=5",
+    "date": "2026-12-25T15:54+04:00",
+    "topic": "property",
+    "summary": "Rental returns, Golden Visa: What's driving American investors to Dubai? Khaleej Times"
+   },
+   {
     "tag": "THE NATIONAL",
     "text": "Dubai cuts 12-month eviction notice to three months in boost to landlords",
     "source": "The National",
@@ -5815,22 +5824,13 @@
     "date": "2026-12-25T15:46+04:00",
     "topic": "property",
     "summary": ""
-   },
-   {
-    "tag": "KHALEEJ TIMES",
-    "text": "Dubai shifts rental disputes to judges, allows 90-day notice period for eviction",
-    "source": "Khaleej Times",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQXJLMDhETFpSQjRGMXZaX3ZQaE9CWkNxTmxadUprSDloUGNqNFNiNjlRUTB1STZGS3BsTVBkaWJmT0JIWnVBeUVRbWhZTVhUR2ptd1VROE1hNklmcTBXNmh4NTcyRHVSdTlmb0FiZ0Y2cUN1YzNSMW92TnZvUGlHejFTWVlmdERuWl9kRVhrYl81OVRZdW1RUdIBoAFBVV95cUxONVR6S3pzQldRQkI1Uk1sQmcxMXRXVWl3YU9ReGdheHlQcDZqYm81ODVCSXpyUFdQY0h0X2dDd2I0VHJpMDVIMFNlUXBkcmYzUjNXV25sYmR1RTVpYnpTWGdRODM2YVdVVnplVzIxVnI0dnJUalVUUHlHZ0tGNGJzWjhfQTkyYkprVlEteGV4TjE5cU9taU9RcjFOODVMaGJ2?oc=5",
-    "date": "2026-12-25T15:12+04:00",
-    "topic": "property",
-    "summary": "Dubai shifts rental disputes to judges, allows 90-day notice period for eviction Khaleej Times"
    }
   ],
   "sources": [
    {
     "name": "The National (business RSS)",
     "ok": true,
-    "items": 11,
+    "items": 9,
     "kept": 5,
     "error": null
    },
@@ -5845,7 +5845,7 @@
     "name": "ME Construction News (RSS)",
     "ok": true,
     "items": 10,
-    "kept": 1,
+    "kept": 2,
     "error": null
    },
    {
@@ -5900,14 +5900,14 @@
    {
     "name": "Google News: Dubai property",
     "ok": true,
-    "items": 50,
-    "kept": 4,
+    "items": 52,
+    "kept": 3,
     "error": null
    },
    {
     "name": "Google News: Strait of Hormuz shipping",
     "ok": true,
-    "items": 69,
+    "items": 68,
     "kept": 3,
     "error": null
    },
@@ -5921,14 +5921,14 @@
    {
     "name": "Google News: UAE fuel prices",
     "ok": true,
-    "items": 69,
+    "items": 70,
     "kept": 1,
     "error": null
    },
    {
     "name": "Google News: UAE central bank interest rate",
     "ok": true,
-    "items": 70,
+    "items": 69,
     "kept": 1,
     "error": null
    },
@@ -5942,7 +5942,7 @@
    {
     "name": "Google News: UAE visa rules",
     "ok": true,
-    "items": 72,
+    "items": 73,
     "kept": 1,
     "error": null
    },
@@ -5968,7 +5968,7 @@
     "error": null
    }
   ],
-  "generated_at": "2026-12-26T16:05+04:00"
+  "generated_at": "2026-12-26T20:50+04:00"
  },
  "developers": {
   "items": [
@@ -5993,6 +5993,17 @@
     "summary": "Two towers. One striking silhouette. One Sky Park by IMAN continues to rise above Jumeirah Village Circle, bringing its distinctive architectural vision to life, floor by floor. A closer look at the progress behind this remarkable address. Construction Update | December 2026 [One Sky Park by IMAN, IMAN Developers, Jumeirah Village Circle, Dubai Real Estate, Luxury Residences Dubai, Construction Progress, JVC Dubai, Dubai Property Development] #OneSkyPark #IMANDevelopers #ConstructionUpdate #JumeirahVillageCircle #DubaiRealEstate",
     "date": "2026-12-26T08:00+04:00",
     "kind": "developer"
+   },
+   {
+    "tag": "SAMANA",
+    "text": "SAMANA Barari Views Lobby Handover",
+    "source": "Samana",
+    "dev": "Samana",
+    "via": "youtube",
+    "url": "https://www.youtube.com/shorts/ZCgVDY_Ni3k",
+    "summary": "",
+    "date": "2026-12-25T20:13+04:00",
+    "kind": "launch"
    },
    {
     "tag": "AZIZI",
@@ -6147,6 +6158,17 @@
     "kind": "launch"
    },
    {
+    "tag": "MERAAS",
+    "text": "Meraas Awards Contracts Worth Over AED 1.5 billion To Deliver 402 Homes At Nad Al Sheba Gardens",
+    "source": "Meraas",
+    "dev": "Meraas",
+    "via": "google_news:Construction Business News Middle East",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9CemltVms1Zm9RRUJ5YU5yWnVVeE5qRGVEaHZlS3dKd29OZ3lJWHIwd0hVVjByM2NqQ0xDVV9xU2ZWT3hMRTNjc3AzNTBHNHo2akRJUzQ1a0loYndDcXE5Q0I5YjM3aXN3VzNlLXljSktRcXhMb1JSRndVTEc?oc=5",
+    "summary": "",
+    "date": "2026-12-14T12:00+04:00",
+    "kind": "developer"
+   },
+   {
     "tag": "ALDAR",
     "text": "Aldar Launches The Grounds Marking Its Largest Dubai Masterplan",
     "source": "Aldar",
@@ -6271,7 +6293,7 @@
     "name": "Meraas",
     "site_ok": null,
     "youtube_ok": null,
-    "items": 0,
+    "items": 1,
     "error": null
    },
    {
@@ -6334,7 +6356,7 @@
     "name": "Samana",
     "site_ok": true,
     "youtube_ok": true,
-    "items": 0,
+    "items": 1,
     "error": null
    },
    {
@@ -6527,7 +6549,7 @@
     "error": null
    }
   ],
-  "generated_at": "2026-12-26T16:05+04:00"
+  "generated_at": "2026-12-26T20:50+04:00"
  },
  "lifestyle": {
   "items": [
@@ -6636,6 +6658,19 @@
     "place": null
    },
    {
+    "tag": "TRAVEL ALGORITHM",
+    "text": "Dubai Mall Explore One of the World's Most Famous Shopping Malls",
+    "source": "Travel Algorithm",
+    "url": "https://www.youtube.com/watch?v=C-vlQk96B2I",
+    "date": "2026-12-26T17:15+04:00",
+    "topic": "life",
+    "theme": "outdoors",
+    "via": "youtube",
+    "summary": "Welcome to Dubai Mall, one of the most spectacular shopping and entertainment destinations in the world! Experience the beauty, luxury, and incredible atmosphere of this world-famous destination in the heart of Downtown Dubai, United Arab Emirates. Join us on an exciting 4K walking tour and discover the amazing interior of Dubai Mall. Explore its magnificent shopping corridors, luxury fashion boutiques, international brands, beautiful decorations, restaurants, cafes, and impressive modern architecture. Dubai Mall is more than just a shopping destination. It is a world of entertainment, fashion",
+    "tone": 4,
+    "place": null
+   },
+   {
     "tag": "THE GLOBAL FILIPINO",
     "text": "St. Mary's Church in Dubai opens five-day Christmas Festival with parade, live music",
     "source": "The Global Filipino Magazine",
@@ -6645,19 +6680,6 @@
     "theme": "events",
     "via": "google_news:The Global Filipino Magazine",
     "summary": "St. Mary’s Church in Dubai opens five-day Christmas Festival with parade, live music The Global Filipino Magazine",
-    "tone": 4,
-    "place": null
-   },
-   {
-    "tag": "THE GLOBAL FILIPINO",
-    "text": "Filipino chef in UAE wins top culinary leadership award at Dubai hospitality event",
-    "source": "The Global Filipino Magazine",
-    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMUpwemdhWFZRUl9OT1RWREVvaDZIeVZqbmJSVTNjNFdwX3dZaUZSNE1JeEtTdjlnaHpmdUZwQVFmV0ZRZ1Uwdi1KRFBSS0MwYmMxZ3g3YURsR3d3UG5ySWVyaEV0a1Q0MlJYTHVxUVVPeFRJQzlMVGZVTVpUTU1zcVBoYUkxcTRwbTVadEdrN3pkcEdnLUNhVEJ4dUM0MVpSREZZY01vb0l5aXh2elgweGJGR3gwRTRFd0hLRU13?oc=5",
-    "date": "2026-12-24T14:16+04:00",
-    "topic": "life",
-    "theme": "food",
-    "via": "google_news:The Global Filipino Magazine",
-    "summary": "Filipino chef in UAE wins top culinary leadership award at Dubai hospitality event The Global Filipino Magazine",
     "tone": 4,
     "place": null
    },
@@ -6675,28 +6697,15 @@
     "place": null
    },
    {
-    "tag": "THE DAILY SCRUM NEWS",
-    "text": "Dubai Opens Sixth Hatta Cultural Nights At Heritage Village With Free Entry",
-    "source": "The Daily Scrum News",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOLUxZbWtlTl8yLWljVkV6YjVjc21ILXB4Rl9wdjZWeW1kYndVaE1leWNTQ25SbmtsbFo2MzNCaWh3ZUdnU1E1NFhxdC1PcHIzbkFxZHR0MXhyMUpLWHV3ZFN1Y2RDUzByM21hOTJFUmEzQU5fdVNZSm9tX3dubjdpMzY4NC1LZXpZbGozUzNjUzY5YmJOOG4yOG1RT3ZNNHBEVmhjNG5QZDd6dktrVVBZ?oc=5",
-    "date": "2026-12-22T10:09+04:00",
+    "tag": "TIME OUT DUBAI",
+    "text": "Celebrate the festive season by the sea at Dubai's newly opened Six Senses resort",
+    "source": "Time Out Dubai",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNVU5rdUJ1VEdQRVlYZ09rZXhRNkwwQzhvVDlFM1BUUVdGY2l2bkd2b3NsaE8xZ25FWXcyNi13TkE3M0VNdm11SU5TMDFYcXRuQUJzRU91RS1PQXo5U2VYN05VLThqRGRycUVsbFQ2ZjFjb1ItQzB3NXBSNmVjbWhldXNBYW1Wb29pTDlUNS11ZW93OTdNaTQ5YlVXcXBSMjJwaW5LdEFMaDJCTGM0aHVVQ2lrV2pnMmRmdmV0a0Y0UzUwWnZZd3dQOU5rQ1N3blV6WFY4?oc=5",
+    "date": "2026-12-21T16:45+04:00",
     "topic": "life",
-    "theme": "culture",
-    "via": "google_news:The Daily Scrum News",
-    "summary": "Dubai Opens Sixth Hatta Cultural Nights At Heritage Village With Free Entry The Daily Scrum News",
-    "tone": 4,
-    "place": "Hatta"
-   },
-   {
-    "tag": "CATERER ME",
-    "text": "GAYA to unveil its first Dubai fine dining guide in January at Atlantis The Royal",
-    "source": "Caterer Middle East",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOY1NnSThYWUp5bVVJVmI5VFJjVWd0V18xblFLVXlnb0lJWFEtSm5OQm1teHcxRzNwTEF5cWtYUWJ0N2FWT1BpckQwdDd5T1dlMG53OV9INkd1b21oMlVWd291N3BFNDlabFpLdU9XVFlmLWRQZzU1cjBScWhhSVRjMUFkSE1Zdmx3MzdTbndhdk92RVdEeUc1Y2lJRnA0NnNyM05KRi16MUY5ZjBseHVfMjBNMHRwSTk4enZj?oc=5",
-    "date": "2026-12-21T12:50+04:00",
-    "topic": "life",
-    "theme": "food",
-    "via": "google_news:Caterer Middle East",
-    "summary": "GAYA to unveil its first Dubai fine dining guide in January at Atlantis The Royal Caterer Middle East",
+    "theme": "events",
+    "via": "google_news:Time Out Dubai",
+    "summary": "Celebrate the festive season by the sea at Dubai’s newly opened Six Senses resort Time Out Dubai",
     "tone": 4,
     "place": null
    },
@@ -6727,6 +6736,32 @@
     "place": null
    },
    {
+    "tag": "KHALEEJ TIMES",
+    "text": "Dubai opens 7 new community parks in Al Khawaneej with 15 play areas, jogging tracks",
+    "source": "Khaleej Times",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZldOZk1QZDM0bTAzYWlwM3NkY3VRSEROV1NuZVQ4bW4tQTdJVTBvYkhsc3R4bjVVWk5EbmM5UGsxVUxJNEZFejI5XzItRk1EbS12Z3ZwTFdQeEhtTjlLc25nT3daTE15M1p2OVR6aEpNc0tONjE2Qm1IMklDODdkYVZoc2gwb1hvR0RzeE9fLUVyU0hHQ1BKUVg0SnRkS0h5LXh6WXN2RG95andEVVVvMDhibUJJUWPSAb8BQVVfeXFMT19ETjgtMlhiUnNLcDNkWDdNbzRnZWJkcTFNUHRacUhDUmU5azUxaEdhWWdYNjl4YWlFTlhUNzBmSVNhV1JnRTlMcmJ6ak9vUUxCSkFHTEgtZjBRUUM3SGIwWFlKejVlSGJtWWJZaG55WF9ubWFpR3gxLTZuNW1sNHJOU25uVmZpRk1PYkZzc2pOSEVZSW5aM3JkT1hHMU0xRW1IMVgtRmNNQnQ4RHJ6RU1TNHE2Y29vV0FnYnBZM1k?oc=5",
+    "date": "2026-12-20T17:23+04:00",
+    "topic": "life",
+    "theme": "openings",
+    "via": "google_news:Khaleej Times",
+    "summary": "Dubai opens 7 new community parks in Al Khawaneej with 15 play areas, jogging tracks Khaleej Times",
+    "tone": 4,
+    "place": "Al Khawaneej"
+   },
+   {
+    "tag": "UNIAN.INFO",
+    "text": "Dubai Is Investing Billions in the Construction of the World's Largest Airport",
+    "source": "unian.info",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPY0RZUm40aEp0OXlEanpBRFdxQnpWRUNPTDZWUFhuN0toMF9HLVJKODdZT3lidzVHTnIzcE1SR2dhZUtjWjRDZGUydl9CSGI3TTFHWlpMbnFxSVdyVUJKMHFlSzJPLU1aYmc1aTl4OC1vNUwwa2l0NkhIZG5kcEdObmdjLUFkX1lCb29LTmpSbTBuRHlBMEdzU09nVEZRaGVx?oc=5",
+    "date": "2026-12-19T21:37+04:00",
+    "topic": "life",
+    "theme": "transport",
+    "via": "google_news:unian.info",
+    "summary": "Dubai Is Investing Billions in the Construction of the World's Largest Airport: What We Know About This Ambitious Project www.unian.info",
+    "tone": 4,
+    "place": null
+   },
+   {
     "tag": "LOVIN DUBAI",
     "text": "Catch Bessan Ismail live for FREE this weekend at etisalat DSF Nights!",
     "source": "Lovin Dubai",
@@ -6753,16 +6788,42 @@
     "place": null
    },
    {
-    "tag": "GLOBAL VILLAGE",
-    "text": "Festive Daily Drone Show",
-    "source": "Global Village",
-    "url": "https://www.youtube.com/watch?v=DEMNeo-sD8E",
-    "date": "2026-12-17T12:30+04:00",
+    "tag": "KHALEEJ TIMES",
+    "text": "Christmas at Wafi City Dubai: Celebrating 31 years of festive traditions",
+    "source": "Khaleej Times",
+    "url": "https://www.khaleejtimes.com/lifestyle/christmas-at-wafi-city-dubaicelebrating-31-years-of-festive-traditions",
+    "date": "2026-12-18T16:30+04:00",
     "topic": "life",
     "theme": "events",
-    "via": "youtube",
-    "summary": "Your festive plans just got a whole lot brighter! 🎄 We're lighting up the skies with spectacular drone shows EVERY NIGHT from 19 to 30 December at 8 PM! See you at Global Village! 💫 #GlobalVillage #AMoreWonderfulWorld",
+    "via": "rss",
+    "summary": "",
     "tone": 3,
+    "place": null
+   },
+   {
+    "tag": "GLOBAL VILLAGE",
+    "text": "Stories of Syrian Heritage",
+    "source": "Global Village",
+    "url": "https://www.youtube.com/shorts/U8iiShs1HJA",
+    "date": "2026-12-26T20:13+04:00",
+    "topic": "life",
+    "theme": "culture",
+    "via": "youtube",
+    "summary": "رحلتكم لاكتشاف سوريا تبدأ من هنا! 🌍 زوروا جناح سوريا في القرية العالمية واستمتعوا بأجوائه المميزة واكتشفوا جمال الثقافة والتراث السوري. Your journey to discover Syria starts here! 🌍 Visit Syria Pavilion at Global Village and enjoy its unique atmosphere, and discover the beauty of Syrian culture and heritage. #GlobalVillage #AMoreWonderfulWorld",
+    "tone": 2,
+    "place": null
+   },
+   {
+    "tag": "LOVIN DUBAI",
+    "text": "A story of many expats living away from their families",
+    "source": "Lovin Dubai",
+    "url": "https://www.youtube.com/shorts/JGUJZfMSFUQ",
+    "date": "2026-12-26T16:55+04:00",
+    "topic": "life",
+    "theme": "family",
+    "via": "youtube",
+    "summary": "\"You are living the blessing that someone is praying for\" ❤️‍🩹 via: @thepovguyy #lovindubai",
+    "tone": 2,
     "place": null
    },
    {
@@ -6775,19 +6836,6 @@
     "theme": "family",
     "via": "rss",
     "summary": "",
-    "tone": 2,
-    "place": null
-   },
-   {
-    "tag": "LOVIN DUBAI",
-    "text": "Dubai supermarket staff made sure Christmas shopping came with a side of dancing",
-    "source": "Lovin Dubai",
-    "url": "https://www.youtube.com/shorts/U3UDLUzcKI0",
-    "date": "2026-12-25T21:57+04:00",
-    "topic": "life",
-    "theme": "events",
-    "via": "youtube",
-    "summary": "Santa’s not the only one spreading Christmas cheer in Dubai 😂🎄 Supermarket staff and shoppers turned an ordinary grocery run into a festive dance party, and honestly, the vibes are immaculate 💃❤️ via @katherin_zz @katyakovtunovich #lovin",
     "tone": 2,
     "place": null
    },
@@ -6823,19 +6871,6 @@
     "source": "Khaleej Times",
     "url": "https://www.khaleejtimes.com/lifestyle/fashion/dubai-luxury-cycling-trend-louis-vuitton-bicycles",
     "date": "2026-12-25T16:10+04:00",
-    "topic": "life",
-    "theme": "openings",
-    "via": "rss",
-    "summary": "",
-    "tone": 2,
-    "place": null
-   },
-   {
-    "tag": "KHALEEJ TIMES",
-    "text": "New UAE platform lets Emiratis track home construction, loans in one place",
-    "source": "Khaleej Times",
-    "url": "https://www.khaleejtimes.com/uae/housing-pulse-emiratis-track-home-construction-loans-service-time-cut",
-    "date": "2026-12-25T16:01+04:00",
     "topic": "life",
     "theme": "openings",
     "via": "rss",
@@ -6907,19 +6942,6 @@
     "summary": "Three restaurants, three different experiences, and a look at where Chef Gabriela Chamorro loves to eat in Dubai. In this episode of Dubai Chefs' Favourites, we join Chef Gabriela as she visits piehaus, Mythos and Al Hallab, sharing what makes each restaurant one of her favourite spots in the city. Discover her picks and get inspired for your next dining experience around Dubai!",
     "tone": 2,
     "place": null
-   },
-   {
-    "tag": "DUBAI VLOGGER RAYA",
-    "text": "Dubai winter, Sunday morning with Gud chai and Bun Maska - instant happiness",
-    "source": "Dubai Vlogger Raya",
-    "url": "https://www.youtube.com/shorts/_Fp-IyLCn8U",
-    "date": "2026-12-20T08:59+04:00",
-    "topic": "life",
-    "theme": "food",
-    "via": "youtube",
-    "summary": "",
-    "tone": 2,
-    "place": null
    }
   ],
   "sources": [
@@ -6960,7 +6982,7 @@
     "kind": "rss",
     "ok": true,
     "items": 40,
-    "kept": 1,
+    "kept": 2,
     "error": null
    },
    {
@@ -6968,14 +6990,14 @@
     "kind": "rss",
     "ok": true,
     "items": 40,
-    "kept": 2,
+    "kept": 1,
     "error": null
    },
    {
     "name": "The National: Lifestyle",
     "kind": "rss",
     "ok": true,
-    "items": 4,
+    "items": 3,
     "kept": 2,
     "error": null
    },
@@ -7063,7 +7085,7 @@
     "name": "Explore AE",
     "kind": "youtube",
     "ok": true,
-    "items": 6,
+    "items": 7,
     "kept": 1,
     "error": null
    },
@@ -7088,7 +7110,7 @@
     "kind": "youtube",
     "ok": true,
     "items": 15,
-    "kept": 1,
+    "kept": 0,
     "error": null
    },
    {
@@ -7104,7 +7126,7 @@
     "kind": "youtube",
     "ok": true,
     "items": 15,
-    "kept": 0,
+    "kept": 1,
     "error": null
    },
    {
@@ -7119,8 +7141,8 @@
     "name": "Google News: openings",
     "kind": "google",
     "ok": true,
-    "items": 43,
-    "kept": 4,
+    "items": 41,
+    "kept": 3,
     "error": null
    },
    {
@@ -7128,14 +7150,14 @@
     "kind": "google",
     "ok": true,
     "items": 60,
-    "kept": 3,
+    "kept": 4,
     "error": null
    },
    {
     "name": "Google News: rankings",
     "kind": "google",
     "ok": true,
-    "items": 70,
+    "items": 68,
     "kept": 2,
     "error": null
    },
@@ -7143,15 +7165,15 @@
     "name": "Google News: parks and beaches",
     "kind": "google",
     "ok": true,
-    "items": 85,
-    "kept": 2,
+    "items": 88,
+    "kept": 1,
     "error": null
    },
    {
     "name": "Google News: Metro and transport",
     "kind": "google",
     "ok": true,
-    "items": 89,
+    "items": 93,
     "kept": 0,
     "error": null
    },
@@ -7159,7 +7181,7 @@
     "name": "Google News: festivals and events",
     "kind": "google",
     "ok": true,
-    "items": 50,
+    "items": 52,
     "kept": 0,
     "error": null
    },
@@ -7168,14 +7190,14 @@
     "kind": "google",
     "ok": true,
     "items": 64,
-    "kept": 2,
+    "kept": 3,
     "error": null
    },
    {
     "name": "Google News: tourism records",
     "kind": "google",
     "ok": true,
-    "items": 65,
+    "items": 66,
     "kept": 1,
     "error": null
    },
@@ -7183,20 +7205,20 @@
     "name": "Google News: What's On (whatson.ae)",
     "kind": "google",
     "ok": true,
-    "items": 69,
+    "items": 67,
     "kept": 1,
     "error": null
    }
   ],
-  "generated_at": "2026-12-26T16:05+04:00",
+  "generated_at": "2026-12-26T20:50+04:00",
   "seconds": 3.9
  },
  "_updated": {
-  "markets": "2026-12-26T16:05+04:00",
-  "news": "2026-12-26T16:05+04:00",
-  "lifestyle": "2026-12-26T16:05+04:00",
-  "property": "2026-12-26T16:05+04:00",
-  "developers": "2026-12-26T16:05+04:00",
-  "top": "2026-12-26T16:05+04:00"
+  "markets": "2026-12-26T20:50+04:00",
+  "news": "2026-12-26T20:50+04:00",
+  "lifestyle": "2026-12-26T20:50+04:00",
+  "property": "2026-12-26T20:50+04:00",
+  "developers": "2026-12-26T20:50+04:00",
+  "top": "2026-12-26T20:50+04:00"
  }
 }
