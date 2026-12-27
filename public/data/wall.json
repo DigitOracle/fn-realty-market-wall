@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T15:37+04:00",
+ "generated_at": "2026-12-27T16:21+04:00",
  "tier": 4,
  "as_of": "2026-12-25",
  "weekday": "Friday",
@@ -160,7 +160,7 @@
    },
    {
     "start": "2026-12-27T17:00+04:00",
-    "id": "dev-ff3b00905f"
+    "id": "dev-8d845ae861"
    },
    {
     "start": "2026-12-27T18:00+04:00",
@@ -196,7 +196,7 @@
    },
    {
     "start": "2026-12-28T13:00+04:00",
-    "id": "news-d67db26ef8"
+    "id": "dev-8d845ae861"
    },
    {
     "start": "2026-12-28T14:00+04:00",
@@ -204,7 +204,7 @@
    },
    {
     "start": "2026-12-28T15:00+04:00",
-    "id": "dev-ff3b00905f"
+    "id": "news-d67db26ef8"
    },
    {
     "start": "2026-12-28T16:00+04:00",
@@ -296,7 +296,7 @@
     "icon": "d-buildings",
     "area": null,
     "photo_topic": "skyline",
-    "score": 84.8,
+    "score": 84.4,
     "summary": "",
     "own_text": true,
     "photo": {
@@ -355,7 +355,7 @@
     "icon": "d-sun-horizon",
     "area": null,
     "photo_topic": "tourism",
-    "score": 65.7,
+    "score": 65.6,
     "summary": "Welcome to Dubai Mall, one of the most spectacular shopping and entertainment destinations in the world!",
     "youtube": "https://www.youtube.com/watch?v=C-vlQk96B2I",
     "developer": "Travel Algorithm",
@@ -400,28 +400,39 @@
      "credit": "Photo: BIJIN BOBAN via Google Maps"
     }
    },
-   "news-d67db26ef8": {
-    "id": "news-d67db26ef8",
+   "dev-8d845ae861": {
+    "id": "dev-8d845ae861",
     "kind": "news",
-    "topic": "oil",
-    "group": "energy",
-    "headline": "UAE petrol prices in 2026: How much motorists spent on fuel this year",
-    "source": "Khaleej Times",
-    "published": "2026-12-27T06:00+04:00",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZUprYngxbnl6M3Bnb3dtRW5ZUkxocV9oRXVyMVNaSUxTdEpMQjFMSDVFbDF6MHlVZjhSQWdDZk83MEhQVEpIVUVxWlZPb3J5VzF1eVp1djB2TVBnaG1UeF9Ra19kOC1tUV9JRllIRGozbFp3TGJkTXJMSEpGaUFiTThfUWFNejdSQ044UThoTzVqbEFybHNFbWh3d2pXd9IBpgFBVV95cUxOMjRBSGZnRTkxMU9aeE1rcmFPY1BmMmdnd1JBUi1vMU96S2h6ZnJfWlNLRkZzLVZXaXhYamxfd3N1ZlAtbkhKWmNIazRiMWNXT1R0SThsRC13Q09jaFZuczJEYlJxM3F3UXoxRk1CSzFHTWljR2hvVlk5NGliSFNxcEpIQmlkYXRmS0E1aUJEbEVEVFc3VWVDU1hqaGtYdlNMOFA3QWtR?oc=5",
-    "dek": "A motorist in the UAE who bought 200 litres of Special 95 petrol every month would have spent Dh7,968 on fuel in 2026, compared to Dh6,124 in 2025.",
-    "figs": [],
-    "place_title": "Fuel prices",
-    "place_sub": "OIL NEWS",
-    "icon": "d-drop",
+    "topic": "launch",
+    "group": "dev:damac",
+    "headline": "Coming soon: the Tropics at DAMAC Islands",
+    "source": "DAMAC on YouTube",
+    "published": "2026-12-27T16:01+04:00",
+    "url": "https://www.youtube.com/watch?v=6VQzXK_bL0s",
+    "dek": "Morning walks through green spaces, afternoons outdoors and room to explore with your pets by your side. Island living has a place for every member of the family.",
+    "figs": [
+     {
+      "value": "118M",
+      "label": "AED sold by DAMAC"
+     },
+     {
+      "value": "64",
+      "label": "DAMAC sales"
+     }
+    ],
+    "place_title": "DAMAC",
+    "place_sub": "NEW LAUNCH",
+    "icon": "d-crane",
     "area": null,
-    "photo_topic": "road",
-    "score": 70.0,
-    "summary": "A motorist in the UAE who bought 200 litres of Special 95 petrol every month would have spent Dh7,968 on fuel in 2026, compared to Dh6,124 in 2025.",
+    "photo_topic": "construction",
+    "score": 71.0,
+    "summary": "Morning walks through green spaces, afternoons outdoors and room to explore with your pets by your side. Island living has a place for every member of the family.",
+    "youtube": "https://www.youtube.com/watch?v=6VQzXK_bL0s",
+    "developer": "DAMAC",
     "own_text": true,
     "photo": {
-     "file": "img/topics/road.jpg",
-     "credit": "Photo: BINU LAWRENCE via Google Maps"
+     "file": "img/launches/6VQzXK_bL0s.jpg",
+     "credit": "Image: DAMAC on YouTube"
     }
    },
    "mover-jaddaf-waterfront-off-plan-2026-12-20": {
@@ -459,43 +470,28 @@
      "credit": "Photo: Messi via Google Maps"
     }
    },
-   "dev-ff3b00905f": {
-    "id": "dev-ff3b00905f",
+   "news-d67db26ef8": {
+    "id": "news-d67db26ef8",
     "kind": "news",
-    "topic": "launch",
-    "group": "dev:emaar",
-    "headline": "Emaar Polo Cup Launches Prestigious 8Th Edition With Spectacular Burj Khalifa Showcase And Live Tournament Draw",
-    "source": "Mena FN",
-    "published": "2026-12-26T10:30+04:00",
-    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOLVZXVy1lRC16UHVPbXhqeHg0VzJ0MmNHUGdxNlBRSm5jWDBUUlZwZndfTmZnaEJYWjh2VlJUdEdnc2RiZFFZaU43bnF2WjdxZHp6Mms0QnROTFczeHVTeWROYXJYWFFjT2F3WDRvX2VqbDJVVDQ1S2tVdnVPSHk3SE1tZXRqQ3B2bTNyWVh4ZnZWRnpnRlVpR1ExX2VLTlo2VmtoeFhBcG9QV2ZDU09UQ3ljbWJ5SDNGQXkzWVFDN1RIRnVubklQYlNOQ2JsQVFmUjUyYnFvV3o?oc=5",
-    "dek": "Dubai’s iconic Burj Khalifa provided a spectacular backdrop for the official launch and live tournament draw of the eighth edition of the Emaar Polo Cup, marking the beginning of another exciting…",
-    "figs": [
-     {
-      "value": "639M",
-      "label": "AED sold by Emaar"
-     },
-     {
-      "value": "94",
-      "label": "Emaar sales"
-     },
-     {
-      "value": "+0.4%",
-      "label": "Emaar shares, week"
-     }
-    ],
-    "place_title": "Emaar",
-    "place_sub": "NEW LAUNCH",
-    "icon": "d-crane",
+    "topic": "oil",
+    "group": "energy",
+    "headline": "UAE petrol prices in 2026: How much motorists spent on fuel this year",
+    "source": "Khaleej Times",
+    "published": "2026-12-27T06:00+04:00",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZUprYngxbnl6M3Bnb3dtRW5ZUkxocV9oRXVyMVNaSUxTdEpMQjFMSDVFbDF6MHlVZjhSQWdDZk83MEhQVEpIVUVxWlZPb3J5VzF1eVp1djB2TVBnaG1UeF9Ra19kOC1tUV9JRllIRGozbFp3TGJkTXJMSEpGaUFiTThfUWFNejdSQ044UThoTzVqbEFybHNFbWh3d2pXd9IBpgFBVV95cUxOMjRBSGZnRTkxMU9aeE1rcmFPY1BmMmdnd1JBUi1vMU96S2h6ZnJfWlNLRkZzLVZXaXhYamxfd3N1ZlAtbkhKWmNIazRiMWNXT1R0SThsRC13Q09jaFZuczJEYlJxM3F3UXoxRk1CSzFHTWljR2hvVlk5NGliSFNxcEpIQmlkYXRmS0E1aUJEbEVEVFc3VWVDU1hqaGtYdlNMOFA3QWtR?oc=5",
+    "dek": "A motorist in the UAE who bought 200 litres of Special 95 petrol every month would have spent Dh7,968 on fuel in 2026, compared to Dh6,124 in 2025.",
+    "figs": [],
+    "place_title": "Fuel prices",
+    "place_sub": "OIL NEWS",
+    "icon": "d-drop",
     "area": null,
-    "photo_topic": "construction",
-    "score": 68.4,
-    "summary": "Dubai’s iconic Burj Khalifa provided a spectacular backdrop for the official launch and live tournament draw of the eighth edition of the Emaar Polo Cup, marking the beginning of another exciting…",
-    "youtube": null,
-    "developer": "Emaar",
+    "photo_topic": "road",
+    "score": 69.7,
+    "summary": "A motorist in the UAE who bought 200 litres of Special 95 petrol every month would have spent Dh7,968 on fuel in 2026, compared to Dh6,124 in 2025.",
     "own_text": true,
     "photo": {
-     "file": "img/topics/skyline.jpg",
-     "credit": "Photo: Qsync via Google Maps"
+     "file": "img/topics/road.jpg",
+     "credit": "Photo: BINU LAWRENCE via Google Maps"
     }
    },
    "life-15e54c597b": {
@@ -514,7 +510,7 @@
     "icon": "d-sun-horizon",
     "area": null,
     "photo_topic": "skyline",
-    "score": 61.5,
+    "score": 61.4,
     "summary": "Bring the whole family along for Cartoon Network shows, interactive game shows, dance competitions, delicious food and exciting chances to win cash prizes and mall gift cards.",
     "youtube": "https://www.youtube.com/shorts/-a1O6IMlkRE",
     "developer": "Lovin Dubai",
@@ -724,7 +720,7 @@
     }
    }
   },
-  "pool": 15,
+  "pool": 16,
   "today": 14
  },
  "reach": [
@@ -1149,7 +1145,7 @@
  "developers": [
   {
    "name": "Binghatti",
-   "aed": 154992250.12000012,
+   "aed": 154992250.11999997,
    "deals": 67,
    "initials": "BI",
    "logo": {
@@ -1356,14 +1352,14 @@
  },
  "latest": [
   {
-   "tag": "AL JAZEERA",
-   "text": "'You think things can't get worse': Iran's civilians endure tumultuous year",
+   "tag": "REUTERS",
+   "text": "Iran prioritises military spending as war squeezes finances",
    "kind": "region",
-   "date": "2026-12-27T15:11+04:00",
+   "date": "2026-12-27T15:50+04:00",
    "via": null,
    "theme": null,
    "dev": null,
-   "url": "https://www.aljazeera.com/news/2026/12/27/you-think-things-cant-get-worse-irans-civilians-endure-tumultuous-year?traffic_source=rss"
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTkxWY0NoRERBWTNEMUtzVVRWZjZJTXVQMUJaZDdyR1psYWZLdGJobUV4T1o0NURUelk1Q3Q0dkYwTFo3SXZYMWU4UFV3NDE5SXptLVRrWFA2TkNWZHBXZnhyT2FIZVh3QXR1Rk1hWUtnU29DTFlKNjM4Vml4SUVGcVRIUGp5cGpBV3dydGdvWlpSdW9NM0pXUjdxWXZ1cGZjRHhtdTZRV19CQUtZWGQ4?oc=5"
   },
   {
    "tag": "FAST COMPANY ME",
@@ -1386,17 +1382,17 @@
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOR2thSkZYSzFfS1FEUXBOeFpldFVEZldyOE5OVDNncURVYnlNMEZOOWlLNklfWmZhcnQ5Tl9GRm5qRFMtRDd0ZjJ6M3JJSUFOUVdJWlQ3ZzRXLWwyTVdIdHZaTG55dUczRkFpN1FvU3hSQzhteVJqNmFvUE83dkhFOFZvc3BHQUR3bllzUmJfMUxLbkpqbmZaUERwTUU4UHlJVTliclJucnNZZ0VxdER5aXZrRUtMZ9IBuwFBVV95cUxOWmowYUtHVG5zbVhvWkJEWXBaTk5BS1hsN1dxYnFTaVQtMUVuVjRobWloVkZpcFZrYWluR3c2YngxTm11dUdUVlNFNXhFN3lQNkhRUndNUENDQnF3a1hCUzRNa2JnaWlNZlpXUVNsMXhfS2MyeENGSl92ZUdlMW1pRnhRQXg2cDRIYzhjNzJXMWkxSmRldDMybHJwTEtBSmUtTExHbFFjdE5ZMG1wU1JKR0lXUWFJX3JxeUdv?oc=5"
   },
   {
-   "tag": "EMAAR",
-   "text": "Emaar Polo Cup Launches Prestigious 8Th Edition With Spectacular Burj Khalifa Showcase And Live Tournament Draw",
+   "tag": "DAMAC",
+   "text": "Coming soon: the Tropics at DAMAC Islands",
    "kind": "launch",
-   "date": "2026-12-26T10:30+04:00",
-   "via": "google_news:Mena FN",
+   "date": "2026-12-27T16:01+04:00",
+   "via": "youtube",
    "theme": null,
-   "dev": "Emaar",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOLVZXVy1lRC16UHVPbXhqeHg0VzJ0MmNHUGdxNlBRSm5jWDBUUlZwZndfTmZnaEJYWjh2VlJUdEdnc2RiZFFZaU43bnF2WjdxZHp6Mms0QnROTFczeHVTeWROYXJYWFFjT2F3WDRvX2VqbDJVVDQ1S2tVdnVPSHk3SE1tZXRqQ3B2bTNyWVh4ZnZWRnpnRlVpR1ExX2VLTlo2VmtoeFhBcG9QV2ZDU09UQ3ljbWJ5SDNGQXkzWVFDN1RIRnVubklQYlNOQ2JsQVFmUjUyYnFvV3o?oc=5",
+   "dev": "DAMAC",
+   "url": "https://www.youtube.com/watch?v=6VQzXK_bL0s",
    "logo": {
-    "file": "img/logos/emaar.png",
-    "ar": 1.0
+    "file": "img/logos/damac.png",
+    "ar": 4.27
    }
   },
   {
@@ -1502,14 +1498,14 @@
    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOb3BRRlB5YTJZSTZKdS16WmpDVktCVDg4QURmVWpmbHNueE9qYUJQdFl1RHV2QTAzWnZwWFNQdmJ5SWEzLTlOVm5uRi1jOHgzYkhYMXh4eW80OThTb3NNMkV3NHF4RFBDbmdlYjVkN0ZVckNQUVBpQVlIMUtjOEoxdnpiRlVzUFNQblM1S1k3c1Iwb3pUSG9Wc3F3UzlzTENzS2VVQ0NubVhaWUdhVk1wM3ZrUHliMldBOGdwODJPSk1veU4wSVBYaDRna2dkZGJiUWdYZg?oc=5"
   },
   {
-   "tag": "SUNDIATAPOST",
+   "tag": "FREEDOM ONLINE",
    "text": "Davido named best male artist at Dubai music awards",
    "kind": "life",
-   "date": "2026-12-22T01:12+04:00",
-   "via": "google_news:SundiataPost",
+   "date": "2026-12-22T18:57+04:00",
+   "via": "google_news:Freedom Online",
    "theme": "rankings",
    "dev": null,
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPemVLck1RSFk1UnBQYloyUWdzMTJSeXdQUzlHT2FrUHpFR09FeHRfdnU0Z2o2NmdQNlF5QUhyeE5FdjdZVm0xeWFDUl96UmNHVUtraXZLN0FDSEFseGMtOXRKZkVzRWo1cUl6ak93WFM0NGNqV1NmS1F3TmdiZjZBMWhIMA?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQR2JBRkJhVmN4WTZIOGZvRGczanVibDYtV2lhZFVhVndLdFZKdUFYM253NkJuQ2l3UnNxTW0tN0dlRDFWOEVlWXBPdnNodHhkc1FOcHZQT1pZNk5PLWRVcVQySFg2UEZLb1V3eXJyUzdkMXZBNHQxV2pjYXRCaENNUFo4eXJFRVlx?oc=5"
   },
   {
    "tag": "ZAWYA",
@@ -1629,13 +1625,13 @@
   },
   {
    "tag": "MEED",
-   "text": "Contractor wins Qiddiya golf clubhouse contract",
+   "text": "Adnoc Drilling wins onshore contracts worth $1.2bn",
    "kind": "projects",
-   "date": "2026-12-24T11:23+04:00",
+   "date": "2026-12-24T20:23+04:00",
    "via": null,
    "theme": null,
    "dev": null,
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1VN0Y5bzhyVTdSZzJTdHBXQmhJcFl6b0tNek5lUVNyZ2hJLW1aNTl0b1dMUVRqbi15UzFpd09qTzQ4bG05Y2FjVEl1VWVWMEt6SXNhWnpOaEY5QkNXR2didnplTTNyZlR2d0dpMGR2ZUNxcURZTXdV?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5kbGx6bjNDNjQtTTIzbEM0bF90X3QzQ0xONDNnT3c1dWVXWU1pQU11LXlDcnZCVHNCczJzbTZYcVBGZE90eXBNaGZpSVp5Y1JSUFBZbWV1RTYxeTRBNUtUX2lkWUlUWGVFOXRPUnVkeG9uM3AwbVNwMw?oc=5"
   },
   {
    "tag": "CURLY TALES",
@@ -1658,18 +1654,14 @@
    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQT2czX2xYb1lJdjVWMnJmTG1aQ1ZDcVFCMkl2dk8ta0Jfb3ZOcmo0WTN0LUNOQlNrZVRNVzhmcTBKUUhtVTFnQ1hnczFoX1lObEVEUGl2MXVDTHN0MnJ6Q3N0OWpCYU1OUjZMQk1teVRVVXEwdDQ0MllsQUxQTExhaXVLNm14dG5jSkp2bUVXUXhFdHFTWl9aVklhdExxTVZZSTFfZFNaY0ZjU21lOE5JUDRXS1g4aGNhbmFkT2NzMjJnZlU4Z2VNM0JFMm9oVVNh?oc=5"
   },
   {
-   "tag": "DAMAC",
-   "text": "Damac awards $4.3bn in construction contracts during 2026",
+   "tag": "WASL",
+   "text": "Emirates, Wasl Group ink agreement to build homes for 6,000 cabin crew in Dubai",
    "kind": "developer",
-   "date": "2026-12-25T01:13+04:00",
-   "via": "google_news:TradeArabia",
+   "date": "2026-12-23T12:18+04:00",
+   "via": "google_news:Gulf Business",
    "theme": null,
-   "dev": "DAMAC",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRThndUJLYVItWU1ZcmJMU294UmNjVC14UXc3YlVhY1lFNi1QLVJreHV6aW9KbFhIbmZOMmdPQlMtQnpuVm8zNzRtc2NTZEw1YktzRXJ0elRlT2ItcGZPSmdhSGZnVzNDVzRiWE5qNnhPRmVOQXE0WGZKSUpvSTU1MUZ4QjJYcFdKNVFDcXlFbU5idkVxSmN6WThWUHBCeHFq?oc=5",
-   "logo": {
-    "file": "img/logos/damac.png",
-    "ar": 4.27
-   }
+   "dev": "Wasl",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPeGFOVzFTTll3aWljcEFScUhGTEZoVWdQbnFYeTJ4Tm84OURmdFFiN0RtYlhPYU1QaGxINWN5b0dxd1V5cHlLRVdwZ1drc0V4TUhRT1pfZFFHSWljR0piSkpqMlVWb2NWNVlfZGotdGNLTFFtUVFqSjkzTEhCaWxNUW4tVHVzbUs1RklGeWlheTJsVEhWWTB2TFpIb3VRUFA0VzhfdzBpNmVCYnFyUTBVYllDdFU3MGJpQjRHbThNM0E?oc=5"
   },
   {
    "tag": "HINDUSTAN TIMES",
@@ -1696,14 +1688,14 @@
    }
   },
   {
-   "tag": "TIMES OF INDIA",
-   "text": "Naval Mines, Tanker Fires': Iran Says Two More Ships Hit Naval Mines In Hormuz Strait",
-   "kind": "shipping",
-   "date": "2026-12-27T13:11+04:00",
+   "tag": "AL JAZEERA",
+   "text": "'You think things can't get worse': Iran's civilians endure tumultuous year",
+   "kind": "region",
+   "date": "2026-12-27T15:11+04:00",
    "via": null,
    "theme": null,
    "dev": null,
-   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNT2pnQmRwS2hyTG9UeXhMZjdnalNGTFVma0hocmdieHlfUEtsc0V4b2s2Y182VUwxZVFSd0tKWXVja3Z0bXRiMVdqZmJ5c3dUZWV2ZnZhY1hJazlFZGw2dzNmdzhxeVo4aV9FRmRtY3NseHBLUVRXQ3FzejZnTmpfdmZEWlZwVWl3enpfNUxPYnQ1elJHLTZ0aEpPcXFYUVhuZ245UVJmNXN1Wms2dXF5S1FBcEFKY3Z4d3NMdGEydk9PWXNUT3RzZlJrUzh5VS0wWUpHcm5qSzhCYmFYSy1CRzBkeUdpR1FGbEpkTmUyS19DLTFjWEHSAfsBQVVfeXFMTXdnQmRtcFdubFZvZWJFMWQwRG5PU1ZzUExMMWdIcnh1ZDlWYWtOQXJTcVlfMExXZldzQjVwZmN0RFVrTzNUY1pLYlJsY0Z2b1VFazA4T1E0SDhSbTB1UWE0eXVMRnRiZDQwVHkzVzUyT3ZjSUVTVWM1OFZ3Yk83cXgwdi0yRG5DZVNLS2hsLUVObmpDNXEzTElma0dTbFFkczNiNVUyTFp5SnY1YTc5b2VmRFo2SnFDT3NuUXZNNFRObVFaMTVMUXBXOVNhNjNIVk1QdE1RZENmSW1pUmprZDMyNUc3UjlYUXVtWWRMaXBvUHJ4OEIxeGx4VVU?oc=5"
+   "url": "https://www.aljazeera.com/news/2026/12/27/you-think-things-cant-get-worse-irans-civilians-endure-tumultuous-year?traffic_source=rss"
   },
   {
    "tag": "LOGISTICS MIDDLE EAST",
@@ -1726,14 +1718,18 @@
    "url": "https://gulfbusiness.com/en/2026/saudi-arabia/saudi-arabia-90-day-tourist-visas-introduced-as-eligibility-rules-expand/"
   },
   {
-   "tag": "WASL",
-   "text": "Emirates, Wasl Group ink agreement to build homes for 6,000 cabin crew in Dubai",
+   "tag": "BINGHATTI",
+   "text": "Binghatti Titania – Project Update – November 2026",
    "kind": "developer",
-   "date": "2026-12-23T12:18+04:00",
-   "via": "google_news:Gulf Business",
+   "date": "2026-12-23T11:28+04:00",
+   "via": "youtube",
    "theme": null,
-   "dev": "Wasl",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPeGFOVzFTTll3aWljcEFScUhGTEZoVWdQbnFYeTJ4Tm84OURmdFFiN0RtYlhPYU1QaGxINWN5b0dxd1V5cHlLRVdwZ1drc0V4TUhRT1pfZFFHSWljR0piSkpqMlVWb2NWNVlfZGotdGNLTFFtUVFqSjkzTEhCaWxNUW4tVHVzbUs1RklGeWlheTJsVEhWWTB2TFpIb3VRUFA0VzhfdzBpNmVCYnFyUTBVYllDdFU3MGJpQjRHbThNM0E?oc=5"
+   "dev": "Binghatti",
+   "url": "https://www.youtube.com/watch?v=Vbyo2ZLSQYo",
+   "logo": {
+    "file": "img/logos/binghatti.png",
+    "ar": 5.43
+   }
   },
   {
    "tag": "GULF BUSINESS",
@@ -1790,17 +1786,17 @@
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUWdERDdlX3RHRnJSV29BS3drX0ZkaWFlLWkyTko0SWhjalVBRzljcWZadUFHOERtTTdNZFVuajVQZzdxM3pmQXhtdnlWS3cyZzM2TjhGMERSWGxqY3lnVTJ6SFVpeWVEOEdZTV9sTjR5emM1ck5fRDhILUdNd1R1OV8wanlvUEQ5dGw5MUhRM1UycWFMMFJNXzQ3SVRmdWRFODZlbUdUcUwtR0ZmX0VGc2t3Wm03QdIByAFBVV95cUxPcXpqeHlkOGJkU0o4YjIyZFhQRkkzanpsODNfVW5BWXpRSmI5aHdWZTFQSmo4dXJ0YWtPVF9oSFB3ajBNMExocl92X2NmODhfOUNIREh1bjRkVDA4UVJaY1praWhKTEVQWVA0M25pLTFoT0NrTnVEalgyTUhNYzlEZEZZOVhHeU5nQVFEQUpSZS1meHIxYzFJTHVfUmU2V0V5N01SbzVSRVRUU0VpZGZ4RTNkdVFNWnN3QnprSmxpY1o5aW1MZDFqbQ?oc=5"
   },
   {
-   "tag": "BINGHATTI",
-   "text": "Binghatti Titania – Project Update – November 2026",
-   "kind": "developer",
-   "date": "2026-12-23T11:28+04:00",
-   "via": "youtube",
+   "tag": "EMAAR",
+   "text": "Emaar Polo Cup launches prestigious 8th edition with spectacular Burj Khalifa showcase live tournament draw",
+   "kind": "launch",
+   "date": "2026-12-22T20:28+04:00",
+   "via": "google_news:www.wam.ae",
    "theme": null,
-   "dev": "Binghatti",
-   "url": "https://www.youtube.com/watch?v=Vbyo2ZLSQYo",
+   "dev": "Emaar",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUFpmYTVYTTVFMEUzVTh5X21RdW9OUWNaWTFmdEpBQmNQMF9ESDY4cldTT3lMSWpMQ2EwWThfZWdLR2toWUhTdjVwc213RWNtMXVsQVRZOXVmWF9Qb3pHeWZjczd6VXJFVjBvM3JoMWRSS2o1bTlNa1hvNDBCd0sxeXoxa19qcUNMOC1GZmZ3?oc=5",
    "logo": {
-    "file": "img/logos/binghatti.png",
-    "ar": 5.43
+    "file": "img/logos/emaar.png",
+    "ar": 1.0
    }
   },
   {
@@ -1824,14 +1820,14 @@
    "url": null
   },
   {
-   "tag": "AL JAZEERA",
-   "text": "Iraq tightens security across Baghdad as Iran-backed fighters issue threats",
-   "kind": "region",
-   "date": "2026-12-26T17:14+04:00",
+   "tag": "GULF BUSINESS",
+   "text": "UAE petrol prices for January 2027: Could fuel costs fall again?",
+   "kind": "oil",
+   "date": "2026-12-26T12:24+04:00",
    "via": null,
    "theme": null,
    "dev": null,
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVzJrcndMSWd3Tmc2M2xhY2NlUlVDQ3dMMGdja0I5cWtLamZQZC1kOTR0WkZyNUtTbG9nd1JSM1Z4dk0zeVBUWEhxb05ZelhmZjNYSXBjUlJlS0VEbmwwTFE2LU8ySFdHUnMyUVNXdWs4eERUWVFmZGF5R05XWm9IQUJTVFdTVnJBXzVoZFJZV1IzRnNpM3ZRZ0hGQ01XbkREWHVKN3FnZ2V0elZRdUVFZHRxS2RsV1lz0gG-AUFVX3lxTFBXSnhZb1FmdjF3V25DcFQwQmdMRnUzVk1TNjU2c3ROelBqRnZTZXVZV3VCVndxYVZrRElYTnFBSk4yRnZJUnJPaURjeEFacHdiWFRsZWdKWnhYRGQtWFVtM2tiWjNsUEdiZHZoMFhQV2VIYnpBQ0NvZWgzaVIwWFBBTU9CUmRFNzMyU3Vpa0FVcFdQTWZWcFVKUkxqZlRpNFFjM3BoNVZ6RzYtNHVEWkEwbHMwcGZuMWRueDIwTnc?oc=5"
+   "url": "https://gulfbusiness.com/en/2026/energy/uae-petrol-prices-january-2027-preview/"
   },
   {
    "tag": "TIME OUT DUBAI",
@@ -1844,14 +1840,14 @@
    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNVU5rdUJ1VEdQRVlYZ09rZXhRNkwwQzhvVDlFM1BUUVdGY2l2bkd2b3NsaE8xZ25FWXcyNi13TkE3M0VNdm11SU5TMDFYcXRuQUJzRU91RS1PQXo5U2VYN05VLThqRGRycUVsbFQ2ZjFjb1ItQzB3NXBSNmVjbWhldXNBYW1Wb29pTDlUNS11ZW93OTdNaTQ5YlVXcXBSMjJwaW5LdEFMaDJCTGM0aHVVQ2lrV2pnMmRmdmV0a0Y0UzUwWnZZd3dQOU5rQ1N3blV6WFY4?oc=5"
   },
   {
-   "tag": "GULF BUSINESS",
-   "text": "UAE petrol prices for January 2027: Could fuel costs fall again?",
-   "kind": "oil",
-   "date": "2026-12-26T12:24+04:00",
+   "tag": "AL JAZEERA",
+   "text": "Air strike hits Yemen fuel port as Houthis claim gains in Taiz",
+   "kind": "shipping",
+   "date": "2026-12-26T01:24+04:00",
    "via": null,
    "theme": null,
    "dev": null,
-   "url": "https://gulfbusiness.com/en/2026/energy/uae-petrol-prices-january-2027-preview/"
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSXk1a0VISGlFZjhNYjFTaW54aXQwanVDVVFqZW04UHFpUng3dnlvaC1FSHJVTm5rQUJTTlM0ZVJSVmpqOFhaX0FzTWtBSUlwc1M5dENBSmVuMWhFbXhILUF3czBiQlNpUkYwX2VNOG03MTl6em1OWVR1dzdSTkE4ZkhPTVkxZnB60gGOAUFVX3lxTE9Qa0JidzBLQzhDYTNZYVBULUh0U2xiZy1hcTc2ZFdDeW0zSE11cm5lenc1X0NjdDNKQ1hQTGdkeDlXRlF6VklHaWZzVlVoWmRoMUNEQXlfMVM3ejhibkxfbERWbWtIa2RhY2Exc0xmRlB3M1hFNmtJSC02ZHdkX21TTTNJa3U2dllRd1NOUEE?oc=5"
   },
   {
    "tag": "ALDAR",
@@ -1966,16 +1962,6 @@
    "url": null
   },
   {
-   "tag": "NIKKEI ASIA",
-   "text": "Middle East LNG shipping recovers to 50% of precrisis level",
-   "kind": "shipping",
-   "date": "2026-12-27T01:26+04:00",
-   "via": null,
-   "theme": null,
-   "dev": null,
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNeEJnZDJ5cW5uWHA5LU5mSktydzJVMzFXQ0VLWVpRRGpMeEZHSmdWZ3hjQzhJaXJUbDJBOWtuRGc2Z2pqbmhnZnBocXpiaGZCc3RyU2hWbm16RTJXMGVuUUxKa3pwZjlXemR6b0pMR1hwZTM4R19HeUpmUURlVDgzSHhuX3BMVlJ0Y0VESllEZmN4Q2tzUHNwSldWekZ0VEE?oc=5"
-  },
-  {
    "tag": "MINT",
    "text": "Dubai issues new rental laws: Judges-only hearings, 50% fee refund, and mandatory lease registration — What to know",
    "kind": "property",
@@ -1984,6 +1970,16 @@
    "theme": null,
    "dev": null,
    "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQQTdqLW1tUjBqMFp3V1ZGa0xxRjg3RjdHUFdCNmUxUmZyU05fbVZhZmZiOEQ4X19vcHpVMWlvTEFqWlljeFhoNUg5aTFQNGFyS1ZBT1JSd3RiQ2RFdEhtY2hKTzRMRWhab3FBMzFLaGgyM2hPZHZlMDBFekZuSGhPdF9wc2Q0RWJLbjFJR191a0pLLTZzRzFiRUhGazNFVUlzLTVUNXRmeEVlZl9ldXl0UXZ5cEpKMmhaYmc4WFo1Y3AwbGpsLXlQc19kWl80SlFZd2d3cGREcGd4Ri1BTTBTQUl1WTUzUnlhMFhvVG9zbmltclBoRVEyMkcwSlpvQnB4czBEejR30gGLAkFVX3lxTE5jNzNHOVdiVjcyOHlmUV9RUUs1dUxERFZVMnZTdWF5emxXVTF2VnFrUXdndmJIQnR1dndEdEpQbnRDMzVFdDE0c0NBN1RtaUJkQ296QklQNFBPQ2NPbVhfWnU5SFpPaXFUcGJRejNlZ0V0SWpkekNHanpZZjYwcjA1VE5HQTNNaHkteHIwOTJJVzFKQXBEMWJSS3JnS01pbFFfRHFFSXZaNUJkREV1b1B4RExLYU5kdTBfUGFWcmxZTFQzeFRGN0xOeXdadlMyQW01TlRsR3NOUXM5MnFJY3NWbjVJSzI2cl9DS21SdXk0ZGJONEZSZWxwUTAycWtVNGZXMW5HS3VLR1Itaw?oc=5"
+  },
+  {
+   "tag": "AL JAZEERA",
+   "text": "Iraq tightens security across Baghdad as Iran-backed fighters issue threats",
+   "kind": "region",
+   "date": "2026-12-26T17:14+04:00",
+   "via": null,
+   "theme": null,
+   "dev": null,
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVzJrcndMSWd3Tmc2M2xhY2NlUlVDQ3dMMGdja0I5cWtLamZQZC1kOTR0WkZyNUtTbG9nd1JSM1Z4dk0zeVBUWEhxb05ZelhmZjNYSXBjUlJlS0VEbmwwTFE2LU8ySFdHUnMyUVNXdWs4eERUWVFmZGF5R05XWm9IQUJTVFdTVnJBXzVoZFJZV1IzRnNpM3ZRZ0hGQ01XbkREWHVKN3FnZ2V0elZRdUVFZHRxS2RsV1lz0gG-AUFVX3lxTFBXSnhZb1FmdjF3V25DcFQwQmdMRnUzVk1TNjU2c3ROelBqRnZTZXVZV3VCVndxYVZrRElYTnFBSk4yRnZJUnJPaURjeEFacHdiWFRsZWdKWnhYRGQtWFVtM2tiWjNsUEdiZHZoMFhQV2VIYnpBQ0NvZWgzaVIwWFBBTU9CUmRFNzMyU3Vpa0FVcFdQTWZWcFVKUkxqZlRpNFFjM3BoNVZ6RzYtNHVEWkEwbHMwcGZuMWRueDIwTnc?oc=5"
   },
   {
    "tag": "PRESTIGE ONE",
@@ -2010,14 +2006,14 @@
    "url": "https://www.thenationalnews.com/business/property/2026/12/26/companies-from-qatar-turkey-and-egypt-to-build-26bn-damascus-gateway-project/"
   },
   {
-   "tag": "AL JAZEERA",
-   "text": "War and inflation define uncertain future prospects for Iranians",
-   "kind": "region",
-   "date": "2026-12-26T10:30+04:00",
+   "tag": "GULF NEWS",
+   "text": "Weekend Digest: UAE rules for 2027, Canada immigration crackdown",
+   "kind": "travel",
+   "date": "2026-12-26T10:28+04:00",
    "via": null,
    "theme": null,
    "dev": null,
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNaTREYnllVXdzVU96QWJJdGpJOE1NY1A3endVNHN6cWJXRXRFZ0dQc0cxVjVybjRzLTBMNktwOUVOd01vVC1kaG5NR3EwcENwUkd0ZzhPRElXbWROVFF4UVBKdFNKRFN5NGIyS01HWlRfa05mNUVWd1FuU2RLMFEyakxEUXpDOTBhRUp1cTRfb09BNzJaajkwVldKQ3hTcTRuTVJGM0U2R0Vsd1ZlejRGTGJJM3hEZ9IBuwFBVV95cUxNZWlRRnhPSDhpejhOSmtveEJOX3A5TjJCNWJkZmc4VzgyMDQteTlqQzlaMW5sOVVwNDZxeWFLSE1XSTRodmVXX204alNpSHpTNE0xUGlobHhCSFVHT055cjUwQThMb0Z6UlQ3cWVyMlpScXdDWDJMMC01NU5fRWFTZlhBNnVBMkc0aG4tTGNpZFIyaUZrSTlubGpFaDZROXNEbWYzR0ZxOTlucTFyamtNUlhkXzRQTWs0MXg4?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPY2xYMkRqZnBtUGFkcnlQNFpSeGVmMDFFUHB3T1pMOGdmcDNhbWF2Y1NNbE1FWDB3M0FKMU9CNXpTQzNRNDBsLUV0MFI1ZDdXclJIendGLTRlMm9YendUeFlhMmNIXzFjaHdkMFhZR1ZtNXN0Ymk4MVNYR1VLcnIzcjl0SXVkbUpkQ0JpYjdvTXdhM2NpSjhSVW1Cd0ZCTUNz0gGwAUFVX3lxTE53cEJiSERXY2ZZNUFoSnRVbTJ2S3p5amJqd1JCcWFELUVCUUhLZV9hNU55TUxUbFhRNDdLQ2cyelFQeTJpNS0tN1o1YzZoSXppa3NkczA5cVFXTm1ac29QRUF2Q0kwai1oSjR2bU1nME1sNzFLZ2YtQmNmemwxZnVVcVJDS3locWN4cW55OXc4WVJoaHNfNkpGUTN4NTZwTElvLW5vdGQyWUhxQlNfTHV6?oc=5"
   }
  ],
  "markets": [
@@ -2159,9 +2155,9 @@
    "kind": "market",
    "tier": 3,
    "symbol": "^TASI.SR",
-   "last": 9773.38,
+   "last": 9772.66,
    "week_ago": 9966.85,
-   "as_of": "2026-12-27T15:22+04:00",
+   "as_of": "2026-12-27T16:00+04:00",
    "day_change": -0.6
   },
   {
@@ -2837,45 +2833,45 @@
  "status": {
   "markets": {
    "ok": true,
-   "seconds": 0.7,
+   "seconds": 0.9,
    "error": null,
    "from_previous": false,
-   "updated_at": "2026-12-27T15:37+04:00"
+   "updated_at": "2026-12-27T16:21+04:00"
   },
   "news": {
-   "ok": true,
-   "seconds": 1.6,
-   "error": null,
-   "from_previous": false,
-   "updated_at": "2026-12-27T15:37+04:00"
-  },
-  "lifestyle": {
    "ok": true,
    "seconds": 3.8,
    "error": null,
    "from_previous": false,
-   "updated_at": "2026-12-27T15:37+04:00"
+   "updated_at": "2026-12-27T16:21+04:00"
+  },
+  "lifestyle": {
+   "ok": true,
+   "seconds": 4.0,
+   "error": null,
+   "from_previous": false,
+   "updated_at": "2026-12-27T16:21+04:00"
   },
   "property": {
    "ok": true,
    "seconds": 5.8,
    "error": null,
    "from_previous": false,
-   "updated_at": "2026-12-27T15:37+04:00"
+   "updated_at": "2026-12-27T16:21+04:00"
   },
   "developers": {
    "ok": true,
-   "seconds": 20.6,
+   "seconds": 18.0,
    "error": null,
    "from_previous": false,
-   "updated_at": "2026-12-27T15:37+04:00"
+   "updated_at": "2026-12-27T16:21+04:00"
   },
   "top": {
    "ok": true,
    "error": null,
-   "stories": 15,
-   "updated_at": "2026-12-27T15:37+04:00"
+   "stories": 16,
+   "updated_at": "2026-12-27T16:21+04:00"
   }
  },
- "build_seconds": 21.0
+ "build_seconds": 18.5
 }

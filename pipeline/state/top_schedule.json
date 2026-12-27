@@ -19,7 +19,7 @@
   "news-5f9439ad25",
   "news-d67db26ef8",
   "mover-jaddaf-waterfront-off-plan-2026-12-20",
-  "dev-ff3b00905f",
+  "dev-8d845ae861",
   "life-15e54c597b",
   "dev-4e3ab41d4a",
   "rents-al-nahda-first-2026-12-20",
@@ -39,9 +39,9 @@
   "mover-business-bay-off-plan-2026-12-20",
   "life-f5d0032db2",
   "mover-al-jaddaf-off-plan-2026-12-20",
-  "news-d67db26ef8",
+  "dev-8d845ae861",
   "mover-jaddaf-waterfront-off-plan-2026-12-20",
-  "dev-ff3b00905f",
+  "news-d67db26ef8",
   "life-15e54c597b",
   "dev-4e3ab41d4a",
   "rents-al-nahda-first-2026-12-20",
@@ -116,7 +116,7 @@
    "icon": "d-buildings",
    "area": null,
    "photo_topic": "skyline",
-   "score": 84.8,
+   "score": 84.4,
    "summary": "",
    "own_text": true,
    "photo": {
@@ -175,7 +175,7 @@
    "icon": "d-sun-horizon",
    "area": null,
    "photo_topic": "tourism",
-   "score": 65.7,
+   "score": 65.6,
    "summary": "Welcome to Dubai Mall, one of the most spectacular shopping and entertainment destinations in the world!",
    "youtube": "https://www.youtube.com/watch?v=C-vlQk96B2I",
    "developer": "Travel Algorithm",
@@ -220,28 +220,39 @@
     "credit": "Photo: BIJIN BOBAN via Google Maps"
    }
   },
-  "news-d67db26ef8": {
-   "id": "news-d67db26ef8",
+  "dev-8d845ae861": {
+   "id": "dev-8d845ae861",
    "kind": "news",
-   "topic": "oil",
-   "group": "energy",
-   "headline": "UAE petrol prices in 2026: How much motorists spent on fuel this year",
-   "source": "Khaleej Times",
-   "published": "2026-12-27T06:00+04:00",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZUprYngxbnl6M3Bnb3dtRW5ZUkxocV9oRXVyMVNaSUxTdEpMQjFMSDVFbDF6MHlVZjhSQWdDZk83MEhQVEpIVUVxWlZPb3J5VzF1eVp1djB2TVBnaG1UeF9Ra19kOC1tUV9JRllIRGozbFp3TGJkTXJMSEpGaUFiTThfUWFNejdSQ044UThoTzVqbEFybHNFbWh3d2pXd9IBpgFBVV95cUxOMjRBSGZnRTkxMU9aeE1rcmFPY1BmMmdnd1JBUi1vMU96S2h6ZnJfWlNLRkZzLVZXaXhYamxfd3N1ZlAtbkhKWmNIazRiMWNXT1R0SThsRC13Q09jaFZuczJEYlJxM3F3UXoxRk1CSzFHTWljR2hvVlk5NGliSFNxcEpIQmlkYXRmS0E1aUJEbEVEVFc3VWVDU1hqaGtYdlNMOFA3QWtR?oc=5",
-   "dek": "A motorist in the UAE who bought 200 litres of Special 95 petrol every month would have spent Dh7,968 on fuel in 2026, compared to Dh6,124 in 2025.",
-   "figs": [],
-   "place_title": "Fuel prices",
-   "place_sub": "OIL NEWS",
-   "icon": "d-drop",
+   "topic": "launch",
+   "group": "dev:damac",
+   "headline": "Coming soon: the Tropics at DAMAC Islands",
+   "source": "DAMAC on YouTube",
+   "published": "2026-12-27T16:01+04:00",
+   "url": "https://www.youtube.com/watch?v=6VQzXK_bL0s",
+   "dek": "Morning walks through green spaces, afternoons outdoors and room to explore with your pets by your side. Island living has a place for every member of the family.",
+   "figs": [
+    {
+     "value": "118M",
+     "label": "AED sold by DAMAC"
+    },
+    {
+     "value": "64",
+     "label": "DAMAC sales"
+    }
+   ],
+   "place_title": "DAMAC",
+   "place_sub": "NEW LAUNCH",
+   "icon": "d-crane",
    "area": null,
-   "photo_topic": "road",
-   "score": 70.0,
-   "summary": "A motorist in the UAE who bought 200 litres of Special 95 petrol every month would have spent Dh7,968 on fuel in 2026, compared to Dh6,124 in 2025.",
+   "photo_topic": "construction",
+   "score": 71.0,
+   "summary": "Morning walks through green spaces, afternoons outdoors and room to explore with your pets by your side. Island living has a place for every member of the family.",
+   "youtube": "https://www.youtube.com/watch?v=6VQzXK_bL0s",
+   "developer": "DAMAC",
    "own_text": true,
    "photo": {
-    "file": "img/topics/road.jpg",
-    "credit": "Photo: BINU LAWRENCE via Google Maps"
+    "file": "img/launches/6VQzXK_bL0s.jpg",
+    "credit": "Image: DAMAC on YouTube"
    }
   },
   "mover-jaddaf-waterfront-off-plan-2026-12-20": {
@@ -279,43 +290,28 @@
     "credit": "Photo: Messi via Google Maps"
    }
   },
-  "dev-ff3b00905f": {
-   "id": "dev-ff3b00905f",
+  "news-d67db26ef8": {
+   "id": "news-d67db26ef8",
    "kind": "news",
-   "topic": "launch",
-   "group": "dev:emaar",
-   "headline": "Emaar Polo Cup Launches Prestigious 8Th Edition With Spectacular Burj Khalifa Showcase And Live Tournament Draw",
-   "source": "Mena FN",
-   "published": "2026-12-26T10:30+04:00",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOLVZXVy1lRC16UHVPbXhqeHg0VzJ0MmNHUGdxNlBRSm5jWDBUUlZwZndfTmZnaEJYWjh2VlJUdEdnc2RiZFFZaU43bnF2WjdxZHp6Mms0QnROTFczeHVTeWROYXJYWFFjT2F3WDRvX2VqbDJVVDQ1S2tVdnVPSHk3SE1tZXRqQ3B2bTNyWVh4ZnZWRnpnRlVpR1ExX2VLTlo2VmtoeFhBcG9QV2ZDU09UQ3ljbWJ5SDNGQXkzWVFDN1RIRnVubklQYlNOQ2JsQVFmUjUyYnFvV3o?oc=5",
-   "dek": "Dubai’s iconic Burj Khalifa provided a spectacular backdrop for the official launch and live tournament draw of the eighth edition of the Emaar Polo Cup, marking the beginning of another exciting…",
-   "figs": [
-    {
-     "value": "639M",
-     "label": "AED sold by Emaar"
-    },
-    {
-     "value": "94",
-     "label": "Emaar sales"
-    },
-    {
-     "value": "+0.4%",
-     "label": "Emaar shares, week"
-    }
-   ],
-   "place_title": "Emaar",
-   "place_sub": "NEW LAUNCH",
-   "icon": "d-crane",
+   "topic": "oil",
+   "group": "energy",
+   "headline": "UAE petrol prices in 2026: How much motorists spent on fuel this year",
+   "source": "Khaleej Times",
+   "published": "2026-12-27T06:00+04:00",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZUprYngxbnl6M3Bnb3dtRW5ZUkxocV9oRXVyMVNaSUxTdEpMQjFMSDVFbDF6MHlVZjhSQWdDZk83MEhQVEpIVUVxWlZPb3J5VzF1eVp1djB2TVBnaG1UeF9Ra19kOC1tUV9JRllIRGozbFp3TGJkTXJMSEpGaUFiTThfUWFNejdSQ044UThoTzVqbEFybHNFbWh3d2pXd9IBpgFBVV95cUxOMjRBSGZnRTkxMU9aeE1rcmFPY1BmMmdnd1JBUi1vMU96S2h6ZnJfWlNLRkZzLVZXaXhYamxfd3N1ZlAtbkhKWmNIazRiMWNXT1R0SThsRC13Q09jaFZuczJEYlJxM3F3UXoxRk1CSzFHTWljR2hvVlk5NGliSFNxcEpIQmlkYXRmS0E1aUJEbEVEVFc3VWVDU1hqaGtYdlNMOFA3QWtR?oc=5",
+   "dek": "A motorist in the UAE who bought 200 litres of Special 95 petrol every month would have spent Dh7,968 on fuel in 2026, compared to Dh6,124 in 2025.",
+   "figs": [],
+   "place_title": "Fuel prices",
+   "place_sub": "OIL NEWS",
+   "icon": "d-drop",
    "area": null,
-   "photo_topic": "construction",
-   "score": 68.4,
-   "summary": "Dubai’s iconic Burj Khalifa provided a spectacular backdrop for the official launch and live tournament draw of the eighth edition of the Emaar Polo Cup, marking the beginning of another exciting…",
-   "youtube": null,
-   "developer": "Emaar",
+   "photo_topic": "road",
+   "score": 69.7,
+   "summary": "A motorist in the UAE who bought 200 litres of Special 95 petrol every month would have spent Dh7,968 on fuel in 2026, compared to Dh6,124 in 2025.",
    "own_text": true,
    "photo": {
-    "file": "img/topics/skyline.jpg",
-    "credit": "Photo: Qsync via Google Maps"
+    "file": "img/topics/road.jpg",
+    "credit": "Photo: BINU LAWRENCE via Google Maps"
    }
   },
   "life-15e54c597b": {
@@ -334,7 +330,7 @@
    "icon": "d-sun-horizon",
    "area": null,
    "photo_topic": "skyline",
-   "score": 61.5,
+   "score": 61.4,
    "summary": "Bring the whole family along for Cartoon Network shows, interactive game shows, dance competitions, delicious food and exciting chances to win cash prizes and mall gift cards.",
    "youtube": "https://www.youtube.com/shorts/-a1O6IMlkRE",
    "developer": "Lovin Dubai",
