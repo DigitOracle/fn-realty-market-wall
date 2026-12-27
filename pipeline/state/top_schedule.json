@@ -20,8 +20,8 @@
   "news-d67db26ef8",
   "mover-jaddaf-waterfront-off-plan-2026-12-20",
   "dev-8d845ae861",
+  "news-eaa6a074f8",
   "life-15e54c597b",
-  "dev-4e3ab41d4a",
   "rents-al-nahda-first-2026-12-20",
   "lead-the-atelier-al-rowaiyah-2026-12-25",
   "lead-the-atelier-al-rowaiyah-2026-12-25",
@@ -39,11 +39,11 @@
   "mover-business-bay-off-plan-2026-12-20",
   "life-f5d0032db2",
   "mover-al-jaddaf-off-plan-2026-12-20",
-  "dev-8d845ae861",
+  "news-eaa6a074f8",
   "mover-jaddaf-waterfront-off-plan-2026-12-20",
-  "news-d67db26ef8",
+  "dev-8d845ae861",
   "life-15e54c597b",
-  "dev-4e3ab41d4a",
+  "news-d67db26ef8",
   "rents-al-nahda-first-2026-12-20",
   "life-1afd0cb731",
   "rents-al-qusais-2026-12-20",
@@ -116,7 +116,7 @@
    "icon": "d-buildings",
    "area": null,
    "photo_topic": "skyline",
-   "score": 84.4,
+   "score": 84.0,
    "summary": "",
    "own_text": true,
    "photo": {
@@ -220,39 +220,41 @@
     "credit": "Photo: BIJIN BOBAN via Google Maps"
    }
   },
-  "dev-8d845ae861": {
-   "id": "dev-8d845ae861",
+  "news-eaa6a074f8": {
+   "id": "news-eaa6a074f8",
    "kind": "news",
-   "topic": "launch",
-   "group": "dev:damac",
-   "headline": "Coming soon: the Tropics at DAMAC Islands",
-   "source": "DAMAC on YouTube",
-   "published": "2026-12-27T16:01+04:00",
-   "url": "https://www.youtube.com/watch?v=6VQzXK_bL0s",
-   "dek": "Morning walks through green spaces, afternoons outdoors and room to explore with your pets by your side. Island living has a place for every member of the family.",
+   "topic": "shipping",
+   "group": "markets",
+   "headline": "Most Gulf markets fall as tanker attacks, Saudi-Houthi hostilities and Iran risks weigh",
+   "source": "Reuters",
+   "published": "2026-12-27T17:11+04:00",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNOThPeGxocHB4a3l6czRudTgxNW9UN1NpTXJBWW9HREQ2MkxuTUwyRTJ0cURoRTdEY044Z2ktQWRteEwxd1poUGQ2M05FUW9yTWJEM3pKR0dYWHBvaEV2QkJmdVM2Z0pLbGtVaGI4MUtOVlhqOUZ2d2kxX21rMlJnNXhQOFF3SHZDTnl6Q0RwNDFLaWtjOWRYLXVVMWV6cG5XQWdsN1Znd3BDM2lSMVE3cmNzWFpDNWZYRE1qYnhVQnM3a0ozUEV1NExIYmhHZw?oc=5",
+   "dek": "Most Gulf stock markets fell on Sunday with little let up in attacks on shipping in the region and Saudi-Houthi hostilities, and as Iran-related risks continued to cast a shadow.",
    "figs": [
     {
-     "value": "118M",
-     "label": "AED sold by DAMAC"
+     "value": "6,841",
+     "label": "DFM index"
     },
     {
-     "value": "64",
-     "label": "DAMAC sales"
+     "value": "−0.3%",
+     "label": "Latest session"
+    },
+    {
+     "value": "−0.3%",
+     "label": "Past week"
     }
    ],
-   "place_title": "DAMAC",
-   "place_sub": "NEW LAUNCH",
-   "icon": "d-crane",
+   "place_title": "DFM Index",
+   "place_sub": "6,841 · −0.3% THIS WEEK",
+   "icon": "d-chart-line-up",
    "area": null,
-   "photo_topic": "construction",
-   "score": 71.0,
-   "summary": "Morning walks through green spaces, afternoons outdoors and room to explore with your pets by your side. Island living has a place for every member of the family.",
-   "youtube": "https://www.youtube.com/watch?v=6VQzXK_bL0s",
-   "developer": "DAMAC",
+   "photo_topic": "markets",
+   "score": 73.9,
+   "summary": "Most Gulf stock markets fell on Sunday with little let up in attacks on shipping in the region and Saudi-Houthi hostilities, and as Iran-related risks continued to cast a shadow.",
    "own_text": true,
    "photo": {
-    "file": "img/launches/6VQzXK_bL0s.jpg",
-    "credit": "Image: DAMAC on YouTube"
+    "file": "img/topics/markets.jpg",
+    "credit": "Photo: M S M via Google Maps"
    }
   },
   "mover-jaddaf-waterfront-off-plan-2026-12-20": {
@@ -290,28 +292,39 @@
     "credit": "Photo: Messi via Google Maps"
    }
   },
-  "news-d67db26ef8": {
-   "id": "news-d67db26ef8",
+  "dev-8d845ae861": {
+   "id": "dev-8d845ae861",
    "kind": "news",
-   "topic": "oil",
-   "group": "energy",
-   "headline": "UAE petrol prices in 2026: How much motorists spent on fuel this year",
-   "source": "Khaleej Times",
-   "published": "2026-12-27T06:00+04:00",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZUprYngxbnl6M3Bnb3dtRW5ZUkxocV9oRXVyMVNaSUxTdEpMQjFMSDVFbDF6MHlVZjhSQWdDZk83MEhQVEpIVUVxWlZPb3J5VzF1eVp1djB2TVBnaG1UeF9Ra19kOC1tUV9JRllIRGozbFp3TGJkTXJMSEpGaUFiTThfUWFNejdSQ044UThoTzVqbEFybHNFbWh3d2pXd9IBpgFBVV95cUxOMjRBSGZnRTkxMU9aeE1rcmFPY1BmMmdnd1JBUi1vMU96S2h6ZnJfWlNLRkZzLVZXaXhYamxfd3N1ZlAtbkhKWmNIazRiMWNXT1R0SThsRC13Q09jaFZuczJEYlJxM3F3UXoxRk1CSzFHTWljR2hvVlk5NGliSFNxcEpIQmlkYXRmS0E1aUJEbEVEVFc3VWVDU1hqaGtYdlNMOFA3QWtR?oc=5",
-   "dek": "A motorist in the UAE who bought 200 litres of Special 95 petrol every month would have spent Dh7,968 on fuel in 2026, compared to Dh6,124 in 2025.",
-   "figs": [],
-   "place_title": "Fuel prices",
-   "place_sub": "OIL NEWS",
-   "icon": "d-drop",
+   "topic": "launch",
+   "group": "dev:damac",
+   "headline": "Coming soon: the Tropics at DAMAC Islands",
+   "source": "DAMAC on YouTube",
+   "published": "2026-12-27T16:01+04:00",
+   "url": "https://www.youtube.com/watch?v=6VQzXK_bL0s",
+   "dek": "Morning walks through green spaces, afternoons outdoors and room to explore with your pets by your side. Island living has a place for every member of the family.",
+   "figs": [
+    {
+     "value": "118M",
+     "label": "AED sold by DAMAC"
+    },
+    {
+     "value": "64",
+     "label": "DAMAC sales"
+    }
+   ],
+   "place_title": "DAMAC",
+   "place_sub": "NEW LAUNCH",
+   "icon": "d-crane",
    "area": null,
-   "photo_topic": "road",
-   "score": 69.7,
-   "summary": "A motorist in the UAE who bought 200 litres of Special 95 petrol every month would have spent Dh7,968 on fuel in 2026, compared to Dh6,124 in 2025.",
+   "photo_topic": "construction",
+   "score": 70.9,
+   "summary": "Morning walks through green spaces, afternoons outdoors and room to explore with your pets by your side. Island living has a place for every member of the family.",
+   "youtube": "https://www.youtube.com/watch?v=6VQzXK_bL0s",
+   "developer": "DAMAC",
    "own_text": true,
    "photo": {
-    "file": "img/topics/road.jpg",
-    "credit": "Photo: BINU LAWRENCE via Google Maps"
+    "file": "img/launches/6VQzXK_bL0s.jpg",
+    "credit": "Image: DAMAC on YouTube"
    }
   },
   "life-15e54c597b": {
@@ -330,7 +343,7 @@
    "icon": "d-sun-horizon",
    "area": null,
    "photo_topic": "skyline",
-   "score": 61.4,
+   "score": 61.3,
    "summary": "Bring the whole family along for Cartoon Network shows, interactive game shows, dance competitions, delicious food and exciting chances to win cash prizes and mall gift cards.",
    "youtube": "https://www.youtube.com/shorts/-a1O6IMlkRE",
    "developer": "Lovin Dubai",
@@ -340,39 +353,28 @@
     "credit": "Image: Lovin Dubai on YouTube"
    }
   },
-  "dev-4e3ab41d4a": {
-   "id": "dev-4e3ab41d4a",
+  "news-d67db26ef8": {
+   "id": "news-d67db26ef8",
    "kind": "news",
-   "topic": "launch",
-   "group": "dev:samana",
-   "headline": "SAMANA Barari Views Lobby Handover",
-   "source": "Samana on YouTube",
-   "published": "2026-12-25T20:13+04:00",
-   "url": "https://www.youtube.com/shorts/ZCgVDY_Ni3k",
-   "dek": "Samana Platinum sold AED 54.6M of property across 50 DLD-registered deals in the week to 20 Dec.",
-   "figs": [
-    {
-     "value": "54.6M",
-     "label": "AED sold by Samana Platinu"
-    },
-    {
-     "value": "50",
-     "label": "Samana Platinum sales"
-    }
-   ],
-   "place_title": "Samana",
-   "place_sub": "NEW LAUNCH",
-   "icon": "d-crane",
+   "topic": "oil",
+   "group": "energy",
+   "headline": "UAE petrol prices in 2026: How much motorists spent on fuel this year",
+   "source": "Khaleej Times",
+   "published": "2026-12-27T06:00+04:00",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZUprYngxbnl6M3Bnb3dtRW5ZUkxocV9oRXVyMVNaSUxTdEpMQjFMSDVFbDF6MHlVZjhSQWdDZk83MEhQVEpIVUVxWlZPb3J5VzF1eVp1djB2TVBnaG1UeF9Ra19kOC1tUV9JRllIRGozbFp3TGJkTXJMSEpGaUFiTThfUWFNejdSQ044UThoTzVqbEFybHNFbWh3d2pXd9IBpgFBVV95cUxOMjRBSGZnRTkxMU9aeE1rcmFPY1BmMmdnd1JBUi1vMU96S2h6ZnJfWlNLRkZzLVZXaXhYamxfd3N1ZlAtbkhKWmNIazRiMWNXT1R0SThsRC13Q09jaFZuczJEYlJxM3F3UXoxRk1CSzFHTWljR2hvVlk5NGliSFNxcEpIQmlkYXRmS0E1aUJEbEVEVFc3VWVDU1hqaGtYdlNMOFA3QWtR?oc=5",
+   "dek": "A motorist in the UAE who bought 200 litres of Special 95 petrol every month would have spent Dh7,968 on fuel in 2026, compared to Dh6,124 in 2025.",
+   "figs": [],
+   "place_title": "Fuel prices",
+   "place_sub": "OIL NEWS",
+   "icon": "d-drop",
    "area": null,
-   "photo_topic": "construction",
-   "score": 67.1,
-   "summary": "",
-   "youtube": "https://www.youtube.com/shorts/ZCgVDY_Ni3k",
-   "developer": "Samana",
+   "photo_topic": "road",
+   "score": 69.2,
+   "summary": "A motorist in the UAE who bought 200 litres of Special 95 petrol every month would have spent Dh7,968 on fuel in 2026, compared to Dh6,124 in 2025.",
    "own_text": true,
    "photo": {
-    "file": "img/launches/ZCgVDY_Ni3k.jpg",
-    "credit": "Image: Samana on YouTube"
+    "file": "img/topics/road.jpg",
+    "credit": "Photo: BINU LAWRENCE via Google Maps"
    }
   },
   "rents-al-nahda-first-2026-12-20": {
@@ -423,7 +425,7 @@
    "icon": "d-sun-horizon",
    "area": null,
    "photo_topic": "skyline",
-   "score": 59.1,
+   "score": 59.0,
    "summary": "DUBAI,22nd December, 2026 (WAM) -- The Dubai Longevity Authority (DLA), the world’s first dedicated regulator for Longevity, Wellness and Advanced Health (LWAH), will launch its inaugural regulatory…",
    "youtube": null,
    "developer": "Fast Company Middle East",
