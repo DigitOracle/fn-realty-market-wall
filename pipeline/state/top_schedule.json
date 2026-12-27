@@ -19,9 +19,9 @@
   "news-5f9439ad25",
   "news-d67db26ef8",
   "mover-jaddaf-waterfront-off-plan-2026-12-20",
-  "dev-ff3b00905f",
-  "life-15e54c597b",
   "dev-4e3ab41d4a",
+  "life-15e54c597b",
+  "news-8414d1413e",
   "rents-al-nahda-first-2026-12-20",
   "lead-the-atelier-al-rowaiyah-2026-12-25",
   "lead-the-atelier-al-rowaiyah-2026-12-25",
@@ -41,9 +41,9 @@
   "mover-al-jaddaf-off-plan-2026-12-20",
   "news-d67db26ef8",
   "mover-jaddaf-waterfront-off-plan-2026-12-20",
-  "dev-ff3b00905f",
-  "life-15e54c597b",
   "dev-4e3ab41d4a",
+  "life-15e54c597b",
+  "news-8414d1413e",
   "rents-al-nahda-first-2026-12-20",
   "life-1afd0cb731",
   "rents-al-qusais-2026-12-20",
@@ -116,7 +116,7 @@
    "icon": "d-buildings",
    "area": null,
    "photo_topic": "skyline",
-   "score": 85.3,
+   "score": 84.9,
    "summary": "",
    "own_text": true,
    "photo": {
@@ -236,7 +236,7 @@
    "icon": "d-drop",
    "area": null,
    "photo_topic": "road",
-   "score": 70.5,
+   "score": 70.1,
    "summary": "A motorist in the UAE who bought 200 litres of Special 95 petrol every month would have spent Dh7,968 on fuel in 2026, compared to Dh6,124 in 2025.",
    "own_text": true,
    "photo": {
@@ -279,43 +279,39 @@
     "credit": "Photo: Messi via Google Maps"
    }
   },
-  "dev-ff3b00905f": {
-   "id": "dev-ff3b00905f",
+  "dev-4e3ab41d4a": {
+   "id": "dev-4e3ab41d4a",
    "kind": "news",
    "topic": "launch",
-   "group": "dev:emaar",
-   "headline": "Emaar Polo Cup Launches Prestigious 8Th Edition With Spectacular Burj Khalifa Showcase And Live Tournament Draw",
-   "source": "Mena FN",
-   "published": "2026-12-26T10:30+04:00",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOLVZXVy1lRC16UHVPbXhqeHg0VzJ0MmNHUGdxNlBRSm5jWDBUUlZwZndfTmZnaEJYWjh2VlJUdEdnc2RiZFFZaU43bnF2WjdxZHp6Mms0QnROTFczeHVTeWROYXJYWFFjT2F3WDRvX2VqbDJVVDQ1S2tVdnVPSHk3SE1tZXRqQ3B2bTNyWVh4ZnZWRnpnRlVpR1ExX2VLTlo2VmtoeFhBcG9QV2ZDU09UQ3ljbWJ5SDNGQXkzWVFDN1RIRnVubklQYlNOQ2JsQVFmUjUyYnFvV3o?oc=5",
-   "dek": "Dubai’s iconic Burj Khalifa provided a spectacular backdrop for the official launch and live tournament draw of the eighth edition of the Emaar Polo Cup, marking the beginning of another exciting…",
+   "group": "dev:samana",
+   "headline": "SAMANA Barari Views Lobby Handover",
+   "source": "Samana on YouTube",
+   "published": "2026-12-25T20:13+04:00",
+   "url": "https://www.youtube.com/shorts/ZCgVDY_Ni3k",
+   "dek": "Samana Platinum sold AED 54.6M of property across 50 DLD-registered deals in the week to 20 Dec.",
    "figs": [
     {
-     "value": "639M",
-     "label": "AED sold by Emaar"
+     "value": "54.6M",
+     "label": "AED sold by Samana Platinu"
     },
     {
-     "value": "94",
-     "label": "Emaar sales"
-    },
-    {
-     "value": "+0.4%",
-     "label": "Emaar shares, week"
+     "value": "50",
+     "label": "Samana Platinum sales"
     }
    ],
-   "place_title": "Emaar",
+   "place_title": "Samana",
    "place_sub": "NEW LAUNCH",
    "icon": "d-crane",
    "area": null,
    "photo_topic": "construction",
-   "score": 68.5,
-   "summary": "Dubai’s iconic Burj Khalifa provided a spectacular backdrop for the official launch and live tournament draw of the eighth edition of the Emaar Polo Cup, marking the beginning of another exciting…",
-   "youtube": null,
-   "developer": "Emaar",
+   "score": 67.1,
+   "summary": "",
+   "youtube": "https://www.youtube.com/shorts/ZCgVDY_Ni3k",
+   "developer": "Samana",
    "own_text": true,
    "photo": {
-    "file": "img/topics/skyline.jpg",
-    "credit": "Photo: Qsync via Google Maps"
+    "file": "img/launches/ZCgVDY_Ni3k.jpg",
+    "credit": "Image: Samana on YouTube"
    }
   },
   "life-15e54c597b": {
@@ -344,39 +340,41 @@
     "credit": "Image: Lovin Dubai on YouTube"
    }
   },
-  "dev-4e3ab41d4a": {
-   "id": "dev-4e3ab41d4a",
+  "news-8414d1413e": {
+   "id": "news-8414d1413e",
    "kind": "news",
-   "topic": "launch",
-   "group": "dev:samana",
-   "headline": "SAMANA Barari Views Lobby Handover",
-   "source": "Samana on YouTube",
-   "published": "2026-12-25T20:13+04:00",
-   "url": "https://www.youtube.com/shorts/ZCgVDY_Ni3k",
-   "dek": "Samana Platinum sold AED 54.6M of property across 50 DLD-registered deals in the week to 20 Dec.",
+   "topic": "rates",
+   "group": "rates",
+   "headline": "UAE markets subdued as US interest rate expectations weigh",
+   "source": "Reuters",
+   "published": "2026-12-25T16:46+04:00",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbzBjXzNIZW9QSDhKMFc4aFRQSlYwRm5rdXE5dVJYQ09WN19aVWd3dm0zYVpqQlFvd3ZWUHpMdEc5UnRCYnJiMnlwcm4zWFZVRjZFcFFJM0dVYjh6WFpUUXNqY2dqeWJVZmFTMWFZSFA1WmhWWFRnQTlTRFZuMDhxV2dPQmtzRmVwald4a2p2S1JVOVZEMnc0bVFjVXVpSHI5VWJjeEpGenQzVmUya0E?oc=5",
+   "dek": "United Arab Emirates stock markets were subdued on Friday after US inflation data on Wednesday raised the prospect of higher interest rates in January.",
    "figs": [
     {
-     "value": "54.6M",
-     "label": "AED sold by Samana Platinu"
+     "value": "909",
+     "label": "Mortgages"
     },
     {
-     "value": "50",
-     "label": "Samana Platinum sales"
+     "value": "+4.6%",
+     "label": "vs week before"
+    },
+    {
+     "value": "5.03%",
+     "label": "US 10-year yield"
     }
    ],
-   "place_title": "Samana",
-   "place_sub": "NEW LAUNCH",
-   "icon": "d-crane",
+   "place_title": "Mortgages",
+   "place_sub": "909 · +4.6% ON THE WEEK",
+   "icon": "d-bank",
    "area": null,
-   "photo_topic": "construction",
-   "score": 67.2,
-   "summary": "",
-   "youtube": "https://www.youtube.com/shorts/ZCgVDY_Ni3k",
-   "developer": "Samana",
+   "photo_topic": "rates",
+   "score": 61.6,
+   "summary": "United Arab Emirates stock markets were subdued on Friday after US inflation data on Wednesday raised the prospect of higher interest rates in January.",
    "own_text": true,
    "photo": {
-    "file": "img/launches/ZCgVDY_Ni3k.jpg",
-    "credit": "Image: Samana on YouTube"
+    "file": "img/topics/rates.jpg",
+    "credit": "Photo: Jonny CH via Google Maps"
    }
   },
   "rents-al-nahda-first-2026-12-20": {
@@ -427,7 +425,7 @@
    "icon": "d-sun-horizon",
    "area": null,
    "photo_topic": "skyline",
-   "score": 59.2,
+   "score": 59.1,
    "summary": "DUBAI,22nd December, 2026 (WAM) -- The Dubai Longevity Authority (DLA), the world’s first dedicated regulator for Longevity, Wellness and Advanced Health (LWAH), will launch its inaugural regulatory…",
    "youtube": null,
    "developer": "Fast Company Middle East",
