@@ -29,15 +29,15 @@
    },
    {
     "label": "TADAWUL",
-    "value": "9,772",
-    "change": -2.0,
+    "value": "9,773",
+    "change": -1.9,
     "unit": "%",
     "kind": "market",
     "tier": 3,
     "symbol": "^TASI.SR",
-    "last": 9771.91,
+    "last": 9773.38,
     "week_ago": 9966.85,
-    "as_of": "2026-12-27T15:05+04:00",
+    "as_of": "2026-12-27T15:22+04:00",
     "day_change": -0.6
    },
    {
@@ -547,7 +547,7 @@
     "error": null
    }
   ],
-  "generated_at": "2026-12-27T15:20+04:00"
+  "generated_at": "2026-12-27T15:37+04:00"
  },
  "property": {
   "as_of": "2026-12-25",
@@ -711,7 +711,7 @@
   "developers": [
    {
     "name": "Binghatti",
-    "aed": 154992250.12000003,
+    "aed": 154992250.12000012,
     "deals": 67,
     "initials": "BI",
     "logo": {
@@ -5539,12 +5539,12 @@
    },
    {
     "tag": "MEED",
-    "text": "Adnoc Drilling wins onshore contracts worth $1.2bn",
+    "text": "Contractor wins Qiddiya golf clubhouse contract",
     "source": "MEED",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5kbGx6bjNDNjQtTTIzbEM0bF90X3QzQ0xONDNnT3c1dWVXWU1pQU11LXlDcnZCVHNCczJzbTZYcVBGZE90eXBNaGZpSVp5Y1JSUFBZbWV1RTYxeTRBNUtUX2lkWUlUWGVFOXRPUnVkeG9uM3AwbVNwMw?oc=5",
-    "date": "2026-12-24T20:23+04:00",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1VN0Y5bzhyVTdSZzJTdHBXQmhJcFl6b0tNek5lUVNyZ2hJLW1aNTl0b1dMUVRqbi15UzFpd09qTzQ4bG05Y2FjVEl1VWVWMEt6SXNhWnpOaEY5QkNXR2didnplTTNyZlR2d0dpMGR2ZUNxcURZTXdV?oc=5",
+    "date": "2026-12-24T11:23+04:00",
     "topic": "projects",
-    "summary": "Adnoc Drilling wins onshore contracts worth $1.2bn MEED"
+    "summary": "Contractor wins Qiddiya golf clubhouse contract MEED"
    },
    {
     "tag": "THE NATIONAL",
@@ -5772,15 +5772,6 @@
     "summary": "Iran threatens US AI infrastructure if war resumes. What is at stake? Al Jazeera"
    },
    {
-    "tag": "THE NATIONAL",
-    "text": "UAE firms shouldn't be paying staff based on nationality, recruiters stress",
-    "source": "The National",
-    "url": "https://www.thenationalnews.com/business/money/2026/12/25/uae-firms-shouldnt-be-paying-staff-based-on-nationality-recruiters-stress/",
-    "date": "2026-12-25T20:47+04:00",
-    "topic": "economy",
-    "summary": ""
-   },
-   {
     "tag": "ZAWYA",
     "text": "UAE: Ministry of Energy and Infrastructure launches 'Housing Pulse' platform",
     "source": "Zawya",
@@ -5808,6 +5799,15 @@
     "summary": "Schneider Electric, Outsight Target Gulf Airports With Passenger Flow Technology Forbes Middle East"
    },
    {
+    "tag": "ME CONSTRUCTION",
+    "text": "BNW Developments strengthens UAE presence through strategic growth",
+    "source": "ME Construction News",
+    "url": "https://meconstructionnews.com/70023/bnw-developments-strengthens-uae-presence-through-strategic-growth",
+    "date": "2026-12-22T13:56+04:00",
+    "topic": "economy",
+    "summary": "The year reflects an organisational ambition extending beyond new project launches, with an emphasis on execution, financial discipline and long-term value creation"
+   },
+   {
     "tag": "ARABIAN BUSINESS",
     "text": "What the shorter property eviction rules mean for Dubai tenants and landlords",
     "source": "Arabian Business",
@@ -5831,7 +5831,7 @@
     "name": "The National (business RSS)",
     "ok": true,
     "items": 8,
-    "kept": 5,
+    "kept": 4,
     "error": null
    },
    {
@@ -5843,10 +5843,10 @@
    },
    {
     "name": "ME Construction News (RSS)",
-    "ok": false,
-    "items": 0,
-    "kept": 0,
-    "error": "HTTP 415"
+    "ok": true,
+    "items": 10,
+    "kept": 1,
+    "error": null
    },
    {
     "name": "Construction Business News ME (RSS)",
@@ -5857,10 +5857,10 @@
    },
    {
     "name": "Big Project ME (RSS)",
-    "ok": false,
-    "items": 0,
+    "ok": true,
+    "items": 10,
     "kept": 0,
-    "error": "HTTP 415"
+    "error": null
    },
    {
     "name": "Al Jazeera (all news RSS)",
@@ -5900,7 +5900,7 @@
    {
     "name": "Google News: Dubai property",
     "ok": true,
-    "items": 50,
+    "items": 49,
     "kept": 4,
     "error": null
    },
@@ -5914,14 +5914,14 @@
    {
     "name": "Google News: Brent crude",
     "ok": true,
-    "items": 77,
+    "items": 67,
     "kept": 1,
     "error": null
    },
    {
     "name": "Google News: UAE fuel prices",
     "ok": true,
-    "items": 91,
+    "items": 89,
     "kept": 1,
     "error": null
    },
@@ -5942,7 +5942,7 @@
    {
     "name": "Google News: UAE visa rules",
     "ok": true,
-    "items": 73,
+    "items": 72,
     "kept": 2,
     "error": null
    },
@@ -5968,10 +5968,21 @@
     "error": null
    }
   ],
-  "generated_at": "2026-12-27T15:20+04:00"
+  "generated_at": "2026-12-27T15:37+04:00"
  },
  "developers": {
   "items": [
+   {
+    "tag": "EMAAR",
+    "text": "Emaar Polo Cup Launches Prestigious 8Th Edition With Spectacular Burj Khalifa Showcase And Live Tournament Draw",
+    "source": "Emaar",
+    "dev": "Emaar",
+    "via": "google_news:Mena FN",
+    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOLVZXVy1lRC16UHVPbXhqeHg0VzJ0MmNHUGdxNlBRSm5jWDBUUlZwZndfTmZnaEJYWjh2VlJUdEdnc2RiZFFZaU43bnF2WjdxZHp6Mms0QnROTFczeHVTeWROYXJYWFFjT2F3WDRvX2VqbDJVVDQ1S2tVdnVPSHk3SE1tZXRqQ3B2bTNyWVh4ZnZWRnpnRlVpR1ExX2VLTlo2VmtoeFhBcG9QV2ZDU09UQ3ljbWJ5SDNGQXkzWVFDN1RIRnVubklQYlNOQ2JsQVFmUjUyYnFvV3o?oc=5",
+    "summary": "",
+    "date": "2026-12-26T10:30+04:00",
+    "kind": "launch"
+   },
    {
     "tag": "IMAN",
     "text": "One Sky Park – Construction Update – December 2026",
@@ -6093,6 +6104,17 @@
     "kind": "launch"
    },
    {
+    "tag": "EMAAR",
+    "text": "Emaar Properties Announces Satisfaction Of Conditions, Settlement Of Offer With Emaar Development",
+    "source": "Emaar",
+    "dev": "Emaar",
+    "via": "google_news:TradingView",
+    "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPamRtamR5WlFFRHZiVGpmMnBIMk5TSW94WHc3Yi1ZekNvdE1MbzJlX1RnaVJDWFJuWFpWb0Q0ZTBDYmI3Y1N1MERkTFFXb3g1alVhQmtRRnI2ME5UZGdtYXJveWZlTWdiQjJiLXBwcWpYeXhsUEs2aEJVR1Jzb3E2NDFudkVIN2xmcW85M2RYZTVETGtOVF9wRjgybGIwWHZkcjcydlRZcW5LODVtLXExT0I3SE5rY3dfLWFWX0tBZGM0WFZBNFhUSERac1NPcHF1S3VPajlXOTh5UDVody14T25XalZIMHh1bnpCQldVdWlJMl9qY2o0aG5n?oc=5",
+    "summary": "",
+    "date": "2026-12-17T09:12+04:00",
+    "kind": "developer"
+   },
+   {
     "tag": "DAMAC",
     "text": "The Tropics at DAMAC Islands. Coming soon",
     "source": "DAMAC",
@@ -6137,13 +6159,13 @@
    },
    {
     "tag": "MERAAS",
-    "text": "Meraas awards AED1.5bn contract for 402 Nad Al Sheba Gardens homes",
+    "text": "Meraas Awards Contracts Worth Over AED 1.5 billion To Deliver 402 Homes At Nad Al Sheba Gardens",
     "source": "Meraas",
     "dev": "Meraas",
-    "via": "google_news:Construction Week Online",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNjFmQ1cxUU00QzVmRGtjZXdtTUdhS0gzUVpRbUJxYkpUbWx5YnU3N25Lc3lGSUdVVS13WnE5dXBPWG1ZQjVoTUhUd1NpWnRlLWtHTnBHVnJFNTh2YUJMSmZUUFZhUC1fYVFNUkpoakEtY1VLV2F5dk5qbHoxQ0ZtaEZ5dXNRdGhYR0xTWjIxRkVrODIyRTVGUDNZZUlvbWxPc182QU15bks4RWJ6QlpB?oc=5",
+    "via": "google_news:Construction Business News Middle East",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9CemltVms1Zm9RRUJ5YU5yWnVVeE5qRGVEaHZlS3dKd29OZ3lJWHIwd0hVVjByM2NqQ0xDVV9xU2ZWT3hMRTNjc3AzNTBHNHo2akRJUzQ1a0loYndDcXE5Q0I5YjM3aXN3VzNlLXljSktRcXhMb1JSRndVTEc?oc=5",
     "summary": "",
-    "date": "2026-12-14T14:29+04:00",
+    "date": "2026-12-14T12:00+04:00",
     "kind": "developer"
    },
    {
@@ -6222,8 +6244,8 @@
     "name": "Emaar",
     "site_ok": null,
     "youtube_ok": null,
-    "items": 0,
-    "error": "google_news: HTTP 429"
+    "items": 2,
+    "error": null
    },
    {
     "name": "Binghatti",
@@ -6503,7 +6525,7 @@
     "site_ok": null,
     "youtube_ok": null,
     "items": 0,
-    "error": "google_news: HTTP 429"
+    "error": null
    },
    {
     "name": "Riviera Vista",
@@ -6527,7 +6549,7 @@
     "error": null
    }
   ],
-  "generated_at": "2026-12-27T15:20+04:00"
+  "generated_at": "2026-12-27T15:37+04:00"
  },
  "lifestyle": {
   "items": [
@@ -6558,15 +6580,15 @@
     "place": null
    },
    {
-    "tag": "FREEDOM ONLINE",
+    "tag": "SUNDIATAPOST",
     "text": "Davido named best male artist at Dubai music awards",
-    "source": "Freedom Online",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQR2JBRkJhVmN4WTZIOGZvRGczanVibDYtV2lhZFVhVndLdFZKdUFYM253NkJuQ2l3UnNxTW0tN0dlRDFWOEVlWXBPdnNodHhkc1FOcHZQT1pZNk5PLWRVcVQySFg2UEZLb1V3eXJyUzdkMXZBNHQxV2pjYXRCaENNUFo4eXJFRVlx?oc=5",
-    "date": "2026-12-22T18:57+04:00",
+    "source": "SundiataPost",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPemVLck1RSFk1UnBQYloyUWdzMTJSeXdQUzlHT2FrUHpFR09FeHRfdnU0Z2o2NmdQNlF5QUhyeE5FdjdZVm0xeWFDUl96UmNHVUtraXZLN0FDSEFseGMtOXRKZkVzRWo1cUl6ak93WFM0NGNqV1NmS1F3TmdiZjZBMWhIMA?oc=5",
+    "date": "2026-12-22T01:12+04:00",
     "topic": "life",
     "theme": "rankings",
-    "via": "google_news:Freedom Online",
-    "summary": "Davido named best male artist at Dubai music awards Freedom Online",
+    "via": "google_news:SundiataPost",
+    "summary": "Davido named best male artist at Dubai music awards SundiataPost",
     "tone": 5,
     "place": null
    },
@@ -6975,7 +6997,7 @@
     "name": "The National: Lifestyle",
     "kind": "rss",
     "ok": true,
-    "items": 4,
+    "items": 3,
     "kept": 1,
     "error": null
    },
@@ -7119,7 +7141,7 @@
     "name": "Google News: openings",
     "kind": "google",
     "ok": true,
-    "items": 40,
+    "items": 38,
     "kept": 3,
     "error": null
    },
@@ -7135,7 +7157,7 @@
     "name": "Google News: rankings",
     "kind": "google",
     "ok": true,
-    "items": 68,
+    "items": 69,
     "kept": 2,
     "error": null
    },
@@ -7151,7 +7173,7 @@
     "name": "Google News: Metro and transport",
     "kind": "google",
     "ok": true,
-    "items": 86,
+    "items": 87,
     "kept": 0,
     "error": null
    },
@@ -7167,7 +7189,7 @@
     "name": "Google News: food and dining",
     "kind": "google",
     "ok": true,
-    "items": 65,
+    "items": 62,
     "kept": 3,
     "error": null
    },
@@ -7188,15 +7210,15 @@
     "error": null
    }
   ],
-  "generated_at": "2026-12-27T15:20+04:00",
-  "seconds": 4.4
+  "generated_at": "2026-12-27T15:37+04:00",
+  "seconds": 3.7
  },
  "_updated": {
-  "markets": "2026-12-27T15:21+04:00",
-  "news": "2026-12-27T15:21+04:00",
-  "lifestyle": "2026-12-27T15:21+04:00",
-  "property": "2026-12-27T15:21+04:00",
-  "developers": "2026-12-27T15:21+04:00",
-  "top": "2026-12-27T15:21+04:00"
+  "markets": "2026-12-27T15:37+04:00",
+  "news": "2026-12-27T15:37+04:00",
+  "lifestyle": "2026-12-27T15:37+04:00",
+  "property": "2026-12-27T15:37+04:00",
+  "developers": "2026-12-27T15:37+04:00",
+  "top": "2026-12-27T15:37+04:00"
  }
 }
