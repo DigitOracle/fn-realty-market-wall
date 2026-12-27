@@ -36,17 +36,17 @@
   "lead-the-atelier-al-rowaiyah-2026-12-25",
   "lead-the-atelier-al-rowaiyah-2026-12-25",
   "news-644252733a",
-  "mover-business-bay-off-plan-2026-12-20",
-  "life-f5d0032db2",
-  "mover-al-jaddaf-off-plan-2026-12-20",
-  "news-eaa6a074f8",
-  "mover-jaddaf-waterfront-off-plan-2026-12-20",
-  "dev-8d845ae861",
+  "news-644252733a",
   "life-1afd0cb731",
-  "news-d67db26ef8",
-  "rents-al-nahda-first-2026-12-20",
+  "life-1afd0cb731",
+  "rents-al-qusais-2026-12-20",
   "rents-al-qusais-2026-12-20",
   "area-dubai-south-2026-12-25",
+  "area-dubai-south-2026-12-25",
+  "dev-4e3ab41d4a",
+  "dev-4e3ab41d4a",
+  "dev-3f877bbfe5",
+  "dev-3f877bbfe5",
   "lead-the-atelier-al-rowaiyah-2026-12-25",
   "lead-the-atelier-al-rowaiyah-2026-12-25",
   "lead-the-atelier-al-rowaiyah-2026-12-25"
@@ -116,7 +116,7 @@
    "icon": "d-buildings",
    "area": null,
    "photo_topic": "skyline",
-   "score": 84.5,
+   "score": 84.3,
    "summary": "Placing the Rental Disputes Center under the Dubai Judicial Council strengthens specialised adjudication in Dubai…",
    "own_text": true,
    "photo": {
@@ -249,7 +249,7 @@
    "icon": "d-chart-line-up",
    "area": null,
    "photo_topic": "markets",
-   "score": 72.3,
+   "score": 72.1,
    "summary": "Most Gulf stock markets fell on Sunday with little let up in attacks on shipping in the region and Saudi-Houthi hostilities, and as Iran-related risks continued to cast a shadow.",
    "own_text": true,
    "photo": {
@@ -369,7 +369,7 @@
    "icon": "d-drop",
    "area": null,
    "photo_topic": "road",
-   "score": 67.6,
+   "score": 67.4,
    "summary": "A motorist in the UAE who bought 200 litres of Special 95 petrol every month would have spent Dh7,968 on fuel in 2026, compared to Dh6,124 in 2025.",
    "own_text": true,
    "photo": {
@@ -474,6 +474,80 @@
    "photo": {
     "file": "img/areas/dubai-south.jpg",
     "credit": "Photo: Amir Maljai via Google Maps"
+   }
+  },
+  "dev-4e3ab41d4a": {
+   "id": "dev-4e3ab41d4a",
+   "kind": "news",
+   "topic": "launch",
+   "group": "dev:samana",
+   "headline": "SAMANA Barari Views Lobby Handover",
+   "source": "Samana on YouTube",
+   "published": "2026-12-25T20:13+04:00",
+   "url": "https://www.youtube.com/shorts/ZCgVDY_Ni3k",
+   "dek": "Samana Platinum sold AED 54.6M of property across 50 DLD-registered deals in the week to 20 Dec.",
+   "figs": [
+    {
+     "value": "54.6M",
+     "label": "AED sold by Samana Platinu"
+    },
+    {
+     "value": "50",
+     "label": "Samana Platinum sales"
+    }
+   ],
+   "place_title": "Samana",
+   "place_sub": "NEW LAUNCH",
+   "icon": "d-crane",
+   "area": null,
+   "photo_topic": "construction",
+   "score": 66.6,
+   "summary": "",
+   "youtube": "https://www.youtube.com/shorts/ZCgVDY_Ni3k",
+   "developer": "Samana",
+   "own_text": true,
+   "photo": {
+    "file": "img/launches/ZCgVDY_Ni3k.jpg",
+    "credit": "Image: Samana on YouTube"
+   }
+  },
+  "dev-3f877bbfe5": {
+   "id": "dev-3f877bbfe5",
+   "kind": "news",
+   "topic": "launch",
+   "group": "dev:emaar",
+   "headline": "Emaar Polo Cup launches prestigious 8th edition with spectacular Burj Khalifa showcase live tournament draw",
+   "source": "www.wam.ae",
+   "published": "2026-12-22T20:28+04:00",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUFpmYTVYTTVFMEUzVTh5X21RdW9OUWNaWTFmdEpBQmNQMF9ESDY4cldTT3lMSWpMQ2EwWThfZWdLR2toWUhTdjVwc213RWNtMXVsQVRZOXVmWF9Qb3pHeWZjczd6VXJFVjBvM3JoMWRSS2o1bTlNa1hvNDBCd0sxeXoxa19qcUNMOC1GZmZ3?oc=5",
+   "dek": "Dubai’s iconic Burj Khalifa provided a spectacular backdrop for the official launch and live tournament draw of the eighth edition of the Emaar Polo Cup, marking the beginning of another exciting…",
+   "figs": [
+    {
+     "value": "639M",
+     "label": "AED sold by Emaar"
+    },
+    {
+     "value": "94",
+     "label": "Emaar sales"
+    },
+    {
+     "value": "+0.4%",
+     "label": "Emaar shares, week"
+    }
+   ],
+   "place_title": "Emaar",
+   "place_sub": "NEW LAUNCH",
+   "icon": "d-crane",
+   "area": null,
+   "photo_topic": "construction",
+   "score": 60.2,
+   "summary": "Dubai’s iconic Burj Khalifa provided a spectacular backdrop for the official launch and live tournament draw of the eighth edition of the Emaar Polo Cup, marking the beginning of another exciting…",
+   "youtube": null,
+   "developer": "Emaar",
+   "own_text": true,
+   "photo": {
+    "file": "img/topics/skyline.jpg",
+    "credit": "Photo: Qsync via Google Maps"
    }
   },
   "news-1c61940e5a": {
