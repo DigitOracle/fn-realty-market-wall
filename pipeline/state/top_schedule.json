@@ -17,11 +17,11 @@
   "news-7170b01944",
   "life-f5d0032db2",
   "news-b2de447a29",
+  "life-9317f6d87c",
   "mover-jaddaf-waterfront-off-plan-2026-12-20",
   "news-04588225aa",
   "rents-al-nahda-first-2026-12-20",
   "dev-8d845ae861",
-  "rents-al-qusais-2026-12-20",
   "dev-4e3ab41d4a",
   "lead-business-bay-off-plan-2026-12-20",
   "lead-business-bay-off-plan-2026-12-20",
@@ -35,18 +35,18 @@
   "lead-business-bay-off-plan-2026-12-20",
   "lead-business-bay-off-plan-2026-12-20",
   "lead-business-bay-off-plan-2026-12-20",
-  "news-b2de447a29",
   "news-b2de447a29",
   "mover-al-jaddaf-off-plan-2026-12-20",
-  "life-f5d0032db2",
+  "life-9317f6d87c",
   "mover-jaddaf-waterfront-off-plan-2026-12-20",
   "news-04588225aa",
   "rents-al-nahda-first-2026-12-20",
   "dev-8d845ae861",
-  "rents-al-qusais-2026-12-20",
+  "life-f5d0032db2",
   "dev-4e3ab41d4a",
-  "dev-435c51df1f",
+  "rents-al-qusais-2026-12-20",
   "dev-3f877bbfe5",
+  "dev-435c51df1f",
   "lead-business-bay-off-plan-2026-12-20",
   "lead-business-bay-off-plan-2026-12-20",
   "lead-business-bay-off-plan-2026-12-20"
@@ -116,7 +116,7 @@
    "icon": "d-buildings",
    "area": null,
    "photo_topic": "skyline",
-   "score": 89.7,
+   "score": 89.3,
    "summary": "",
    "own_text": true,
    "photo": {
@@ -159,30 +159,30 @@
     "credit": "Photo: BIJIN BOBAN via Google Maps"
    }
   },
-  "life-f5d0032db2": {
-   "id": "life-f5d0032db2",
+  "life-9317f6d87c": {
+   "id": "life-9317f6d87c",
    "kind": "news",
    "topic": "life",
-   "group": "life:outdoors",
-   "headline": "Dubai Mall Explore One of the World's Most Famous Shopping Malls",
-   "source": "Travel Algorithm on YouTube",
-   "published": "2026-12-26T17:15+04:00",
-   "url": "https://www.youtube.com/watch?v=C-vlQk96B2I",
-   "dek": "Welcome to Dubai Mall, one of the most spectacular shopping and entertainment destinations in the world!",
+   "group": "life:openings",
+   "headline": "Hatta gets first-ever pet care, stray shelter, mobile clinics at new veterinary complex",
+   "source": "Khaleej Times",
+   "published": "2026-12-28T13:41+04:00",
+   "url": "https://www.khaleejtimes.com/uae/hatta-pet-care-stray-animal-shelter-mobile-clinics-vet-complex",
+   "dek": "Hatta residents can now access local pet care, large-animal treatment and stray animal sheltering following the opening of the Hatta Veterinary Services Complex by Dubai Municipality.",
    "figs": [],
    "place_title": "Dubai life",
-   "place_sub": "OUT AND ABOUT",
+   "place_sub": "NEW IN DUBAI",
    "icon": "d-sun-horizon",
    "area": null,
-   "photo_topic": "tourism",
-   "score": 64.4,
-   "summary": "Welcome to Dubai Mall, one of the most spectacular shopping and entertainment destinations in the world!",
-   "youtube": "https://www.youtube.com/watch?v=C-vlQk96B2I",
-   "developer": "Travel Algorithm",
+   "photo_topic": "skyline",
+   "score": 65.0,
+   "summary": "Hatta residents can now access local pet care, large-animal treatment and stray animal sheltering following the opening of the Hatta Veterinary Services Complex by Dubai Municipality.",
+   "youtube": null,
+   "developer": "Khaleej Times",
    "own_text": true,
    "photo": {
-    "file": "img/launches/C-vlQk96B2I.jpg",
-    "credit": "Image: Travel Algorithm on YouTube"
+    "file": "img/topics/skyline.jpg",
+    "credit": "Photo: Qsync via Google Maps"
    }
   },
   "mover-jaddaf-waterfront-off-plan-2026-12-20": {
@@ -236,7 +236,7 @@
    "icon": "d-drop",
    "area": null,
    "photo_topic": "oil",
-   "score": 73.4,
+   "score": 73.0,
    "summary": "By Sethuraman N R and Sam Li NEW DELHI/BEIJING, Dec 28 (Reuters) - Brent futures edged lower on Monday, as investors weighed hopes of a diplomatic breakthrough between the US and Iran against renewed…",
    "own_text": true,
    "photo": {
@@ -301,7 +301,7 @@
    "icon": "d-crane",
    "area": null,
    "photo_topic": "construction",
-   "score": 69.1,
+   "score": 69.0,
    "summary": "Morning walks through green spaces, afternoons outdoors and room to explore with your pets by your side. Island living has a place for every member of the family.",
    "youtube": "https://www.youtube.com/watch?v=6VQzXK_bL0s",
    "developer": "DAMAC",
@@ -309,6 +309,67 @@
    "photo": {
     "file": "img/launches/6VQzXK_bL0s.jpg",
     "credit": "Image: DAMAC on YouTube"
+   }
+  },
+  "life-f5d0032db2": {
+   "id": "life-f5d0032db2",
+   "kind": "news",
+   "topic": "life",
+   "group": "life:outdoors",
+   "headline": "Dubai Mall Explore One of the World's Most Famous Shopping Malls",
+   "source": "Travel Algorithm on YouTube",
+   "published": "2026-12-26T17:15+04:00",
+   "url": "https://www.youtube.com/watch?v=C-vlQk96B2I",
+   "dek": "Welcome to Dubai Mall, one of the most spectacular shopping and entertainment destinations in the world!",
+   "figs": [],
+   "place_title": "Dubai life",
+   "place_sub": "OUT AND ABOUT",
+   "icon": "d-sun-horizon",
+   "area": null,
+   "photo_topic": "tourism",
+   "score": 64.3,
+   "summary": "Welcome to Dubai Mall, one of the most spectacular shopping and entertainment destinations in the world!",
+   "youtube": "https://www.youtube.com/watch?v=C-vlQk96B2I",
+   "developer": "Travel Algorithm",
+   "own_text": true,
+   "photo": {
+    "file": "img/launches/C-vlQk96B2I.jpg",
+    "credit": "Image: Travel Algorithm on YouTube"
+   }
+  },
+  "dev-4e3ab41d4a": {
+   "id": "dev-4e3ab41d4a",
+   "kind": "news",
+   "topic": "launch",
+   "group": "dev:samana",
+   "headline": "SAMANA Barari Views Lobby Handover",
+   "source": "Samana on YouTube",
+   "published": "2026-12-25T20:13+04:00",
+   "url": "https://www.youtube.com/shorts/ZCgVDY_Ni3k",
+   "dek": "Samana Platinum sold AED 54.6M of property across 50 DLD-registered deals in the week to 20 Dec.",
+   "figs": [
+    {
+     "value": "54.6M",
+     "label": "AED sold by Samana Platinu"
+    },
+    {
+     "value": "50",
+     "label": "Samana Platinum sales"
+    }
+   ],
+   "place_title": "Samana",
+   "place_sub": "NEW LAUNCH",
+   "icon": "d-crane",
+   "area": null,
+   "photo_topic": "construction",
+   "score": 65.1,
+   "summary": "",
+   "youtube": "https://www.youtube.com/shorts/ZCgVDY_Ni3k",
+   "developer": "Samana",
+   "own_text": true,
+   "photo": {
+    "file": "img/launches/ZCgVDY_Ni3k.jpg",
+    "credit": "Image: Samana on YouTube"
    }
   },
   "rents-al-qusais-2026-12-20": {
@@ -343,39 +404,43 @@
    "date": "2026-12-20",
    "photo": null
   },
-  "dev-4e3ab41d4a": {
-   "id": "dev-4e3ab41d4a",
+  "dev-3f877bbfe5": {
+   "id": "dev-3f877bbfe5",
    "kind": "news",
    "topic": "launch",
-   "group": "dev:samana",
-   "headline": "SAMANA Barari Views Lobby Handover",
-   "source": "Samana on YouTube",
-   "published": "2026-12-25T20:13+04:00",
-   "url": "https://www.youtube.com/shorts/ZCgVDY_Ni3k",
-   "dek": "Samana Platinum sold AED 54.6M of property across 50 DLD-registered deals in the week to 20 Dec.",
+   "group": "dev:emaar",
+   "headline": "Emaar Polo Cup launches prestigious 8th edition with spectacular Burj Khalifa showcase live tournament draw",
+   "source": "www.wam.ae",
+   "published": "2026-12-22T20:28+04:00",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUFpmYTVYTTVFMEUzVTh5X21RdW9OUWNaWTFmdEpBQmNQMF9ESDY4cldTT3lMSWpMQ2EwWThfZWdLR2toWUhTdjVwc213RWNtMXVsQVRZOXVmWF9Qb3pHeWZjczd6VXJFVjBvM3JoMWRSS2o1bTlNa1hvNDBCd0sxeXoxa19qcUNMOC1GZmZ3?oc=5",
+   "dek": "Dubai’s iconic Burj Khalifa provided a spectacular backdrop for the official launch and live tournament draw of the eighth edition of the Emaar Polo Cup, marking the beginning of another exciting…",
    "figs": [
     {
-     "value": "54.6M",
-     "label": "AED sold by Samana Platinu"
+     "value": "639M",
+     "label": "AED sold by Emaar"
     },
     {
-     "value": "50",
-     "label": "Samana Platinum sales"
+     "value": "94",
+     "label": "Emaar sales"
+    },
+    {
+     "value": "+0.0%",
+     "label": "Emaar shares, week"
     }
    ],
-   "place_title": "Samana",
+   "place_title": "Emaar",
    "place_sub": "NEW LAUNCH",
    "icon": "d-crane",
    "area": null,
    "photo_topic": "construction",
-   "score": 65.2,
-   "summary": "",
-   "youtube": "https://www.youtube.com/shorts/ZCgVDY_Ni3k",
-   "developer": "Samana",
+   "score": 58.7,
+   "summary": "Dubai’s iconic Burj Khalifa provided a spectacular backdrop for the official launch and live tournament draw of the eighth edition of the Emaar Polo Cup, marking the beginning of another exciting…",
+   "youtube": null,
+   "developer": "Emaar",
    "own_text": true,
    "photo": {
-    "file": "img/launches/ZCgVDY_Ni3k.jpg",
-    "credit": "Image: Samana on YouTube"
+    "file": "img/topics/skyline.jpg",
+    "credit": "Photo: Qsync via Google Maps"
    }
   },
   "dev-435c51df1f": {
@@ -403,49 +468,10 @@
    "icon": "d-buildings",
    "area": null,
    "photo_topic": "construction",
-   "score": 52.8,
+   "score": 52.5,
    "summary": "",
    "youtube": null,
    "developer": "Azizi",
-   "own_text": true,
-   "photo": {
-    "file": "img/topics/skyline.jpg",
-    "credit": "Photo: Qsync via Google Maps"
-   }
-  },
-  "dev-3f877bbfe5": {
-   "id": "dev-3f877bbfe5",
-   "kind": "news",
-   "topic": "launch",
-   "group": "dev:emaar",
-   "headline": "Emaar Polo Cup launches prestigious 8th edition with spectacular Burj Khalifa showcase live tournament draw",
-   "source": "www.wam.ae",
-   "published": "2026-12-22T20:28+04:00",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUFpmYTVYTTVFMEUzVTh5X21RdW9OUWNaWTFmdEpBQmNQMF9ESDY4cldTT3lMSWpMQ2EwWThfZWdLR2toWUhTdjVwc213RWNtMXVsQVRZOXVmWF9Qb3pHeWZjczd6VXJFVjBvM3JoMWRSS2o1bTlNa1hvNDBCd0sxeXoxa19qcUNMOC1GZmZ3?oc=5",
-   "dek": "Dubai’s iconic Burj Khalifa provided a spectacular backdrop for the official launch and live tournament draw of the eighth edition of the Emaar Polo Cup, marking the beginning of another exciting…",
-   "figs": [
-    {
-     "value": "639M",
-     "label": "AED sold by Emaar"
-    },
-    {
-     "value": "94",
-     "label": "Emaar sales"
-    },
-    {
-     "value": "−0.4%",
-     "label": "Emaar shares, week"
-    }
-   ],
-   "place_title": "Emaar",
-   "place_sub": "NEW LAUNCH",
-   "icon": "d-crane",
-   "area": null,
-   "photo_topic": "construction",
-   "score": 58.8,
-   "summary": "Dubai’s iconic Burj Khalifa provided a spectacular backdrop for the official launch and live tournament draw of the eighth edition of the Emaar Polo Cup, marking the beginning of another exciting…",
-   "youtube": null,
-   "developer": "Emaar",
    "own_text": true,
    "photo": {
     "file": "img/topics/skyline.jpg",
