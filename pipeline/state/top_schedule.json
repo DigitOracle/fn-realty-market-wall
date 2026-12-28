@@ -36,7 +36,6 @@
   "lead-business-bay-off-plan-2026-12-20",
   "lead-business-bay-off-plan-2026-12-20",
   "news-99d3643963",
-  "news-99d3643963",
   "mover-al-jaddaf-off-plan-2026-12-20",
   "life-9317f6d87c",
   "mover-jaddaf-waterfront-off-plan-2026-12-20",
@@ -47,6 +46,7 @@
   "dev-4e3ab41d4a",
   "rents-al-qusais-2026-12-20",
   "dev-3f877bbfe5",
+  "dev-435c51df1f",
   "lead-business-bay-off-plan-2026-12-20",
   "lead-business-bay-off-plan-2026-12-20",
   "lead-business-bay-off-plan-2026-12-20"
@@ -116,7 +116,7 @@
    "icon": "d-buildings",
    "area": null,
    "photo_topic": "skyline",
-   "score": 84.8,
+   "score": 84.4,
    "summary": "With two City Walk apartments sourced by Driven Properties, Stake’s first tokenized property transaction represents a digital ownership milestone…",
    "own_text": true,
    "photo": {
@@ -175,7 +175,7 @@
    "icon": "d-sun-horizon",
    "area": null,
    "photo_topic": "skyline",
-   "score": 64.8,
+   "score": 64.7,
    "summary": "Hatta residents can now access local pet care, large-animal treatment and stray animal sheltering following the opening of the Hatta Veterinary Services Complex by Dubai Municipality.",
    "youtube": null,
    "developer": "Khaleej Times",
@@ -223,20 +223,20 @@
   "news-04588225aa": {
    "id": "news-04588225aa",
    "kind": "news",
-   "topic": "shipping",
+   "topic": "oil",
    "group": "energy",
-   "headline": "Brent futures edge lower as hopes of US-Iran talks offset tanker attacks",
+   "headline": "Oil futures stabilise after spike from US strike on Cuba",
    "source": "Reuters",
-   "published": "2026-12-28T11:40+04:00",
+   "published": "2026-12-28T15:21+04:00",
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWmFwNFh2THdWeVR2em1ZZjhqbklYa3E0bmpEZDI1TWtVV05YVmdZbDdkai1NdU1aRENSQ19CLVN3cDh2Qy1WVFlJUGhvZDljSmlSWlpac0hjNmNqZEtwcjhhVWRieVRIVERVaGN5WlRka0Q0bHNuWEpYVExfcGh0dTJnVno5MHdHZWYxd3FfZnBLaXJ6Sjc5Y1RGdFhwNlZVaFJENERlV2gyYW1pMTJTRHVaTExDeVBzeUVVVEtR?oc=5",
    "dek": "By Sethuraman N R and Sam Li NEW DELHI/BEIJING, Dec 28 (Reuters) - Brent futures edged lower on Monday, as investors weighed hopes of a diplomatic breakthrough between the US and Iran against renewed…",
    "figs": [],
-   "place_title": "Gulf shipping",
+   "place_title": "Brent crude",
    "place_sub": "OIL NEWS",
    "icon": "d-drop",
    "area": null,
    "photo_topic": "oil",
-   "score": 71.7,
+   "score": 72.9,
    "summary": "By Sethuraman N R and Sam Li NEW DELHI/BEIJING, Dec 28 (Reuters) - Brent futures edged lower on Monday, as investors weighed hopes of a diplomatic breakthrough between the US and Iran against renewed…",
    "own_text": true,
    "photo": {
@@ -301,7 +301,7 @@
    "icon": "d-crane",
    "area": null,
    "photo_topic": "construction",
-   "score": 68.8,
+   "score": 68.7,
    "summary": "Morning walks through green spaces, afternoons outdoors and room to explore with your pets by your side. Island living has a place for every member of the family.",
    "youtube": "https://www.youtube.com/watch?v=6VQzXK_bL0s",
    "developer": "DAMAC",
@@ -437,6 +437,41 @@
    "summary": "Dubai’s iconic Burj Khalifa provided a spectacular backdrop for the official launch and live tournament draw of the eighth edition of the Emaar Polo Cup, marking the beginning of another exciting…",
    "youtube": null,
    "developer": "Emaar",
+   "own_text": true,
+   "photo": {
+    "file": "img/topics/skyline.jpg",
+    "credit": "Photo: Qsync via Google Maps"
+   }
+  },
+  "dev-435c51df1f": {
+   "id": "dev-435c51df1f",
+   "kind": "news",
+   "topic": "developer",
+   "group": "dev:azizi",
+   "headline": "Azizi Developments Commences Latest Experience Center at Azizi Riviera",
+   "source": "intlbm",
+   "published": "2026-12-28T12:37+04:00",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVGFqSFhvWHUzbnBGaFZjaU53OS0xNlZUSmxaRkRucGQ5bE1feWRHb3p2dnBqb0NYd3VaR3BsUFdYd19uQU9qOVRLY3M5aFJHMmZFNHBoc1dKT29uRWRCWDZ5dzNab3hzTVlBZllVdzNreHVVZWdDSUwxeTRyT0lQTGw5QVBhY0RCQjF5Ujc2WGg0N3FucVhsU1kwYlQ1cGczWUJz?oc=5",
+   "dek": "Azizi sold AED 93.0M of property across 82 DLD-registered deals in the week to 20 Dec.",
+   "figs": [
+    {
+     "value": "93.0M",
+     "label": "AED sold by Azizi"
+    },
+    {
+     "value": "82",
+     "label": "Azizi sales"
+    }
+   ],
+   "place_title": "Azizi",
+   "place_sub": "AZIZI",
+   "icon": "d-buildings",
+   "area": null,
+   "photo_topic": "construction",
+   "score": 51.3,
+   "summary": "",
+   "youtube": null,
+   "developer": "Azizi",
    "own_text": true,
    "photo": {
     "file": "img/topics/skyline.jpg",
