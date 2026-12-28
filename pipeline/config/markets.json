@@ -1,5 +1,5 @@
 {
- "_about": "MARKETS ticker prices for markets.py. Edit items to add, drop, relabel or reorder symbols. Items are shown in group_order, then in the order listed here. source is yahoo unless set to currency-api. format names a key in formats; decimals on an item overrides the format. change: pct (default) or bp (basis points, for yields). fallback_currency: currency-api code used when the Yahoo symbol fails or is stale. Set \"enabled\": false on an item to hide it.",
+ "_about": "MARKETS ticker prices for markets.py. Edit items to add, drop, relabel or reorder symbols. Items are shown in group_order, then in the order listed here. source is yahoo unless set to currency-api. format names a key in formats; decimals on an item overrides the format. change: pct (default) or bp (basis points, for yields). fallback_currency: currency-api code used when the Yahoo symbol fails or is stale. scale: multiplies a Yahoo price (0.27229 = 1/3.6725, the fixed dollars-to-dirhams rate). The Dubai gold lines are estimates: the world futures price times 0.12 (24K) or 0.1111 (22K), which came within about 0.3% of the Dubai Jewellery Group's published rates on 22, 25 and 28 Dec 2026; check again from time to time. per_dirham: true shows a currency-api rate as units for one dirham, the way buyers from that country read it. repeat: true shows the item twice in each loop. Euro and pound are worked out from their dollar rates because Yahoo's own EUR/AED series had a wrong close on 21 Dec 2026 (3.81, when the euro was 3.92). Set \"enabled\": false on an item to hide it.",
  "timeout": 12,
  "workers": 8,
  "deadline": 75,
@@ -28,11 +28,25 @@
   "latest_only": "https://open.er-api.com/v6/latest/AED",
   "dated_tries": 3
  },
- "group_order": ["gulf_index", "uae_share", "oil", "metal", "fx", "world_index", "yield"],
+ "fear_greed": {
+  "_about": "Crypto Fear & Greed Index, 0 to 100, once a day. alternative.me allows commercial use when its name sits right next to the number, so the credit is part of the value.",
+  "url": "https://api.alternative.me/fng/?limit=8",
+  "credit": "alternative.me"
+ },
+ "base_rate": {
+  "_about": "UAE base rate, typed in by hand after each decision (the Central Bank follows the US Fed). fed_top is the top of the Fed's range the rate belongs to. When the Fed moves, the two no longer match and the line leaves the ticker until rate, previous, since and fed_top are updated here.",
+  "rate": 4.15,
+  "previous": 3.90,
+  "since": "2026-12-10",
+  "fed_top": 4.25,
+  "fed_url": "https://markets.newyorkfed.org/api/rates/unsecured/effr/last/1.json"
+ },
+ "group_order": ["metal", "crypto", "fx", "yield", "gulf_index", "uae_share", "oil", "world_index"],
  "formats": {
   "index": {"prefix": "", "suffix": "", "decimals": 0},
   "aed": {"prefix": "AED ", "suffix": "", "decimals": 2},
   "usd": {"prefix": "$", "suffix": "", "decimals": 2},
+  "gram": {"prefix": "≈ AED ", "suffix": " A GRAM", "decimals": 0},
   "usd0": {"prefix": "$", "suffix": "", "decimals": 0},
   "pct": {"prefix": "", "suffix": "%", "decimals": 2},
   "fx3": {"prefix": "", "suffix": "", "decimals": 3},
@@ -58,23 +72,36 @@
   {"symbol": "CL=F", "label": "WTI", "group": "oil", "tier": 4, "format": "usd"},
   {"symbol": "NG=F", "label": "NATURAL GAS", "group": "oil", "tier": 4, "format": "usd"},
 
-  {"symbol": "GC=F", "label": "GOLD", "group": "metal", "tier": 4, "format": "usd0"},
-  {"symbol": "SI=F", "label": "SILVER", "group": "metal", "tier": 4, "format": "usd"},
+  {"symbol": "GC=F", "label": "GOLD", "group": "metal", "tier": 4, "format": "usd0", "repeat": true},
+  {"symbol": "GC=F", "scale": 0.12, "label": "DUBAI GOLD 24K", "group": "metal", "tier": 4, "format": "gram", "repeat": true},
+  {"symbol": "GC=F", "scale": 0.1111, "label": "DUBAI GOLD 22K", "group": "metal", "tier": 4, "format": "gram"},
+  {"symbol": "SI=F", "label": "SILVER", "group": "metal", "tier": 4, "format": "usd", "repeat": true},
   {"symbol": "HG=F", "label": "COPPER", "group": "metal", "tier": 4, "format": "usd"},
 
-  {"symbol": "DX-Y.NYB", "label": "DOLLAR INDEX", "group": "fx", "tier": 4, "format": "num2"},
+  {"symbol": "BTC-USD", "label": "BITCOIN", "group": "crypto", "tier": 4, "format": "usd0", "repeat": true},
+  {"symbol": "ETH-USD", "label": "ETHER", "group": "crypto", "tier": 4, "format": "usd0"},
+  {"source": "fear-greed", "label": "CRYPTO FEAR & GREED", "group": "crypto", "tier": 4},
+
+  {"symbol": "DX-Y.NYB", "label": "DOLLAR INDEX", "group": "fx", "tier": 4, "format": "num2", "repeat": true},
   {"symbol": "AED=X", "label": "USD/AED", "group": "fx", "tier": 4, "format": "fx4", "fallback_currency": "usd", "change_decimals": 2},
-  {"symbol": "GBPAED=X", "label": "GBP/AED", "group": "fx", "tier": 4, "format": "fx3", "fallback_currency": "gbp", "change_decimals": 2},
-  {"symbol": "EURAED=X", "label": "EUR/AED", "group": "fx", "tier": 4, "format": "fx3", "fallback_currency": "eur", "change_decimals": 2},
-  {"symbol": "INRAED=X", "label": "INR/AED", "group": "fx", "tier": 4, "format": "fx4", "fallback_currency": "inr", "change_decimals": 2},
+  {"symbol": "GBPUSD=X", "scale": 3.6725, "label": "GBP/AED", "group": "fx", "tier": 4, "format": "fx3", "fallback_currency": "gbp", "change_decimals": 2, "repeat": true},
+  {"symbol": "EURUSD=X", "scale": 3.6725, "label": "EUR/AED", "group": "fx", "tier": 4, "format": "fx3", "fallback_currency": "eur", "change_decimals": 2},
+  {"symbol": "INR=X", "scale": 0.27229, "label": "AED/INR", "group": "fx", "tier": 4, "format": "num2", "fallback_currency": "inr", "per_dirham": true, "change_decimals": 2, "repeat": true},
   {"source": "currency-api", "currency": "cny", "label": "CNY/AED", "group": "fx", "tier": 4, "format": "fx4", "change_decimals": 2},
-  {"source": "currency-api", "currency": "rub", "label": "RUB/AED", "group": "fx", "tier": 4, "format": "fx4", "change_decimals": 2},
+  {"source": "currency-api", "currency": "rub", "per_dirham": true, "label": "AED/RUB", "group": "fx", "tier": 4, "format": "num2", "change_decimals": 2},
+  {"source": "currency-api", "currency": "pkr", "per_dirham": true, "label": "AED/PKR", "group": "fx", "tier": 4, "format": "num2", "change_decimals": 2},
+  {"source": "currency-api", "currency": "egp", "per_dirham": true, "label": "AED/EGP", "group": "fx", "tier": 4, "format": "num2", "change_decimals": 2},
+  {"source": "currency-api", "currency": "try", "per_dirham": true, "label": "AED/TRY", "group": "fx", "tier": 4, "format": "num2", "change_decimals": 2},
 
   {"symbol": "^GSPC", "label": "S&P 500", "group": "world_index", "tier": 4, "format": "index"},
   {"symbol": "^FTSE", "label": "FTSE 100", "group": "world_index", "tier": 4, "format": "index"},
   {"symbol": "^NSEI", "label": "NIFTY 50", "group": "world_index", "tier": 4, "format": "index"},
+  {"symbol": "^BSESN", "label": "SENSEX", "group": "world_index", "tier": 4, "format": "index"},
+  {"symbol": "^IXIC", "label": "NASDAQ", "group": "world_index", "tier": 4, "format": "index"},
   {"symbol": "^HSI", "label": "HANG SENG", "group": "world_index", "tier": 4, "format": "index"},
+  {"symbol": "000001.SS", "label": "SHANGHAI", "group": "world_index", "tier": 4, "format": "index"},
 
-  {"symbol": "^TNX", "label": "US 10-YEAR", "group": "yield", "tier": 4, "format": "pct", "change": "bp"}
+  {"symbol": "^TNX", "label": "US 10-YEAR", "group": "yield", "tier": 4, "format": "pct", "change": "bp"},
+  {"source": "base-rate", "label": "UAE BASE RATE", "group": "yield", "tier": 4, "format": "pct", "change": "bp", "repeat": true}
  ]
 }

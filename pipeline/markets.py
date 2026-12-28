@@ -1,7 +1,7 @@
 """Market prices for the MARKETS ticker, week on week.
 
 Gulf indices and UAE shares, oil and metals, FX against the dirham, world indices
-and the US 10-year yield. Daily closes come from the Yahoo Finance chart endpoint.
+the US 10-year yield, the UAE base rate and crypto. Daily closes come from the Yahoo Finance chart endpoint.
 CNY and RUB against the dirham, and any FX pair Yahoo misses, come from the
 open-source currency API (GitHub: fawazahmed0/exchange-api, served by jsDelivr),
 with open.er-api.com as a latest-only fallback.
@@ -26,6 +26,7 @@ from common import CONFIG, fetch, iso, load_json, now_dubai
 
 UTC = dt.timezone.utc
 CURRENCY_API = "currency-api"
+FEAR_GREED, BASE_RATE = "fear-greed", "base-rate"
 
 
 class StaleError(ValueError):
@@ -220,6 +221,8 @@ def _item(spec: dict, cfg: dict, symbol: str, last: float, week_ago: float, as_o
     item = {"label": spec["label"], "value": _fmt(last, fmt), "change": change, "unit": unit,
             "kind": "market", "tier": int(spec.get("tier", 4)), "symbol": symbol,
             "last": round(last, keep), "week_ago": round(week_ago, keep), "as_of": iso(as_of)}
+    if spec.get("repeat"):                     # shown twice in each loop of the ticker (build_snapshot.markets_band)
+        item["repeat"] = True
     if prev:                                   # the latest session's move, for top stories about "today"
         item["day_change"] = _change(last, prev, spec.get("change", "pct"),
                                      int(spec.get("change_decimals", cfg.get("change_decimals", 1))))[0]
@@ -234,14 +237,15 @@ def _from_yahoo(spec: dict, cfg: dict, points: list, now: dt.datetime, future: d
     stale = int(cfg.get("stale_days", 5))
     if now - as_of > dt.timedelta(days=stale):
         raise StaleError(f"stale: last close {last_d.isoformat()} is over {stale} days old")
+    k = float(spec.get("scale", 1))            # e.g. dollars an ounce into dirhams a gram
     target = last_d - dt.timedelta(days=int(cfg.get("lookback_days", 7)))
     prior = [p for p in points if p[0] <= target]
     if not prior:
         raise ValueError(f"no close on or before {target.isoformat()}")
     if spec["symbol"].endswith("=F"):          # no session move without a like-for-like close
         f = future or {"prev": None, "factor": 1.0}
-        return _item(spec, cfg, spec["symbol"], last_c, prior[-1][2] / f["factor"], as_of, f["prev"])
-    return _item(spec, cfg, spec["symbol"], last_c, prior[-1][2], as_of, points[-2][2])
+        return _item(spec, cfg, spec["symbol"], last_c * k, prior[-1][2] / f["factor"] * k, as_of, f["prev"] and f["prev"] * k)
+    return _item(spec, cfg, spec["symbol"], last_c * k, prior[-1][2] * k, as_of, points[-2][2] * k)
 
 
 def _from_currency(spec: dict, cfg: dict, code: str, rates: dict, now: dt.datetime) -> dict:
@@ -256,7 +260,42 @@ def _from_currency(spec: dict, cfg: dict, code: str, rates: dict, now: dt.dateti
     stale = int(cfg.get("stale_days", 5))
     if now - as_of > dt.timedelta(days=stale + 1):  # a dated snapshot covers the whole day
         raise StaleError(f"stale: currency API date {d_now.isoformat()}")
-    return _item(spec, cfg, f"{CURRENCY_API}:{code.upper()}", 1 / r_now[code], 1 / r_wk[code], as_of)
+    now_rate, wk_rate = r_now[code], r_wk[code]    # units of the currency for one dirham
+    if not spec.get("per_dirham"):
+        now_rate, wk_rate = 1 / now_rate, 1 / wk_rate
+    return _item(spec, cfg, f"{CURRENCY_API}:{code.upper()}", now_rate, wk_rate, as_of)
+
+
+# ---------------------------------------------------------------- one-off sources
+
+def _fear_greed(spec: dict, cfg: dict) -> dict:
+    """Crypto mood, 0 (extreme fear) to 100 (extreme greed), against a week earlier, in points."""
+    f = cfg["fear_greed"]
+    data = _get_json(f["url"], float(cfg.get("timeout", 12)))["data"]
+    now, week = data[0], data[7]
+    as_of = dt.datetime.fromtimestamp(int(now["timestamp"]), UTC)
+    if dt.datetime.now(UTC) - as_of > dt.timedelta(days=3):
+        raise StaleError(f"stale: {as_of:%Y-%m-%d}")
+    if not 0 <= int(now["value"]) <= 100:
+        raise ValueError("value out of range")
+    return {"label": spec["label"], "value": f"{int(now['value'])} · {now['value_classification']} ({f['credit']})".upper(),
+            "change": int(now["value"]) - int(week["value"]), "unit": "pts", "kind": "market", "tier": int(spec.get("tier", 4)),
+            "symbol": FEAR_GREED, "last": int(now["value"]), "week_ago": int(week["value"]), "as_of": iso(as_of)}
+
+
+def _base_rate(spec: dict, cfg: dict) -> dict:
+    """The UAE base rate from config, shown only while the Fed's range is still the one it was set against."""
+    b = cfg["base_rate"]
+    fed = _get_json(b["fed_url"], float(cfg.get("timeout", 12)))["refRates"][0]
+    if abs(float(fed["targetRateTo"]) - float(b["fed_top"])) > 0.001:
+        raise ValueError(f"the Fed's top rate is now {fed['targetRateTo']}%: update base_rate in markets.json")
+    since = dt.date.fromisoformat(b["since"])
+    recent = (now_dubai().date() - since).days < int(cfg.get("lookback_days", 7))
+    as_of = dt.datetime.fromisoformat(fed["effectiveDate"]).replace(tzinfo=UTC)
+    return _item(spec, cfg, BASE_RATE, float(b["rate"]), float(b["previous"] if recent else b["rate"]), as_of)
+
+
+EXTRA = {FEAR_GREED: _fear_greed, BASE_RATE: _base_rate}
 
 
 # ---------------------------------------------------------------- collect
@@ -276,8 +315,9 @@ def collect() -> dict:
     fx_future = pool.submit(_currency_rates, cfg)
     futures = {sym: pool.submit(_yahoo, sym, cfg) for sym in yahoo_syms}
     contracts = {sym: pool.submit(_like_for_like, sym, cfg) for sym in yahoo_syms if sym.endswith("=F")}
+    extra = {s["source"]: pool.submit(EXTRA[s["source"]], s, cfg) for s in specs if s.get("source") in EXTRA}
     t0 = time.monotonic()
-    wait([fx_future, *futures.values(), *contracts.values()], timeout=deadline)
+    wait([fx_future, *futures.values(), *contracts.values(), *extra.values()], timeout=deadline)
     pool.shutdown(wait=False, cancel_futures=True)
 
     def result(fut):
@@ -296,6 +336,12 @@ def collect() -> dict:
 
     for idx, spec in enumerate(specs):
         rank = (group_rank.get(spec.get("group"), len(group_rank)), idx)
+        if spec.get("source") in extra:
+            item, error = result(extra[spec["source"]])
+            if item:
+                items.append((rank, {**item, "repeat": True} if spec.get("repeat") else item))
+            sources.append({"name": spec["source"], "ok": item is not None, "error": error})
+            continue
         if spec.get("source", "yahoo") == CURRENCY_API:
             code = str(spec.get("currency", "")).lower()
             name = f"{CURRENCY_API}:{code.upper()}"

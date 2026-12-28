@@ -789,7 +789,8 @@ h2.head.s{font-size:33px;line-height:1.15}
     }
     if (/^(BZ|CL|NG)=F$/.test(s)) return 'l-drop';
     if (/^(GC|SI|HG)=F$/.test(s)) return 'l-coins';
-    if (s === '^TNX') return 'l-percent';
+    if (s === '^TNX' || s === 'base-rate') return 'l-percent';
+    if (/^(BTC|ETH)-USD$|^fear-greed$/.test(s)) return 'l-currency-circle-dollar';
     if (/=X$|^DX-Y/.test(s) || L.includes('/')) return 'l-arrows-left-right';
     if (/\.AE$/.test(s)) return 'l-chart-line-up';
     return 'l-chart-line';
@@ -811,8 +812,8 @@ h2.head.s{font-size:33px;line-height:1.15}
       const e = node('div', 'mk cond');
       e.append(icon(marketIcon(m)), node('b', null, m.label));
       if (m.value && !m.label.includes('·')) e.append(node('i', null, m.value));
-      const p = m.change;
-      const amount = m.unit === 'bp' ? `${Math.abs(Math.round(p))} bp` : `${Math.abs(p).toFixed(1)}%`;
+      const whole = m.unit === 'bp' || m.unit === 'pts', p = whole || Math.abs(m.change) >= .05 ? m.change : 0;      // 0.03% is no move
+      const amount = whole ? `${Math.abs(Math.round(p))} ${m.unit === 'pts' && Math.abs(p) === 1 ? 'pt' : m.unit}` : `${Math.abs(p).toFixed(1)}%`;
       e.append(node('span', p > 0 ? 'up' : p < 0 ? 'dn' : 'flat', p === 0 ? 'UNCHANGED' : `${arrow(p)} ${amount}`));
       return e;
     }, 110);

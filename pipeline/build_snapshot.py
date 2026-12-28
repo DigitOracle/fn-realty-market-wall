@@ -143,16 +143,20 @@ def latest_band(news: list, devs: list, projects: list, tier: int, life: list | 
 
 
 def markets_band(tape: list, markets: list, tier: int) -> list:
-    """MARKETS: headline property totals first, then property segments mixed with prices."""
+    """MARKETS: headline property totals first, then property segments mixed with prices.
+
+    Prices marked "repeat" in config/markets.json come round again halfway through the rest, as one loop takes minutes."""
     prices = [m for m in markets if m.get("tier", 4) <= tier]
+    again, others = [m for m in prices if m.get("repeat")], [m for m in prices if not m.get("repeat")]
+    if again and others:
+        half = len(others) // 2
+        prices = again + others[:half] + again + others[half:]
     totals = [t for t in tape if "·" not in t["label"] or t["label"].startswith(("NEW LEASES", "RENEWALS"))]
     segments = [t for t in tape if t not in totals]
     mixed = []
-    for i in range(max((len(segments) + 1) // 2, len(prices))):
-        mixed += segments[2 * i:2 * i + 2]
-        if i < len(prices):
-            mixed.append(prices[i])
-    return totals + mixed
+    for i, price in enumerate(prices):         # the segments are shared out evenly between the prices
+        mixed += segments[i * len(segments) // len(prices):(i + 1) * len(segments) // len(prices)] + [price]
+    return totals + (mixed or segments)
 
 
 def with_photo(story: dict | None) -> dict | None:
