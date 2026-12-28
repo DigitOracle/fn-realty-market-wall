@@ -35,17 +35,17 @@
   "lead-business-bay-off-plan-2026-12-20",
   "lead-business-bay-off-plan-2026-12-20",
   "lead-business-bay-off-plan-2026-12-20",
+  "news-a7ca3cd19f",
+  "news-a7ca3cd19f",
   "dev-8d845ae861",
   "dev-8d845ae861",
-  "news-b00a8f54f5",
-  "news-b00a8f54f5",
   "rents-al-qusais-2026-12-20",
   "rents-al-qusais-2026-12-20",
+  "news-b00a8f54f5",
+  "news-b00a8f54f5",
   "dev-4e3ab41d4a",
   "dev-4e3ab41d4a",
   "dev-435c51df1f",
-  "dev-435c51df1f",
-  "dev-3f877bbfe5",
   "dev-3f877bbfe5",
   "lead-business-bay-off-plan-2026-12-20",
   "lead-business-bay-off-plan-2026-12-20",
@@ -116,7 +116,7 @@
    "icon": "d-buildings",
    "area": null,
    "photo_topic": "skyline",
-   "score": 85.7,
+   "score": 85.4,
    "summary": "",
    "own_text": true,
    "photo": {
@@ -175,7 +175,7 @@
    "icon": "d-sun-horizon",
    "area": null,
    "photo_topic": "skyline",
-   "score": 64.7,
+   "score": 64.6,
    "summary": "Hatta residents can now access local pet care, large-animal treatment and stray animal sheltering following the opening of the Hatta Veterinary Services Complex by Dubai Municipality.",
    "youtube": null,
    "developer": "Khaleej Times",
@@ -220,28 +220,41 @@
     "credit": "Photo: Messi via Google Maps"
    }
   },
-  "news-04588225aa": {
-   "id": "news-04588225aa",
+  "news-a7ca3cd19f": {
+   "id": "news-a7ca3cd19f",
    "kind": "news",
-   "topic": "oil",
-   "group": "energy",
-   "headline": "Oil prices steady, shaking off US strike on Cuba",
-   "source": "Reuters",
-   "published": "2026-12-28T18:28+04:00",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWmFwNFh2THdWeVR2em1ZZjhqbklYa3E0bmpEZDI1TWtVV05YVmdZbDdkai1NdU1aRENSQ19CLVN3cDh2Qy1WVFlJUGhvZDljSmlSWlpac0hjNmNqZEtwcjhhVWRieVRIVERVaGN5WlRka0Q0bHNuWEpYVExfcGh0dTJnVno5MHdHZWYxd3FfZnBLaXJ6Sjc5Y1RGdFhwNlZVaFJENERlV2gyYW1pMTJTRHVaTExDeVBzeUVVVEtR?oc=5",
-   "dek": "By Sethuraman N R and Sam Li NEW DELHI/BEIJING, Dec 28 (Reuters) - Brent futures edged lower on Monday, as investors weighed hopes of a diplomatic breakthrough between the US and Iran against renewed…",
-   "figs": [],
-   "place_title": "Brent crude",
-   "place_sub": "OIL NEWS",
-   "icon": "d-drop",
+   "topic": "rates",
+   "group": "rates",
+   "headline": "CBUAE forecasts UAE economy to grow 9.4% in 2027",
+   "source": "Zawya",
+   "published": "2026-12-28T19:02+04:00",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbU5wNzVXQmtCVHM3RzBzaFB2RDc0NlVGckxNcXNUNDdXcHhydmV1cFljZkhrVHdmbVNSS3M4cDZ2QkxZTDBrLWJGbFdDVVFxVnpzVlU5eU9RaVNxR0daR24tZzNPMTlxVGs2dDJpcXBnekJhTGdNem1WLU84Vk4yeUpOaTJUakpFR1VOa0hzYmY0QQ?oc=5",
+   "dek": "ABU DHABI, 28th December, 2026 (WAM) -- The Central Bank of the UAE (CBUAE) has projected that the country’s real gross domestic product (GDP) will grow by 9.4 percent in 2027, compared with an…",
+   "figs": [
+    {
+     "value": "909",
+     "label": "Mortgages"
+    },
+    {
+     "value": "+4.6%",
+     "label": "vs week before"
+    },
+    {
+     "value": "5.03%",
+     "label": "US 10-year yield"
+    }
+   ],
+   "place_title": "Mortgages",
+   "place_sub": "909 · +4.6% ON THE WEEK",
+   "icon": "d-bank",
    "area": null,
-   "photo_topic": "oil",
-   "score": 73.7,
-   "summary": "By Sethuraman N R and Sam Li NEW DELHI/BEIJING, Dec 28 (Reuters) - Brent futures edged lower on Monday, as investors weighed hopes of a diplomatic breakthrough between the US and Iran against renewed…",
+   "photo_topic": "rates",
+   "score": 80.7,
+   "summary": "ABU DHABI, 28th December, 2026 (WAM) -- The Central Bank of the UAE (CBUAE) has projected that the country’s real gross domestic product (GDP) will grow by 9.4 percent in 2027, compared with an…",
    "own_text": true,
    "photo": {
-    "file": "img/topics/oil.jpg",
-    "credit": "Photo: Nour Elmasry via Google Maps"
+    "file": "img/topics/rates.jpg",
+    "credit": "Photo: Jonny CH via Google Maps"
    }
   },
   "rents-al-nahda-first-2026-12-20": {
@@ -276,39 +289,28 @@
    "date": "2026-12-20",
    "photo": null
   },
-  "dev-8d845ae861": {
-   "id": "dev-8d845ae861",
+  "news-04588225aa": {
+   "id": "news-04588225aa",
    "kind": "news",
-   "topic": "launch",
-   "group": "dev:damac",
-   "headline": "Coming soon: the Tropics at DAMAC Islands",
-   "source": "DAMAC on YouTube",
-   "published": "2026-12-27T16:01+04:00",
-   "url": "https://www.youtube.com/watch?v=6VQzXK_bL0s",
-   "dek": "Morning walks through green spaces, afternoons outdoors and room to explore with your pets by your side. Island living has a place for every member of the family.",
-   "figs": [
-    {
-     "value": "118M",
-     "label": "AED sold by DAMAC"
-    },
-    {
-     "value": "64",
-     "label": "DAMAC sales"
-    }
-   ],
-   "place_title": "DAMAC",
-   "place_sub": "NEW LAUNCH",
-   "icon": "d-crane",
+   "topic": "oil",
+   "group": "energy",
+   "headline": "Oil prices steady, shaking off US strike on Cuba",
+   "source": "Reuters",
+   "published": "2026-12-28T18:28+04:00",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWmFwNFh2THdWeVR2em1ZZjhqbklYa3E0bmpEZDI1TWtVV05YVmdZbDdkai1NdU1aRENSQ19CLVN3cDh2Qy1WVFlJUGhvZDljSmlSWlpac0hjNmNqZEtwcjhhVWRieVRIVERVaGN5WlRka0Q0bHNuWEpYVExfcGh0dTJnVno5MHdHZWYxd3FfZnBLaXJ6Sjc5Y1RGdFhwNlZVaFJENERlV2gyYW1pMTJTRHVaTExDeVBzeUVVVEtR?oc=5",
+   "dek": "By Sethuraman N R and Sam Li NEW DELHI/BEIJING, Dec 28 (Reuters) - Brent futures edged lower on Monday, as investors weighed hopes of a diplomatic breakthrough between the US and Iran against renewed…",
+   "figs": [],
+   "place_title": "Brent crude",
+   "place_sub": "OIL NEWS",
+   "icon": "d-drop",
    "area": null,
-   "photo_topic": "construction",
-   "score": 68.6,
-   "summary": "Morning walks through green spaces, afternoons outdoors and room to explore with your pets by your side. Island living has a place for every member of the family.",
-   "youtube": "https://www.youtube.com/watch?v=6VQzXK_bL0s",
-   "developer": "DAMAC",
+   "photo_topic": "oil",
+   "score": 73.4,
+   "summary": "By Sethuraman N R and Sam Li NEW DELHI/BEIJING, Dec 28 (Reuters) - Brent futures edged lower on Monday, as investors weighed hopes of a diplomatic breakthrough between the US and Iran against renewed…",
    "own_text": true,
    "photo": {
-    "file": "img/launches/6VQzXK_bL0s.jpg",
-    "credit": "Image: DAMAC on YouTube"
+    "file": "img/topics/oil.jpg",
+    "credit": "Photo: Nour Elmasry via Google Maps"
    }
   },
   "life-f5d0032db2": {
@@ -337,41 +339,39 @@
     "credit": "Image: Travel Algorithm on YouTube"
    }
   },
-  "news-b00a8f54f5": {
-   "id": "news-b00a8f54f5",
+  "dev-8d845ae861": {
+   "id": "dev-8d845ae861",
    "kind": "news",
-   "topic": "region",
-   "group": "markets",
-   "headline": "Gulf stocks mixed as investors weigh US-Iran breakthrough prospects",
-   "source": "Reuters",
-   "published": "2026-12-28T17:38+04:00",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMXdHRV95RmRWTkM3VEg1SklybEdOeG1iazg0THhkejhveE9TMDZOcnpoVFUyemp6ZE91WUVhekhLUnAtTkFYYTBac3ZDdVhJUWZYWlJlSE5FalBGb0dybTNfQUtrUTlRaEh3Q0NYRGkxU3p6ZFBlMlRtTUQ5X0xxUmowdTdxQ2RXSm9yZ3VjbndHSXZYZ2lIdWZXR3JISGxsMjZGdTk3VE5hTXZL?oc=5",
-   "dek": "ENBD is set to acquire the Investment Corporation of Dubai’s (ICD) 18.9% stake in DIB through an all-share deal that will lift its pro forma holding in DIB to about 51.4% and raise ICD’s stake in ENBD…",
+   "topic": "launch",
+   "group": "dev:damac",
+   "headline": "Coming soon: the Tropics at DAMAC Islands",
+   "source": "DAMAC on YouTube",
+   "published": "2026-12-27T16:01+04:00",
+   "url": "https://www.youtube.com/watch?v=6VQzXK_bL0s",
+   "dek": "Morning walks through green spaces, afternoons outdoors and room to explore with your pets by your side. Island living has a place for every member of the family.",
    "figs": [
     {
-     "value": "6,922",
-     "label": "DFM index"
+     "value": "118M",
+     "label": "AED sold by DAMAC"
     },
     {
-     "value": "+0.9%",
-     "label": "Latest session"
-    },
-    {
-     "value": "+1.1%",
-     "label": "Past week"
+     "value": "64",
+     "label": "DAMAC sales"
     }
    ],
-   "place_title": "DFM Index",
-   "place_sub": "6,922 · +1.1% THIS WEEK",
-   "icon": "d-chart-line-up",
+   "place_title": "DAMAC",
+   "place_sub": "NEW LAUNCH",
+   "icon": "d-crane",
    "area": null,
-   "photo_topic": "markets",
-   "score": 65.4,
-   "summary": "ENBD is set to acquire the Investment Corporation of Dubai’s (ICD) 18.9% stake in DIB through an all-share deal that will lift its pro forma holding in DIB to about 51.4% and raise ICD’s stake in ENBD…",
+   "photo_topic": "construction",
+   "score": 68.5,
+   "summary": "Morning walks through green spaces, afternoons outdoors and room to explore with your pets by your side. Island living has a place for every member of the family.",
+   "youtube": "https://www.youtube.com/watch?v=6VQzXK_bL0s",
+   "developer": "DAMAC",
    "own_text": true,
    "photo": {
-    "file": "img/topics/markets.jpg",
-    "credit": "Photo: M S M via Google Maps"
+    "file": "img/launches/6VQzXK_bL0s.jpg",
+    "credit": "Image: DAMAC on YouTube"
    }
   },
   "rents-al-qusais-2026-12-20": {
@@ -406,6 +406,43 @@
    "date": "2026-12-20",
    "photo": null
   },
+  "news-b00a8f54f5": {
+   "id": "news-b00a8f54f5",
+   "kind": "news",
+   "topic": "region",
+   "group": "markets",
+   "headline": "Gulf stocks mixed as investors weigh US-Iran breakthrough prospects",
+   "source": "Reuters",
+   "published": "2026-12-28T17:38+04:00",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMXdHRV95RmRWTkM3VEg1SklybEdOeG1iazg0THhkejhveE9TMDZOcnpoVFUyemp6ZE91WUVhekhLUnAtTkFYYTBac3ZDdVhJUWZYWlJlSE5FalBGb0dybTNfQUtrUTlRaEh3Q0NYRGkxU3p6ZFBlMlRtTUQ5X0xxUmowdTdxQ2RXSm9yZ3VjbndHSXZYZ2lIdWZXR3JISGxsMjZGdTk3VE5hTXZL?oc=5",
+   "dek": "ENBD is set to acquire the Investment Corporation of Dubai’s (ICD) 18.9% stake in DIB through an all-share deal that will lift its pro forma holding in DIB to about 51.4% and raise ICD’s stake in ENBD…",
+   "figs": [
+    {
+     "value": "6,922",
+     "label": "DFM index"
+    },
+    {
+     "value": "+0.9%",
+     "label": "Latest session"
+    },
+    {
+     "value": "+1.1%",
+     "label": "Past week"
+    }
+   ],
+   "place_title": "DFM Index",
+   "place_sub": "6,922 · +1.1% THIS WEEK",
+   "icon": "d-chart-line-up",
+   "area": null,
+   "photo_topic": "markets",
+   "score": 65.1,
+   "summary": "ENBD is set to acquire the Investment Corporation of Dubai’s (ICD) 18.9% stake in DIB through an all-share deal that will lift its pro forma holding in DIB to about 51.4% and raise ICD’s stake in ENBD…",
+   "own_text": true,
+   "photo": {
+    "file": "img/topics/markets.jpg",
+    "credit": "Photo: M S M via Google Maps"
+   }
+  },
   "dev-4e3ab41d4a": {
    "id": "dev-4e3ab41d4a",
    "kind": "news",
@@ -431,7 +468,7 @@
    "icon": "d-crane",
    "area": null,
    "photo_topic": "construction",
-   "score": 64.7,
+   "score": 64.6,
    "summary": "",
    "youtube": "https://www.youtube.com/shorts/ZCgVDY_Ni3k",
    "developer": "Samana",
@@ -466,7 +503,7 @@
    "icon": "d-buildings",
    "area": null,
    "photo_topic": "construction",
-   "score": 51.0,
+   "score": 50.8,
    "summary": "",
    "youtube": null,
    "developer": "Azizi",
@@ -505,7 +542,7 @@
    "icon": "d-crane",
    "area": null,
    "photo_topic": "construction",
-   "score": 58.3,
+   "score": 58.2,
    "summary": "Dubai’s iconic Burj Khalifa provided a spectacular backdrop for the official launch and live tournament draw of the eighth edition of the Emaar Polo Cup, marking the beginning of another exciting…",
    "youtube": null,
    "developer": "Emaar",
