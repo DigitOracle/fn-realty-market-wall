@@ -33,6 +33,7 @@
   {"id": "g_zawya", "name": "Google News: Zawya real estate and projects", "type": "google",
    "query": "site:zawya.com UAE real estate OR projects when:7d",
    "tag": "ZAWYA", "topic": "property", "fixed": false, "scope": "local", "max_age_hours": 168, "max_keep": 6, "priority": 2},
+  {"id": "g_houses", "name": "Google News: Knight Frank, Savills, CBRE, JLL, ValuStrat", "type": "google", "query": "(\"Knight Frank\" OR Savills OR CBRE OR JLL OR ValuStrat OR \"Property Monitor\") (Dubai OR UAE) when:21d", "tag": null, "topic": "property", "fixed": true, "must": ["houses"], "trusted_only": true, "max_age_hours": 504, "max_keep": 4, "min_keep": 2, "priority": 1},
   {"id": "g_property", "name": "Google News: Dubai property", "type": "google", "query": "Dubai property when:3d",
    "tag": null, "topic": "property", "fixed": true, "must": ["property", "projects"], "gulf": true, "trusted_only": true,
    "max_age_hours": 72, "priority": 3},

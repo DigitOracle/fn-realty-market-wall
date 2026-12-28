@@ -52,6 +52,7 @@ def _rx(ci: str, cs: str = "") -> list[re.Pattern]:
 
 
 KEYWORDS: dict[str, list[re.Pattern]] = {
+    "houses": _rx(r"knight frank|savills|cbre|jll|valustrat|property monitor|cushman (?:&|and) wakefield"),      # research firms buyers read
     "property": _rx(
         r"propert(?:y|ies)|real[- ]estate|realty|off[- ]?plan|rents?|rental?s?|renting|tenants?|tenancy|landlords?|"
         r"mortgages?|home ?buyers?|homeowners?|homes|housing|house prices|home prices|apartments?|flats|villas?|"
