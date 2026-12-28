@@ -41,12 +41,12 @@
   "dev-8d845ae861",
   "rents-al-qusais-2026-12-20",
   "rents-al-qusais-2026-12-20",
-  "news-b00a8f54f5",
-  "news-b00a8f54f5",
   "dev-4e3ab41d4a",
   "dev-4e3ab41d4a",
-  "dev-435c51df1f",
+  "news-b00a8f54f5",
+  "news-b00a8f54f5",
   "dev-3f877bbfe5",
+  "dev-435c51df1f",
   "lead-business-bay-off-plan-2026-12-20",
   "lead-business-bay-off-plan-2026-12-20",
   "lead-business-bay-off-plan-2026-12-20"
@@ -116,7 +116,7 @@
    "icon": "d-buildings",
    "area": null,
    "photo_topic": "skyline",
-   "score": 84.8,
+   "score": 84.4,
    "summary": "",
    "own_text": true,
    "photo": {
@@ -175,7 +175,7 @@
    "icon": "d-sun-horizon",
    "area": null,
    "photo_topic": "skyline",
-   "score": 64.6,
+   "score": 64.5,
    "summary": "Hatta residents can now access local pet care, large-animal treatment and stray animal sheltering following the opening of the Hatta Veterinary Services Complex by Dubai Municipality.",
    "youtube": null,
    "developer": "Khaleej Times",
@@ -240,7 +240,7 @@
      "label": "vs week before"
     },
     {
-     "value": "5.03%",
+     "value": "5.04%",
      "label": "US 10-year yield"
     }
    ],
@@ -249,7 +249,7 @@
    "icon": "d-bank",
    "area": null,
    "photo_topic": "rates",
-   "score": 80.6,
+   "score": 80.2,
    "summary": "Regulator expects the economy to grow 1.3 per cent this year, with oil output and non-oil activity driving a rebound in 2027…",
    "own_text": true,
    "photo": {
@@ -294,9 +294,9 @@
    "kind": "news",
    "topic": "oil",
    "group": "energy",
-   "headline": "Oil prices steady, shaking off US strike on Cuba",
+   "headline": "Oil prices edge lower, shaking off US strike on Cuba",
    "source": "Reuters",
-   "published": "2026-12-28T20:19+04:00",
+   "published": "2026-12-28T21:24+04:00",
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWmFwNFh2THdWeVR2em1ZZjhqbklYa3E0bmpEZDI1TWtVV05YVmdZbDdkai1NdU1aRENSQ19CLVN3cDh2Qy1WVFlJUGhvZDljSmlSWlpac0hjNmNqZEtwcjhhVWRieVRIVERVaGN5WlRka0Q0bHNuWEpYVExfcGh0dTJnVno5MHdHZWYxd3FfZnBLaXJ6Sjc5Y1RGdFhwNlZVaFJENERlV2gyYW1pMTJTRHVaTExDeVBzeUVVVEtR?oc=5",
    "dek": "By Sethuraman N R and Sam Li NEW DELHI/BEIJING, Dec 28 (Reuters) - Brent futures edged lower on Monday, as investors weighed hopes of a diplomatic breakthrough between the US and Iran against renewed…",
    "figs": [],
@@ -364,7 +364,7 @@
    "icon": "d-crane",
    "area": null,
    "photo_topic": "construction",
-   "score": 68.4,
+   "score": 68.3,
    "summary": "Morning walks through green spaces, afternoons outdoors and room to explore with your pets by your side. Island living has a place for every member of the family.",
    "youtube": "https://www.youtube.com/watch?v=6VQzXK_bL0s",
    "developer": "DAMAC",
@@ -406,6 +406,41 @@
    "date": "2026-12-20",
    "photo": null
   },
+  "dev-4e3ab41d4a": {
+   "id": "dev-4e3ab41d4a",
+   "kind": "news",
+   "topic": "launch",
+   "group": "dev:samana",
+   "headline": "SAMANA Barari Views Lobby Handover",
+   "source": "Samana on YouTube",
+   "published": "2026-12-25T20:13+04:00",
+   "url": "https://www.youtube.com/shorts/ZCgVDY_Ni3k",
+   "dek": "Samana Platinum sold AED 54.6M of property across 50 DLD-registered deals in the week to 20 Dec.",
+   "figs": [
+    {
+     "value": "54.6M",
+     "label": "AED sold by Samana Platinu"
+    },
+    {
+     "value": "50",
+     "label": "Samana Platinum sales"
+    }
+   ],
+   "place_title": "Samana",
+   "place_sub": "NEW LAUNCH",
+   "icon": "d-crane",
+   "area": null,
+   "photo_topic": "construction",
+   "score": 64.4,
+   "summary": "",
+   "youtube": "https://www.youtube.com/shorts/ZCgVDY_Ni3k",
+   "developer": "Samana",
+   "own_text": true,
+   "photo": {
+    "file": "img/launches/ZCgVDY_Ni3k.jpg",
+    "credit": "Image: Samana on YouTube"
+   }
+  },
   "news-b00a8f54f5": {
    "id": "news-b00a8f54f5",
    "kind": "news",
@@ -435,82 +470,12 @@
    "icon": "d-chart-line-up",
    "area": null,
    "photo_topic": "markets",
-   "score": 64.6,
+   "score": 64.1,
    "summary": "ENBD is set to acquire the Investment Corporation of Dubai’s (ICD) 18.9% stake in DIB through an all-share deal that will lift its pro forma holding in DIB to about 51.4% and raise ICD’s stake in ENBD…",
    "own_text": true,
    "photo": {
     "file": "img/topics/markets.jpg",
     "credit": "Photo: M S M via Google Maps"
-   }
-  },
-  "dev-4e3ab41d4a": {
-   "id": "dev-4e3ab41d4a",
-   "kind": "news",
-   "topic": "launch",
-   "group": "dev:samana",
-   "headline": "SAMANA Barari Views Lobby Handover",
-   "source": "Samana on YouTube",
-   "published": "2026-12-25T20:13+04:00",
-   "url": "https://www.youtube.com/shorts/ZCgVDY_Ni3k",
-   "dek": "Samana Platinum sold AED 54.6M of property across 50 DLD-registered deals in the week to 20 Dec.",
-   "figs": [
-    {
-     "value": "54.6M",
-     "label": "AED sold by Samana Platinu"
-    },
-    {
-     "value": "50",
-     "label": "Samana Platinum sales"
-    }
-   ],
-   "place_title": "Samana",
-   "place_sub": "NEW LAUNCH",
-   "icon": "d-crane",
-   "area": null,
-   "photo_topic": "construction",
-   "score": 64.5,
-   "summary": "",
-   "youtube": "https://www.youtube.com/shorts/ZCgVDY_Ni3k",
-   "developer": "Samana",
-   "own_text": true,
-   "photo": {
-    "file": "img/launches/ZCgVDY_Ni3k.jpg",
-    "credit": "Image: Samana on YouTube"
-   }
-  },
-  "dev-435c51df1f": {
-   "id": "dev-435c51df1f",
-   "kind": "news",
-   "topic": "developer",
-   "group": "dev:azizi",
-   "headline": "Azizi Developments Commences Latest Experience Center at Azizi Riviera",
-   "source": "intlbm",
-   "published": "2026-12-28T12:37+04:00",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVGFqSFhvWHUzbnBGaFZjaU53OS0xNlZUSmxaRkRucGQ5bE1feWRHb3p2dnBqb0NYd3VaR3BsUFdYd19uQU9qOVRLY3M5aFJHMmZFNHBoc1dKT29uRWRCWDZ5dzNab3hzTVlBZllVdzNreHVVZWdDSUwxeTRyT0lQTGw5QVBhY0RCQjF5Ujc2WGg0N3FucVhsU1kwYlQ1cGczWUJz?oc=5",
-   "dek": "Azizi sold AED 93.0M of property across 82 DLD-registered deals in the week to 20 Dec.",
-   "figs": [
-    {
-     "value": "93.0M",
-     "label": "AED sold by Azizi"
-    },
-    {
-     "value": "82",
-     "label": "Azizi sales"
-    }
-   ],
-   "place_title": "Azizi",
-   "place_sub": "AZIZI",
-   "icon": "d-buildings",
-   "area": null,
-   "photo_topic": "construction",
-   "score": 50.3,
-   "summary": "",
-   "youtube": null,
-   "developer": "Azizi",
-   "own_text": true,
-   "photo": {
-    "file": "img/topics/skyline.jpg",
-    "credit": "Photo: Qsync via Google Maps"
    }
   },
   "dev-3f877bbfe5": {
@@ -542,10 +507,45 @@
    "icon": "d-crane",
    "area": null,
    "photo_topic": "construction",
-   "score": 58.1,
+   "score": 58.0,
    "summary": "Dubai’s iconic Burj Khalifa provided a spectacular backdrop for the official launch and live tournament draw of the eighth edition of the Emaar Polo Cup, marking the beginning of another exciting…",
    "youtube": null,
    "developer": "Emaar",
+   "own_text": true,
+   "photo": {
+    "file": "img/topics/skyline.jpg",
+    "credit": "Photo: Qsync via Google Maps"
+   }
+  },
+  "dev-435c51df1f": {
+   "id": "dev-435c51df1f",
+   "kind": "news",
+   "topic": "developer",
+   "group": "dev:azizi",
+   "headline": "Azizi Developments Commences Latest Experience Center at Azizi Riviera",
+   "source": "intlbm",
+   "published": "2026-12-28T12:37+04:00",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVGFqSFhvWHUzbnBGaFZjaU53OS0xNlZUSmxaRkRucGQ5bE1feWRHb3p2dnBqb0NYd3VaR3BsUFdYd19uQU9qOVRLY3M5aFJHMmZFNHBoc1dKT29uRWRCWDZ5dzNab3hzTVlBZllVdzNreHVVZWdDSUwxeTRyT0lQTGw5QVBhY0RCQjF5Ujc2WGg0N3FucVhsU1kwYlQ1cGczWUJz?oc=5",
+   "dek": "Azizi sold AED 93.0M of property across 82 DLD-registered deals in the week to 20 Dec.",
+   "figs": [
+    {
+     "value": "93.0M",
+     "label": "AED sold by Azizi"
+    },
+    {
+     "value": "82",
+     "label": "Azizi sales"
+    }
+   ],
+   "place_title": "Azizi",
+   "place_sub": "AZIZI",
+   "icon": "d-buildings",
+   "area": null,
+   "photo_topic": "construction",
+   "score": 50.0,
+   "summary": "",
+   "youtube": null,
+   "developer": "Azizi",
    "own_text": true,
    "photo": {
     "file": "img/topics/skyline.jpg",
