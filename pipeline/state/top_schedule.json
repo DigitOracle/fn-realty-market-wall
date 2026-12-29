@@ -13,16 +13,16 @@
   "lead-business-bay-off-plan-2026-12-20",
   "news-ffab4c8df0",
   "mover-al-jaddaf-off-plan-2026-12-20",
-  "mover-al-jaddaf-off-plan-2026-12-20",
-  "life-f7497e6ceb",
   "life-f7497e6ceb",
   "mover-jaddaf-waterfront-off-plan-2026-12-20",
-  "news-cff70e9133",
-  "rents-al-nahda-first-2026-12-20",
   "news-c8859d1b18",
+  "rents-al-nahda-first-2026-12-20",
+  "news-cff70e9133",
   "rents-al-qusais-2026-12-20",
-  "dev-ff3b00905f",
+  "dev-8d845ae861",
   "news-b00a8f54f5",
+  "dev-ff3b00905f",
+  "dev-1fca42c0d1",
   "lead-business-bay-off-plan-2026-12-20",
   "lead-business-bay-off-plan-2026-12-20",
   "lead-business-bay-off-plan-2026-12-20",
@@ -36,17 +36,17 @@
   "lead-business-bay-off-plan-2026-12-20",
   "lead-business-bay-off-plan-2026-12-20",
   "news-ffab4c8df0",
-  "news-ffab4c8df0",
-  "mover-al-jaddaf-off-plan-2026-12-20",
   "mover-al-jaddaf-off-plan-2026-12-20",
   "life-f7497e6ceb",
   "mover-jaddaf-waterfront-off-plan-2026-12-20",
-  "news-cff70e9133",
-  "rents-al-nahda-first-2026-12-20",
   "news-c8859d1b18",
+  "rents-al-nahda-first-2026-12-20",
+  "news-cff70e9133",
   "rents-al-qusais-2026-12-20",
-  "dev-ff3b00905f",
+  "dev-8d845ae861",
   "news-b00a8f54f5",
+  "dev-ff3b00905f",
+  "dev-1fca42c0d1",
   "lead-business-bay-off-plan-2026-12-20",
   "lead-business-bay-off-plan-2026-12-20",
   "lead-business-bay-off-plan-2026-12-20"
@@ -116,7 +116,7 @@
    "icon": "d-buildings",
    "area": null,
    "photo_topic": "skyline",
-   "score": 88.6,
+   "score": 88.5,
    "summary": "Dubai property tokenisation expands as Stake completes its first tokenised transaction involving two City Walk apartments sourced by Driven Properties…",
    "own_text": true,
    "photo": {
@@ -220,41 +220,28 @@
     "credit": "Photo: Messi via Google Maps"
    }
   },
-  "news-cff70e9133": {
-   "id": "news-cff70e9133",
+  "news-c8859d1b18": {
+   "id": "news-c8859d1b18",
    "kind": "news",
-   "topic": "rates",
-   "group": "rates",
-   "headline": "UAE Central Bank cuts 2027 growth forecast to 9.4% but lifts non-oil outlook",
-   "source": "The National",
-   "published": "2026-12-28T20:14+04:00",
-   "url": "https://www.thenationalnews.com/business/economy/2026/12/28/uae-central-bank-cuts-2027-growth-forecast-to-94-but-lifts-non-oil-outlook/",
-   "dek": "Regulator expects the economy to grow 1.3 per cent this year, with oil output and non-oil activity driving a rebound in 2027…",
-   "figs": [
-    {
-     "value": "909",
-     "label": "Mortgages"
-    },
-    {
-     "value": "+4.6%",
-     "label": "vs week before"
-    },
-    {
-     "value": "5.04%",
-     "label": "US 10-year yield"
-    }
-   ],
-   "place_title": "Mortgages",
-   "place_sub": "909 · +4.6% ON THE WEEK",
-   "icon": "d-bank",
+   "topic": "shipping",
+   "group": "energy",
+   "headline": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
+   "source": "CNBC",
+   "published": "2026-12-29T07:59+04:00",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBiRHg3ck1ibkg1UDRRTzc2bmZDc2Q4ZU9XUXRfVkNhSUZXUEgzemZLcnkwVk9fNUhxNFFaYUttU2FBbFFuc19xMm1aam1uR2lseWxkNnRmcmZwcU94RjBDY2tWUjVQN1FyZXfSAW9BVV95cUxOcWpMSTI5cmZKUWVpQ3p5a0h5M0dUZ3ZaVnRPMnBtaERlSE5GRmNyaUZtMWZfWXRFNkRWOW02aEI3dDYxRnNEelk0ckR2N0Y3eEJsQi1aMkJMclNhc0NHaGVHSjZibnJDbnRPeEUwM2s?oc=5",
+   "dek": "Dozens of vessels were attacked in and around Hormuz from Dec. 14. Iran says direct talks hinge on Washington meeting its demands.",
+   "figs": [],
+   "place_title": "Gulf shipping",
+   "place_sub": "SHIPPING NEWS",
+   "icon": "d-drop",
    "area": null,
-   "photo_topic": "rates",
-   "score": 75.3,
-   "summary": "Regulator expects the economy to grow 1.3 per cent this year, with oil output and non-oil activity driving a rebound in 2027…",
+   "photo_topic": "port",
+   "score": 76.1,
+   "summary": "Dozens of vessels were attacked in and around Hormuz from Dec. 14. Iran says direct talks hinge on Washington meeting its demands.",
    "own_text": true,
    "photo": {
-    "file": "img/topics/rates.jpg",
-    "credit": "Photo: Jonny CH via Google Maps"
+    "file": "img/topics/port.jpg",
+    "credit": "Photo: Shabeer Hydrod via Google Maps"
    }
   },
   "rents-al-nahda-first-2026-12-20": {
@@ -289,28 +276,41 @@
    "date": "2026-12-20",
    "photo": null
   },
-  "news-c8859d1b18": {
-   "id": "news-c8859d1b18",
+  "news-cff70e9133": {
+   "id": "news-cff70e9133",
    "kind": "news",
-   "topic": "shipping",
-   "group": "energy",
-   "headline": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
-   "source": "CNBC",
-   "published": "2026-12-29T07:59+04:00",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBiRHg3ck1ibkg1UDRRTzc2bmZDc2Q4ZU9XUXRfVkNhSUZXUEgzemZLcnkwVk9fNUhxNFFaYUttU2FBbFFuc19xMm1aam1uR2lseWxkNnRmcmZwcU94RjBDY2tWUjVQN1FyZXfSAW9BVV95cUxOcWpMSTI5cmZKUWVpQ3p5a0h5M0dUZ3ZaVnRPMnBtaERlSE5GRmNyaUZtMWZfWXRFNkRWOW02aEI3dDYxRnNEelk0ckR2N0Y3eEJsQi1aMkJMclNhc0NHaGVHSjZibnJDbnRPeEUwM2s?oc=5",
-   "dek": "Dozens of vessels were attacked in and around Hormuz from Dec. 14. Iran says direct talks hinge on Washington meeting its demands.",
-   "figs": [],
-   "place_title": "Gulf shipping",
-   "place_sub": "SHIPPING NEWS",
-   "icon": "d-drop",
+   "topic": "rates",
+   "group": "rates",
+   "headline": "UAE Central Bank cuts 2027 growth forecast to 9.4% but lifts non-oil outlook",
+   "source": "The National",
+   "published": "2026-12-28T20:14+04:00",
+   "url": "https://www.thenationalnews.com/business/economy/2026/12/28/uae-central-bank-cuts-2027-growth-forecast-to-94-but-lifts-non-oil-outlook/",
+   "dek": "Regulator expects the economy to grow 1.3 per cent this year, with oil output and non-oil activity driving a rebound in 2027…",
+   "figs": [
+    {
+     "value": "909",
+     "label": "Mortgages"
+    },
+    {
+     "value": "+4.6%",
+     "label": "vs week before"
+    },
+    {
+     "value": "5.04%",
+     "label": "US 10-year yield"
+    }
+   ],
+   "place_title": "Mortgages",
+   "place_sub": "909 · +4.6% ON THE WEEK",
+   "icon": "d-bank",
    "area": null,
-   "photo_topic": "port",
-   "score": 73.2,
-   "summary": "Dozens of vessels were attacked in and around Hormuz from Dec. 14. Iran says direct talks hinge on Washington meeting its demands.",
+   "photo_topic": "rates",
+   "score": 75.2,
+   "summary": "Regulator expects the economy to grow 1.3 per cent this year, with oil output and non-oil activity driving a rebound in 2027…",
    "own_text": true,
    "photo": {
-    "file": "img/topics/port.jpg",
-    "credit": "Photo: Shabeer Hydrod via Google Maps"
+    "file": "img/topics/rates.jpg",
+    "credit": "Photo: Jonny CH via Google Maps"
    }
   },
   "rents-al-qusais-2026-12-20": {
@@ -344,6 +344,78 @@
    "score": 44.0,
    "date": "2026-12-20",
    "photo": null
+  },
+  "dev-8d845ae861": {
+   "id": "dev-8d845ae861",
+   "kind": "news",
+   "topic": "launch",
+   "group": "dev:damac",
+   "headline": "Coming soon: the Tropics at DAMAC Islands",
+   "source": "DAMAC on YouTube",
+   "published": "2026-12-27T16:01+04:00",
+   "url": "https://www.youtube.com/watch?v=6VQzXK_bL0s",
+   "dek": "Morning walks through green spaces, afternoons outdoors and room to explore with your pets by your side. Island living has a place for every member of the family.",
+   "figs": [
+    {
+     "value": "118M",
+     "label": "AED sold by DAMAC"
+    },
+    {
+     "value": "64",
+     "label": "DAMAC sales"
+    }
+   ],
+   "place_title": "DAMAC",
+   "place_sub": "NEW LAUNCH",
+   "icon": "d-crane",
+   "area": null,
+   "photo_topic": "construction",
+   "score": 67.2,
+   "summary": "Morning walks through green spaces, afternoons outdoors and room to explore with your pets by your side. Island living has a place for every member of the family.",
+   "youtube": "https://www.youtube.com/watch?v=6VQzXK_bL0s",
+   "developer": "DAMAC",
+   "own_text": true,
+   "photo": {
+    "file": "img/launches/6VQzXK_bL0s.jpg",
+    "credit": "Image: DAMAC on YouTube"
+   }
+  },
+  "news-b00a8f54f5": {
+   "id": "news-b00a8f54f5",
+   "kind": "news",
+   "topic": "region",
+   "group": "markets",
+   "headline": "Gulf stocks mixed as investors weigh US-Iran breakthrough prospects",
+   "source": "Reuters",
+   "published": "2026-12-28T17:38+04:00",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMXdHRV95RmRWTkM3VEg1SklybEdOeG1iazg0THhkejhveE9TMDZOcnpoVFUyemp6ZE91WUVhekhLUnAtTkFYYTBac3ZDdVhJUWZYWlJlSE5FalBGb0dybTNfQUtrUTlRaEh3Q0NYRGkxU3p6ZFBlMlRtTUQ5X0xxUmowdTdxQ2RXSm9yZ3VjbndHSXZYZ2lIdWZXR3JISGxsMjZGdTk3VE5hTXZL?oc=5",
+   "dek": "ENBD is set to acquire the Investment Corporation of Dubai’s (ICD) 18.9% stake in DIB through an all-share deal that will lift its pro forma holding in DIB to about 51.4% and raise ICD’s stake in ENBD…",
+   "figs": [
+    {
+     "value": "6,922",
+     "label": "DFM index"
+    },
+    {
+     "value": "+0.9%",
+     "label": "Latest session"
+    },
+    {
+     "value": "+1.1%",
+     "label": "Past week"
+    }
+   ],
+   "place_title": "DFM Index",
+   "place_sub": "6,922 · +1.1% THIS WEEK",
+   "icon": "d-chart-line-up",
+   "area": null,
+   "photo_topic": "markets",
+   "score": 59.1,
+   "summary": "ENBD is set to acquire the Investment Corporation of Dubai’s (ICD) 18.9% stake in DIB through an all-share deal that will lift its pro forma holding in DIB to about 51.4% and raise ICD’s stake in ENBD…",
+   "own_text": true,
+   "photo": {
+    "file": "img/topics/markets.jpg",
+    "credit": "Photo: M S M via Google Maps"
+   }
   },
   "dev-ff3b00905f": {
    "id": "dev-ff3b00905f",
@@ -384,41 +456,39 @@
     "credit": "Photo: Qsync via Google Maps"
    }
   },
-  "news-b00a8f54f5": {
-   "id": "news-b00a8f54f5",
+  "dev-1fca42c0d1": {
+   "id": "dev-1fca42c0d1",
    "kind": "news",
-   "topic": "region",
-   "group": "markets",
-   "headline": "Gulf stocks mixed as investors weigh US-Iran breakthrough prospects",
-   "source": "Reuters",
-   "published": "2026-12-28T17:38+04:00",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMXdHRV95RmRWTkM3VEg1SklybEdOeG1iazg0THhkejhveE9TMDZOcnpoVFUyemp6ZE91WUVhekhLUnAtTkFYYTBac3ZDdVhJUWZYWlJlSE5FalBGb0dybTNfQUtrUTlRaEh3Q0NYRGkxU3p6ZFBlMlRtTUQ5X0xxUmowdTdxQ2RXSm9yZ3VjbndHSXZYZ2lIdWZXR3JISGxsMjZGdTk3VE5hTXZL?oc=5",
-   "dek": "ENBD is set to acquire the Investment Corporation of Dubai’s (ICD) 18.9% stake in DIB through an all-share deal that will lift its pro forma holding in DIB to about 51.4% and raise ICD’s stake in ENBD…",
+   "topic": "launch",
+   "group": "dev:samana",
+   "headline": "SAMANA Barari Views Lobby Handover",
+   "source": "Samana on YouTube",
+   "published": "2026-12-25T20:13+04:00",
+   "url": "https://www.youtube.com/watch?v=ZCgVDY_Ni3k",
+   "dek": "Samana Platinum sold AED 54.6M of property across 50 DLD-registered deals in the week to 20 Dec.",
    "figs": [
     {
-     "value": "6,922",
-     "label": "DFM index"
+     "value": "54.6M",
+     "label": "AED sold by Samana Platinu"
     },
     {
-     "value": "+0.9%",
-     "label": "Latest session"
-    },
-    {
-     "value": "+1.1%",
-     "label": "Past week"
+     "value": "50",
+     "label": "Samana Platinum sales"
     }
    ],
-   "place_title": "DFM Index",
-   "place_sub": "6,922 · +1.1% THIS WEEK",
-   "icon": "d-chart-line-up",
+   "place_title": "Samana",
+   "place_sub": "NEW LAUNCH",
+   "icon": "d-crane",
    "area": null,
-   "photo_topic": "markets",
-   "score": 59.2,
-   "summary": "ENBD is set to acquire the Investment Corporation of Dubai’s (ICD) 18.9% stake in DIB through an all-share deal that will lift its pro forma holding in DIB to about 51.4% and raise ICD’s stake in ENBD…",
+   "photo_topic": "construction",
+   "score": 63.3,
+   "summary": "",
+   "youtube": "https://www.youtube.com/watch?v=ZCgVDY_Ni3k",
+   "developer": "Samana",
    "own_text": true,
    "photo": {
-    "file": "img/topics/markets.jpg",
-    "credit": "Photo: M S M via Google Maps"
+    "file": "img/launches/ZCgVDY_Ni3k.jpg",
+    "credit": "Image: Samana on YouTube"
    }
   }
  }

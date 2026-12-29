@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T09:50+04:00",
+ "generated_at": "2026-12-29T10:11+04:00",
  "tier": 4,
  "as_of": "2026-12-26",
  "weekday": "Saturday",
@@ -135,12 +135,20 @@
     "id": "mover-al-jaddaf-off-plan-2026-12-20"
    },
    {
-    "start": "2026-12-29T12:00+04:00",
+    "start": "2026-12-29T11:00+04:00",
     "id": "life-f7497e6ceb"
    },
    {
-    "start": "2026-12-29T14:00+04:00",
+    "start": "2026-12-29T12:00+04:00",
     "id": "mover-jaddaf-waterfront-off-plan-2026-12-20"
+   },
+   {
+    "start": "2026-12-29T13:00+04:00",
+    "id": "news-c8859d1b18"
+   },
+   {
+    "start": "2026-12-29T14:00+04:00",
+    "id": "rents-al-nahda-first-2026-12-20"
    },
    {
     "start": "2026-12-29T15:00+04:00",
@@ -148,15 +156,15 @@
    },
    {
     "start": "2026-12-29T16:00+04:00",
-    "id": "rents-al-nahda-first-2026-12-20"
+    "id": "rents-al-qusais-2026-12-20"
    },
    {
     "start": "2026-12-29T17:00+04:00",
-    "id": "news-c8859d1b18"
+    "id": "dev-8d845ae861"
    },
    {
     "start": "2026-12-29T18:00+04:00",
-    "id": "rents-al-qusais-2026-12-20"
+    "id": "news-b00a8f54f5"
    },
    {
     "start": "2026-12-29T19:00+04:00",
@@ -164,7 +172,7 @@
    },
    {
     "start": "2026-12-29T20:00+04:00",
-    "id": "news-b00a8f54f5"
+    "id": "dev-1fca42c0d1"
    },
    {
     "start": "2026-12-29T21:00+04:00",
@@ -175,16 +183,24 @@
     "id": "news-ffab4c8df0"
    },
    {
-    "start": "2026-12-30T11:00+04:00",
+    "start": "2026-12-30T10:00+04:00",
     "id": "mover-al-jaddaf-off-plan-2026-12-20"
    },
    {
-    "start": "2026-12-30T13:00+04:00",
+    "start": "2026-12-30T11:00+04:00",
     "id": "life-f7497e6ceb"
    },
    {
-    "start": "2026-12-30T14:00+04:00",
+    "start": "2026-12-30T12:00+04:00",
     "id": "mover-jaddaf-waterfront-off-plan-2026-12-20"
+   },
+   {
+    "start": "2026-12-30T13:00+04:00",
+    "id": "news-c8859d1b18"
+   },
+   {
+    "start": "2026-12-30T14:00+04:00",
+    "id": "rents-al-nahda-first-2026-12-20"
    },
    {
     "start": "2026-12-30T15:00+04:00",
@@ -192,15 +208,15 @@
    },
    {
     "start": "2026-12-30T16:00+04:00",
-    "id": "rents-al-nahda-first-2026-12-20"
+    "id": "rents-al-qusais-2026-12-20"
    },
    {
     "start": "2026-12-30T17:00+04:00",
-    "id": "news-c8859d1b18"
+    "id": "dev-8d845ae861"
    },
    {
     "start": "2026-12-30T18:00+04:00",
-    "id": "rents-al-qusais-2026-12-20"
+    "id": "news-b00a8f54f5"
    },
    {
     "start": "2026-12-30T19:00+04:00",
@@ -208,7 +224,7 @@
    },
    {
     "start": "2026-12-30T20:00+04:00",
-    "id": "news-b00a8f54f5"
+    "id": "dev-1fca42c0d1"
    },
    {
     "start": "2026-12-30T21:00+04:00",
@@ -280,7 +296,7 @@
     "icon": "d-buildings",
     "area": null,
     "photo_topic": "skyline",
-    "score": 88.6,
+    "score": 88.5,
     "summary": "Dubai property tokenisation expands as Stake completes its first tokenised transaction involving two City Walk apartments sourced by Driven Properties…",
     "own_text": true,
     "photo": {
@@ -384,41 +400,28 @@
      "credit": "Photo: Messi via Google Maps"
     }
    },
-   "news-cff70e9133": {
-    "id": "news-cff70e9133",
+   "news-c8859d1b18": {
+    "id": "news-c8859d1b18",
     "kind": "news",
-    "topic": "rates",
-    "group": "rates",
-    "headline": "UAE Central Bank cuts 2027 growth forecast to 9.4% but lifts non-oil outlook",
-    "source": "The National",
-    "published": "2026-12-28T20:14+04:00",
-    "url": "https://www.thenationalnews.com/business/economy/2026/12/28/uae-central-bank-cuts-2027-growth-forecast-to-94-but-lifts-non-oil-outlook/",
-    "dek": "Regulator expects the economy to grow 1.3 per cent this year, with oil output and non-oil activity driving a rebound in 2027…",
-    "figs": [
-     {
-      "value": "909",
-      "label": "Mortgages"
-     },
-     {
-      "value": "+4.6%",
-      "label": "vs week before"
-     },
-     {
-      "value": "5.04%",
-      "label": "US 10-year yield"
-     }
-    ],
-    "place_title": "Mortgages",
-    "place_sub": "909 · +4.6% ON THE WEEK",
-    "icon": "d-bank",
+    "topic": "shipping",
+    "group": "energy",
+    "headline": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
+    "source": "CNBC",
+    "published": "2026-12-29T07:59+04:00",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBiRHg3ck1ibkg1UDRRTzc2bmZDc2Q4ZU9XUXRfVkNhSUZXUEgzemZLcnkwVk9fNUhxNFFaYUttU2FBbFFuc19xMm1aam1uR2lseWxkNnRmcmZwcU94RjBDY2tWUjVQN1FyZXfSAW9BVV95cUxOcWpMSTI5cmZKUWVpQ3p5a0h5M0dUZ3ZaVnRPMnBtaERlSE5GRmNyaUZtMWZfWXRFNkRWOW02aEI3dDYxRnNEelk0ckR2N0Y3eEJsQi1aMkJMclNhc0NHaGVHSjZibnJDbnRPeEUwM2s?oc=5",
+    "dek": "Dozens of vessels were attacked in and around Hormuz from Dec. 14. Iran says direct talks hinge on Washington meeting its demands.",
+    "figs": [],
+    "place_title": "Gulf shipping",
+    "place_sub": "SHIPPING NEWS",
+    "icon": "d-drop",
     "area": null,
-    "photo_topic": "rates",
-    "score": 75.3,
-    "summary": "Regulator expects the economy to grow 1.3 per cent this year, with oil output and non-oil activity driving a rebound in 2027…",
+    "photo_topic": "port",
+    "score": 76.1,
+    "summary": "Dozens of vessels were attacked in and around Hormuz from Dec. 14. Iran says direct talks hinge on Washington meeting its demands.",
     "own_text": true,
     "photo": {
-     "file": "img/topics/rates.jpg",
-     "credit": "Photo: Jonny CH via Google Maps"
+     "file": "img/topics/port.jpg",
+     "credit": "Photo: Shabeer Hydrod via Google Maps"
     }
    },
    "rents-al-nahda-first-2026-12-20": {
@@ -453,28 +456,41 @@
     "date": "2026-12-20",
     "photo": null
    },
-   "news-c8859d1b18": {
-    "id": "news-c8859d1b18",
+   "news-cff70e9133": {
+    "id": "news-cff70e9133",
     "kind": "news",
-    "topic": "shipping",
-    "group": "energy",
-    "headline": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
-    "source": "CNBC",
-    "published": "2026-12-29T07:59+04:00",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBiRHg3ck1ibkg1UDRRTzc2bmZDc2Q4ZU9XUXRfVkNhSUZXUEgzemZLcnkwVk9fNUhxNFFaYUttU2FBbFFuc19xMm1aam1uR2lseWxkNnRmcmZwcU94RjBDY2tWUjVQN1FyZXfSAW9BVV95cUxOcWpMSTI5cmZKUWVpQ3p5a0h5M0dUZ3ZaVnRPMnBtaERlSE5GRmNyaUZtMWZfWXRFNkRWOW02aEI3dDYxRnNEelk0ckR2N0Y3eEJsQi1aMkJMclNhc0NHaGVHSjZibnJDbnRPeEUwM2s?oc=5",
-    "dek": "Dozens of vessels were attacked in and around Hormuz from Dec. 14. Iran says direct talks hinge on Washington meeting its demands.",
-    "figs": [],
-    "place_title": "Gulf shipping",
-    "place_sub": "SHIPPING NEWS",
-    "icon": "d-drop",
+    "topic": "rates",
+    "group": "rates",
+    "headline": "UAE Central Bank cuts 2027 growth forecast to 9.4% but lifts non-oil outlook",
+    "source": "The National",
+    "published": "2026-12-28T20:14+04:00",
+    "url": "https://www.thenationalnews.com/business/economy/2026/12/28/uae-central-bank-cuts-2027-growth-forecast-to-94-but-lifts-non-oil-outlook/",
+    "dek": "Regulator expects the economy to grow 1.3 per cent this year, with oil output and non-oil activity driving a rebound in 2027…",
+    "figs": [
+     {
+      "value": "909",
+      "label": "Mortgages"
+     },
+     {
+      "value": "+4.6%",
+      "label": "vs week before"
+     },
+     {
+      "value": "5.04%",
+      "label": "US 10-year yield"
+     }
+    ],
+    "place_title": "Mortgages",
+    "place_sub": "909 · +4.6% ON THE WEEK",
+    "icon": "d-bank",
     "area": null,
-    "photo_topic": "port",
-    "score": 73.2,
-    "summary": "Dozens of vessels were attacked in and around Hormuz from Dec. 14. Iran says direct talks hinge on Washington meeting its demands.",
+    "photo_topic": "rates",
+    "score": 75.2,
+    "summary": "Regulator expects the economy to grow 1.3 per cent this year, with oil output and non-oil activity driving a rebound in 2027…",
     "own_text": true,
     "photo": {
-     "file": "img/topics/port.jpg",
-     "credit": "Photo: Shabeer Hydrod via Google Maps"
+     "file": "img/topics/rates.jpg",
+     "credit": "Photo: Jonny CH via Google Maps"
     }
    },
    "rents-al-qusais-2026-12-20": {
@@ -508,6 +524,78 @@
     "score": 44.0,
     "date": "2026-12-20",
     "photo": null
+   },
+   "dev-8d845ae861": {
+    "id": "dev-8d845ae861",
+    "kind": "news",
+    "topic": "launch",
+    "group": "dev:damac",
+    "headline": "Coming soon: the Tropics at DAMAC Islands",
+    "source": "DAMAC on YouTube",
+    "published": "2026-12-27T16:01+04:00",
+    "url": "https://www.youtube.com/watch?v=6VQzXK_bL0s",
+    "dek": "Morning walks through green spaces, afternoons outdoors and room to explore with your pets by your side. Island living has a place for every member of the family.",
+    "figs": [
+     {
+      "value": "118M",
+      "label": "AED sold by DAMAC"
+     },
+     {
+      "value": "64",
+      "label": "DAMAC sales"
+     }
+    ],
+    "place_title": "DAMAC",
+    "place_sub": "NEW LAUNCH",
+    "icon": "d-crane",
+    "area": null,
+    "photo_topic": "construction",
+    "score": 67.2,
+    "summary": "Morning walks through green spaces, afternoons outdoors and room to explore with your pets by your side. Island living has a place for every member of the family.",
+    "youtube": "https://www.youtube.com/watch?v=6VQzXK_bL0s",
+    "developer": "DAMAC",
+    "own_text": true,
+    "photo": {
+     "file": "img/launches/6VQzXK_bL0s.jpg",
+     "credit": "Image: DAMAC on YouTube"
+    }
+   },
+   "news-b00a8f54f5": {
+    "id": "news-b00a8f54f5",
+    "kind": "news",
+    "topic": "region",
+    "group": "markets",
+    "headline": "Gulf stocks mixed as investors weigh US-Iran breakthrough prospects",
+    "source": "Reuters",
+    "published": "2026-12-28T17:38+04:00",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMXdHRV95RmRWTkM3VEg1SklybEdOeG1iazg0THhkejhveE9TMDZOcnpoVFUyemp6ZE91WUVhekhLUnAtTkFYYTBac3ZDdVhJUWZYWlJlSE5FalBGb0dybTNfQUtrUTlRaEh3Q0NYRGkxU3p6ZFBlMlRtTUQ5X0xxUmowdTdxQ2RXSm9yZ3VjbndHSXZYZ2lIdWZXR3JISGxsMjZGdTk3VE5hTXZL?oc=5",
+    "dek": "ENBD is set to acquire the Investment Corporation of Dubai’s (ICD) 18.9% stake in DIB through an all-share deal that will lift its pro forma holding in DIB to about 51.4% and raise ICD’s stake in ENBD…",
+    "figs": [
+     {
+      "value": "6,922",
+      "label": "DFM index"
+     },
+     {
+      "value": "+0.9%",
+      "label": "Latest session"
+     },
+     {
+      "value": "+1.1%",
+      "label": "Past week"
+     }
+    ],
+    "place_title": "DFM Index",
+    "place_sub": "6,922 · +1.1% THIS WEEK",
+    "icon": "d-chart-line-up",
+    "area": null,
+    "photo_topic": "markets",
+    "score": 59.1,
+    "summary": "ENBD is set to acquire the Investment Corporation of Dubai’s (ICD) 18.9% stake in DIB through an all-share deal that will lift its pro forma holding in DIB to about 51.4% and raise ICD’s stake in ENBD…",
+    "own_text": true,
+    "photo": {
+     "file": "img/topics/markets.jpg",
+     "credit": "Photo: M S M via Google Maps"
+    }
    },
    "dev-ff3b00905f": {
     "id": "dev-ff3b00905f",
@@ -548,46 +636,44 @@
      "credit": "Photo: Qsync via Google Maps"
     }
    },
-   "news-b00a8f54f5": {
-    "id": "news-b00a8f54f5",
+   "dev-1fca42c0d1": {
+    "id": "dev-1fca42c0d1",
     "kind": "news",
-    "topic": "region",
-    "group": "markets",
-    "headline": "Gulf stocks mixed as investors weigh US-Iran breakthrough prospects",
-    "source": "Reuters",
-    "published": "2026-12-28T17:38+04:00",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMXdHRV95RmRWTkM3VEg1SklybEdOeG1iazg0THhkejhveE9TMDZOcnpoVFUyemp6ZE91WUVhekhLUnAtTkFYYTBac3ZDdVhJUWZYWlJlSE5FalBGb0dybTNfQUtrUTlRaEh3Q0NYRGkxU3p6ZFBlMlRtTUQ5X0xxUmowdTdxQ2RXSm9yZ3VjbndHSXZYZ2lIdWZXR3JISGxsMjZGdTk3VE5hTXZL?oc=5",
-    "dek": "ENBD is set to acquire the Investment Corporation of Dubai’s (ICD) 18.9% stake in DIB through an all-share deal that will lift its pro forma holding in DIB to about 51.4% and raise ICD’s stake in ENBD…",
+    "topic": "launch",
+    "group": "dev:samana",
+    "headline": "SAMANA Barari Views Lobby Handover",
+    "source": "Samana on YouTube",
+    "published": "2026-12-25T20:13+04:00",
+    "url": "https://www.youtube.com/watch?v=ZCgVDY_Ni3k",
+    "dek": "Samana Platinum sold AED 54.6M of property across 50 DLD-registered deals in the week to 20 Dec.",
     "figs": [
      {
-      "value": "6,922",
-      "label": "DFM index"
+      "value": "54.6M",
+      "label": "AED sold by Samana Platinu"
      },
      {
-      "value": "+0.9%",
-      "label": "Latest session"
-     },
-     {
-      "value": "+1.1%",
-      "label": "Past week"
+      "value": "50",
+      "label": "Samana Platinum sales"
      }
     ],
-    "place_title": "DFM Index",
-    "place_sub": "6,922 · +1.1% THIS WEEK",
-    "icon": "d-chart-line-up",
+    "place_title": "Samana",
+    "place_sub": "NEW LAUNCH",
+    "icon": "d-crane",
     "area": null,
-    "photo_topic": "markets",
-    "score": 59.2,
-    "summary": "ENBD is set to acquire the Investment Corporation of Dubai’s (ICD) 18.9% stake in DIB through an all-share deal that will lift its pro forma holding in DIB to about 51.4% and raise ICD’s stake in ENBD…",
+    "photo_topic": "construction",
+    "score": 63.3,
+    "summary": "",
+    "youtube": "https://www.youtube.com/watch?v=ZCgVDY_Ni3k",
+    "developer": "Samana",
     "own_text": true,
     "photo": {
-     "file": "img/topics/markets.jpg",
-     "credit": "Photo: M S M via Google Maps"
+     "file": "img/launches/ZCgVDY_Ni3k.jpg",
+     "credit": "Image: Samana on YouTube"
     }
    }
   },
-  "pool": 11,
-  "today": 12
+  "pool": 13,
+  "today": 14
  },
  "reach": [
   {
@@ -1222,14 +1308,14 @@
  },
  "latest": [
   {
-   "tag": "GULF BUSINESS",
-   "text": "Own a family business in Dubai? Here's what Sheikh Mohammed's new decree means",
-   "kind": "economy",
-   "date": "2026-12-29T09:36+04:00",
+   "tag": "BLOOMBERG",
+   "text": "Iran War, a $3 Trillion Saudi-UAE Rift and a Trump Bet at Risk",
+   "kind": "region",
+   "date": "2026-12-29T10:07+04:00",
    "via": null,
    "theme": null,
    "dev": null,
-   "url": "https://gulfbusiness.com/en/2026/dubai/own-a-family-business-in-dubai-heres-what-sheikh-mohammeds-new-decree-means/"
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdUJWWHFkZGhqeGJUODUyZnMzdHdjTVF0OS1qSnVjTjdudENiRUo2SXgyeEtlNE5YR3ZSZnk2bnp2SGlENGhxXzRkN1VRbGo5Smp3XzRqaElBYXFzdEs2RXdReE5MWUZ3LUpXTFg3RW02eUVXNERQdUZacExpRnQ0NEVONjZsR0daNGhSeXVldDdZRGhrREpxbHhCMkxYUnJFd2tidHJyU3hlYkdna0ZRcFZNS1E?oc=5"
   },
   {
    "tag": "ARABIAN BUSINESS",
@@ -1242,14 +1328,14 @@
    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQdTZ6TnFJQ0FzSlRpcGlkTWJmMDM5R01vdFZITDE3VGF5cFVuNTBYdjlTcDFkQllSLXhKdW14VlNNNVByQlNZSnpHUzFIVVZyN2VfMkFPRGpHcDZlRkQ3UmU0UjFPUEotaHJmdFVNVUdCamplemt2a09PNWNNWHRBc05UZHpaRHJEN3E4THdOVU8zRV9JRlR4WEp6dHlKWURYUEl6MU1pc19ZbVBsMHQ1REVUQXBRXzBZRktvdjlqVjYtaXdHZ3dVZTd1aWh6b2c?oc=5"
   },
   {
-   "tag": "GULF NEWS",
-   "text": "New Dubai-India flights from Dh434: IndiGo adds Kannur, Lucknow and Ahmedabad services",
-   "kind": "travel",
-   "date": "2026-12-29T09:35+04:00",
+   "tag": "AL JAZEERA",
+   "text": "Iran war live: Araghchi calls US a threat to global peace; Hormuz ships hit",
+   "kind": "shipping",
+   "date": "2026-12-29T09:45+04:00",
    "via": null,
    "theme": null,
    "dev": null,
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPUEVrWjgwTTJlTmVCV1RwZ1Nyc2t0emU5bDRsdWtKLWtFWVM3OUdXaEtrYXJ2a2pSa1J1YW96SmVxLTVrSEhNT2lpUXREeERsb1Bxb0JiZmNUaVc5X1pqT0NUR0d0bEhpU0pIdU1wTVhTazZJNEhNRm5yekZZb1ZRV1Q3R05yYlltZXlxaC1XN1pNTUNFckV1TkxHMC1DOWo0Ni1fRU9ETWpLclZpZUt1SlB5c3RtTlNPd2p0NFRyZGkzSldid3BYZG9seUFYekpt0gHjAUFVX3lxTE9DbkNBeFNiTUpxZ2t0YVlaM2lSTUlJSmdOTlBQZHB0aDZCS0Q3UXAxMnZlTWF2aW52QVFtTi1Lc3lpUUI4RUI5OTFvb0tLN1daMUVXa000cVhqemtMc3A4Y2s5R0o2azlVQ1BVdXZESXNVWkpiMThaRWlzbm9reU12ZmQ4b2NtVjJxZktqMkRvSmk3enFIcVIyTTVhcUM2eURPd1Npc2swNUdPSkdCbmVFMy1DRU5Ba1d4VU9kT1UtRThVUUdwNXgtMDVnWDFFRHVoQjBoUW9sUWxEbTJObWMwM09N?oc=5"
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/29/iran-war-live-araghchi-calls-us-a-threat-to-peace-ships-hit-in-hormuz?traffic_source=rss"
   },
   {
    "tag": "AZIZI",
@@ -1290,14 +1376,14 @@
    }
   },
   {
-   "tag": "CNBC",
-   "text": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
-   "kind": "shipping",
-   "date": "2026-12-29T07:59+04:00",
+   "tag": "GULF BUSINESS",
+   "text": "Own a family business in Dubai? Here's what Sheikh Mohammed's new decree means",
+   "kind": "economy",
+   "date": "2026-12-29T09:36+04:00",
    "via": null,
    "theme": null,
    "dev": null,
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBiRHg3ck1ibkg1UDRRTzc2bmZDc2Q4ZU9XUXRfVkNhSUZXUEgzemZLcnkwVk9fNUhxNFFaYUttU2FBbFFuc19xMm1aam1uR2lseWxkNnRmcmZwcU94RjBDY2tWUjVQN1FyZXfSAW9BVV95cUxOcWpMSTI5cmZKUWVpQ3p5a0h5M0dUZ3ZaVnRPMnBtaERlSE5GRmNyaUZtMWZfWXRFNkRWOW02aEI3dDYxRnNEelk0ckR2N0Y3eEJsQi1aMkJMclNhc0NHaGVHSjZibnJDbnRPeEUwM2s?oc=5"
+   "url": "https://gulfbusiness.com/en/2026/dubai/own-a-family-business-in-dubai-heres-what-sheikh-mohammeds-new-decree-means/"
   },
   {
    "tag": "WBOC TV",
@@ -1310,27 +1396,27 @@
    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPa2pEcVpmLXVTc0R3TDAyUjJLT05DTnE1aHdsV3g2U0ZIVFpNYW5Oa2ZtNE51UG4wSHdKNTNHYXBlZmRNcHdDM1hEQXM0VDRUM1FmcXpFWVRYbGtKU2R2dHpIbUM3QlRMSWNIWll0YjVvWGZBWUR4cmMyLXVzQVNMM2U3RUU5OFU0R1dlVGFWNExnQ1NVMHJjNXdrZWptSS1LRTliY3dnQ3hEcGQwNDlhQmFINlZLT3dEV2lVLWN0ZE93UG5KM0FRYU1oNC0wNXdlOHJFS0EtYU4yLUJwQ2N4SEN3WlNnR0FucEtUd2NyNkVCdw?oc=5"
   },
   {
-   "tag": "BLOOMBERG",
-   "text": "Iran War, a $3 Trillion Saudi-UAE Rift and a Trump Bet at Risk",
-   "kind": "region",
-   "date": "2026-12-29T06:38+04:00",
+   "tag": "GULF NEWS",
+   "text": "New Dubai-India flights from Dh434: IndiGo adds Kannur, Lucknow and Ahmedabad services",
+   "kind": "travel",
+   "date": "2026-12-29T09:35+04:00",
    "via": null,
    "theme": null,
    "dev": null,
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdUJWWHFkZGhqeGJUODUyZnMzdHdjTVF0OS1qSnVjTjdudENiRUo2SXgyeEtlNE5YR3ZSZnk2bnp2SGlENGhxXzRkN1VRbGo5Smp3XzRqaElBYXFzdEs2RXdReE5MWUZ3LUpXTFg3RW02eUVXNERQdUZacExpRnQ0NEVONjZsR0daNGhSeXVldDdZRGhrREpxbHhCMkxYUnJFd2tidHJyU3hlYkdna0ZRcFZNS1E?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPUEVrWjgwTTJlTmVCV1RwZ1Nyc2t0emU5bDRsdWtKLWtFWVM3OUdXaEtrYXJ2a2pSa1J1YW96SmVxLTVrSEhNT2lpUXREeERsb1Bxb0JiZmNUaVc5X1pqT0NUR0d0bEhpU0pIdU1wTVhTazZJNEhNRm5yekZZb1ZRV1Q3R05yYlltZXlxaC1XN1pNTUNFckV1TkxHMC1DOWo0Ni1fRU9ETWpLclZpZUt1SlB5c3RtTlNPd2p0NFRyZGkzSldid3BYZG9seUFYekpt0gHjAUFVX3lxTE9DbkNBeFNiTUpxZ2t0YVlaM2lSTUlJSmdOTlBQZHB0aDZCS0Q3UXAxMnZlTWF2aW52QVFtTi1Lc3lpUUI4RUI5OTFvb0tLN1daMUVXa000cVhqemtMc3A4Y2s5R0o2azlVQ1BVdXZESXNVWkpiMThaRWlzbm9reU12ZmQ4b2NtVjJxZktqMkRvSmk3enFIcVIyTTVhcUM2eURPd1Npc2swNUdPSkdCbmVFMy1DRU5Ba1d4VU9kT1UtRThVUUdwNXgtMDVnWDFFRHVoQjBoUW9sUWxEbTJObWMwM09N?oc=5"
   },
   {
-   "tag": "EMAAR",
-   "text": "Emaar Polo Cup Launches Prestigious 8Th Edition With Spectacular Burj Khalifa Showcase And Live Tournament Draw",
+   "tag": "DAMAC",
+   "text": "Coming soon: the Tropics at DAMAC Islands",
    "kind": "launch",
-   "date": "2026-12-26T10:30+04:00",
-   "via": "google_news:Mena FN",
+   "date": "2026-12-27T16:01+04:00",
+   "via": "youtube",
    "theme": null,
-   "dev": "Emaar",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOLVZXVy1lRC16UHVPbXhqeHg0VzJ0MmNHUGdxNlBRSm5jWDBUUlZwZndfTmZnaEJYWjh2VlJUdEdnc2RiZFFZaU43bnF2WjdxZHp6Mms0QnROTFczeHVTeWROYXJYWFFjT2F3WDRvX2VqbDJVVDQ1S2tVdnVPSHk3SE1tZXRqQ3B2bTNyWVh4ZnZWRnpnRlVpR1ExX2VLTlo2VmtoeFhBcG9QV2ZDU09UQ3ljbWJ5SDNGQXkzWVFDN1RIRnVubklQYlNOQ2JsQVFmUjUyYnFvV3o?oc=5",
+   "dev": "DAMAC",
+   "url": "https://www.youtube.com/watch?v=6VQzXK_bL0s",
    "logo": {
-    "file": "img/logos/emaar.png",
-    "ar": 1.0
+    "file": "img/logos/damac.png",
+    "ar": 4.27
    }
   },
   {
@@ -1341,7 +1427,7 @@
    "via": "youtube",
    "theme": "events",
    "dev": null,
-   "url": "https://www.youtube.com/shorts/A_TuFMZSm98"
+   "url": "https://www.youtube.com/watch?v=A_TuFMZSm98"
   },
   {
    "tag": "NEW PROJECT",
@@ -1388,28 +1474,28 @@
    "url": "https://www.cbnme.com/news/damac-awards-aed-15-8-billion-in-contracts-ahead-of-2027/"
   },
   {
-   "tag": "AZIZI",
-   "text": "Azizi Developments chairman denies report of $900 million loan",
-   "kind": "developer",
-   "date": "2026-12-25T04:13+04:00",
-   "via": "google_news:Emirates 24|7",
+   "tag": "EMAAR",
+   "text": "Emaar Polo Cup Launches Prestigious 8Th Edition With Spectacular Burj Khalifa Showcase And Live Tournament Draw",
+   "kind": "launch",
+   "date": "2026-12-26T10:30+04:00",
+   "via": "google_news:Mena FN",
    "theme": null,
-   "dev": "Azizi",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTFI3MDd2TTVlaF96bW5aaDlIdDhoU3BfNDVHLWFqQnZOVG82aUJFWTN2STFKcHlxa2M2dl9GampPWnkzcFAxdzZnUko5R2laMWpRcU1va1VvOHdFZkNWdXdNNFFUUmdaUDdhNm9VOFhDbjg1T090aDNNY3I3N0RFdTJ1cERYWG5EdUZFbHpSODNXc1hGMHd6X0FuTXMyaXZzZzZVc2lR0gHAAUFVX3lxTE8xQTZGNnhNU25wUHI4ckMtaVVoUGhNRTk3ZURfVVpVd0ZKOTBHa015TThBUkFyVE4zbWJlZjhqbURzZGZnZmZ0SGdBSUgyM2RaSWVtUzE5Mk11MTJ4cXNkcm9CYXp1YU9fVmowZnNzNzU1a1JlSkcyVE9iNFJCLTVfbWZxRU9GQ0VqVi14Q01wUy1VVzlmdmkwZjRsd3hxd3NvdzBUTDMtTjhCVktJNGJicGpRRGdTTjdoWkoxY1lkVQ?oc=5",
+   "dev": "Emaar",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOLVZXVy1lRC16UHVPbXhqeHg0VzJ0MmNHUGdxNlBRSm5jWDBUUlZwZndfTmZnaEJYWjh2VlJUdEdnc2RiZFFZaU43bnF2WjdxZHp6Mms0QnROTFczeHVTeWROYXJYWFFjT2F3WDRvX2VqbDJVVDQ1S2tVdnVPSHk3SE1tZXRqQ3B2bTNyWVh4ZnZWRnpnRlVpR1ExX2VLTlo2VmtoeFhBcG9QV2ZDU09UQ3ljbWJ5SDNGQXkzWVFDN1RIRnVubklQYlNOQ2JsQVFmUjUyYnFvV3o?oc=5",
    "logo": {
-    "file": "img/logos/azizi.png",
-    "ar": 1.67
+    "file": "img/logos/emaar.png",
+    "ar": 1.0
    }
   },
   {
-   "tag": "LOVIN DUBAI",
-   "text": "The desert pop-up is definitely looking like Sheikh's favourite for winter",
+   "tag": "EXPLORE AE",
+   "text": "Christmas markets in Dubai & Abu Dhabi still open this week",
    "kind": "life",
-   "date": "2026-12-28T16:57+04:00",
+   "date": "2026-12-21T18:00+04:00",
    "via": "youtube",
-   "theme": "outdoors",
+   "theme": "events",
    "dev": null,
-   "url": "https://www.youtube.com/shorts/8hdxL4vUv-U"
+   "url": "https://www.youtube.com/watch?v=mpRGSjfPwoM"
   },
   {
    "tag": "NEW PROJECT",
@@ -1456,28 +1542,28 @@
    "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOYWVSNzBvTDRUbkhqM3ZrY29UUFA4NDJkcHN4clRTTEcxaUpKSmxCcG92Q3lHQ2pUSmlWZXVGMkZBYUt3NGlldkx6WVozRmZjcUltV25vZ3lUOV9BVlF6M3o4ajgzcWQwdExkYXROY2lqcWFSX1FTemtUdUl4QUdOcWFEcjhnbllyV0dBT1EyUF9MLXpxNVZSZ3ZUSU4wZ1U5czEwUmRMcDEwOHVGaHBYWno5YzV3VWdRY2NfYnFGVFR5S2hpRV9pQmx5eGtqcmNBdHFfZGw3aklxOFBmQVU2T2JIalowMEV0NmFpQzNTR1pidkxtSjBCMllKUWZ1b00tdkx1cXhR0gGLAkFVX3lxTE5JSXg0bGltNklvTVZITlRXVzNKd042endsOVpCWndvcUc1aUNlNklYR1Z2VThXVzRJZXMtdWNvVzdQZWlJSW42UjJWQVVoMFB3bGxFXzN3aVBteDdSZ013Q2Q5a3dDckRfVG9KMDFULUZhRU0yUXI0OHhuUkJteEFCNkZ1clhIZzk4R1pjNkFuU2FORjNUODlLdTFEOXVReXFGUjc0czV4cEpaVXM0a1dOeG8xYlRYNkltRVoxREpWWWx2dEUtbDc2VmQ5TkQtMGNzZGtBQVM2Z0tNLVVWTGRvVnE1Ty1rbnFOVWlmQzVDdnpaQXltTDJXNDc4WkJ1OTVhOHpXMERlMjRSWQ?oc=5"
   },
   {
-   "tag": "DAMAC",
-   "text": "Damac awards $4.3bn in construction contracts during 2026",
+   "tag": "IMAN",
+   "text": "One Sky Park – Construction Update – December 2026",
    "kind": "developer",
-   "date": "2026-12-25T01:13+04:00",
-   "via": "google_news:TradeArabia",
+   "date": "2026-12-26T08:00+04:00",
+   "via": "youtube",
    "theme": null,
-   "dev": "DAMAC",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRThndUJLYVItWU1ZcmJMU294UmNjVC14UXc3YlVhY1lFNi1QLVJreHV6aW9KbFhIbmZOMmdPQlMtQnpuVm8zNzRtc2NTZEw1YktzRXJ0elRlT2ItcGZPSmdhSGZnVzNDVzRiWE5qNnhPRmVOQXE0WGZKSUpvSTU1MUZ4QjJYcFdKNVFDcXlFbU5idkVxSmN6WThWUHBCeHFq?oc=5",
+   "dev": "Iman Developers",
+   "url": "https://www.youtube.com/watch?v=BAfy0deBSyU",
    "logo": {
-    "file": "img/logos/damac.png",
-    "ar": 4.27
+    "file": "img/logos/iman.png",
+    "ar": 3.05
    }
   },
   {
-   "tag": "GLOBAL VILLAGE",
-   "text": "7 Epic Celebrations at Global Village",
+   "tag": "LOVIN DUBAI",
+   "text": "Football's Biggest Stars Took Over Dubai Last Night For The Globe Soccer Awards",
    "kind": "life",
-   "date": "2026-12-28T11:13+04:00",
+   "date": "2026-12-29T09:34+04:00",
    "via": "youtube",
-   "theme": "events",
+   "theme": "sport",
    "dev": null,
-   "url": "https://www.youtube.com/watch?v=mOEK56y8v6w"
+   "url": "https://www.youtube.com/watch?v=QriWhBZodCI"
   },
   {
    "tag": "NEW PROJECT",
@@ -1524,14 +1610,18 @@
    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQM2RoLU1wSDBFYlhxdkV0VWZXcHpRYlRVeFdMLXNLajVybFhtcWc4MlNGNTd3bmUzQXdkVjJTbVJmdExiMzhaMS1LUXZOZ1ZsRjZXb0E2MzVDUHhESjJ3alFWTEJKSVZLRm40blA2bU9nZTVJaHRzNTBDeU1oamIzUm5DT1NvUGFTMHVveTFIQUZ1VndFclZBMGlEUnN2S1JObUhpOUE3YThCUnVWVC1pLUxiTktMSDl4OC1MU0JlZjNqalpyTldXOXJsZlJoaW8?oc=5"
   },
   {
-   "tag": "WASL",
-   "text": "Emirates, Wasl Group ink agreement to build homes for 6,000 cabin crew in Dubai",
-   "kind": "developer",
-   "date": "2026-12-23T12:18+04:00",
-   "via": "google_news:Gulf Business",
+   "tag": "SAMANA",
+   "text": "SAMANA Barari Views Lobby Handover",
+   "kind": "launch",
+   "date": "2026-12-25T20:13+04:00",
+   "via": "youtube",
    "theme": null,
-   "dev": "Wasl",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPeGFOVzFTTll3aWljcEFScUhGTEZoVWdQbnFYeTJ4Tm84OURmdFFiN0RtYlhPYU1QaGxINWN5b0dxd1V5cHlLRVdwZ1drc0V4TUhRT1pfZFFHSWljR0piSkpqMlVWb2NWNVlfZGotdGNLTFFtUVFqSjkzTEhCaWxNUW4tVHVzbUs1RklGeWlheTJsVEhWWTB2TFpIb3VRUFA0VzhfdzBpNmVCYnFyUTBVYllDdFU3MGJpQjRHbThNM0E?oc=5"
+   "dev": "Samana",
+   "url": "https://www.youtube.com/watch?v=ZCgVDY_Ni3k",
+   "logo": {
+    "file": "img/logos/samana-international.png",
+    "ar": 0.99
+   }
   },
   {
    "tag": "KHALEEJ TIMES",
@@ -1588,17 +1678,17 @@
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcF85NkRrakt3SFE1Z3BMS3R2dGs1OEZQbHpLOFhRMVlNZHVMUjBscmlXRGpBUzRGNlZUaEtEMHBhSlcxdnIxM2hkUmFBYWU5d1Ffa0t5amtwTHQza1ZpR1BLV2tPa2hON1NoZ2VyNEo0dnBZRXZwLTBBMWxEV0RUQnJEZUFJcXp6U2s0eHFyU19zeHl6cmF6eFFINDVmTHM1ZzN5enhja2pJb3cy?oc=5"
   },
   {
-   "tag": "ALDAR",
-   "text": "Aldar Generates AED 5 5 Billion in Sales at Launch of The Grounds in Dubai",
-   "kind": "launch",
-   "date": "2026-12-22T12:00+04:00",
-   "via": "site",
+   "tag": "AZIZI",
+   "text": "Azizi Developments chairman denies report of $900 million loan",
+   "kind": "developer",
+   "date": "2026-12-25T04:13+04:00",
+   "via": "google_news:Emirates 24|7",
    "theme": null,
-   "dev": "Aldar",
-   "url": "https://www.aldar.com/en/news-and-media/aldar-generates-aed-5-5-billion-in-sales-at-launch-of-the-grounds-in-dubai",
+   "dev": "Azizi",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTFI3MDd2TTVlaF96bW5aaDlIdDhoU3BfNDVHLWFqQnZOVG82aUJFWTN2STFKcHlxa2M2dl9GampPWnkzcFAxdzZnUko5R2laMWpRcU1va1VvOHdFZkNWdXdNNFFUUmdaUDdhNm9VOFhDbjg1T090aDNNY3I3N0RFdTJ1cERYWG5EdUZFbHpSODNXc1hGMHd6X0FuTXMyaXZzZzZVc2lR0gHAAUFVX3lxTE8xQTZGNnhNU25wUHI4ckMtaVVoUGhNRTk3ZURfVVpVd0ZKOTBHa015TThBUkFyVE4zbWJlZjhqbURzZGZnZmZ0SGdBSUgyM2RaSWVtUzE5Mk11MTJ4cXNkcm9CYXp1YU9fVmowZnNzNzU1a1JlSkcyVE9iNFJCLTVfbWZxRU9GQ0VqVi14Q01wUy1VVzlmdmkwZjRsd3hxd3NvdzBUTDMtTjhCVktJNGJicGpRRGdTTjdoWkoxY1lkVQ?oc=5",
    "logo": {
-    "file": "img/logos/aurora-spv-1.png",
-    "ar": 1.0
+    "file": "img/logos/azizi.png",
+    "ar": 1.67
    }
   },
   {
@@ -1626,14 +1716,14 @@
    }
   },
   {
-   "tag": "GULF NEWS",
-   "text": "Dubai and Abu Dhabi property outlook 2027: Where are prices and rents headed?",
-   "kind": "property",
-   "date": "2026-12-29T05:55+04:00",
+   "tag": "CNBC",
+   "text": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
+   "kind": "shipping",
+   "date": "2026-12-29T07:59+04:00",
    "via": null,
    "theme": null,
    "dev": null,
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNN3hEOFRTU2ZLOEtpa0dFdzNlT09zQ0hZdzQtYnBQZHF4OFFJX1dEVGo4ZUstRXprckdDV3c0Z0VsMEZONW03aWJBOHlFc1ZSdkZxaEdETnVrb3E5ekFYTEZXVmFWcFl1WXJEWUlpak5QalhOOThWWW1PSDNORDRmZUdsYmZoZ0lzZ3NRd3M2MmZ2RWNkc2k4Wk8zX25oRmZmeDRZeE1udHF6a2pnYkhLVXBEb2ZHcnZONXoxZV9DZHZMWnFU0gHXAUFVX3lxTFAzbUZHWE00M3hpcjN4TzFheGs2ek9PWmwwWmFtMG1zeEZXd05waU1qZWpXTjNrbU9rNWl1UklLMlZ3NmdJOEh4bEx6Sll4UVRyM3JtcjhkNFdtSEoxa2lHcVp0VVBTcGVHNm1YM0hXUjhtSUdtbk55Y25mQmpaSHB3ck0ta2k1YlcxUm1FVDNmazk4Y0JiVDRySVgwdFo5M3hRcVl1ZURGOWxQcVZrNXUyT2hSb2ExU3lRbWNBeW53UUJMd2JjbzdQWVptYnBCc1Y4WmpaSHlV?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBiRHg3ck1ibkg1UDRRTzc2bmZDc2Q4ZU9XUXRfVkNhSUZXUEgzemZLcnkwVk9fNUhxNFFaYUttU2FBbFFuc19xMm1aam1uR2lseWxkNnRmcmZwcU94RjBDY2tWUjVQN1FyZXfSAW9BVV95cUxOcWpMSTI5cmZKUWVpQ3p5a0h5M0dUZ3ZaVnRPMnBtaERlSE5GRmNyaUZtMWZfWXRFNkRWOW02aEI3dDYxRnNEelk0ckR2N0Y3eEJsQi1aMkJMclNhc0NHaGVHSjZibnJDbnRPeEUwM2s?oc=5"
   },
   {
    "tag": "FAST COMPANY ME",
@@ -1646,27 +1736,27 @@
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQ0txdE8tbUR1UDlLWS1NcWpNV1N3dEpod0ZEeXg2bzRuWUR0d3VtX0ctRktWemZpemc0SVlTNExKdFVkX05GY3NrVlM1bmxvVE1mbUV6cWMwamRrOVlEeEh6YjY0UXFRazJmTmRscG1nRTJXYml2bE9TTzRZWUllb3VMS1BVTGNLRXpzZi1jTDZOdU1TSGkzUWx3bU5TMnlRaWRuUTRB?oc=5"
   },
   {
-   "tag": "REUTERS",
-   "text": "Oil edges up as Hormuz attacks stoke supply concern",
-   "kind": "shipping",
-   "date": "2026-12-29T05:44+04:00",
+   "tag": "GULF NEWS",
+   "text": "Dubai and Abu Dhabi property outlook 2027: Where are prices and rents headed?",
+   "kind": "property",
+   "date": "2026-12-29T05:55+04:00",
    "via": null,
    "theme": null,
    "dev": null,
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc2lIcTZLdTJpUDFtQ2JUTlp0LThNbUVjZ094RHE1X2ZmSmJ1LS16ZFNoYkFRZjFIelpYaEpMYmlIVkxsZ2RVLUNuazFSc0FWRDdrYnpTMDBTQ2dSMWFrc3NHY0tSNjNwQ0RLZGdyLXZONkJsV3dHX1NQdU1LSU5Gd2w1SFQyWTdBREs0OVBGX0I0VjJZVFNZYkhyVmljYTZ5ZEE?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNN3hEOFRTU2ZLOEtpa0dFdzNlT09zQ0hZdzQtYnBQZHF4OFFJX1dEVGo4ZUstRXprckdDV3c0Z0VsMEZONW03aWJBOHlFc1ZSdkZxaEdETnVrb3E5ekFYTEZXVmFWcFl1WXJEWUlpak5QalhOOThWWW1PSDNORDRmZUdsYmZoZ0lzZ3NRd3M2MmZ2RWNkc2k4Wk8zX25oRmZmeDRZeE1udHF6a2pnYkhLVXBEb2ZHcnZONXoxZV9DZHZMWnFU0gHXAUFVX3lxTFAzbUZHWE00M3hpcjN4TzFheGs2ek9PWmwwWmFtMG1zeEZXd05waU1qZWpXTjNrbU9rNWl1UklLMlZ3NmdJOEh4bEx6Sll4UVRyM3JtcjhkNFdtSEoxa2lHcVp0VVBTcGVHNm1YM0hXUjhtSUdtbk55Y25mQmpaSHB3ck0ta2k1YlcxUm1FVDNmazk4Y0JiVDRySVgwdFo5M3hRcVl1ZURGOWxQcVZrNXUyT2hSb2ExU3lRbWNBeW53UUJMd2JjbzdQWVptYnBCc1Y4WmpaSHlV?oc=5"
   },
   {
-   "tag": "EMAAR",
-   "text": "Emaar Properties Announces Satisfaction Of Conditions, Settlement Of Offer With Emaar Development",
+   "tag": "DAMAC",
+   "text": "Damac awards $4.3bn in construction contracts during 2026",
    "kind": "developer",
-   "date": "2026-12-17T09:12+04:00",
-   "via": "google_news:TradingView",
+   "date": "2026-12-25T01:13+04:00",
+   "via": "google_news:TradeArabia",
    "theme": null,
-   "dev": "Emaar",
-   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPamRtamR5WlFFRHZiVGpmMnBIMk5TSW94WHc3Yi1ZekNvdE1MbzJlX1RnaVJDWFJuWFpWb0Q0ZTBDYmI3Y1N1MERkTFFXb3g1alVhQmtRRnI2ME5UZGdtYXJveWZlTWdiQjJiLXBwcWpYeXhsUEs2aEJVR1Jzb3E2NDFudkVIN2xmcW85M2RYZTVETGtOVF9wRjgybGIwWHZkcjcydlRZcW5LODVtLXExT0I3SE5rY3dfLWFWX0tBZGM0WFZBNFhUSERac1NPcHF1S3VPajlXOTh5UDVody14T25XalZIMHh1bnpCQldVdWlJMl9qY2o0aG5n?oc=5",
+   "dev": "DAMAC",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRThndUJLYVItWU1ZcmJMU294UmNjVC14UXc3YlVhY1lFNi1QLVJreHV6aW9KbFhIbmZOMmdPQlMtQnpuVm8zNzRtc2NTZEw1YktzRXJ0elRlT2ItcGZPSmdhSGZnVzNDVzRiWE5qNnhPRmVOQXE0WGZKSUpvSTU1MUZ4QjJYcFdKNVFDcXlFbU5idkVxSmN6WThWUHBCeHFq?oc=5",
    "logo": {
-    "file": "img/logos/emaar.png",
-    "ar": 1.0
+    "file": "img/logos/damac.png",
+    "ar": 4.27
    }
   },
   {
@@ -1720,18 +1810,14 @@
    "url": "https://www.thenationalnews.com/business/economy/2026/12/28/uae-central-bank-cuts-2027-growth-forecast-to-94-but-lifts-non-oil-outlook/"
   },
   {
-   "tag": "AZIZI",
-   "text": "Azizi breaks ground on US $1.28bn Mohammed bin Rashid Endowment District",
-   "kind": "launch",
-   "date": "2026-12-16T12:09+04:00",
-   "via": "google_news:Middle East Construction News",
+   "tag": "WASL",
+   "text": "Emirates, Wasl Group ink agreement to build homes for 6,000 cabin crew in Dubai",
+   "kind": "developer",
+   "date": "2026-12-23T12:18+04:00",
+   "via": "google_news:Gulf Business",
    "theme": null,
-   "dev": "Azizi",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQc2VKM0NEeG5EazAyMTdhd3BMZGFaN1JjZVctRm1ZMFVVSzdDdldXZzBCaXBPaXEta2hpbDZaVFZQWExSZk9ZcnF4SVZDU1hVRVdURUdBNDFCVWdSV1RBNmJIX2oxTnFCLVkyNHVFOENrZFY4VFhpTEtaOTdTalA4YzlCQ0tCV3AyeGlybG85aWJ2OUVrbW9nbEdQNG1ZRDlRSzFaSVQzekg?oc=5",
-   "logo": {
-    "file": "img/logos/azizi.png",
-    "ar": 1.67
-   }
+   "dev": "Wasl",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPeGFOVzFTTll3aWljcEFScUhGTEZoVWdQbnFYeTJ4Tm84OURmdFFiN0RtYlhPYU1QaGxINWN5b0dxd1V5cHlLRVdwZ1drc0V4TUhRT1pfZFFHSWljR0piSkpqMlVWb2NWNVlfZGotdGNLTFFtUVFqSjkzTEhCaWxNUW4tVHVzbUs1RklGeWlheTJsVEhWWTB2TFpIb3VRUFA0VzhfdzBpNmVCYnFyUTBVYllDdFU3MGJpQjRHbThNM0E?oc=5"
   },
   {
    "tag": "COMING SOON",
@@ -1764,17 +1850,17 @@
    "url": "https://www.cbnme.com/news/saudi-arabia-signs-30-year-deal-to-develop-abha-international-airport/"
   },
   {
-   "tag": "MAF",
-   "text": "Tilal Al Ghaf Residents Create ‘The Art of Togetherness’, Permanent Community Mosaic",
+   "tag": "BINGHATTI",
+   "text": "Binghatti Titania – Project Update – November 2026",
    "kind": "developer",
-   "date": "2026-12-16T12:00+04:00",
-   "via": "site",
+   "date": "2026-12-23T11:28+04:00",
+   "via": "youtube",
    "theme": null,
-   "dev": "Majid Al Futtaim",
-   "url": "https://www.majidalfuttaim.com/en/media-centre/press-releases/detail/2026/12/tilal-al-ghaf-residents-create--the-art-of-togetherness----permanent-community-mosaic",
+   "dev": "Binghatti",
+   "url": "https://www.youtube.com/watch?v=Vbyo2ZLSQYo",
    "logo": {
-    "file": "img/logos/majid-al-futtaim.png",
-    "ar": 1.2
+    "file": "img/logos/binghatti.png",
+    "ar": 5.43
    }
   },
   {
@@ -1809,13 +1895,13 @@
   },
   {
    "tag": "ALDAR",
-   "text": "Aldar Launches The Grounds Marking Its Largest Dubai Masterplan",
+   "text": "Aldar Generates AED 5 5 Billion in Sales at Launch of The Grounds in Dubai",
    "kind": "launch",
-   "date": "2026-12-14T12:00+04:00",
+   "date": "2026-12-22T12:00+04:00",
    "via": "site",
    "theme": null,
    "dev": "Aldar",
-   "url": "https://www.aldar.com/en/news-and-media/aldar-launches-the-grounds-marking-its-largest-dubai-masterplan",
+   "url": "https://www.aldar.com/en/news-and-media/aldar-generates-aed-5-5-billion-in-sales-at-launch-of-the-grounds-in-dubai",
    "logo": {
     "file": "img/logos/aurora-spv-1.png",
     "ar": 1.0
@@ -1832,14 +1918,38 @@
    "url": null
   },
   {
-   "tag": "REUTERS",
-   "text": "Rupee may deepen slide with year-end dollar bids, oil prices in focus",
+   "tag": "TRADEARABIA",
+   "text": "Oil prices edge higher as Hormuz attacks keep Gulf supply risks in focus",
    "kind": "oil",
-   "date": "2026-12-29T06:40+04:00",
+   "date": "2026-12-29T09:02+04:00",
    "via": null,
    "theme": null,
    "dev": null,
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPckRQaHNFSXU1dFptVXpWTDcxV3VYcGNKOHpGNmVJeDBRRVNBbm5oZ016N1VjdW5FcnNPbkxZZGx5elZ1R3M4R1hGUExTQzNIMXZDTHM0TWVuY3JSM19DcVk0d0RWVzduMXlBUXk5c19wNG1OUTZ4RlUxQjR5OXcxcHZUc2doVGdza0RFZTNhUEx0a29OVkxnRG5PcDNwZThjQ2kxTmE5SV9DRzQzMEZGdU9Xcw?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTE0tQmhsRkZiZzdJMzZrNGs5U1U3TVJ5NVo0S0psLUQ4SlEtYjh5aGRuYTAxdGxRT21xUHlHcDE3Wm0wVVJHXzUzdG5aYjJfOXJTc0JfWGgyRU5aX09LcVVWenlBNlRVN2V0M2FYSnR3NV9jb2FZSWU4S2hwU1lud3VmQmV5SlVZSE1RVEFxNWM1Vmg5X1VuLW8wc0paSHgwUC1UazEzZHM1RS0xTERGaTRB?oc=5"
+  },
+  {
+   "tag": "REUTERS",
+   "text": "Oil edges up as Hormuz attacks stoke supply concern",
+   "kind": "shipping",
+   "date": "2026-12-29T05:44+04:00",
+   "via": null,
+   "theme": null,
+   "dev": null,
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc2lIcTZLdTJpUDFtQ2JUTlp0LThNbUVjZ094RHE1X2ZmSmJ1LS16ZFNoYkFRZjFIelpYaEpMYmlIVkxsZ2RVLUNuazFSc0FWRDdrYnpTMDBTQ2dSMWFrc3NHY0tSNjNwQ0RLZGdyLXZONkJsV3dHX1NQdU1LSU5Gd2w1SFQyWTdBREs0OVBGX0I0VjJZVFNZYkhyVmljYTZ5ZEE?oc=5"
+  },
+  {
+   "tag": "EXPO CITY",
+   "text": "VFS Global Launch Strategic Partnership",
+   "kind": "launch",
+   "date": "2026-12-21T14:56+04:00",
+   "via": "youtube",
+   "theme": null,
+   "dev": "Expo City Dubai",
+   "url": "https://www.youtube.com/watch?v=ZbHeLtMlyWs",
+   "logo": {
+    "file": "img/logos/expo-city-dubai.png",
+    "ar": 2.11
+   }
   },
   {
    "tag": "AL JAZEERA",
@@ -1852,20 +1962,6 @@
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVGhuOThRSnlsQ3ZnX3VVbmdXSl9qZy1CR3Bkd2lteW9mbTdlYW1qN2MtOTN2SWUxUW9DODY0WHh6cTg3TGZRdHlWWmswR2N5TVV1NDlCUnhSSHpkWDNyNzdXSFN2UXZVY2FQMkRnQ1I3a0lXYTFkeXYtV0FBaUpqX0FneXZkQkN0V3E3SUgtZmpCZWlZZWJnX01mWUVvazhvcFpvd1pyNNIBrAFBVV95cUxPN1JqSTRyNl9UZE1EMUxaWEhIck5uakZyZkNCRkptekdfZGxEMXRwZzJZbkxXNGJMOHp0Tkgtc21IV3owclMtU3ZsVlBaSm0tSGdyZUZPeldpb3VwN24xeHNhUzZ2UWU1MTRnMlhHWkdwdjNPWU5Vc1FrRXNoRnM2VlVJQjl2dUhBamZHTnlLNFM2WUoyOTN0dHBBZnlGSWU2MGtBd09KRk9aZEc0?oc=5"
   },
   {
-   "tag": "MAF",
-   "text": "Majid Al Futtaim Marks Major Development Milestone with the Completion of Lagoon Al Ghaf at Tilal Al Ghaf",
-   "kind": "developer",
-   "date": "2026-12-10T12:00+04:00",
-   "via": "site",
-   "theme": null,
-   "dev": "Majid Al Futtaim",
-   "url": "https://www.majidalfuttaim.com/en/media-centre/press-releases/detail/2026/12/majid-al-futtaim-marks-major-development-milestone-with-the-completion-of-lagoon-al-ghaf-at-tilal-al-ghaf",
-   "logo": {
-    "file": "img/logos/majid-al-futtaim.png",
-    "ar": 1.2
-   }
-  },
-  {
    "tag": "ARABIAN BUSINESS",
    "text": "Dubai property tokenisation expands as Stake completes first deal involving two City Walk apartments",
    "kind": "property",
@@ -1874,16 +1970,6 @@
    "theme": null,
    "dev": null,
    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOTUVZQlVrQ1JLYkVFdHpiMDk0TndyNS1OVEJjQ0VwdlgxQXRlSzhkd3BwS2VSWTd0SU9vblhJWlNRMzZRdUFKU0toLWwzM25JR3JqYktHLUd1OElpR05IbWhnRVVtbGM0YmswWEh4TXJiVHJNSXI2czBfNjZmbmdhbEVGTjIta2UwdDNTY1dBRldJV0hhemVKdUFjM3NLYmRUcl9nM25Fa2RRWVdCM1QyV2VzYnFyMW1VWndGYjlERlVEdGU1NTA4Tjg2M3Y4UjZVVWtJQjJYRmJYOVc2?oc=5"
-  },
-  {
-   "tag": "ZAWYA",
-   "text": "Abu Dhabi Crown Prince restructures ADGM board of directors",
-   "kind": "property",
-   "date": "2026-12-28T20:14+04:00",
-   "via": null,
-   "theme": null,
-   "dev": null,
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSFVBOUtOYVlQYTJIVzVNWnE5VTRQaW45c3ZLaFFib3p3M2xCcTFwSnFRNzl1REwtdFd0RXVPQlBxUnhJWXM2S0JVS2psZkRoMElOekc3X0JFejktSGo4cy1aREVnVzkxaVRMbXg0UmtFRjVMTE1PTS01Ym13eFg1TGdSS3lHdGpBdlJqWXpWbExiSjA2WkJYbGpIcXk3blRSQTFVeWRWa2RYR1NNLUw0TExiZkoyQzFzeTFwNldLOA?oc=5"
   }
  ],
  "markets": [
@@ -1945,17 +2031,17 @@
   },
   {
    "label": "GOLD",
-   "value": "$3,619",
-   "change": 0.3,
+   "value": "$3,627",
+   "change": 0.5,
    "unit": "%",
    "kind": "market",
    "tier": 3,
    "symbol": "GC=F",
-   "last": 3619.4,
+   "last": 3626.6,
    "week_ago": 3607.3,
-   "as_of": "2026-12-29T09:40+04:00",
+   "as_of": "2026-12-29T10:01+04:00",
    "repeat": true,
-   "day_change": 0.5
+   "day_change": 0.7
   },
   {
    "label": "OFF-PLAN · AL ROWAIYAH",
@@ -1967,17 +2053,17 @@
   },
   {
    "label": "DUBAI GOLD 24K",
-   "value": "≈ AED 434 A GRAM",
-   "change": 0.3,
+   "value": "≈ AED 435 A GRAM",
+   "change": 0.5,
    "unit": "%",
    "kind": "market",
    "tier": 3,
    "symbol": "GC=F",
-   "last": 434.33,
+   "last": 435.19,
    "week_ago": 432.88,
-   "as_of": "2026-12-29T09:40+04:00",
+   "as_of": "2026-12-29T10:01+04:00",
    "repeat": true,
-   "day_change": 0.5
+   "day_change": 0.7
   },
   {
    "label": "RENTS · JEBEL ALI",
@@ -1989,17 +2075,17 @@
   },
   {
    "label": "SILVER",
-   "value": "$42.56",
-   "change": 3.0,
+   "value": "$42.65",
+   "change": 3.2,
    "unit": "%",
    "kind": "market",
    "tier": 3,
    "symbol": "SI=F",
-   "last": 42.56,
+   "last": 42.645,
    "week_ago": 41.3133,
-   "as_of": "2026-12-29T09:40+04:00",
+   "as_of": "2026-12-29T10:00+04:00",
    "repeat": true,
-   "day_change": 1.6
+   "day_change": 1.8
   },
   {
    "label": "OFF-PLAN · DUBAILAND RESIDENCE COMPLEX",
@@ -2011,17 +2097,17 @@
   },
   {
    "label": "BITCOIN",
-   "value": "$49,105",
-   "change": 2.3,
+   "value": "$48,963",
+   "change": 2.0,
    "unit": "%",
    "kind": "market",
    "tier": 3,
    "symbol": "BTC-USD",
-   "last": 49104.64,
+   "last": 48962.93,
    "week_ago": 47983.52,
-   "as_of": "2026-12-29T09:50+04:00",
+   "as_of": "2026-12-29T10:11+04:00",
    "repeat": true,
-   "day_change": -0.3
+   "day_change": -0.6
   },
   {
    "label": "RENTS · JVC",
@@ -2033,15 +2119,15 @@
   },
   {
    "label": "DOLLAR INDEX",
-   "value": "106.45",
+   "value": "106.44",
    "change": 0.3,
    "unit": "%",
    "kind": "market",
    "tier": 3,
    "symbol": "DX-Y.NYB",
-   "last": 106.446,
+   "last": 106.439,
    "week_ago": 106.11,
-   "as_of": "2026-12-29T09:40+04:00",
+   "as_of": "2026-12-29T10:01+04:00",
    "repeat": true,
    "day_change": 0.0
   },
@@ -2063,7 +2149,7 @@
    "symbol": "GBPUSD=X",
    "last": 4.69359,
    "week_ago": 4.69276,
-   "as_of": "2026-12-29T09:49+04:00",
+   "as_of": "2026-12-29T10:10+04:00",
    "repeat": true,
    "day_change": -0.04
   },
@@ -2077,17 +2163,17 @@
   },
   {
    "label": "AED/INR",
-   "value": "25.52",
-   "change": 1.44,
+   "value": "25.49",
+   "change": 1.34,
    "unit": "%",
    "kind": "market",
    "tier": 3,
    "symbol": "INR=X",
-   "last": 25.5163,
+   "last": 25.4911,
    "week_ago": 25.1532,
-   "as_of": "2026-12-29T09:50+04:00",
+   "as_of": "2026-12-29T10:11+04:00",
    "repeat": true,
-   "day_change": 0.94
+   "day_change": 0.84
   },
   {
    "label": "READY · JVC",
@@ -2120,16 +2206,16 @@
   },
   {
    "label": "DUBAI GOLD 22K",
-   "value": "≈ AED 402 A GRAM",
-   "change": 0.3,
+   "value": "≈ AED 403 A GRAM",
+   "change": 0.5,
    "unit": "%",
    "kind": "market",
    "tier": 3,
    "symbol": "GC=F",
-   "last": 402.12,
+   "last": 402.92,
    "week_ago": 400.77,
-   "as_of": "2026-12-29T09:40+04:00",
-   "day_change": 0.5
+   "as_of": "2026-12-29T10:01+04:00",
+   "day_change": 0.7
   },
   {
    "label": "OFF-PLAN · BUSINESS BAY",
@@ -2147,9 +2233,9 @@
    "kind": "market",
    "tier": 3,
    "symbol": "HG=F",
-   "last": 5.4695,
+   "last": 5.47,
    "week_ago": 5.4469,
-   "as_of": "2026-12-29T09:40+04:00",
+   "as_of": "2026-12-29T10:00+04:00",
    "day_change": 0.3
   },
   {
@@ -2162,16 +2248,16 @@
   },
   {
    "label": "ETHER",
-   "value": "$1,581",
-   "change": 2.3,
+   "value": "$1,573",
+   "change": 1.8,
    "unit": "%",
    "kind": "market",
    "tier": 3,
    "symbol": "ETH-USD",
-   "last": 1581.0,
+   "last": 1572.74,
    "week_ago": 1545.01,
-   "as_of": "2026-12-29T09:50+04:00",
-   "day_change": 0.2
+   "as_of": "2026-12-29T10:11+04:00",
+   "day_change": -0.3
   },
   {
    "label": "READY · BUSINESS BAY",
@@ -2195,16 +2281,16 @@
   },
   {
    "label": "USD/AED",
-   "value": "3.6725",
-   "change": 0.03,
+   "value": "3.6724",
+   "change": 0.02,
    "unit": "%",
    "kind": "market",
    "tier": 3,
    "symbol": "AED=X",
-   "last": 3.6725,
+   "last": 3.6724,
    "week_ago": 3.6715,
-   "as_of": "2026-12-29T09:50+04:00",
-   "day_change": 0.03
+   "as_of": "2026-12-29T10:11+04:00",
+   "day_change": 0.02
   },
   {
    "label": "RENTS · BUSINESS BAY",
@@ -2217,15 +2303,15 @@
   {
    "label": "EUR/AED",
    "value": "3.919",
-   "change": -0.34,
+   "change": -0.32,
    "unit": "%",
    "kind": "market",
    "tier": 3,
    "symbol": "EURUSD=X",
-   "last": 3.91859,
+   "last": 3.91942,
    "week_ago": 3.93201,
-   "as_of": "2026-12-29T09:49+04:00",
-   "day_change": -0.26
+   "as_of": "2026-12-29T10:10+04:00",
+   "day_change": -0.24
   },
   {
    "label": "OFF-PLAN · JADDAF WATERFRONT",
@@ -2455,17 +2541,17 @@
   },
   {
    "label": "GOLD",
-   "value": "$3,619",
-   "change": 0.3,
+   "value": "$3,627",
+   "change": 0.5,
    "unit": "%",
    "kind": "market",
    "tier": 3,
    "symbol": "GC=F",
-   "last": 3619.4,
+   "last": 3626.6,
    "week_ago": 3607.3,
-   "as_of": "2026-12-29T09:40+04:00",
+   "as_of": "2026-12-29T10:01+04:00",
    "repeat": true,
-   "day_change": 0.5
+   "day_change": 0.7
   },
   {
    "label": "RENTS · AL QUOZ INDUSTRIAL",
@@ -2477,17 +2563,17 @@
   },
   {
    "label": "DUBAI GOLD 24K",
-   "value": "≈ AED 434 A GRAM",
-   "change": 0.3,
+   "value": "≈ AED 435 A GRAM",
+   "change": 0.5,
    "unit": "%",
    "kind": "market",
    "tier": 3,
    "symbol": "GC=F",
-   "last": 434.33,
+   "last": 435.19,
    "week_ago": 432.88,
-   "as_of": "2026-12-29T09:40+04:00",
+   "as_of": "2026-12-29T10:01+04:00",
    "repeat": true,
-   "day_change": 0.5
+   "day_change": 0.7
   },
   {
    "label": "OFF-PLAN · INTERNATIONAL CITY 2",
@@ -2499,17 +2585,17 @@
   },
   {
    "label": "SILVER",
-   "value": "$42.56",
-   "change": 3.0,
+   "value": "$42.65",
+   "change": 3.2,
    "unit": "%",
    "kind": "market",
    "tier": 3,
    "symbol": "SI=F",
-   "last": 42.56,
+   "last": 42.645,
    "week_ago": 41.3133,
-   "as_of": "2026-12-29T09:40+04:00",
+   "as_of": "2026-12-29T10:00+04:00",
    "repeat": true,
-   "day_change": 1.6
+   "day_change": 1.8
   },
   {
    "label": "RENTS · MANKHOOL",
@@ -2521,17 +2607,17 @@
   },
   {
    "label": "BITCOIN",
-   "value": "$49,105",
-   "change": 2.3,
+   "value": "$48,963",
+   "change": 2.0,
    "unit": "%",
    "kind": "market",
    "tier": 3,
    "symbol": "BTC-USD",
-   "last": 49104.64,
+   "last": 48962.93,
    "week_ago": 47983.52,
-   "as_of": "2026-12-29T09:50+04:00",
+   "as_of": "2026-12-29T10:11+04:00",
    "repeat": true,
-   "day_change": -0.3
+   "day_change": -0.6
   },
   {
    "label": "READY · DUBAI MARINA",
@@ -2543,15 +2629,15 @@
   },
   {
    "label": "DOLLAR INDEX",
-   "value": "106.45",
+   "value": "106.44",
    "change": 0.3,
    "unit": "%",
    "kind": "market",
    "tier": 3,
    "symbol": "DX-Y.NYB",
-   "last": 106.446,
+   "last": 106.439,
    "week_ago": 106.11,
-   "as_of": "2026-12-29T09:40+04:00",
+   "as_of": "2026-12-29T10:01+04:00",
    "repeat": true,
    "day_change": 0.0
   },
@@ -2573,7 +2659,7 @@
    "symbol": "GBPUSD=X",
    "last": 4.69359,
    "week_ago": 4.69276,
-   "as_of": "2026-12-29T09:49+04:00",
+   "as_of": "2026-12-29T10:10+04:00",
    "repeat": true,
    "day_change": -0.04
   },
@@ -2587,17 +2673,17 @@
   },
   {
    "label": "AED/INR",
-   "value": "25.52",
-   "change": 1.44,
+   "value": "25.49",
+   "change": 1.34,
    "unit": "%",
    "kind": "market",
    "tier": 3,
    "symbol": "INR=X",
-   "last": 25.5163,
+   "last": 25.4911,
    "week_ago": 25.1532,
-   "as_of": "2026-12-29T09:50+04:00",
+   "as_of": "2026-12-29T10:11+04:00",
    "repeat": true,
-   "day_change": 0.94
+   "day_change": 0.84
   },
   {
    "label": "RENTS · AL JADDAF",
@@ -2769,16 +2855,16 @@
   },
   {
    "label": "BRENT",
-   "value": "$88.98",
-   "change": -2.9,
+   "value": "$88.90",
+   "change": -3.0,
    "unit": "%",
    "kind": "market",
    "tier": 3,
    "symbol": "BZ=F",
-   "last": 88.98,
+   "last": 88.9,
    "week_ago": 91.6501,
-   "as_of": "2026-12-29T09:37+04:00",
-   "day_change": 1.1
+   "as_of": "2026-12-29T10:01+04:00",
+   "day_change": 1.0
   },
   {
    "label": "RENTS · DUBAILAND RESIDENCE COMPLEX",
@@ -2790,16 +2876,16 @@
   },
   {
    "label": "WTI",
-   "value": "$80.92",
-   "change": -4.1,
+   "value": "$80.83",
+   "change": -4.2,
    "unit": "%",
    "kind": "market",
    "tier": 3,
    "symbol": "CL=F",
-   "last": 80.92,
+   "last": 80.83,
    "week_ago": 84.34,
-   "as_of": "2026-12-29T09:40+04:00",
-   "day_change": 1.3
+   "as_of": "2026-12-29T10:01+04:00",
+   "day_change": 1.2
   },
   {
    "label": "OFF-PLAN · PRODUCTION CITY",
@@ -2811,16 +2897,16 @@
   },
   {
    "label": "NATURAL GAS",
-   "value": "$2.75",
-   "change": -17.1,
+   "value": "$2.74",
+   "change": -17.5,
    "unit": "%",
    "kind": "market",
    "tier": 3,
    "symbol": "NG=F",
-   "last": 2.753,
+   "last": 2.74,
    "week_ago": 3.3202,
-   "as_of": "2026-12-29T09:40+04:00",
-   "day_change": -0.6
+   "as_of": "2026-12-29T10:01+04:00",
+   "day_change": -1.1
   },
   {
    "label": "RENTS · PRODUCTION CITY",
@@ -2874,16 +2960,16 @@
   },
   {
    "label": "NIFTY 50",
-   "value": "25,304",
-   "change": -0.6,
+   "value": "25,263",
+   "change": -0.8,
    "unit": "%",
    "kind": "market",
    "tier": 4,
    "symbol": "^NSEI",
-   "last": 25303.8,
+   "last": 25263.35,
    "week_ago": 25465.2,
-   "as_of": "2026-12-29T09:50+04:00",
-   "day_change": -0.3
+   "as_of": "2026-12-29T10:11+04:00",
+   "day_change": -0.5
   },
   {
    "label": "OFF-PLAN · AL YUFRAH",
@@ -2895,16 +2981,16 @@
   },
   {
    "label": "SENSEX",
-   "value": "82,350",
-   "change": -0.6,
+   "value": "82,270",
+   "change": -0.7,
    "unit": "%",
    "kind": "market",
    "tier": 4,
    "symbol": "^BSESN",
-   "last": 82350.4,
+   "last": 82270.4,
    "week_ago": 82831.56,
-   "as_of": "2026-12-29T09:35+04:00",
-   "day_change": -0.2
+   "as_of": "2026-12-29T09:56+04:00",
+   "day_change": -0.3
   },
   {
    "label": "RENTS · SOBHA HARTLAND",
@@ -2937,15 +3023,15 @@
   },
   {
    "label": "HANG SENG",
-   "value": "22,575",
-   "change": 1.5,
+   "value": "22,587",
+   "change": 1.6,
    "unit": "%",
    "kind": "market",
    "tier": 4,
    "symbol": "^HSI",
-   "last": 22575.22,
+   "last": 22586.54,
    "week_ago": 22230.68,
-   "as_of": "2026-12-29T09:35+04:00",
+   "as_of": "2026-12-29T09:56+04:00",
    "day_change": 0.9
   },
   {
@@ -2959,59 +3045,65 @@
   {
    "label": "SHANGHAI",
    "value": "3,562",
-   "change": -1.1,
+   "change": -1.2,
    "unit": "%",
    "kind": "market",
    "tier": 4,
    "symbol": "000001.SS",
-   "last": 3562.25,
+   "last": 3561.54,
    "week_ago": 3603.06,
-   "as_of": "2026-12-29T09:35+04:00",
+   "as_of": "2026-12-29T09:56+04:00",
    "day_change": 0.2
   }
  ],
  "status": {
   "markets": {
    "ok": true,
-   "seconds": 0.6,
+   "seconds": 0.9,
    "error": null,
    "from_previous": false,
-   "updated_at": "2026-12-29T09:50+04:00"
+   "updated_at": "2026-12-29T10:11+04:00"
   },
   "news": {
    "ok": true,
-   "seconds": 2.3,
+   "seconds": 3.0,
    "error": null,
    "from_previous": false,
-   "updated_at": "2026-12-29T09:50+04:00"
-  },
-  "property": {
-   "ok": true,
-   "seconds": 6.7,
-   "error": null,
-   "from_previous": false,
-   "updated_at": "2026-12-29T09:50+04:00"
+   "updated_at": "2026-12-29T10:11+04:00"
   },
   "lifestyle": {
+   "ok": true,
+   "seconds": 7.3,
+   "error": null,
+   "from_previous": false,
+   "updated_at": "2026-12-29T10:11+04:00"
+  },
+  "property": {
    "ok": true,
    "seconds": 9.9,
    "error": null,
    "from_previous": false,
-   "updated_at": "2026-12-29T09:50+04:00"
+   "updated_at": "2026-12-29T10:11+04:00"
   },
   "developers": {
    "ok": true,
-   "seconds": 18.7,
+   "seconds": 19.0,
    "error": null,
    "from_previous": false,
-   "updated_at": "2026-12-29T09:50+04:00"
+   "updated_at": "2026-12-29T10:11+04:00"
   },
   "top": {
    "ok": true,
    "error": null,
-   "stories": 11,
-   "updated_at": "2026-12-29T09:50+04:00"
+   "stories": 13,
+   "updated_at": "2026-12-29T10:11+04:00"
   }
  },
- "build_seconds": 18.9
+ "youtube_scan": {
+  "channels": 44,
+  "answered": 44,
+  "by_backup": 34,
+  "missing": []
+ },
+ "build_seconds": 19.2
 }
