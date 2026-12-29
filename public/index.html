@@ -167,8 +167,8 @@ h2.head.s{font-size:33px;line-height:1.15}
 .mk b{font-weight:800}
 .mk .ico{font-size:26px;color:var(--gold)}
 .mk i{font-style:normal;font-weight:600;color:var(--navy70)}
-.mk .up,.mk .dn,.mk .flat{font-weight:800;font-size:23px;padding:1px 10px;border-radius:4px}
-.mk .up{background:var(--gold);color:var(--navy)}.mk .dn{background:var(--navy);color:var(--blush)}.mk .flat{background:var(--navy10);color:var(--navy)}
+.mk .up,.mk .dn,.mk .flat{font-weight:800;font-size:23px;color:var(--navy)}
+.mk .up i,.mk .dn i{font-size:29px;line-height:1;margin-right:7px}.mk .up i{color:#12873F}.mk .dn i{color:#D01F2E}.mk .flat{background:var(--navy10);padding:1px 10px;border-radius:4px}
 
 @keyframes tape{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 @keyframes blink{50%{opacity:.5}}
@@ -814,7 +814,9 @@ h2.head.s{font-size:33px;line-height:1.15}
       if (m.value && !m.label.includes('·')) e.append(node('i', null, m.value));
       const whole = m.unit === 'bp' || m.unit === 'pts', p = whole || Math.abs(m.change) >= .05 ? m.change : 0;      // 0.03% is no move
       const amount = whole ? `${Math.abs(Math.round(p))} ${m.unit === 'pts' && Math.abs(p) === 1 ? 'pt' : m.unit}` : `${Math.abs(p).toFixed(1)}%`;
-      e.append(node('span', p > 0 ? 'up' : p < 0 ? 'dn' : 'flat', p === 0 ? 'UNCHANGED' : `${arrow(p)} ${amount}`));
+      const move = node('span', p > 0 ? 'up' : p < 0 ? 'dn' : 'flat', p === 0 ? 'UNCHANGED' : '');
+      if (p !== 0) move.append(node('i', '', arrow(p)), amount);   // green up, red down: the arrow only
+      e.append(move);
       return e;
     }, 110);
   }
