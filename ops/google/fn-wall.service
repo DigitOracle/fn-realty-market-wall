@@ -1,0 +1,20 @@
+[Unit]
+Description=Market wall: hourly DLD deals and refresh
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+User=fnwall
+ExecStart=/opt/fn-wall/bin/hourly.sh
+TimeoutStartSec=900
+# The machine is shared with the Najma service: stay small, and stay out of its files.
+Nice=10
+CPUQuota=60%
+MemoryMax=700M
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectHome=true
+ProtectSystem=strict
+ReadWritePaths=/opt/fn-wall
+InaccessiblePaths=-/opt/najma-ask -/etc/najma-ask.env -/etc/najma-ask.env.bak

@@ -6,6 +6,9 @@ on:
   schedule:
     - cron: "5 5-17 * * *"   # 09:05 to 21:05 Dubai time (UTC+4), every hour; GitHub may start a run a few minutes late
   workflow_dispatch:
+  push:                    # the hourly start from the Google Cloud machine (ops/google); GitHub skips most of its own scheduled runs
+    branches: [main]
+    paths: [pipeline/state/hourly.json]
 permissions:
   contents: write
 concurrency:
@@ -17,6 +20,8 @@ jobs:
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main              # the newest version, also when this run had to wait for another one
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
