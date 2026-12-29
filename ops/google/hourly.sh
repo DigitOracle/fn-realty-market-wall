@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# At 09:00, 11:00, 13:00, 15:00 and 17:00 Dubai, on the Google Cloud machine: ask DLD for the newest deals and push them to the branch "hourly".
+# At 09:20, 11:20, 13:20, 15:20 and 17:20 Dubai, on the Google Cloud machine: ask DLD for the newest deals and push them to the branch "hourly".
 # The push starts "Refresh wall" on GitHub (see .github/workflows/refresh-wall.yml), which puts them on main with everything else.
 # Never push to main from here: Vercel bills each publish, and every commit to main is one.
 # When DLD does not answer, the refresh is started all the same and the wall keeps its last deals file.

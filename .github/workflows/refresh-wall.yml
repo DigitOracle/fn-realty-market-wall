@@ -1,5 +1,5 @@
-# Rebuilds the wall's data and commits it; Vercel publishes, and bills, each commit to main. Started at 09:00, 11:00, 13:00, 15:00 and
-# 17:00 Dubai by the Google Cloud machine (ops/google). No schedule here: GitHub's own would add publishes at odd times.
+# Rebuilds the wall's data and commits it; Vercel publishes, and bills, each commit to main. Started at 09:20, 11:20, 13:20, 15:20 and
+# 17:20 Dubai by the Google Cloud machine (ops/google). No schedule here: GitHub's own would add publishes at odd times.
 # Needs two repository secrets: MOTHERDUCK_TOKEN and YOUTUBE_API_KEY.
 # Can also be started by hand: Actions tab -> Refresh wall -> Run workflow.
 name: Refresh wall

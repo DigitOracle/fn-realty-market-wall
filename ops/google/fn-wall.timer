@@ -1,8 +1,8 @@
 [Unit]
-Description=Market wall: 09:00, 11:00, 13:00, 15:00 and 17:00 Dubai
+Description=Market wall: 09:20, 11:20, 13:20, 15:20 and 17:20 Dubai, when DLD's two-hourly batch is in
 
 [Timer]
-OnCalendar=*-*-* 09,11,13,15,17:00:00 Asia/Dubai
+OnCalendar=*-*-* 09,11,13,15,17:20:00 Asia/Dubai
 AccuracySec=5s
 Persistent=true
 

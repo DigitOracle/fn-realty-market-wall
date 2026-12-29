@@ -1000,10 +1000,10 @@ h2.head.s{font-size:33px;line-height:1.15}
   const DLD = ['aedStamp', 'dealsStamp', 'offplanStamp', 'devStamp', 'dealStamp'];
   const HOUR = 3600e3, DAY = 24 * HOUR, DUBAI = 4 * HOUR;       // Dubai is UTC+4 all year
   const SALES_LATE = 3;              // working days with no newer DLD sales; 1 or 2 is DLD's normal delay
-  const CHECKS = [9, 11, 13, 15, 17];      // Dubai hours, as in ops/google/fn-wall.timer
+  const CHECKS = [9, 11, 13, 15, 17], CHECK_AT = 20 * 60e3;      // Dubai hours, at 20 past, as in ops/google/fn-wall.timer
   function lastDue(now) {            // the check before last that should have happened, with 15 minutes' grace
     for (let t = Math.floor((now + DUBAI) / HOUR) * HOUR, due = 0;; t -= HOUR)
-      if (CHECKS.includes(new Date(t).getUTCHours()) && t + 15 * 60e3 <= now + DUBAI && ++due === 2) return t - DUBAI;
+      if (CHECKS.includes(new Date(t).getUTCHours()) && t + CHECK_AT + 15 * 60e3 <= now + DUBAI && ++due === 2) return t + CHECK_AT - DUBAI;
   }
   function refreshed(s, parts) {     // the oldest of the section's sources; NaN when one has never succeeded
     return Math.min(...parts.map(n => {
