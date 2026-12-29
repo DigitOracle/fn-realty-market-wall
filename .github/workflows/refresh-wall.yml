@@ -1,13 +1,12 @@
-# Rebuilds the wall's data every hour in office hours and commits it; Vercel publishes each commit to main.
+# Rebuilds the wall's data and commits it; Vercel publishes, and bills, each commit to main. Started at 09:00, 11:00, 13:00, 15:00 and
+# 17:00 Dubai by the Google Cloud machine (ops/google). No schedule here: GitHub's own would add publishes at odd times.
 # Needs two repository secrets: MOTHERDUCK_TOKEN and YOUTUBE_API_KEY.
 # Can also be started by hand: Actions tab -> Refresh wall -> Run workflow.
 name: Refresh wall
 on:
-  schedule:
-    - cron: "5 5-17 * * *"   # 09:05 to 21:05 Dubai time (UTC+4), every hour; GitHub may start a run a few minutes late
   workflow_dispatch:
-  push:                    # the hourly start from the Google Cloud machine (ops/google); GitHub skips most of its own scheduled runs
-    branches: [hourly]     # its own branch, which Vercel does not publish: each publish is billed, so there is one an hour, not two
+  push:                    # the start from the Google Cloud machine (ops/google)
+    branches: [hourly]     # its own branch, which Vercel does not publish: each publish is billed, so each check makes one, not two
     paths: [pipeline/state/hourly.json]
 permissions:
   contents: write

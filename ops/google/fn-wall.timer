@@ -1,8 +1,8 @@
 [Unit]
-Description=Market wall: every hour, 09:00 to 21:00 Dubai
+Description=Market wall: 09:00, 11:00, 13:00, 15:00 and 17:00 Dubai
 
 [Timer]
-OnCalendar=*-*-* 09..21:00:00 Asia/Dubai
+OnCalendar=*-*-* 09,11,13,15,17:00:00 Asia/Dubai
 AccuracySec=5s
 Persistent=true
 

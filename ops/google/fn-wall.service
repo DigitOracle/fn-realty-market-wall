@@ -1,5 +1,5 @@
 [Unit]
-Description=Market wall: hourly DLD deals and refresh
+Description=Market wall: DLD deals and refresh
 Wants=network-online.target
 After=network-online.target
 

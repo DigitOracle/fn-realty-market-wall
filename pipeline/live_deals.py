@@ -2,7 +2,7 @@
 
 Feeds the LIVE DEALS bar, and brings the AED SOLD, SALES and OFF-PLAN cards up to yesterday when the warehouse is behind.
 
-Runs every hour on the Google Cloud machine (ops/google), which the gateway answers; it is not part of the GitHub refresh. Everything
+Runs five times a day on the Google Cloud machine (ops/google), which the gateway answers; it is not part of the GitHub refresh. Everything
 still works without this file or with an old one: the cards fall back to the warehouse days in wall.json, and the bar says how old it is.
 
 The gateway files a deal under a DLD working day that ends at about 15:15; later deals go under the next working day, and weekend
@@ -132,7 +132,15 @@ def last_full_day(newest: str) -> str:
     return str(done)
 
 
-def build(rows: list[dict]) -> dict:
+def before() -> str | None:
+    """The newest deal of the last check. The page spaces out the deals after it until the next check."""
+    try:
+        return json.loads(FILE.read_text(encoding="utf-8"))["newest"]
+    except (OSError, ValueError, KeyError):
+        return None
+
+
+def build(rows: list[dict], since: str | None = None) -> dict:
     now = now_dubai()
     newest = max(x["INSTANCE_DATE"] for x in rows)
     full = last_full_day(newest)
@@ -144,7 +152,7 @@ def build(rows: list[dict]) -> dict:
     day = next(d for d in days if d[0] == newest[:10])
     sold = [x for x in seen if x["INSTANCE_DATE"][:10] == day[0] and x["GROUP_EN"] == "Sales"]
     best = max(sold, key=lambda x: x["TRANS_VALUE"], default=None)
-    return {"checked_at": iso(now), "newest": newest[:16], "full_day": full, "source": "Dubai Land Department open data",
+    return {"checked_at": iso(now), "newest": newest[:16], "since": since, "full_day": full, "source": "Dubai Land Department open data",
             "today": {"day": day[0], "sales": day[1] + day[3], "aed": day[2] + day[4], "mortgages": day[5], "gifts": day[6],
                       "best": line(best) if best else None},
             "days": [d for d in days if first <= d[0] <= full], "top": line(top) if top else None, "deals": lines(seen)}
@@ -160,7 +168,7 @@ if __name__ == "__main__":
     a = ap.parse_args()
     t0 = time.time()
     raw = fetch() if not a.rows else list({(x["TRANSACTION_NUMBER"], x["GROUP_EN"]): x for x in reversed(json.loads(Path(a.rows).read_text(encoding="utf-8")))}.values())
-    s = build(raw)
+    s = build(raw, before())
     FILE.write_text(dump(s), encoding="utf-8")
     kinds = collections.Counter(d["kind"] for d in s["deals"])
     print(f"done in {time.time() - t0:.0f}s: newest deal {s['newest']}, last full day {s['full_day']}, today {s['today']['sales']} sales, bar {dict(kinds)}")

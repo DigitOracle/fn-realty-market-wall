@@ -27,4 +27,5 @@ runuser -u fnwall -- env HOME=$D git -C $D/repo config user.name "market-wall-bo
 runuser -u fnwall -- env HOME=$D git -C $D/repo config user.email "market-wall-bot@users.noreply.github.com"
 install -o root -g root -m 644 "$here/fn-wall.service" "$here/fn-wall.timer" /etc/systemd/system/
 systemctl daemon-reload
+if systemctl is-enabled -q fn-wall.timer; then systemctl restart fn-wall.timer; fi      # take over changed times
 echo "INSTALLED"
