@@ -15,14 +15,14 @@
   "mover-al-jaddaf-off-plan-2026-12-20",
   "life-f7497e6ceb",
   "mover-jaddaf-waterfront-off-plan-2026-12-20",
-  "news-c8859d1b18",
+  "news-fc3242a614",
   "rents-al-nahda-first-2026-12-20",
-  "news-cff70e9133",
-  "rents-al-qusais-2026-12-20",
+  "news-2e1dc024f3",
+  "life-9317f6d87c",
   "dev-8d845ae861",
-  "news-b00a8f54f5",
+  "rents-al-qusais-2026-12-20",
+  "life-f5d0032db2",
   "dev-ff3b00905f",
-  "dev-1fca42c0d1",
   "lead-business-bay-off-plan-2026-12-20",
   "lead-business-bay-off-plan-2026-12-20",
   "lead-business-bay-off-plan-2026-12-20",
@@ -39,14 +39,14 @@
   "mover-al-jaddaf-off-plan-2026-12-20",
   "life-f7497e6ceb",
   "mover-jaddaf-waterfront-off-plan-2026-12-20",
-  "news-c8859d1b18",
+  "news-fc3242a614",
   "rents-al-nahda-first-2026-12-20",
-  "news-cff70e9133",
-  "rents-al-qusais-2026-12-20",
+  "news-2e1dc024f3",
+  "life-9317f6d87c",
   "dev-8d845ae861",
-  "news-b00a8f54f5",
+  "rents-al-qusais-2026-12-20",
+  "life-f5d0032db2",
   "dev-ff3b00905f",
-  "dev-1fca42c0d1",
   "lead-business-bay-off-plan-2026-12-20",
   "lead-business-bay-off-plan-2026-12-20",
   "lead-business-bay-off-plan-2026-12-20"
@@ -116,7 +116,7 @@
    "icon": "d-buildings",
    "area": null,
    "photo_topic": "skyline",
-   "score": 88.5,
+   "score": 88.1,
    "summary": "Dubai property tokenisation expands as Stake completes its first tokenised transaction involving two City Walk apartments sourced by Driven Properties…",
    "own_text": true,
    "photo": {
@@ -220,28 +220,41 @@
     "credit": "Photo: Messi via Google Maps"
    }
   },
-  "news-c8859d1b18": {
-   "id": "news-c8859d1b18",
+  "news-fc3242a614": {
+   "id": "news-fc3242a614",
    "kind": "news",
-   "topic": "shipping",
-   "group": "energy",
-   "headline": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
-   "source": "CNBC",
-   "published": "2026-12-29T07:59+04:00",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBiRHg3ck1ibkg1UDRRTzc2bmZDc2Q4ZU9XUXRfVkNhSUZXUEgzemZLcnkwVk9fNUhxNFFaYUttU2FBbFFuc19xMm1aam1uR2lseWxkNnRmcmZwcU94RjBDY2tWUjVQN1FyZXfSAW9BVV95cUxOcWpMSTI5cmZKUWVpQ3p5a0h5M0dUZ3ZaVnRPMnBtaERlSE5GRmNyaUZtMWZfWXRFNkRWOW02aEI3dDYxRnNEelk0ckR2N0Y3eEJsQi1aMkJMclNhc0NHaGVHSjZibnJDbnRPeEUwM2s?oc=5",
-   "dek": "Dozens of vessels were attacked in and around Hormuz from Dec. 14. Iran says direct talks hinge on Washington meeting its demands.",
-   "figs": [],
-   "place_title": "Gulf shipping",
-   "place_sub": "SHIPPING NEWS",
-   "icon": "d-drop",
+   "topic": "rates",
+   "group": "rates",
+   "headline": "UAE economy to grow 9.4% in 2027, Central Bank forecasts",
+   "source": "Gulf Business",
+   "published": "2026-12-29T10:14+04:00",
+   "url": "https://gulfbusiness.com/en/2026/economy/uae-economy-to-grow-9-4-in-2027-central-bank-forecasts/",
+   "dek": "Higher oil production and accelerating non-oil economic activity are expected to drive a sharp increase in the UAE’s GDP growth next year.",
+   "figs": [
+    {
+     "value": "909",
+     "label": "Mortgages"
+    },
+    {
+     "value": "+4.6%",
+     "label": "vs week before"
+    },
+    {
+     "value": "5.04%",
+     "label": "US 10-year yield"
+    }
+   ],
+   "place_title": "Mortgages",
+   "place_sub": "909 · +4.6% ON THE WEEK",
+   "icon": "d-bank",
    "area": null,
-   "photo_topic": "port",
-   "score": 76.1,
-   "summary": "Dozens of vessels were attacked in and around Hormuz from Dec. 14. Iran says direct talks hinge on Washington meeting its demands.",
+   "photo_topic": "rates",
+   "score": 80.6,
+   "summary": "Higher oil production and accelerating non-oil economic activity are expected to drive a sharp increase in the UAE’s GDP growth next year.",
    "own_text": true,
    "photo": {
-    "file": "img/topics/port.jpg",
-    "credit": "Photo: Shabeer Hydrod via Google Maps"
+    "file": "img/topics/rates.jpg",
+    "credit": "Photo: Jonny CH via Google Maps"
    }
   },
   "rents-al-nahda-first-2026-12-20": {
@@ -276,41 +289,89 @@
    "date": "2026-12-20",
    "photo": null
   },
-  "news-cff70e9133": {
-   "id": "news-cff70e9133",
+  "news-2e1dc024f3": {
+   "id": "news-2e1dc024f3",
    "kind": "news",
-   "topic": "rates",
-   "group": "rates",
-   "headline": "UAE Central Bank cuts 2027 growth forecast to 9.4% but lifts non-oil outlook",
-   "source": "The National",
-   "published": "2026-12-28T20:14+04:00",
-   "url": "https://www.thenationalnews.com/business/economy/2026/12/28/uae-central-bank-cuts-2027-growth-forecast-to-94-but-lifts-non-oil-outlook/",
-   "dek": "Regulator expects the economy to grow 1.3 per cent this year, with oil output and non-oil activity driving a rebound in 2027…",
-   "figs": [
-    {
-     "value": "909",
-     "label": "Mortgages"
-    },
-    {
-     "value": "+4.6%",
-     "label": "vs week before"
-    },
-    {
-     "value": "5.04%",
-     "label": "US 10-year yield"
-    }
-   ],
-   "place_title": "Mortgages",
-   "place_sub": "909 · +4.6% ON THE WEEK",
-   "icon": "d-bank",
+   "topic": "shipping",
+   "group": "energy",
+   "headline": "South Korean parliament approves expanded naval mission near Hormuz",
+   "source": "Reuters",
+   "published": "2026-12-29T11:02+04:00",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWWxBVkNDWXl3STU2UFpXUklxdUNhai1mc3loSlRGeXpNWlVxaGNlV1lDR05IR1Y2MHNJbWhpMS05Zmp5cERiNThXOTRpUTYyd296MjZqUE9nUGlOOEpHWGFzdDFzNHcwMnhPcDJqWXhTYkVzN2xmRDAwRHk0elJjWVZ3TF9HU1VJQWJ5WUx2UW00U0F1eVVaWEFJT2F1YVdNeTFtcTVWZWROZlg0ZWJnelU5Q21wQU16WmdBbHowOA?oc=5",
+   "dek": "By Kyu-seok Shim and Joyce Lee SEOUL, Dec 29 (Reuters) - South Korea's parliament approved on Tuesday an extension of the deployment of its Cheonghae naval unit and a widening of its area of…",
+   "figs": [],
+   "place_title": "Gulf shipping",
+   "place_sub": "SHIPPING NEWS",
+   "icon": "d-drop",
    "area": null,
-   "photo_topic": "rates",
-   "score": 75.2,
-   "summary": "Regulator expects the economy to grow 1.3 per cent this year, with oil output and non-oil activity driving a rebound in 2027…",
+   "photo_topic": "port",
+   "score": 76.9,
+   "summary": "By Kyu-seok Shim and Joyce Lee SEOUL, Dec 29 (Reuters) - South Korea's parliament approved on Tuesday an extension of the deployment of its Cheonghae naval unit and a widening of its area of…",
    "own_text": true,
    "photo": {
-    "file": "img/topics/rates.jpg",
-    "credit": "Photo: Jonny CH via Google Maps"
+    "file": "img/topics/port.jpg",
+    "credit": "Photo: Shabeer Hydrod via Google Maps"
+   }
+  },
+  "life-9317f6d87c": {
+   "id": "life-9317f6d87c",
+   "kind": "news",
+   "topic": "life",
+   "group": "life:openings",
+   "headline": "Hatta gets first-ever pet care, stray shelter, mobile clinics at new veterinary complex",
+   "source": "Khaleej Times",
+   "published": "2026-12-28T13:41+04:00",
+   "url": "https://www.khaleejtimes.com/uae/hatta-pet-care-stray-animal-shelter-mobile-clinics-vet-complex",
+   "dek": "Hatta residents can now access local pet care, large-animal treatment and stray animal sheltering following the opening of the Hatta Veterinary Services Complex by Dubai Municipality.",
+   "figs": [],
+   "place_title": "Dubai life",
+   "place_sub": "NEW IN DUBAI",
+   "icon": "d-sun-horizon",
+   "area": null,
+   "photo_topic": "skyline",
+   "score": 63.7,
+   "summary": "Hatta residents can now access local pet care, large-animal treatment and stray animal sheltering following the opening of the Hatta Veterinary Services Complex by Dubai Municipality.",
+   "youtube": null,
+   "developer": "Khaleej Times",
+   "own_text": true,
+   "photo": {
+    "file": "img/topics/skyline.jpg",
+    "credit": "Photo: Qsync via Google Maps"
+   }
+  },
+  "dev-8d845ae861": {
+   "id": "dev-8d845ae861",
+   "kind": "news",
+   "topic": "launch",
+   "group": "dev:damac",
+   "headline": "Coming soon: the Tropics at DAMAC Islands",
+   "source": "DAMAC on YouTube",
+   "published": "2026-12-27T16:01+04:00",
+   "url": "https://www.youtube.com/watch?v=6VQzXK_bL0s",
+   "dek": "Morning walks through green spaces, afternoons outdoors and room to explore with your pets by your side. Island living has a place for every member of the family.",
+   "figs": [
+    {
+     "value": "118M",
+     "label": "AED sold by DAMAC"
+    },
+    {
+     "value": "64",
+     "label": "DAMAC sales"
+    }
+   ],
+   "place_title": "DAMAC",
+   "place_sub": "NEW LAUNCH",
+   "icon": "d-crane",
+   "area": null,
+   "photo_topic": "construction",
+   "score": 67.1,
+   "summary": "Morning walks through green spaces, afternoons outdoors and room to explore with your pets by your side. Island living has a place for every member of the family.",
+   "youtube": "https://www.youtube.com/watch?v=6VQzXK_bL0s",
+   "developer": "DAMAC",
+   "own_text": true,
+   "photo": {
+    "file": "img/launches/6VQzXK_bL0s.jpg",
+    "credit": "Image: DAMAC on YouTube"
    }
   },
   "rents-al-qusais-2026-12-20": {
@@ -345,76 +406,30 @@
    "date": "2026-12-20",
    "photo": null
   },
-  "dev-8d845ae861": {
-   "id": "dev-8d845ae861",
+  "life-f5d0032db2": {
+   "id": "life-f5d0032db2",
    "kind": "news",
-   "topic": "launch",
-   "group": "dev:damac",
-   "headline": "Coming soon: the Tropics at DAMAC Islands",
-   "source": "DAMAC on YouTube",
-   "published": "2026-12-27T16:01+04:00",
-   "url": "https://www.youtube.com/watch?v=6VQzXK_bL0s",
-   "dek": "Morning walks through green spaces, afternoons outdoors and room to explore with your pets by your side. Island living has a place for every member of the family.",
-   "figs": [
-    {
-     "value": "118M",
-     "label": "AED sold by DAMAC"
-    },
-    {
-     "value": "64",
-     "label": "DAMAC sales"
-    }
-   ],
-   "place_title": "DAMAC",
-   "place_sub": "NEW LAUNCH",
-   "icon": "d-crane",
+   "topic": "life",
+   "group": "life:outdoors",
+   "headline": "Dubai Mall Explore One of the World's Most Famous Shopping Malls",
+   "source": "Travel Algorithm on YouTube",
+   "published": "2026-12-26T17:15+04:00",
+   "url": "https://www.youtube.com/watch?v=C-vlQk96B2I",
+   "dek": "Welcome to Dubai Mall, one of the most spectacular shopping and entertainment destinations in the world!",
+   "figs": [],
+   "place_title": "Dubai life",
+   "place_sub": "OUT AND ABOUT",
+   "icon": "d-sun-horizon",
    "area": null,
-   "photo_topic": "construction",
-   "score": 67.2,
-   "summary": "Morning walks through green spaces, afternoons outdoors and room to explore with your pets by your side. Island living has a place for every member of the family.",
-   "youtube": "https://www.youtube.com/watch?v=6VQzXK_bL0s",
-   "developer": "DAMAC",
+   "photo_topic": "tourism",
+   "score": 63.1,
+   "summary": "Welcome to Dubai Mall, one of the most spectacular shopping and entertainment destinations in the world!",
+   "youtube": "https://www.youtube.com/watch?v=C-vlQk96B2I",
+   "developer": "Travel Algorithm",
    "own_text": true,
    "photo": {
-    "file": "img/launches/6VQzXK_bL0s.jpg",
-    "credit": "Image: DAMAC on YouTube"
-   }
-  },
-  "news-b00a8f54f5": {
-   "id": "news-b00a8f54f5",
-   "kind": "news",
-   "topic": "region",
-   "group": "markets",
-   "headline": "Gulf stocks mixed as investors weigh US-Iran breakthrough prospects",
-   "source": "Reuters",
-   "published": "2026-12-28T17:38+04:00",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMXdHRV95RmRWTkM3VEg1SklybEdOeG1iazg0THhkejhveE9TMDZOcnpoVFUyemp6ZE91WUVhekhLUnAtTkFYYTBac3ZDdVhJUWZYWlJlSE5FalBGb0dybTNfQUtrUTlRaEh3Q0NYRGkxU3p6ZFBlMlRtTUQ5X0xxUmowdTdxQ2RXSm9yZ3VjbndHSXZYZ2lIdWZXR3JISGxsMjZGdTk3VE5hTXZL?oc=5",
-   "dek": "ENBD is set to acquire the Investment Corporation of Dubai’s (ICD) 18.9% stake in DIB through an all-share deal that will lift its pro forma holding in DIB to about 51.4% and raise ICD’s stake in ENBD…",
-   "figs": [
-    {
-     "value": "6,922",
-     "label": "DFM index"
-    },
-    {
-     "value": "+0.9%",
-     "label": "Latest session"
-    },
-    {
-     "value": "+1.1%",
-     "label": "Past week"
-    }
-   ],
-   "place_title": "DFM Index",
-   "place_sub": "6,922 · +1.1% THIS WEEK",
-   "icon": "d-chart-line-up",
-   "area": null,
-   "photo_topic": "markets",
-   "score": 59.1,
-   "summary": "ENBD is set to acquire the Investment Corporation of Dubai’s (ICD) 18.9% stake in DIB through an all-share deal that will lift its pro forma holding in DIB to about 51.4% and raise ICD’s stake in ENBD…",
-   "own_text": true,
-   "photo": {
-    "file": "img/topics/markets.jpg",
-    "credit": "Photo: M S M via Google Maps"
+    "file": "img/launches/C-vlQk96B2I.jpg",
+    "credit": "Image: Travel Algorithm on YouTube"
    }
   },
   "dev-ff3b00905f": {
@@ -437,7 +452,7 @@
      "label": "Emaar sales"
     },
     {
-     "value": "−0.1%",
+     "value": "+0.1%",
      "label": "Emaar shares, week"
     }
    ],
@@ -446,7 +461,7 @@
    "icon": "d-crane",
    "area": null,
    "photo_topic": "construction",
-   "score": 64.6,
+   "score": 64.5,
    "summary": "Dubai’s iconic Burj Khalifa provided a spectacular backdrop for the official launch and live tournament draw of the eighth edition of the Emaar Polo Cup, marking the beginning of another exciting…",
    "youtube": null,
    "developer": "Emaar",
@@ -454,41 +469,6 @@
    "photo": {
     "file": "img/topics/skyline.jpg",
     "credit": "Photo: Qsync via Google Maps"
-   }
-  },
-  "dev-1fca42c0d1": {
-   "id": "dev-1fca42c0d1",
-   "kind": "news",
-   "topic": "launch",
-   "group": "dev:samana",
-   "headline": "SAMANA Barari Views Lobby Handover",
-   "source": "Samana on YouTube",
-   "published": "2026-12-25T20:13+04:00",
-   "url": "https://www.youtube.com/watch?v=ZCgVDY_Ni3k",
-   "dek": "Samana Platinum sold AED 54.6M of property across 50 DLD-registered deals in the week to 20 Dec.",
-   "figs": [
-    {
-     "value": "54.6M",
-     "label": "AED sold by Samana Platinu"
-    },
-    {
-     "value": "50",
-     "label": "Samana Platinum sales"
-    }
-   ],
-   "place_title": "Samana",
-   "place_sub": "NEW LAUNCH",
-   "icon": "d-crane",
-   "area": null,
-   "photo_topic": "construction",
-   "score": 63.3,
-   "summary": "",
-   "youtube": "https://www.youtube.com/watch?v=ZCgVDY_Ni3k",
-   "developer": "Samana",
-   "own_text": true,
-   "photo": {
-    "file": "img/launches/ZCgVDY_Ni3k.jpg",
-    "credit": "Image: Samana on YouTube"
    }
   }
  }
