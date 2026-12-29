@@ -4,7 +4,11 @@ Runs on `najma-ask` (project `digitalchemy`, zone `me-central1-c`, Doha), which 
 (`fnwall`), its own folder (`/opt/fn-wall`) and small memory and processor limits.
 
 Every hour from 09:00 to 21:00 Dubai it asks the Dubai Land Department gateway for the newest deals, pushes `public/data/deals.json`
-and `pipeline/state/hourly.json` to `main`, and that push starts the "Refresh wall" workflow on GitHub.
+and `pipeline/state/hourly.json` to the branch `hourly`, and that push starts the "Refresh wall" workflow on GitHub, which puts them on
+`main` with everything else.
+
+**Cost.** Vercel bills every publish as at least one build minute (USD 0.105 on the Turbo machine, December 2026), and every commit to
+`main` is a publish. So this job never pushes to `main`, and Vercel is told not to publish the branch `hourly` (`vercel.json`).
 
 | To | On the machine |
 |---|---|

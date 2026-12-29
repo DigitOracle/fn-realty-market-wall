@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
-# Every hour, 09:00-21:00 Dubai, on the Google Cloud machine: ask DLD for the newest deals and push them to main.
-# The push also starts "Refresh wall" on GitHub (see .github/workflows/refresh-wall.yml), which rebuilds everything else.
+# Every hour, 09:00-21:00 Dubai, on the Google Cloud machine: ask DLD for the newest deals and push them to the branch "hourly".
+# The push starts "Refresh wall" on GitHub (see .github/workflows/refresh-wall.yml), which puts them on main with everything else.
+# Never push to main from here: Vercel bills each publish, and every commit to main is one.
 # When DLD does not answer, the refresh is started all the same and the wall keeps its last deals file.
 # Installed by install.sh as /opt/fn-wall/bin/hourly.sh; log: journalctl -u fn-wall
 set -uo pipefail
@@ -31,10 +32,10 @@ for k in 1 2 3 4; do
   printf '{"at": "%s", "deals": "%s"}\n' "$(TZ=Asia/Dubai date '+%Y-%m-%dT%H:%M:%S+04:00')" "$deals" > pipeline/state/hourly.json
   git add public/data/deals.json pipeline/state/hourly.json 2>/dev/null || git add pipeline/state/hourly.json
   git commit -q -m "Hourly start $(TZ=Asia/Dubai date '+%d %b %H:%M') Dubai, DLD deals $deals" || exit 1
-  if timeout 60 git push -q origin HEAD:main; then
+  if timeout 60 git push -q --force origin HEAD:refs/heads/hourly; then
     echo "pushed, DLD deals $deals"
     [ "$deals" = ok ]; exit
   fi
-  sleep $((k * 5))                      # someone else pushed in between: take their version and try again
+  sleep $((k * 5))                      # GitHub did not take it: try again
 done
 echo "could not push"; exit 1

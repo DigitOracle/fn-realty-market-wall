@@ -7,7 +7,7 @@ on:
     - cron: "5 5-17 * * *"   # 09:05 to 21:05 Dubai time (UTC+4), every hour; GitHub may start a run a few minutes late
   workflow_dispatch:
   push:                    # the hourly start from the Google Cloud machine (ops/google); GitHub skips most of its own scheduled runs
-    branches: [main]
+    branches: [hourly]     # its own branch, which Vercel does not publish: each publish is billed, so there is one an hour, not two
     paths: [pipeline/state/hourly.json]
 permissions:
   contents: write
@@ -26,6 +26,8 @@ jobs:
         with:
           python-version: "3.12"
           cache: pip
+      - name: Take the newest DLD deals from the hourly branch
+        run: git fetch -q --depth 1 origin hourly && git checkout -q FETCH_HEAD -- public/data/deals.json pipeline/state/hourly.json || echo "no deals from the hourly branch"
       - run: pip install -r requirements.txt
       - name: Build snapshot
         env:

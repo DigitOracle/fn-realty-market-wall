@@ -3,6 +3,7 @@
   "buildCommand": "",
   "outputDirectory": "public",
   "cleanUrls": true,
+  "git": { "deploymentEnabled": { "hourly": false } },
   "headers": [
     { "source": "/data/(.*)", "headers": [{ "key": "Cache-Control", "value": "no-store, max-age=0" }] },
     { "source": "/", "headers": [{ "key": "Cache-Control", "value": "no-cache" }] }
