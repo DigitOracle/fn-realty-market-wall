@@ -34,6 +34,8 @@ FILE = OUT / "deals.json"
 DAYS_BACK = 9            # asked for, back from today; the first comes back cut short, so eight full days come out
 CAP = 14000              # the gateway reports at most this many rows, so a total this big would be a cut one
 BAR = 45                 # lines in the bar; the same home type in the same project shares a line
+SALES, OTHERS, OLDER = 30, 8, 20      # of those: the biggest new sales (one pop-up each, about every four minutes), the biggest new
+                                      # mortgages and gifts, and the latest from before, so the bar is never empty after a check
 SMALL = 100_000          # AED: below this it is a part share or a correction, not a deal worth a line
 
 WHAT = {"flat": "apartment", "villa": "villa", "office": "office", "shop": "shop", "show rooms": "showroom",
@@ -93,18 +95,26 @@ def line(x: dict) -> dict:
             "aed": round(x["TRANS_VALUE"]), "sqft": round(sqm * SQFT) if sqm else None}
 
 
-def lines(seen: list[dict]) -> list[dict]:
-    """The bar, newest first. A developer registers many near-identical homes at once, so those become one line with a count."""
+def lines(seen: list[dict], since: str | None = None) -> list[dict]:
+    """The bar, newest first. A developer registers many near-identical homes at once, so those become one line with a count.
+    Those new since the last check are counted on their own, and the biggest are kept: the page announces them."""
     out: dict[tuple, dict] = {}
+    worth: collections.Counter = collections.Counter()
     for x in sorted(seen, key=lambda x: x["INSTANCE_DATE"], reverse=True):
         d = line(x)
-        k = (d["at"][:10], d["kind"], d["what"], d["area"], d["project"])
+        k = (d["at"][:10], d["kind"], d["what"], d["area"], d["project"], bool(since) and d["at"] > since)
+        worth[k] += d["aed"]
         if k in out:
             out[k]["n"] += 1
             out[k]["aed"] = min(out[k]["aed"], d["aed"])                 # shown as "from AED ..."
-        elif len(out) < BAR:
+        else:
             out[k] = {**d, "n": 1}
-    return list(out.values())
+    if not since:
+        return list(out.values())[:BAR]
+    new = sorted((k for k in out if k[-1]), key=lambda k: -worth[k])
+    keep = {*[k for k in new if k[1] in ("offplan", "ready")][:SALES], *[k for k in new if k[1] in ("mortgage", "gift")][:OTHERS],
+            *[k for k in out if not k[-1]][:OLDER]}
+    return [d for k, d in out.items() if k in keep]
 
 
 def daily(rows: list[dict]) -> list[list]:
@@ -155,7 +165,7 @@ def build(rows: list[dict], since: str | None = None) -> dict:
     return {"checked_at": iso(now), "newest": newest[:16], "since": since, "full_day": full, "source": "Dubai Land Department open data",
             "today": {"day": day[0], "sales": day[1] + day[3], "aed": day[2] + day[4], "mortgages": day[5], "gifts": day[6],
                       "best": line(best) if best else None},
-            "days": [d for d in days if first <= d[0] <= full], "top": line(top) if top else None, "deals": lines(seen)}
+            "days": [d for d in days if first <= d[0] <= full], "top": line(top) if top else None, "deals": lines(seen, since)}
 
 
 def dump(snap: dict) -> str:

@@ -127,6 +127,31 @@ def latest_complete_day(con) -> tuple[dt.date, list]:
     return last, rows
 
 
+def history(con, day: dt.date) -> dict:
+    """Sales by type for the page's own week, month and off-plan cards. Each transaction counts once: July and August 2026 were
+    loaded from two sources, so their rows are in the warehouse twice.
+
+    days    the last 70 up to `day`: [day, off-plan sales, their AED, ready sales, their AED, mortgages, gifts]
+    months  the last 8, the current one so far: [month, off-plan sales, all sales]"""
+    con.execute("""
+        CREATE OR REPLACE TEMP TABLE hist AS
+        SELECT DISTINCT ON (TRANSACTION_NUMBER, GROUP_EN) TRY_CAST(INSTANCE_DATE AS TIMESTAMP)::DATE AS d, GROUP_EN AS grp,
+               IS_OFFPLAN_EN AS reg, TRY_CAST(TRANS_VALUE AS DOUBLE) AS v
+        FROM main.lk_dld_transactions
+        WHERE recorded_to IS NULL AND NOT coalesce(vanished, false)
+          AND TRY_CAST(INSTANCE_DATE AS TIMESTAMP) >= date_trunc('month', current_date) - INTERVAL 7 MONTH
+        ORDER BY TRANSACTION_NUMBER, GROUP_EN, recorded_from DESC""")
+    days = con.execute("""
+        SELECT d, count(*) FILTER (WHERE grp='Sales' AND reg='Off-Plan'), sum(v) FILTER (WHERE grp='Sales' AND reg='Off-Plan'),
+               count(*) FILTER (WHERE grp='Sales' AND reg IS DISTINCT FROM 'Off-Plan'), sum(v) FILTER (WHERE grp='Sales' AND reg IS DISTINCT FROM 'Off-Plan'),
+               count(*) FILTER (WHERE grp='Mortgage'), count(*) FILTER (WHERE grp ILIKE 'gift%')
+        FROM hist WHERE d > ?::DATE - 70 AND d <= ? GROUP BY 1 ORDER BY 1""", [day, day]).fetchall()
+    months = con.execute("""
+        SELECT strftime(d, '%Y-%m'), count(*) FILTER (WHERE reg='Off-Plan'), count(*)
+        FROM hist WHERE grp='Sales' AND d <= ? GROUP BY 1 ORDER BY 1""", [day]).fetchall()
+    return {"days": [[str(r[0]), *(round(x or 0) for x in r[1:])] for r in days], "months": [list(r) for r in months]}
+
+
 def build(con=None) -> dict:
     con = con or connect()
     load(con)
@@ -192,6 +217,7 @@ def build(con=None) -> dict:
         "as_of": str(day), "weekday": weekday, "latest_loaded": str(daily[-1][0]),
         "cards": cards, "top_areas": top, "story": story, "deal": deal_of_day, "developers": developers,
         "leaders": leaders(con, day),
+        "history": history(con, day),
         "developer_coverage": {"matched_deals_top7": matched, "all_deals": today[1]},
         "tape": markets[:5] + rents[:2] + _interleave(markets[5:], rents[2:]),
         "week": {k: str(v) for k, v in w.items()},

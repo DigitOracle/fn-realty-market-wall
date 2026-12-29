@@ -230,6 +230,7 @@ def build(tier: int = 4) -> dict:
         "weekday": prop.get("weekday"),
         "latest_loaded": prop.get("latest_loaded"),
         "cards": prop.get("cards"),
+        "history": prop.get("history"),         # sales by day and month; the page adds newer days from deals.json
         "story": with_photo(prop.get("story")),
         "top": top,
         "reach": reach,
