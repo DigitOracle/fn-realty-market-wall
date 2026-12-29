@@ -27,7 +27,6 @@ header{height:72px;flex:none;display:flex;align-items:center;gap:22px;padding:0 
 .logo{font-family:Cinzel,'Playfair Display',serif;font-size:26px;font-weight:500;letter-spacing:.16em;color:var(--navy);white-space:nowrap;padding-right:22px;border-right:1px solid var(--gold50)}
 .logo img{display:block;height:64px;width:auto}
 h1{margin:0;font-size:32px;font-weight:700;color:var(--navy)}
-.live{font-size:20px;font-weight:800;letter-spacing:.12em;background:var(--navy);color:var(--gold);padding:2px 12px;border-radius:3px;animation:blink 1.4s steps(2) infinite}
 .tagline{font-size:17px;color:var(--navy70)}
 #clock{font-size:34px;font-weight:700;color:var(--navy)}
 .badge{font-size:13px;font-weight:800;letter-spacing:.1em;color:var(--navy70);border:1px solid var(--gold);border-radius:4px;padding:4px 10px;white-space:nowrap}
@@ -211,7 +210,7 @@ h2.head.s{font-size:33px;line-height:1.15}
 
 @keyframes tape{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 @keyframes blink{50%{opacity:.5}}
-@media (prefers-reduced-motion: reduce){.cards.swap .card *,#live.fresh .tab b::before{animation:none!important}#pop{transition:none}.strip,.live{animation:none}.bar{transition:none}.story.swap *,.wide.swap .place{animation:none!important}.pic img,.wide{transition:none}}
+@media (prefers-reduced-motion: reduce){.cards.swap .card *,#live.fresh .tab b::before{animation:none!important}#pop{transition:none}.strip{animation:none}.bar{transition:none}.story.swap *,.wide.swap .place{animation:none!important}.pic img,.wide{transition:none}}
 </style>
 </head>
 <body>
@@ -281,8 +280,7 @@ h2.head.s{font-size:33px;line-height:1.15}
   <header>
     <div class="logo"><img src="img/fn_realty_logo.png" alt="FN Realty" width="46" height="64"></div>
     <h1 class="serif">Property Live</h1>
-    <div class="live cond">LIVE</div>
-    <div class="tagline">Dubai real estate, as it happens</div>
+    <div class="tagline">Dubai real estate, refreshed five times a day</div>
     <div class="grow"></div>
     <div id="clock" class="cond">--:-- GST</div>
     <div id="asof" class="badge">LOADING</div>
@@ -1002,12 +1000,10 @@ h2.head.s{font-size:33px;line-height:1.15}
   const DLD = ['aedStamp', 'dealsStamp', 'offplanStamp', 'devStamp', 'dealStamp'];
   const HOUR = 3600e3, DAY = 24 * HOUR, DUBAI = 4 * HOUR;       // Dubai is UTC+4 all year
   const SALES_LATE = 3;              // working days with no newer DLD sales; 1 or 2 is DLD's normal delay
-  function lastDue(now) {            // the refresh before last that should have happened: hourly, 09:05 to 21:05, 15 minutes' grace
-    let t = Math.floor((now + DUBAI) / HOUR) * HOUR + 5 * 60e3, due = 0;
-    for (;; t -= HOUR) {
-      const h = new Date(t).getUTCHours();
-      if (h >= 9 && h <= 21 && t + 15 * 60e3 <= now + DUBAI && ++due === 2) return t - DUBAI;
-    }
+  const CHECKS = [9, 11, 13, 15, 17];      // Dubai hours, as in ops/google/fn-wall.timer
+  function lastDue(now) {            // the check before last that should have happened, with 15 minutes' grace
+    for (let t = Math.floor((now + DUBAI) / HOUR) * HOUR, due = 0;; t -= HOUR)
+      if (CHECKS.includes(new Date(t).getUTCHours()) && t + 15 * 60e3 <= now + DUBAI && ++due === 2) return t - DUBAI;
   }
   function refreshed(s, parts) {     // the oldest of the section's sources; NaN when one has never succeeded
     return Math.min(...parts.map(n => {
