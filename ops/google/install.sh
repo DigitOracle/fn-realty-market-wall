@@ -25,10 +25,12 @@ if [ ! -d $D/repo/.git ]; then
 fi
 runuser -u fnwall -- env HOME=$D git -C $D/repo config user.name "market-wall-bot"
 runuser -u fnwall -- env HOME=$D git -C $D/repo config user.email "market-wall-bot@users.noreply.github.com"
+on=$(systemctl is-enabled fn-wall.timer 2>/dev/null || true)
+[ "$on" != enabled ] || systemctl stop fn-wall.timer      # daemon-reload on a running timer starts a check, and a publish, when a new time has already passed today
 install -o root -g root -m 644 "$here/fn-wall.service" "$here/fn-wall.timer" /etc/systemd/system/
 systemctl daemon-reload
-if systemctl is-enabled -q fn-wall.timer; then       # take over changed times
-  touch /var/lib/systemd/timers/stamp-fn-wall.timer  # or a new time already past today would start a check, and a publish, at once
-  systemctl restart fn-wall.timer
+if [ "$on" = enabled ]; then                              # take over changed times, counting from now
+  touch /var/lib/systemd/timers/stamp-fn-wall.timer
+  systemctl start fn-wall.timer
 fi
 echo "INSTALLED"
