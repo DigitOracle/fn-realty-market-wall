@@ -5,8 +5,10 @@ import datetime as dt
 import email.utils
 import html
 import json
+import os
 import re
 import ssl
+import time
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -152,6 +154,60 @@ def _parse_feed_regex(text: str) -> list[dict]:
                     "date": parse_date(clean(tag("pubDate")) or clean(tag("published")) or clean(tag("updated"))),
                     "source": clean(tag("source")), "summary": clean(tag("description"))[:600]})
     return [o for o in out if o["title"]]
+
+
+def youtube_api(channel_id: str, timeout: float = 12) -> list[dict]:
+    """A channel's newest videos from YouTube's official API, in the same form as parse_feed().
+    Costs 1 of the 10,000 units a day. The key goes in a header, so it can never show up in an error or a log."""
+    key = os.environ.get("YOUTUBE_API_KEY", "").strip()
+    if not key:
+        raise RuntimeError("YOUTUBE_API_KEY is not set")
+    url = "https://www.googleapis.com/youtube/v3/playlistItems?" + urllib.parse.urlencode(
+        {"part": "snippet,contentDetails", "maxResults": 15, "playlistId": "UU" + channel_id[2:]})   # UU... = the channel's uploads
+    req = urllib.request.Request(url, headers={"User-Agent": UA, "X-Goog-Api-Key": key})
+    with urllib.request.urlopen(req, timeout=timeout, context=_ctx) as r:
+        data = json.loads(r.read().decode("utf-8", "ignore"))
+    out = []
+    for it in data.get("items") or []:
+        sn, cd = it.get("snippet") or {}, it.get("contentDetails") or {}
+        vid, title = cd.get("videoId"), clean(sn.get("title"))
+        if not vid or not cd.get("videoPublishedAt") or not title:      # private and deleted videos have no publish date
+            continue
+        out.append({"title": title, "link": "https://www.youtube.com/watch?v=" + vid, "date": parse_date(cd["videoPublishedAt"]),
+                    "source": "", "summary": clean(sn.get("description"))[:600]})
+    return out
+
+
+def youtube_channel(channel_id: str, timeout: float = 12, left=lambda: 60.0) -> tuple[list[dict], bool]:
+    """A channel's newest videos: (videos, True when they came from the backup).
+    The public feed comes first. YouTube sometimes refuses it for part of the channels (27 to 29 Dec 2026: HTTP 503), so then the
+    official API is asked, and then the feed once more. `left` gives the seconds left; the second try needs 8 of them."""
+    def feed() -> list[dict]:
+        text = fetch(f"https://www.youtube.com/feeds/videos.xml?channel_id={channel_id}", timeout=max(3.0, min(timeout, left() - 1)))[2]
+        items = parse_feed(text)
+        if not items and "<feed" not in text[:3000].lower():
+            raise RuntimeError("not a feed (%d bytes)" % len(text))
+        for it in items:                       # one form of link from both routes: the wall names its stories by the link
+            it["link"] = re.sub(r"youtube\.com/shorts/([\w-]{11}).*", r"youtube.com/watch?v=\1", it["link"])
+        return items
+
+    def short(e: Exception) -> str:
+        return "HTTP %s" % e.code if hasattr(e, "code") else ("%s: %s" % (type(e).__name__, e))[:90]
+    try:
+        return feed(), False
+    except Exception as e:  # noqa: BLE001 - refused, timed out or unreadable: use the backup
+        first = short(e)
+    try:
+        return youtube_api(channel_id, max(3.0, min(timeout, left() - 1))), True
+    except Exception as e:  # noqa: BLE001
+        second = short(e)
+    if left() > 8:
+        time.sleep(1.5)
+        try:
+            return feed(), False
+        except Exception:  # noqa: BLE001
+            pass
+    raise RuntimeError(f"feed {first}; backup {second}")
 
 
 def google_news(query: str) -> str:

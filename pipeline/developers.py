@@ -2,7 +2,7 @@
 
 Three channels per developer in config/developers.json:
   1. its own site, by method: rss, sitemap or html (last 30 days);
-  2. its public YouTube channel feed (Atom, no key; last 14 days);
+  2. its YouTube channel: the public feed, or the official API when the feed is refused (last 14 days);
   3. Google News, for the big developers whose sites block scripts (last 14 days).
 
 collect() returns {"items": [...], "sources": [...], "generated_at": iso}.
@@ -19,7 +19,7 @@ import urllib.parse
 from collections import Counter
 
 from common import (CONFIG, DUBAI, SMALL, clean, fetch, find_date, google_news, iso, load_json, nice_case, norm_title,
-                    now_dubai, parse_date, parse_feed, strip_source_suffix)
+                    now_dubai, parse_date, parse_feed, strip_source_suffix, youtube_channel)
 
 WORKERS = 8
 TIMEOUT = 12
@@ -604,17 +604,17 @@ def _clean_video(title: str, dev: dict) -> str:
 
 def _youtube(dev: dict, now: dt.datetime) -> dict:
     cid = dev.get("youtube_channel_id")
-    res = {"ok": None, "error": None, "items": []}
+    res = {"ok": None, "error": None, "items": [], "backup": False}
     if not cid:
         return res
     try:
-        _, _, text = fetch(f"https://www.youtube.com/feeds/videos.xml?channel_id={cid}", timeout=TIMEOUT)
+        videos, res["backup"] = youtube_channel(cid, timeout=TIMEOUT)
         res["ok"] = True
     except Exception as e:  # noqa: BLE001
         res["ok"], res["error"] = False, "youtube: " + _err(e)
         return res
     cutoff = now - dt.timedelta(days=VIDEO_DAYS)
-    for r in parse_feed(text):
+    for r in videos:
         if not r["date"] or r["date"] < cutoff:
             continue
         t = _clean_video(r["title"], dev)
@@ -796,7 +796,7 @@ def collect() -> dict:
         name = d["name"]
         s, y, g = site.get(name, {}), tube.get(name, {}), news.get(name, {})
         errors = [e for e in (s.get("error"), y.get("error"), g.get("error")) if e]
-        sources.append({"name": name, "site_ok": s.get("ok"), "youtube_ok": y.get("ok"),
+        sources.append({"name": name, "site_ok": s.get("ok"), "youtube_ok": y.get("ok"), "youtube_backup": bool(y.get("backup")),
                         "items": counts.get(name, 0), "error": "; ".join(errors) or None})
     return {"items": final, "sources": sources, "generated_at": iso(now)}
 

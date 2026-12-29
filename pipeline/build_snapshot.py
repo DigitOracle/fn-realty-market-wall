@@ -97,6 +97,19 @@ def run_all() -> dict:
     return out
 
 
+def youtube_scan(res: dict) -> dict:
+    """How many YouTube channels answered this time, so a refresh with half of them missing does not pass as a normal one."""
+    rows = {}                                  # by collector and name: the two lists hold different channels
+    for x in ((res["developers"]["data"] or {}).get("sources") or []):
+        if x.get("youtube_ok") is not None:
+            rows["developers", x["name"]] = (x["youtube_ok"], x.get("youtube_backup"))
+    for x in ((res["lifestyle"]["data"] or {}).get("sources") or []):
+        if x.get("kind") == "youtube":
+            rows["lifestyle", x["name"]] = (x["ok"], x.get("backup"))
+    return {"channels": len(rows), "answered": sum(1 for ok, _ in rows.values() if ok), "by_backup": sum(1 for ok, b in rows.values() if ok and b),
+            "missing": sorted(name for (_, name), (ok, _) in rows.items() if not ok)}
+
+
 def interleave(*lists):
     out, longest = [], max((len(x) for x in lists), default=0)
     for i in range(longest):
@@ -230,8 +243,13 @@ def build(tier: int = 4) -> dict:
         "status": {name: {"ok": r["ok"], "seconds": r["seconds"], "error": r["error"],
                           "from_previous": not r["ok"] and bool(prev.get(name)), "updated_at": updated[name]}
                    for name, r in res.items()},
+        "youtube_scan": youtube_scan(res),
         "build_seconds": round(time.time() - t0, 1),
     }
+    y = snap["youtube_scan"]
+    print(f"  YouTube: {y['answered']} of {y['channels']} channels answered, {y['by_backup']} of them through the backup", flush=True)
+    if y["missing"]:                 # shown as a yellow note on the refresh's page on GitHub
+        print("::warning title=YouTube::No answer from " + ", ".join(y["missing"]), flush=True)
     updated["top"] = refresh_times({"top": {"ok": bool(top)}}, prev, last, now)["top"]
     snap["status"]["top"] = {"ok": bool(top), "error": top_error or prop.get("story_candidates_error"),
                              "stories": (top or {}).get("pool", 0), "updated_at": updated["top"]}

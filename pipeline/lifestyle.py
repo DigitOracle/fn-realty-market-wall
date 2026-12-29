@@ -1,7 +1,7 @@
 """DUBAI LIFE strand for the LATEST ticker and the TOP STORY slot: positive stories about living in Dubai.
 
 Sources are listed in config/lifestyle.json: public YouTube channel feeds (Atom, no API key), direct RSS
-feeds and Google News RSS searches. All are fetched in parallel; a failing source is reported in
+feeds and Google News RSS searches. A channel whose feed is refused is read from YouTube's official API. All are fetched in parallel; a failing source is reported in
 "sources" and never stops the run. A Google search that keeps being refused falls back to Bing News.
 
 A headline is kept only when it
@@ -34,7 +34,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 # fetch() sends common.UA, the honest generic client name; nothing else identifies us to the sources.
 from common import (CONFIG, bing_news, clean, fetch, google_news, iso, load_json, norm_title,  # noqa: E402
-                    now_dubai, parse_feed, strip_source_suffix)
+                    now_dubai, parse_feed, strip_source_suffix, youtube_channel)
 
 CONFIG_FILE = CONFIG / "lifestyle.json"
 DEFAULTS = {"total": 30, "per_source": 4, "per_theme": 8, "max_google": 15, "min_youtube": 6, "max_age_days": 14,
@@ -559,9 +559,11 @@ class Fetcher:
                     # Google keeps refusing: the same search on Bing News (no 'when:' operator there).
                     text = self.get(bing_news(re.sub(r"\s*when:\d+[dh]\b", "", src["query"]).strip()))
                     via = "bing_news"
+            elif channel := src.get("channel_id") or (re.search(r"youtube\.com/feeds/videos\.xml\?channel_id=(UC[\w-]{22})", src.get("url") or "") or [None, None])[1]:
+                items, backup = youtube_channel(channel, self.timeout, self.left)
+                return items, None, "youtube_api" if backup else via
             else:
-                url = src.get("url") or ("https://www.youtube.com/feeds/videos.xml?channel_id=" + src["channel_id"])
-                text = self.get(url)
+                text = self.get(src["url"])
             items = parse_feed(text)
             head = text[:3000].lower()
             if not items and "<rss" not in head and "<feed" not in head:
@@ -639,8 +641,10 @@ def collect(debug: bool = False) -> dict:
             raw, error, via = fut.result()
         else:
             raw, error, via = [], "timed out (run deadline)", src["kind"]
+        backup = via == "youtube_api"          # read from the official API; still a YouTube video to everything below
+        via = "youtube" if backup else via
         report[src["name"]] = {"name": src["name"], "kind": src["kind"], "ok": error is None, "items": len(raw),
-                               "kept": 0, "error": error}
+                               "kept": 0, "error": error, "backup": backup}
         allow = {_key(p) for p in src.get("publishers") or []}
         for pos, rec in enumerate(raw):
             label = src["name"]
