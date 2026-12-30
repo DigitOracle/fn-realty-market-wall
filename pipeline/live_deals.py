@@ -1,6 +1,6 @@
 """The newest DLD registrations, straight from the DLD open-data gateway: public/data/deals.json.
 
-Feeds the LIVE DEALS bar, and brings the AED SOLD, SALES and OFF-PLAN cards up to yesterday when the warehouse is behind.
+Feeds the NEW DEALS bar, and brings the AED SOLD, SALES and OFF-PLAN cards up to yesterday when the warehouse is behind.
 
 Runs five times a day on the Google Cloud machine (ops/google), which the gateway answers; it is not part of the GitHub refresh. Everything
 still works without this file or with an old one: the cards fall back to the warehouse days in wall.json, and the bar says how old it is.
@@ -10,7 +10,10 @@ deals under Monday. So the request looks a few days ahead, and days are counted 
 
 No names of buyers, sellers or brokers are in the source, and none are written.
 
+The same file carries the newest Sharjah sales, from pipeline/sharjah.py.
+
     python pipeline/live_deals.py                       # writes public/data/deals.json
+    python pipeline/live_deals.py --sharjah             # only renews the Sharjah part of it
 """
 from __future__ import annotations
 
@@ -25,6 +28,7 @@ from pathlib import Path
 import requests
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import sharjah  # noqa: E402
 from common import OUT, iso, nice_case, now_dubai  # noqa: E402
 from dld import SQFT, area_name  # noqa: E402
 
@@ -175,10 +179,16 @@ def dump(snap: dict) -> str:
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--rows", help="read saved gateway rows instead of asking (for tests)")
+    ap.add_argument("--sharjah", action="store_true", help="only renew the Sharjah part of the file")
     a = ap.parse_args()
     t0 = time.time()
+    if a.sharjah:
+        s = json.loads(FILE.read_text(encoding="utf-8")) | {"sharjah": sharjah.latest(FILE)}
+        FILE.write_text(dump(s), encoding="utf-8")
+        print(f"Sharjah renewed: up to {(s['sharjah'] or {}).get('newest')}")
+        sys.exit()
     raw = fetch() if not a.rows else list({(x["TRANSACTION_NUMBER"], x["GROUP_EN"]): x for x in reversed(json.loads(Path(a.rows).read_text(encoding="utf-8")))}.values())
-    s = build(raw, before())
+    s = build(raw, before()) | {"sharjah": sharjah.latest(FILE)}
     FILE.write_text(dump(s), encoding="utf-8")
     kinds = collections.Counter(d["kind"] for d in s["deals"])
-    print(f"done in {time.time() - t0:.0f}s: newest deal {s['newest']}, last full day {s['full_day']}, today {s['today']['sales']} sales, bar {dict(kinds)}")
+    print(f"done in {time.time() - t0:.0f}s: newest deal {s['newest']}, last full day {s['full_day']}, today {s['today']['sales']} sales, bar {dict(kinds)}, Sharjah up to {(s['sharjah'] or {}).get('newest')}")

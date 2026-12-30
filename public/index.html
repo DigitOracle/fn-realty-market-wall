@@ -172,14 +172,14 @@ h2.head.s{font-size:33px;line-height:1.15}
 #live[hidden]{display:none}
 #live .tab{background:var(--navy);color:var(--gold);position:relative;z-index:2}
 #live .tab b{font-size:26px}
-#live .tab span{color:var(--white);margin-top:4px;font-size:12px}
+#live .tab span{color:var(--white);margin-top:4px;font-size:12px}#live .tab.two span{margin-top:3px;font-size:11px;line-height:12px}
 #live.fresh .tab b::before{content:"";display:inline-block;width:12px;height:12px;border-radius:50%;background:var(--peach);margin-right:9px;vertical-align:2px;animation:blink 1.4s steps(2) infinite}
 .dl{flex:none;display:flex;align-items:center;gap:13px;padding:0 30px;font-size:24px;font-weight:700;white-space:nowrap;border-right:2px solid rgba(31,43,68,.28)}
 .dl .cond{font-size:30px;font-weight:800}
 .dl time{font-family:'Barlow Condensed',Manrope,sans-serif;font-size:24px;font-weight:700;opacity:.8}
 .dl em{font-style:normal;font-weight:500;font-size:21px}
 .dl u,#pop u{text-decoration:none;font:800 19px/26px 'Barlow Condensed',Manrope,sans-serif;letter-spacing:.08em;padding:0 10px;border-radius:4px;background:var(--white);color:var(--navy)}
-.dl u.ready{background:var(--navy);color:var(--white)}.dl u.mortgage{background:var(--navy70);color:var(--white)}.dl u.gift{background:var(--peach)}
+.dl u.ready{background:var(--navy);color:var(--white)}.dl u.mortgage{background:var(--navy70);color:var(--white)}.dl u.gift{background:var(--peach)}.dl u.sharjah{background:var(--navy);color:var(--gold)}
 .dl.new time{background:var(--navy);color:var(--peach);opacity:1;padding:0 9px;border-radius:4px}
 .dl.sum{background:rgba(255,255,255,.34);align-self:stretch}
 #pop{position:absolute;inset:0 0 0 200px;z-index:1;background:var(--navy);color:var(--white);display:flex;align-items:center;gap:20px;padding:0 34px;font-size:27px;font-weight:700;white-space:nowrap;transform:translateY(101%);transition:transform .7s ease;visibility:hidden}
@@ -351,7 +351,7 @@ h2.head.s{font-size:33px;line-height:1.15}
   </main>
 
   <div id="live" class="band" hidden>
-    <div class="tab"><b class="cond">DLD DEALS</b><span id="liveTo"></span></div>
+    <div class="tab"><b id="liveName" class="cond">DLD DEALS</b><span id="liveTo"></span><span id="sharjahTo" hidden></span></div>
     <div class="win"><div id="liveStrip" class="strip"></div></div>
     <div id="pop"></div>
   </div>
@@ -908,28 +908,39 @@ h2.head.s{font-size:33px;line-height:1.15}
     return 'l-chart-line';
   }
   // ---- DLD deals: the newest registrations, as Dubai Land Department publishes them (in batches, some hours after signing) ----
-  const KINDS = {offplan: 'OFF-PLAN', ready: 'READY', mortgage: 'MORTGAGE', gift: 'GIFT'};
+  const KINDS = {offplan: 'OFF-PLAN', ready: 'READY', mortgage: 'MORTGAGE', gift: 'GIFT', sharjah: 'SHARJAH'};
   const MANY = {studio: 'studios', villa: 'villas', office: 'offices', shop: 'shops', property: 'properties'};
   let ticked = Date.now(), popping = 0;
   const price = v => 'AED ' + (v >= 1e6 ? (v / 1e6).toFixed(v >= 1e7 ? 1 : 2).replace(/\.?0+$/, '') + 'M' : Math.round(v / 1e3) + 'K');
   const today = () => new Date(Date.now() + DUBAI).toISOString().slice(0, 10);
+  const SHARJAH_DAYS = 6;             // Sharjah works Monday to Thursday, so Thursday's sales stay on until Tuesday
   const dealTime = at => (at.slice(0, 10) === today() ? '' : Object.values(DAYS)[(new Date(at.slice(0, 10)).getUTCDay() + 6) % 7] + ' ') + at.slice(11, 16);
   const things = d => d.n > 1 ? `${d.n} ${/land$/.test(d.what) ? 'plots of ' + d.what : MANY[d.what] || d.what.replace(/y$/, 'ie') + 's'}` : d.what[0].toUpperCase() + d.what.slice(1);
   function dealParts(d) {
     return [node('u', d.kind, KINDS[d.kind] || ''), node('span', null, [things(d), d.area].filter(Boolean).join(' · ')),
-      ...(d.project && d.project !== d.area ? [node('em', null, d.project)] : []), node('span', 'cond', (d.n > 1 ? 'from ' : '') + price(d.aed))];
+      ...(d.project && d.project !== d.area ? [node('em', null, d.project)] : []),
+      ...(d.kind === 'sharjah' && d.n === 1 && d.sqft ? [node('em', null, `${n0(d.sqft)} sq ft`)] : []), node('span', 'cond', (d.n > 1 ? 'from ' : '') + price(d.aed))];
   }
   function liveBar() {
     const list = live && Date.now() - Date.parse(live.newest + ':00+04:00') < 4 * DAY ? (live.deals || []).filter(d => KINDS[d.kind] && d.aed && !(d.show > Date.now())) : [];
-    $('live').hidden = !list.length;                 // no deals file, or one that is days old: the bar goes and the page closes up
-    if (!list.length) return;
-    const to = list.reduce((m, d) => d.at > m ? d.at : m, '');
-    text('liveTo', `UP TO ${dealTime(to).toUpperCase()}${to.slice(0, 10) === today() ? ' TODAY' : ''}`);
+    // Sharjah gives a date but no time, and only part of its sales: each is shown by itself, never counted up or compared with Dubai
+    const s = live && live.sharjah, sharjah = s && Date.now() - Date.parse(s.newest + 'T00:00+04:00') < SHARJAH_DAYS * DAY ? (s.deals || []).filter(d => d.aed && d.area) : [];
+    $('live').hidden = !list.length && !sharjah.length;      // no deals file, or one that is days old: the bar goes and the page closes up
+    if ($('live').hidden) return;
+    const to = list.reduce((m, d) => d.at > m ? d.at : m, ''), upTo = at => `UP TO ${dealTime(at).trim().toUpperCase()}${at.slice(0, 10) === today() ? ' TODAY' : ''}`.replace('TO  ', 'TO ');
+    text('liveName', sharjah.length ? 'NEW DEALS' : 'DLD DEALS');
+    text('liveTo', !to ? '' : sharjah.length ? 'DUBAI ' + upTo(to) : upTo(to));
+    text('sharjahTo', sharjah.length ? 'SHARJAH ' + upTo(s.newest) : '');
+    $('sharjahTo').hidden = !sharjah.length;
+    $('sharjahTo').parentElement.classList.toggle('two', !!sharjah.length);
     const t = live.today, sum = t && t.day === today() && t.sales ? {sum: `Today so far: ${n0(t.sales)} sales`, aed: t.aed, rest: `${n0(t.mortgages)} mortgages · ${n0(t.gifts)} gifts`} : null;
     const items = list.map(d => ({...d, time: dealTime(d.at), fresh: d.show > Date.now() - 10 * 60e3}));
+    const gap = Math.max(1, Math.floor(items.length / (sharjah.length + 1)));      // spread evenly, so one is never far from the screen
+    sharjah.forEach((d, i) => items.splice(Math.min((i + 1) * gap + i, items.length), 0, {...d, time: dealTime(d.at).trim() || 'Today'}));
+    if (sharjah.length) items.push({sum: 'Sharjah deals', rest: `from the ${s.source}`});
     ticker($('liveStrip'), sum ? [sum, ...items] : items, d => {
       const e = node('div', 'dl' + (d.sum ? ' sum' : d.fresh ? ' new' : ''));
-      if (d.sum) e.append(node('span', null, d.sum), node('span', 'cond', price(d.aed)), node('em', null, d.rest));
+      if (d.sum) e.append(node('span', null, d.sum), ...(d.aed ? [node('span', 'cond', price(d.aed))] : []), node('em', null, d.rest));
       else e.append(node('time', null, d.time), ...dealParts(d));
       return e;
     }, 105);

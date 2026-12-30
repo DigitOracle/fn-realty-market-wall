@@ -259,6 +259,11 @@ def build(tier: int = 4) -> dict:
         logos.attach(snap)
     except Exception as e:           # no logos: the page shows initials
         print("  logos FAILED:", f"{type(e).__name__}: {e}", flush=True)
+    try:                             # Sharjah keeps only two days of sales, so every one seen goes into pipeline/state
+        import sharjah
+        print(f"  Sharjah: {sharjah.keep()} new sales kept", flush=True)
+    except Exception as e:
+        print("  Sharjah log FAILED:", f"{type(e).__name__}: {e}", flush=True)
     # Keep each collector's last good output so a failed run can fall back to it.
     save_json(RAW, {**prev, **{name: r["data"] for name, r in res.items() if r["ok"]}, "_updated": updated})
     save_json(SNAPSHOT, snap)
