@@ -20,8 +20,8 @@
   "citywide-dubai-day-2026-12-29",
   "news-f7426cec0f",
   "news-42ad6fdf70",
+  "news-ed45bb8615",
   "surge-jvt-2026-12-29",
-  "dev-8d845ae861",
   "life-25863ad289",
   "lead-the-pulse-c-al-rowaiyah-2026-12-29",
   "lead-the-pulse-c-al-rowaiyah-2026-12-29",
@@ -37,16 +37,16 @@
   "lead-the-pulse-c-al-rowaiyah-2026-12-29",
   "news-f7426cec0f",
   "news-f7426cec0f",
-  "surge-majan-2026-12-29",
   "surge-majan-2026-12-29",
   "life-ab971cf390",
   "citywide-dubai-day-2026-12-29",
-  "news-42ad6fdf70",
+  "news-ed45bb8615",
   "surge-jvt-2026-12-29",
-  "dev-8d845ae861",
+  "news-42ad6fdf70",
   "life-25863ad289",
-  "dev-1fca42c0d1",
+  "dev-8d845ae861",
   "surge-dubai-south-2026-12-29",
+  "dev-1fca42c0d1",
   "lead-the-pulse-c-al-rowaiyah-2026-12-29",
   "lead-the-pulse-c-al-rowaiyah-2026-12-29",
   "lead-the-pulse-c-al-rowaiyah-2026-12-29"
@@ -94,7 +94,7 @@
    "group": "city",
    "headline": "Dubai unveils three new residency options for property investors through Taskeen",
    "source": "The National",
-   "published": "2026-12-30T09:56+04:00",
+   "published": "2026-12-30T16:30+04:00",
    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPUThGanJjUVQtZXRGLW9BaXozemdkeEprVUdaMG00RlhHRGRsVDMwdk1JQXJoZ0xZSklJTHhwbU14MmQ2T3lUbm1CWHlMd1pYQWZZaGlkTlk1ZTZUVkVreE5aeWVWVG9aUnpPZXh1THRzNG1RMmh0ZXlCVjR3RV9Rd2J5OUN5a0xOMGlMQlc5QlFrRjJXVjhsVDhZRG9aekY1bUpzeVNjYmdRZzZpNmp4TEdTYktrT3JiVFBFWmdGUV9iU1hfdFd4OEcyTkg5Zw?oc=5",
    "dek": "All three categories allow applicants to sponsor their families…",
    "figs": [
@@ -116,7 +116,7 @@
    "icon": "d-buildings",
    "area": null,
    "photo_topic": "skyline",
-   "score": 93.7,
+   "score": 95.6,
    "summary": "All three categories allow applicants to sponsor their families…",
    "own_text": true,
    "photo": {
@@ -172,7 +172,7 @@
    "icon": "d-sun-horizon",
    "area": null,
    "photo_topic": "skyline",
-   "score": 64.8,
+   "score": 64.7,
    "summary": "Kite Beach will host a fireworks display to ring in the new year for the first time ever.",
    "youtube": null,
    "developer": "Time Out Dubai",
@@ -217,28 +217,41 @@
     "credit": "Photo: Qsync via Google Maps"
    }
   },
-  "news-42ad6fdf70": {
-   "id": "news-42ad6fdf70",
+  "news-ed45bb8615": {
+   "id": "news-ed45bb8615",
    "kind": "news",
-   "topic": "oil",
-   "group": "energy",
-   "headline": "'Collaboration is the oilfield's next competitive advantage', says ADNOC Drilling CEO",
-   "source": "Gulf Business",
-   "published": "2026-12-30T14:57+04:00",
-   "url": "https://gulfbusiness.com/en/2026/energy/collaboration-is-the-oilfields-next-competitive-advantage-says-adnoc-drilling-ceo/",
-   "dek": "ADNOC Drilling CEO Abdulla Ateya Al Messabi on why AI is only as valuable as the expertise behind it, and how partnerships are taking the company beyond well construction and into new markets.",
-   "figs": [],
-   "place_title": "Oil prices",
-   "place_sub": "OIL NEWS",
-   "icon": "d-drop",
+   "topic": "rates",
+   "group": "rates",
+   "headline": "Dollar near 22-month high before Fed minutes; yen firms in thin trade",
+   "source": "Reuters",
+   "published": "2026-12-30T09:39+04:00",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQnNxSmpVUXJyMmh2MHZlanRpM2VMSWVySlM2WTVwSnhzSjMyUGRtcUU5UUlaUE1vSThkbkQ1QnZaM0psallsWUowc3l4RnR5bGJyckpEMHBxVXM4Z2xtX3NJdS00ZXVvemZCOVZZVm1iRGVHdldyU0hTWnZFZF9SVjhCcnA3aEZkU0FpWmdrWDNrZm1BSVc0MU5HcDc5czJpUUE?oc=5",
+   "dek": "By Li Gu and Ankur Banerjee SINGAPORE, Dec 30 (Reuters) - The US dollar was near a 22-month high on Wednesday, set for its biggest annual gain in more than a decade as traders braced for minutes of…",
+   "figs": [
+    {
+     "value": "660",
+     "label": "Mortgages"
+    },
+    {
+     "value": "−27.4%",
+     "label": "vs week before"
+    },
+    {
+     "value": "5.06%",
+     "label": "US 10-year yield"
+    }
+   ],
+   "place_title": "Mortgages",
+   "place_sub": "660 · −27.4% ON THE WEEK",
+   "icon": "d-bank",
    "area": null,
-   "photo_topic": "oil",
-   "score": 76.8,
-   "summary": "ADNOC Drilling CEO Abdulla Ateya Al Messabi on why AI is only as valuable as the expertise behind it, and how partnerships are taking the company beyond well construction and into new markets.",
+   "photo_topic": "rates",
+   "score": 80.8,
+   "summary": "By Li Gu and Ankur Banerjee SINGAPORE, Dec 30 (Reuters) - The US dollar was near a 22-month high on Wednesday, set for its biggest annual gain in more than a decade as traders braced for minutes of…",
    "own_text": true,
    "photo": {
-    "file": "img/topics/oil.jpg",
-    "credit": "Photo: Nour Elmasry via Google Maps"
+    "file": "img/topics/rates.jpg",
+    "credit": "Photo: Jonny CH via Google Maps"
    }
   },
   "surge-jvt-2026-12-29": {
@@ -276,6 +289,56 @@
     "credit": "Photo: Sana Sajjad via Google Maps"
    }
   },
+  "news-42ad6fdf70": {
+   "id": "news-42ad6fdf70",
+   "kind": "news",
+   "topic": "oil",
+   "group": "energy",
+   "headline": "'Collaboration is the oilfield's next competitive advantage', says ADNOC Drilling CEO",
+   "source": "Gulf Business",
+   "published": "2026-12-30T14:57+04:00",
+   "url": "https://gulfbusiness.com/en/2026/energy/collaboration-is-the-oilfields-next-competitive-advantage-says-adnoc-drilling-ceo/",
+   "dek": "ADNOC Drilling CEO Abdulla Ateya Al Messabi on why AI is only as valuable as the expertise behind it, and how partnerships are taking the company beyond well construction and into new markets.",
+   "figs": [],
+   "place_title": "Oil prices",
+   "place_sub": "OIL NEWS",
+   "icon": "d-drop",
+   "area": null,
+   "photo_topic": "oil",
+   "score": 76.0,
+   "summary": "ADNOC Drilling CEO Abdulla Ateya Al Messabi on why AI is only as valuable as the expertise behind it, and how partnerships are taking the company beyond well construction and into new markets.",
+   "own_text": true,
+   "photo": {
+    "file": "img/topics/oil.jpg",
+    "credit": "Photo: Nour Elmasry via Google Maps"
+   }
+  },
+  "life-25863ad289": {
+   "id": "life-25863ad289",
+   "kind": "news",
+   "topic": "life",
+   "group": "life:openings",
+   "headline": "DIFC to become the world's first AI-Native financial centre",
+   "source": "WBOC TV",
+   "published": "2026-12-29T01:29+04:00",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPa2pEcVpmLXVTc0R3TDAyUjJLT05DTnE1aHdsV3g2U0ZIVFpNYW5Oa2ZtNE51UG4wSHdKNTNHYXBlZmRNcHdDM1hEQXM0VDRUM1FmcXpFWVRYbGtKU2R2dHpIbUM3QlRMSWNIWll0YjVvWGZBWUR4cmMyLXVzQVNMM2U3RUU5OFU0R1dlVGFWNExnQ1NVMHJjNXdrZWptSS1LRTliY3dnQ3hEcGQwNDlhQmFINlZLT3dEV2lVLWN0ZE93UG5KM0FRYU1oNC0wNXdlOHJFS0EtYU4yLUJwQ2N4SEN3WlNnR0FucEtUd2NyNkVCdw?oc=5",
+   "dek": "The Dubai International Financial Centre (DIFC) on Tuesday announced its intention of becoming the world’s first AI-Native financial centre.",
+   "figs": [],
+   "place_title": "Dubai life",
+   "place_sub": "NEW IN DUBAI",
+   "icon": "d-sun-horizon",
+   "area": null,
+   "photo_topic": "skyline",
+   "score": 62.6,
+   "summary": "The Dubai International Financial Centre (DIFC) on Tuesday announced its intention of becoming the world’s first AI-Native financial centre.",
+   "youtube": null,
+   "developer": "WBOC TV",
+   "own_text": true,
+   "photo": {
+    "file": "img/topics/skyline.jpg",
+    "credit": "Photo: Qsync via Google Maps"
+   }
+  },
   "dev-8d845ae861": {
    "id": "dev-8d845ae861",
    "kind": "news",
@@ -301,7 +364,7 @@
    "icon": "d-crane",
    "area": null,
    "photo_topic": "construction",
-   "score": 64.6,
+   "score": 64.5,
    "summary": "Morning walks through green spaces, afternoons outdoors and room to explore with your pets by your side. Island living has a place for every member of the family.",
    "youtube": "https://www.youtube.com/watch?v=6VQzXK_bL0s",
    "developer": "DAMAC",
@@ -309,67 +372,6 @@
    "photo": {
     "file": "img/launches/6VQzXK_bL0s.jpg",
     "credit": "Image: DAMAC on YouTube"
-   }
-  },
-  "life-25863ad289": {
-   "id": "life-25863ad289",
-   "kind": "news",
-   "topic": "life",
-   "group": "life:openings",
-   "headline": "DIFC to become the world's first AI-Native financial centre",
-   "source": "WBOC TV",
-   "published": "2026-12-29T01:29+04:00",
-   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPa2pEcVpmLXVTc0R3TDAyUjJLT05DTnE1aHdsV3g2U0ZIVFpNYW5Oa2ZtNE51UG4wSHdKNTNHYXBlZmRNcHdDM1hEQXM0VDRUM1FmcXpFWVRYbGtKU2R2dHpIbUM3QlRMSWNIWll0YjVvWGZBWUR4cmMyLXVzQVNMM2U3RUU5OFU0R1dlVGFWNExnQ1NVMHJjNXdrZWptSS1LRTliY3dnQ3hEcGQwNDlhQmFINlZLT3dEV2lVLWN0ZE93UG5KM0FRYU1oNC0wNXdlOHJFS0EtYU4yLUJwQ2N4SEN3WlNnR0FucEtUd2NyNkVCdw?oc=5",
-   "dek": "The Dubai International Financial Centre (DIFC) on Tuesday announced its intention of becoming the world’s first AI-Native financial centre.",
-   "figs": [],
-   "place_title": "Dubai life",
-   "place_sub": "NEW IN DUBAI",
-   "icon": "d-sun-horizon",
-   "area": null,
-   "photo_topic": "skyline",
-   "score": 62.7,
-   "summary": "The Dubai International Financial Centre (DIFC) on Tuesday announced its intention of becoming the world’s first AI-Native financial centre.",
-   "youtube": null,
-   "developer": "WBOC TV",
-   "own_text": true,
-   "photo": {
-    "file": "img/topics/skyline.jpg",
-    "credit": "Photo: Qsync via Google Maps"
-   }
-  },
-  "dev-1fca42c0d1": {
-   "id": "dev-1fca42c0d1",
-   "kind": "news",
-   "topic": "launch",
-   "group": "dev:samana",
-   "headline": "SAMANA Barari Views Lobby Handover",
-   "source": "Samana on YouTube",
-   "published": "2026-12-25T20:13+04:00",
-   "url": "https://www.youtube.com/watch?v=ZCgVDY_Ni3k",
-   "dek": "Samana Platinum sold AED 48.2M of property across 46 DLD-registered deals in the week to 27 Dec.",
-   "figs": [
-    {
-     "value": "48.2M",
-     "label": "AED sold by Samana Platinu"
-    },
-    {
-     "value": "46",
-     "label": "Samana Platinum sales"
-    }
-   ],
-   "place_title": "Samana",
-   "place_sub": "NEW LAUNCH",
-   "icon": "d-crane",
-   "area": null,
-   "photo_topic": "construction",
-   "score": 60.7,
-   "summary": "",
-   "youtube": "https://www.youtube.com/watch?v=ZCgVDY_Ni3k",
-   "developer": "Samana",
-   "own_text": true,
-   "photo": {
-    "file": "img/launches/ZCgVDY_Ni3k.jpg",
-    "credit": "Image: Samana on YouTube"
    }
   },
   "surge-dubai-south-2026-12-29": {
@@ -405,6 +407,41 @@
    "photo": {
     "file": "img/areas/dubai-south.jpg",
     "credit": "Photo: Amir Maljai via Google Maps"
+   }
+  },
+  "dev-1fca42c0d1": {
+   "id": "dev-1fca42c0d1",
+   "kind": "news",
+   "topic": "launch",
+   "group": "dev:samana",
+   "headline": "SAMANA Barari Views Lobby Handover",
+   "source": "Samana on YouTube",
+   "published": "2026-12-25T20:13+04:00",
+   "url": "https://www.youtube.com/watch?v=ZCgVDY_Ni3k",
+   "dek": "Samana Platinum sold AED 48.2M of property across 46 DLD-registered deals in the week to 27 Dec.",
+   "figs": [
+    {
+     "value": "48.2M",
+     "label": "AED sold by Samana Platinu"
+    },
+    {
+     "value": "46",
+     "label": "Samana Platinum sales"
+    }
+   ],
+   "place_title": "Samana",
+   "place_sub": "NEW LAUNCH",
+   "icon": "d-crane",
+   "area": null,
+   "photo_topic": "construction",
+   "score": 60.5,
+   "summary": "",
+   "youtube": "https://www.youtube.com/watch?v=ZCgVDY_Ni3k",
+   "developer": "Samana",
+   "own_text": true,
+   "photo": {
+    "file": "img/launches/ZCgVDY_Ni3k.jpg",
+    "credit": "Image: Samana on YouTube"
    }
   },
   "lead-business-bay-off-plan-2026-12-20": {
