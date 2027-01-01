@@ -20,8 +20,8 @@
   "surge-majan-2026-12-30",
   "news-bda1014a8b",
   "news-63ad1a7f6f",
+  "news-b4b10226ba",
   "surge-jvt-2026-12-30",
-  "news-84c5f706c3",
   "dev-8d845ae861",
   "lead-binghatti-spectre-jaddaf-waterfront-2026-12-30",
   "lead-binghatti-spectre-jaddaf-waterfront-2026-12-30",
@@ -40,9 +40,9 @@
   "surge-the-pulse-c-al-rowaiyah-2026-12-30",
   "life-1be21cf5b1",
   "surge-majan-2026-12-30",
-  "news-63ad1a7f6f",
+  "news-b4b10226ba",
   "surge-jvt-2026-12-30",
-  "news-84c5f706c3",
+  "news-63ad1a7f6f",
   "life-25863ad289",
   "dev-8d845ae861",
   "citywide-dubai-day-2026-12-30",
@@ -116,7 +116,7 @@
    "icon": "d-buildings",
    "area": null,
    "photo_topic": "skyline",
-   "score": 92.0,
+   "score": 91.1,
    "summary": "",
    "own_text": true,
    "photo": {
@@ -175,7 +175,7 @@
    "icon": "d-sun-horizon",
    "area": null,
    "photo_topic": "skyline",
-   "score": 64.7,
+   "score": 64.5,
    "summary": "Thousands gathered at landmarks across country to ring in new year…",
    "youtube": null,
    "developer": "The National",
@@ -217,41 +217,28 @@
    "date": "2026-12-30",
    "photo": null
   },
-  "news-63ad1a7f6f": {
-   "id": "news-63ad1a7f6f",
+  "news-b4b10226ba": {
+   "id": "news-b4b10226ba",
    "kind": "news",
-   "topic": "rates",
-   "group": "rates",
-   "headline": "UAE residents should brace for more rate hikes in 2027",
-   "source": "Gulf News",
-   "published": "2026-12-31T11:29+04:00",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNaHR1WGVBeF9leU13ODlCVkRaWkVJOXJXRHh0TVJBejBrQWh6U0hxZC1UMzhsQ0ExLWRfem95dWpIbG90M2FfaDNPX3NtQlMyV1d3cEZiQks2UE9Xc2lzRV9PbWdSeXRPY2l1ZWRFNVpUSGdKSDIteWdsOFJlNzdSUG1NWDAtcDczb0FvTzdiV0dFRXoydnhmRGdITHA3SVFVc3ZpUlRPRdIBugFBVV95cUxPV2NxVmFDNl9jQ1VuR1I3VGdUWlJ1d1ZXWTR5c09WZkJKWmhjUnJuZWxpNUtLTGJ0U29KRFNXUEhZbEttYmNWMkVrOHhaTW1OdnNDcWMtTkpEQ0tKSnk0Z1BycDA2ZExyUFJSQVh3SVV0c1R3bWFpbUpyTzVuenRKbU9pLUZRZXJnc2VTWkN4S0FIUndwNk01dEU4Ui1pN0Nna3hCczhEQVFadEIyN01wTndjWGxnc3d6UUE?oc=5",
-   "dek": "Dubai buyers registered 660 mortgages in the week to 27 Dec, down 27.4% on the week before. The US 10-year Treasury yield is 5.20%, up 17 bp over the past week.",
-   "figs": [
-    {
-     "value": "660",
-     "label": "Mortgages"
-    },
-    {
-     "value": "−27.4%",
-     "label": "vs week before"
-    },
-    {
-     "value": "5.20%",
-     "label": "US 10-year yield"
-    }
-   ],
-   "place_title": "Mortgages",
-   "place_sub": "660 · −27.4% ON THE WEEK",
-   "icon": "d-bank",
+   "topic": "shipping",
+   "group": "energy",
+   "headline": "Indian consulate in Dubai focuses on safety of sailors after tanker attack in Strait of Hormuz",
+   "source": "The National",
+   "published": "2027-01-01T15:28+04:00",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPQzVWQWdoaG1ldmlYcFBqTDJRN05nbngwNmVmaGR3RFdJZk5Qd1VndnlBQXJuVVI5VHI0QXZ1T3N6ZXRXZ0NNa0tjS3JneDJSVC1MN3cxMS05NzRJMlJFbS1VNl9OX01pV2trMjE3eURQYjVrSkF0MzFxeXl5MjZmTko0aE9qVG40ZXJtVWp0YlBXa1U4X0JVcjBOWEtYV2c4Uy00XzBBMmxJY281VThzZnVzbVlvVWI3emdoYTVRTTJTcXhuWC1od1ZjcmFQTWRfQXJNQVI4Y2FmWDhNWm1adg?oc=5",
+   "dek": "Three crew members remain unaccounted for after ship carrying 13 Indian seafarers was hit…",
+   "figs": [],
+   "place_title": "Gulf shipping",
+   "place_sub": "SHIPPING NEWS",
+   "icon": "d-drop",
    "area": null,
-   "photo_topic": "rates",
-   "score": 72.4,
-   "summary": "",
+   "photo_topic": "port",
+   "score": 73.2,
+   "summary": "Three crew members remain unaccounted for after ship carrying 13 Indian seafarers was hit…",
    "own_text": true,
    "photo": {
-    "file": "img/topics/rates.jpg",
-    "credit": "Photo: Jonny CH via Google Maps"
+    "file": "img/topics/port.jpg",
+    "credit": "Photo: Shabeer Hydrod via Google Maps"
    }
   },
   "surge-jvt-2026-12-30": {
@@ -289,33 +276,41 @@
     "credit": "Photo: Sana Sajjad via Google Maps"
    }
   },
-  "news-84c5f706c3": {
-   "id": "news-84c5f706c3",
+  "news-63ad1a7f6f": {
+   "id": "news-63ad1a7f6f",
    "kind": "news",
-   "topic": "oil",
-   "group": "energy",
-   "headline": "Brent posts biggest annual gain in five years as Iran looms over 2027",
-   "source": "The National",
-   "published": "2027-01-01T11:17+04:00",
-   "url": "https://www.thenationalnews.com/business/energy/2027/01/01/brent-posts-biggest-annual-gain-in-five-years-as-iran-looms-over-2027/",
-   "dek": "Benchmark settles at $90.33 a barrel after 48 per cent rise, with Iran's halted exports and the threat of fresh US strikes the biggest uncertainty for the year ahead…",
+   "topic": "rates",
+   "group": "rates",
+   "headline": "UAE residents should brace for more rate hikes in 2027",
+   "source": "Gulf News",
+   "published": "2026-12-31T11:29+04:00",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNaHR1WGVBeF9leU13ODlCVkRaWkVJOXJXRHh0TVJBejBrQWh6U0hxZC1UMzhsQ0ExLWRfem95dWpIbG90M2FfaDNPX3NtQlMyV1d3cEZiQks2UE9Xc2lzRV9PbWdSeXRPY2l1ZWRFNVpUSGdKSDIteWdsOFJlNzdSUG1NWDAtcDczb0FvTzdiV0dFRXoydnhmRGdITHA3SVFVc3ZpUlRPRdIBugFBVV95cUxPV2NxVmFDNl9jQ1VuR1I3VGdUWlJ1d1ZXWTR5c09WZkJKWmhjUnJuZWxpNUtLTGJ0U29KRFNXUEhZbEttYmNWMkVrOHhaTW1OdnNDcWMtTkpEQ0tKSnk0Z1BycDA2ZExyUFJSQVh3SVV0c1R3bWFpbUpyTzVuenRKbU9pLUZRZXJnc2VTWkN4S0FIUndwNk01dEU4Ui1pN0Nna3hCczhEQVFadEIyN01wTndjWGxnc3d6UUE?oc=5",
+   "dek": "Dubai buyers registered 660 mortgages in the week to 27 Dec, down 27.4% on the week before. The US 10-year Treasury yield is 5.20%, up 17 bp over the past week.",
    "figs": [
     {
-     "value": "$90.33",
-     "label": "Oil, a barrel"
+     "value": "660",
+     "label": "Mortgages"
+    },
+    {
+     "value": "−27.4%",
+     "label": "vs week before"
+    },
+    {
+     "value": "5.20%",
+     "label": "US 10-year yield"
     }
    ],
-   "place_title": "Brent crude",
-   "place_sub": "OIL NEWS",
-   "icon": "d-drop",
+   "place_title": "Mortgages",
+   "place_sub": "660 · −27.4% ON THE WEEK",
+   "icon": "d-bank",
    "area": null,
-   "photo_topic": "oil",
-   "score": 72.3,
-   "summary": "Benchmark settles at $90.33 a barrel after 48 per cent rise, with Iran's halted exports and the threat of fresh US strikes the biggest uncertainty for the year ahead…",
+   "photo_topic": "rates",
+   "score": 71.6,
+   "summary": "",
    "own_text": true,
    "photo": {
-    "file": "img/topics/oil.jpg",
-    "credit": "Photo: Nour Elmasry via Google Maps"
+    "file": "img/topics/rates.jpg",
+    "credit": "Photo: Jonny CH via Google Maps"
    }
   },
   "life-25863ad289": {
@@ -334,7 +329,7 @@
    "icon": "d-sun-horizon",
    "area": null,
    "photo_topic": "skyline",
-   "score": 59.9,
+   "score": 59.8,
    "summary": "The Dubai International Financial Centre (DIFC) on Tuesday announced its intention of becoming the world’s first AI-Native financial centre.",
    "youtube": null,
    "developer": "WBOC TV",
@@ -369,7 +364,7 @@
    "icon": "d-crane",
    "area": null,
    "photo_topic": "construction",
-   "score": 60.3,
+   "score": 60.2,
    "summary": "Morning walks through green spaces, afternoons outdoors and room to explore with your pets by your side. Island living has a place for every member of the family.",
    "youtube": "https://www.youtube.com/watch?v=6VQzXK_bL0s",
    "developer": "DAMAC",
@@ -439,7 +434,7 @@
    "icon": "d-crane",
    "area": null,
    "photo_topic": "construction",
-   "score": 56.4,
+   "score": 56.3,
    "summary": "",
    "youtube": "https://www.youtube.com/watch?v=ZCgVDY_Ni3k",
    "developer": "Samana",
