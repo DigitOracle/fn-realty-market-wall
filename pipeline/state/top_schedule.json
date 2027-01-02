@@ -17,9 +17,9 @@
   "surge-the-pulse-c-al-rowaiyah-2026-12-30",
   "life-71b03c4f4e",
   "surge-majan-2026-12-30",
-  "news-f8ab262ed0",
+  "news-1b0e0c63e9",
   "surge-jvt-2026-12-30",
-  "news-22f738af50",
+  "news-f8ab262ed0",
   "life-25863ad289",
   "dev-8d845ae861",
   "citywide-dubai-day-2026-12-30",
@@ -41,9 +41,9 @@
   "surge-the-pulse-c-al-rowaiyah-2026-12-30",
   "life-71b03c4f4e",
   "surge-majan-2026-12-30",
-  "news-f8ab262ed0",
+  "news-1b0e0c63e9",
   "surge-jvt-2026-12-30",
-  "news-22f738af50",
+  "news-f8ab262ed0",
   "life-25863ad289",
   "dev-8d845ae861",
   "citywide-dubai-day-2026-12-30",
@@ -116,7 +116,7 @@
    "icon": "d-buildings",
    "area": null,
    "photo_topic": "skyline",
-   "score": 83.8,
+   "score": 83.0,
    "summary": "",
    "own_text": true,
    "photo": {
@@ -175,7 +175,7 @@
    "icon": "d-sun-horizon",
    "area": null,
    "photo_topic": "skyline",
-   "score": 64.1,
+   "score": 64.0,
    "summary": "Sheikh Zayed Festival topped trending topics on X in the UAE, reaching first place in several Arab and European countries following its spectacular New…",
    "youtube": null,
    "developer": "Khaleej Times",
@@ -217,41 +217,28 @@
    "date": "2026-12-30",
    "photo": null
   },
-  "news-f8ab262ed0": {
-   "id": "news-f8ab262ed0",
+  "news-1b0e0c63e9": {
+   "id": "news-1b0e0c63e9",
    "kind": "news",
-   "topic": "rates",
-   "group": "rates",
-   "headline": "Indian shares end the week little changed; oil, Fed dent risk appetite",
+   "topic": "shipping",
+   "group": "energy",
+   "headline": "US military suspends Hormuz transit support for shipping companies, Bloomberg News reports",
    "source": "Reuters",
-   "published": "2027-01-01T14:28+04:00",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRERGX1U2UE5qZkpJWW0yQVRLTU93STBCcm9tcy0xQy1uMGhEa0JwT01yUVpfTWk4UlBISHNFWm1SakNiTTVjWTAybkNwcTVISHlVVGNRU1NCQVJORzhUU2dNXzB0SnRUNzFOa1hrcDhoOGY5V0RlMjdoMUx1ZjMxX3pEUndaZFIzczVidFh2Q3JlTmdsYy1CVEZZeFh0WWtwTmtWcnkxeWVUUQ?oc=5",
-   "dek": "By Bharath Rajeswaran Jan 1 (Reuters) - Indian shares ended subdued on the first day of 2027 as oil prices surged to more than $90 after US President Donald Trump's top security officials met to…",
-   "figs": [
-    {
-     "value": "660",
-     "label": "Mortgages"
-    },
-    {
-     "value": "−27.4%",
-     "label": "vs week before"
-    },
-    {
-     "value": "5.20%",
-     "label": "US 10-year yield"
-    }
-   ],
-   "place_title": "Mortgages",
-   "place_sub": "660 · −27.4% ON THE WEEK",
-   "icon": "d-bank",
+   "published": "2027-01-02T12:22+04:00",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPU0lKbHh3clJYMEVROUx6alc4TTc2cW5jYTh5MUJNNnRkN0lSeG05SjFrS0x1WWQ5bTNCNzVGMFVhalRwRkxXT3NsaDViSUZTbUdXRlB6U2pOVUIwRExEanFNUmFFdVptUGc5LUpHY0RYTVZqMTVldnp2VnhObTAwMmNaZWpteklSWlljd3pnSk16Zmd6aDFyZHBsVkEyVEl1eHZoa1pMYkMySm9Tdm9nV2dEWGd0Um1EQlRQWm16ZDA4TkJsV2UxNUhNYw?oc=5",
+   "dek": "Jan 2 (Reuters) - The US military told shipping companies on Saturday that it had suspended security support for vessels seeking to cross the Strait of Hormuz after Washington launched fresh…",
+   "figs": [],
+   "place_title": "Gulf shipping",
+   "place_sub": "SHIPPING NEWS",
+   "icon": "d-drop",
    "area": null,
-   "photo_topic": "rates",
-   "score": 75.3,
-   "summary": "By Bharath Rajeswaran Jan 1 (Reuters) - Indian shares ended subdued on the first day of 2027 as oil prices surged to more than $90 after US President Donald Trump's top security officials met to…",
+   "photo_topic": "port",
+   "score": 77.6,
+   "summary": "Jan 2 (Reuters) - The US military told shipping companies on Saturday that it had suspended security support for vessels seeking to cross the Strait of Hormuz after Washington launched fresh…",
    "own_text": true,
    "photo": {
-    "file": "img/topics/rates.jpg",
-    "credit": "Photo: Jonny CH via Google Maps"
+    "file": "img/topics/port.jpg",
+    "credit": "Photo: Shabeer Hydrod via Google Maps"
    }
   },
   "surge-jvt-2026-12-30": {
@@ -289,33 +276,41 @@
     "credit": "Photo: Sana Sajjad via Google Maps"
    }
   },
-  "news-22f738af50": {
-   "id": "news-22f738af50",
+  "news-f8ab262ed0": {
+   "id": "news-f8ab262ed0",
    "kind": "news",
-   "topic": "oil",
-   "group": "energy",
-   "headline": "Oil prices expected to surge further after latest strikes on Iran",
-   "source": "The National",
-   "published": "2027-01-02T08:57+04:00",
-   "url": "https://www.thenationalnews.com/business/energy/2027/01/02/oil-prices-expected-to-surge-further-after-latest-strikes-on-iran/",
-   "dek": "Whether Brent rises above $100 per barrel will depend on Tehran's response, analysts say…",
+   "topic": "rates",
+   "group": "rates",
+   "headline": "Indian shares end the week little changed; oil, Fed dent risk appetite",
+   "source": "Reuters",
+   "published": "2027-01-01T14:28+04:00",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRERGX1U2UE5qZkpJWW0yQVRLTU93STBCcm9tcy0xQy1uMGhEa0JwT01yUVpfTWk4UlBISHNFWm1SakNiTTVjWTAybkNwcTVISHlVVGNRU1NCQVJORzhUU2dNXzB0SnRUNzFOa1hrcDhoOGY5V0RlMjdoMUx1ZjMxX3pEUndaZFIzczVidFh2Q3JlTmdsYy1CVEZZeFh0WWtwTmtWcnkxeWVUUQ?oc=5",
+   "dek": "By Bharath Rajeswaran Jan 1 (Reuters) - Indian shares ended subdued on the first day of 2027 as oil prices surged to more than $90 after US President Donald Trump's top security officials met to…",
    "figs": [
     {
-     "value": "$100",
-     "label": "Brent crude"
+     "value": "660",
+     "label": "Mortgages"
+    },
+    {
+     "value": "−27.4%",
+     "label": "vs week before"
+    },
+    {
+     "value": "5.20%",
+     "label": "US 10-year yield"
     }
    ],
-   "place_title": "Brent crude",
-   "place_sub": "OIL NEWS",
-   "icon": "d-drop",
+   "place_title": "Mortgages",
+   "place_sub": "660 · −27.4% ON THE WEEK",
+   "icon": "d-bank",
    "area": null,
-   "photo_topic": "oil",
-   "score": 73.0,
-   "summary": "Whether Brent rises above $100 per barrel will depend on Tehran's response, analysts say…",
+   "photo_topic": "rates",
+   "score": 74.5,
+   "summary": "By Bharath Rajeswaran Jan 1 (Reuters) - Indian shares ended subdued on the first day of 2027 as oil prices surged to more than $90 after US President Donald Trump's top security officials met to…",
    "own_text": true,
    "photo": {
-    "file": "img/topics/oil.jpg",
-    "credit": "Photo: Nour Elmasry via Google Maps"
+    "file": "img/topics/rates.jpg",
+    "credit": "Photo: Jonny CH via Google Maps"
    }
   },
   "life-25863ad289": {
@@ -334,7 +329,7 @@
    "icon": "d-sun-horizon",
    "area": null,
    "photo_topic": "skyline",
-   "score": 58.7,
+   "score": 58.6,
    "summary": "The Dubai International Financial Centre (DIFC) on Tuesday announced its intention of becoming the world’s first AI-Native financial centre.",
    "youtube": null,
    "developer": "WBOC TV",
@@ -369,7 +364,7 @@
    "icon": "d-crane",
    "area": null,
    "photo_topic": "construction",
-   "score": 58.6,
+   "score": 58.4,
    "summary": "Morning walks through green spaces, afternoons outdoors and room to explore with your pets by your side. Island living has a place for every member of the family.",
    "youtube": "https://www.youtube.com/watch?v=6VQzXK_bL0s",
    "developer": "DAMAC",

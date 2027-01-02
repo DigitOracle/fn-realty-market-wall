@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T11:21+04:00",
+ "generated_at": "2027-01-02T13:20+04:00",
  "tier": 4,
  "as_of": "2026-12-30",
  "weekday": "Wednesday",
@@ -819,7 +819,7 @@
    },
    {
     "start": "2027-01-02T15:00+04:00",
-    "id": "news-f8ab262ed0"
+    "id": "news-1b0e0c63e9"
    },
    {
     "start": "2027-01-02T16:00+04:00",
@@ -827,7 +827,7 @@
    },
    {
     "start": "2027-01-02T17:00+04:00",
-    "id": "news-22f738af50"
+    "id": "news-f8ab262ed0"
    },
    {
     "start": "2027-01-02T18:00+04:00",
@@ -863,7 +863,7 @@
    },
    {
     "start": "2027-01-03T15:00+04:00",
-    "id": "news-f8ab262ed0"
+    "id": "news-1b0e0c63e9"
    },
    {
     "start": "2027-01-03T16:00+04:00",
@@ -871,7 +871,7 @@
    },
    {
     "start": "2027-01-03T17:00+04:00",
-    "id": "news-22f738af50"
+    "id": "news-f8ab262ed0"
    },
    {
     "start": "2027-01-03T18:00+04:00",
@@ -955,7 +955,7 @@
     "icon": "d-buildings",
     "area": null,
     "photo_topic": "skyline",
-    "score": 83.8,
+    "score": 83.0,
     "summary": "",
     "own_text": true,
     "photo": {
@@ -1014,7 +1014,7 @@
     "icon": "d-sun-horizon",
     "area": null,
     "photo_topic": "skyline",
-    "score": 64.1,
+    "score": 64.0,
     "summary": "Sheikh Zayed Festival topped trending topics on X in the UAE, reaching first place in several Arab and European countries following its spectacular New…",
     "youtube": null,
     "developer": "Khaleej Times",
@@ -1056,41 +1056,28 @@
     "date": "2026-12-30",
     "photo": null
    },
-   "news-f8ab262ed0": {
-    "id": "news-f8ab262ed0",
+   "news-1b0e0c63e9": {
+    "id": "news-1b0e0c63e9",
     "kind": "news",
-    "topic": "rates",
-    "group": "rates",
-    "headline": "Indian shares end the week little changed; oil, Fed dent risk appetite",
+    "topic": "shipping",
+    "group": "energy",
+    "headline": "US military suspends Hormuz transit support for shipping companies, Bloomberg News reports",
     "source": "Reuters",
-    "published": "2027-01-01T14:28+04:00",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRERGX1U2UE5qZkpJWW0yQVRLTU93STBCcm9tcy0xQy1uMGhEa0JwT01yUVpfTWk4UlBISHNFWm1SakNiTTVjWTAybkNwcTVISHlVVGNRU1NCQVJORzhUU2dNXzB0SnRUNzFOa1hrcDhoOGY5V0RlMjdoMUx1ZjMxX3pEUndaZFIzczVidFh2Q3JlTmdsYy1CVEZZeFh0WWtwTmtWcnkxeWVUUQ?oc=5",
-    "dek": "By Bharath Rajeswaran Jan 1 (Reuters) - Indian shares ended subdued on the first day of 2027 as oil prices surged to more than $90 after US President Donald Trump's top security officials met to…",
-    "figs": [
-     {
-      "value": "660",
-      "label": "Mortgages"
-     },
-     {
-      "value": "−27.4%",
-      "label": "vs week before"
-     },
-     {
-      "value": "5.20%",
-      "label": "US 10-year yield"
-     }
-    ],
-    "place_title": "Mortgages",
-    "place_sub": "660 · −27.4% ON THE WEEK",
-    "icon": "d-bank",
+    "published": "2027-01-02T12:22+04:00",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPU0lKbHh3clJYMEVROUx6alc4TTc2cW5jYTh5MUJNNnRkN0lSeG05SjFrS0x1WWQ5bTNCNzVGMFVhalRwRkxXT3NsaDViSUZTbUdXRlB6U2pOVUIwRExEanFNUmFFdVptUGc5LUpHY0RYTVZqMTVldnp2VnhObTAwMmNaZWpteklSWlljd3pnSk16Zmd6aDFyZHBsVkEyVEl1eHZoa1pMYkMySm9Tdm9nV2dEWGd0Um1EQlRQWm16ZDA4TkJsV2UxNUhNYw?oc=5",
+    "dek": "Jan 2 (Reuters) - The US military told shipping companies on Saturday that it had suspended security support for vessels seeking to cross the Strait of Hormuz after Washington launched fresh…",
+    "figs": [],
+    "place_title": "Gulf shipping",
+    "place_sub": "SHIPPING NEWS",
+    "icon": "d-drop",
     "area": null,
-    "photo_topic": "rates",
-    "score": 75.3,
-    "summary": "By Bharath Rajeswaran Jan 1 (Reuters) - Indian shares ended subdued on the first day of 2027 as oil prices surged to more than $90 after US President Donald Trump's top security officials met to…",
+    "photo_topic": "port",
+    "score": 77.6,
+    "summary": "Jan 2 (Reuters) - The US military told shipping companies on Saturday that it had suspended security support for vessels seeking to cross the Strait of Hormuz after Washington launched fresh…",
     "own_text": true,
     "photo": {
-     "file": "img/topics/rates.jpg",
-     "credit": "Photo: Jonny CH via Google Maps"
+     "file": "img/topics/port.jpg",
+     "credit": "Photo: Shabeer Hydrod via Google Maps"
     }
    },
    "surge-jvt-2026-12-30": {
@@ -1128,33 +1115,41 @@
      "credit": "Photo: Sana Sajjad via Google Maps"
     }
    },
-   "news-22f738af50": {
-    "id": "news-22f738af50",
+   "news-f8ab262ed0": {
+    "id": "news-f8ab262ed0",
     "kind": "news",
-    "topic": "oil",
-    "group": "energy",
-    "headline": "Oil prices expected to surge further after latest strikes on Iran",
-    "source": "The National",
-    "published": "2027-01-02T08:57+04:00",
-    "url": "https://www.thenationalnews.com/business/energy/2027/01/02/oil-prices-expected-to-surge-further-after-latest-strikes-on-iran/",
-    "dek": "Whether Brent rises above $100 per barrel will depend on Tehran's response, analysts say…",
+    "topic": "rates",
+    "group": "rates",
+    "headline": "Indian shares end the week little changed; oil, Fed dent risk appetite",
+    "source": "Reuters",
+    "published": "2027-01-01T14:28+04:00",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRERGX1U2UE5qZkpJWW0yQVRLTU93STBCcm9tcy0xQy1uMGhEa0JwT01yUVpfTWk4UlBISHNFWm1SakNiTTVjWTAybkNwcTVISHlVVGNRU1NCQVJORzhUU2dNXzB0SnRUNzFOa1hrcDhoOGY5V0RlMjdoMUx1ZjMxX3pEUndaZFIzczVidFh2Q3JlTmdsYy1CVEZZeFh0WWtwTmtWcnkxeWVUUQ?oc=5",
+    "dek": "By Bharath Rajeswaran Jan 1 (Reuters) - Indian shares ended subdued on the first day of 2027 as oil prices surged to more than $90 after US President Donald Trump's top security officials met to…",
     "figs": [
      {
-      "value": "$100",
-      "label": "Brent crude"
+      "value": "660",
+      "label": "Mortgages"
+     },
+     {
+      "value": "−27.4%",
+      "label": "vs week before"
+     },
+     {
+      "value": "5.20%",
+      "label": "US 10-year yield"
      }
     ],
-    "place_title": "Brent crude",
-    "place_sub": "OIL NEWS",
-    "icon": "d-drop",
+    "place_title": "Mortgages",
+    "place_sub": "660 · −27.4% ON THE WEEK",
+    "icon": "d-bank",
     "area": null,
-    "photo_topic": "oil",
-    "score": 73.0,
-    "summary": "Whether Brent rises above $100 per barrel will depend on Tehran's response, analysts say…",
+    "photo_topic": "rates",
+    "score": 74.5,
+    "summary": "By Bharath Rajeswaran Jan 1 (Reuters) - Indian shares ended subdued on the first day of 2027 as oil prices surged to more than $90 after US President Donald Trump's top security officials met to…",
     "own_text": true,
     "photo": {
-     "file": "img/topics/oil.jpg",
-     "credit": "Photo: Nour Elmasry via Google Maps"
+     "file": "img/topics/rates.jpg",
+     "credit": "Photo: Jonny CH via Google Maps"
     }
    },
    "life-25863ad289": {
@@ -1173,7 +1168,7 @@
     "icon": "d-sun-horizon",
     "area": null,
     "photo_topic": "skyline",
-    "score": 58.7,
+    "score": 58.6,
     "summary": "The Dubai International Financial Centre (DIFC) on Tuesday announced its intention of becoming the world’s first AI-Native financial centre.",
     "youtube": null,
     "developer": "WBOC TV",
@@ -1208,7 +1203,7 @@
     "icon": "d-crane",
     "area": null,
     "photo_topic": "construction",
-    "score": 58.6,
+    "score": 58.4,
     "summary": "Morning walks through green spaces, afternoons outdoors and room to explore with your pets by your side. Island living has a place for every member of the family.",
     "youtube": "https://www.youtube.com/watch?v=6VQzXK_bL0s",
     "developer": "DAMAC",
@@ -1716,7 +1711,7 @@
  "developers": [
   {
    "name": "Binghatti",
-   "aed": 370000309.00000024,
+   "aed": 370000308.9999999,
    "deals": 373,
    "initials": "BI",
    "logo": {
@@ -1927,14 +1922,14 @@
  },
  "latest": [
   {
-   "tag": "REUTERS",
-   "text": "US, Israel strike Iran in major escalation of 10-month-old war",
-   "kind": "region",
-   "date": "2027-01-02T10:52+04:00",
+   "tag": "TIME OUT ABU DHABI",
+   "text": "Prices revealed: UAE petrol prices announced for September 2026",
+   "kind": "oil",
+   "date": "2027-01-02T13:14+04:00",
    "via": null,
    "theme": null,
    "dev": null,
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBwT2FJT0RUN0YxaG0wREhIYXQ3bUg4M2lJdElfQjg5ekNNQm1ERS03WHdsYnIyTEJYbWljWVFHaG1tRXBEYTNTTG1jV01oakc3MTd2TVZRSTJwc3U1Q1JSSFMxcGtBMVhTQTJPankzbEJnVDlaRlE?oc=5"
   },
   {
    "tag": "KHALEEJ TIMES",
@@ -1947,14 +1942,14 @@
    "url": "https://www.khaleejtimes.com/uae/abu-dhabi-ranks-first-dubai-6th-numbeo-2027-safety-index"
   },
   {
-   "tag": "GULF NEWS",
-   "text": "Emirates suspends Dubai check-in, cancels 23 flights as Iran war escalates – full list",
-   "kind": "travel",
-   "date": "2027-01-02T10:00+04:00",
+   "tag": "REUTERS",
+   "text": "US, Israel strike Iran in major escalation of 10-month-old war",
+   "kind": "region",
+   "date": "2027-01-02T13:13+04:00",
    "via": null,
    "theme": null,
    "dev": null,
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPV3RpUHdKZHFkanVJMnlCdVZWNEs5Yl9uT3JQMHhOV0kwU1dZWmp5U2h4S0ZQc0dCV3ZLMEtXMmFucGE3cHQ2T3Jad1BaZnVNOTNXV0NDZ0ctd09yVG4tWG1yeDA3eG1GaTJkemZ4X0RBZEI5NWIxWXlwTTdJMWMwRjBhNGFYR213R1dZUzhBSE9vQVBRT2JBWG54QzhpRVFyNHUxVGEyR2FDSzFfekY1Tlo2cDh5ckpLaGJkd0I5SG5qaFJ0TGIyZmNYSGpjcE3SAeIBQVVfeXFMUEpLeHVMNUZuTVIzQ2VoVVljamtkdVZVNjJXSUNkMlBrRWhsd1oyM0hlM2xnSW5FUWVRb3VobnlTeTdIUzBmNUVDc0pIczE1NnczQkhaNEh2ODBaZHVvV1MwU2VwbFhEN0YzMU5Zc0Q2dGJITWpWd2lpMXRwVzF5d0czSy0ybE9nS1BjX2lZTzRGSUhjdXJlRXdIeDlKSXdvNE5LakllOGtFQ1puVi1JcDNfWkFVODBNWnpwWGdoa0czdVROanlYbmVqbTVRSHBGcC1qZnNtWm1yVjBnVmFEcVhaZw?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5"
   },
   {
    "tag": "AZIZI",
@@ -1995,14 +1990,14 @@
    }
   },
   {
-   "tag": "ZAWYA",
-   "text": "Saudi Arabia raises more than $5bln to fund infrastructure projects",
-   "kind": "projects",
-   "date": "2027-01-02T09:23+04:00",
+   "tag": "THE NATIONAL",
+   "text": "Iran says it will 'ban' oil tankers from docking at Arabian Gulf and Gulf of Oman terminals",
+   "kind": "shipping",
+   "date": "2027-01-02T12:29+04:00",
    "via": null,
    "theme": null,
    "dev": null,
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOOVU1NmdxajhKeUVzdFRBWUt2QUIzeHFvZHBLRUkwTDdYSlpqM01aSUtmT2lqVE9teERqd19ZODlvVHFmR1IxcU5mSklaTXlpbW9EeEFDZ3ZtbFQ1WFJWWERfYm9qVmg3N2dybFJaaUJPd2t5X3BsZmdqT2FsbEpjSVRQUE1uWkE2VjlXdHduZXMxVF9xZ21BaVdfSjFhOFczVEtNUzVScGhGYXhGZkEzbEFWSGNOZw?oc=5"
+   "url": "https://www.thenationalnews.com/business/energy/2027/01/02/iran-says-it-will-ban-oil-tankers-from-docking-at-arabian-gulf-and-gulf-of-oman-terminals/"
   },
   {
    "tag": "KHALEEJ TIMES",
@@ -2015,14 +2010,14 @@
    "url": "https://www.khaleejtimes.com/uae/abu-dhabi-sheikh-zayed-festival-new-year-2027-70-minute-fireworks-7-world-records"
   },
   {
-   "tag": "GULF NEWS",
-   "text": "How US dropped GBU-43 bomb on Iran island used by IRGC to threaten Hormuz shipping — Operation Epic Fury resumes",
-   "kind": "shipping",
-   "date": "2027-01-02T07:27+04:00",
+   "tag": "CNBC-TV18",
+   "text": "US-Iran conflict: Emirates resumes Dubai airport check-in, several flights cancelled",
+   "kind": "travel",
+   "date": "2027-01-02T11:17+04:00",
    "via": null,
    "theme": null,
    "dev": null,
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPTGxfZnFrYll5TFA3ZUhQVGFCTXFXTHR4cDMxeXIwSkZxbkt5YkFOQW5zc0JZQm9hVFd5TEJkRFNEVC04NWgxTGlDdUZJR1BJNmNzUVV5ckctdFFndTZJVTdCN04wZkFBc2VQUnR4djVybWd2Tm1UN05Vejd3RnVkTklxUF9TM0h3c09LTGVzelFGSXpueU12OUNLeGQ1LXJ2UEdldkpKVm5ORUpxUWc3Yl9tcFliTENTMDBsWmNtUWRYamhlakJWam1Wcm1DM1XSAeIBQVVfeXFMTjY2NEYxbHFuUDIwNTNpQWpIa2RLN0pEWFdRcnlETEQ2NDIzZjdxbThWXzZ0eDI1RTB2akw0TDUtZHZWU1RpeGUtQlg1ZDNCQUZKLVNIUFdPV2g0RDBQTFV4ejV0ZlJ6M2pKTkJxRjRaa0xwb2lJQ2VuSWFMZVJCN1B3WWZlMmJzOG9HU3F6ck5MY2dFNm94TkZMT3dkbllBSzhuYTdmS0tkU01CcWRhTFFHRjZleGxydXprQWxBV21iT2Z3SjBDUjNDbUIwczZsSWI3N2NGTFMtVkU0MUNSd2tnQQ?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNR0YtVVpONjZJbUVoTkRzOU5XaThFRnBSX29UNnVBZkVxWEhRbUZENGpYV2tiTlZSUVRoX0JPbFBBSmlYLVlLaC1ZYW56N3VRZEUzSDhjQ0J6TkUzT05KRjBWM0xVVVR5WUhPSGd1RjdWRzZIb3Y3dFlFVkp1YUdHT0syRVI2Q3cyVHdKSkY5dUw0Y01QWVN5WWJnSEMyX3JpYl9WYUxmTWI2dG40V1F6X1JpSHJGMkVRV0pjaF9XMVVUZUdscmM5ZnZPVVY3c0YwLWZoQktxUdIB3AFBVV95cUxOdG8yeGVhWGVPMzlfWERwTG1Xd3Z6aGEwcDNsdlNuMmNfcU1DdXF3Y3hSYk1KQ1c4b3VreGFlcVBmQnFxRTB5WFc0ZnNRZTNSWm9RcTVlV0NjVGxkYWVhd1VtVjlKQlhabDNKQ21WdlJMVWREYXRpYmZhQl9oRldiOWZHOXY0dnVlNjBHQlhFS2NEV2czOWJOWHUtZjI1RjZQWXFFVW41ck5JU2FaMVFxTzJoc3NnWS1uNGJVWDJ4Mjg3dlRjOUp0NnFIZ0lEUkZ2UlZLWld3ZFhiY25D?oc=5"
   },
   {
    "tag": "EXPO CITY",
@@ -2063,14 +2058,14 @@
    }
   },
   {
-   "tag": "ZAWYA",
-   "text": "Arabic Language Academy in Sharjah marks its first decade with landmark scholarly projects and an international presence in 21 countries",
-   "kind": "projects",
-   "date": "2027-01-01T15:08+04:00",
+   "tag": "REUTERS",
+   "text": "India's Modi urges restraint in the Middle East, warns of risks to energy security, trade",
+   "kind": "economy",
+   "date": "2027-01-02T11:07+04:00",
    "via": null,
    "theme": null,
    "dev": null,
-   "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOR1laLVR4dnA4cE02UWVMWW95a1M2RzJVNnZSREU5WkdXckVGN3BvWndGTGhKN29NWDNfeE0zU3kyU1I2bHlpa2FMNUx4M2daR0tORkM5anFydkloTXJXWlZTd2JnNktjZVJvcDU3a2tfcFZ1UzRZSzZCRzVpYjdLSXFYR1JhQ1J6UTk4eTZGajFrdGhTSU9NMUlqTU9fSmNaQVVmQVU1YUJ3akRLRHB4Z1M4OEtFWElzZDFvSzhsRFA1UkNLS1Rjbi1VN2M0OGJMd3pCSXdORXhfQTlsX1hVRjJIZS1sQUtZSlVHWjV4STdxbF81OVFpVEczdXNtZlBPRDRXM3FYaGpPelpyVzBHYXBQUFRGSkdnN0hXVTJKYndSRVh0?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTXBQT050RkxLQkNpTmZJWmZSaTB0dFZyLWxtaFlUcU5WT0ZGMHlYaGxucVVycEdWN04wdXJvemh6SExzMVdQdFpQb1k0WmR3d1JjMEFzVTZTYVc2d2QtdTJzVlI5V29oQmdQdDVEVHVBeGpIb3U0a3gxRVlqekJtNVh5YndaaC1GZ1JHeWJhMGF5WWo1a0ZaRmxnWnY0S05xek1ibzJvM0l2QUVJN1FXMDlHNVZ3aGVHWFJjZU1B?oc=5"
   },
   {
    "tag": "THE NATIONAL",
@@ -2083,14 +2078,14 @@
    "url": "https://www.thenationalnews.com/lifestyle/things-to-do/2027/01/01/uae-new-years-eve-fireworks-records-rak-dubai-abu-dhabi/"
   },
   {
-   "tag": "KHALEEJ TIMES",
-   "text": "UAE petrol prices fall for third consecutive month as motorists welcome January savings",
-   "kind": "oil",
-   "date": "2027-01-01T14:12+04:00",
+   "tag": "ZAWYA",
+   "text": "Saudi Arabia raises more than $5bln to fund infrastructure projects",
+   "kind": "projects",
+   "date": "2027-01-02T09:23+04:00",
    "via": null,
    "theme": null,
    "dev": null,
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTXNXN25HekZHT1c0U201NTdJTFV6RHBIcGVBUXZOT3R1cG5ScUxjRkZaUlpfQ2RrWDVSOGRwVHJEQmN5MEd2a0k5VXZfMVJQZVdwbW9BcFhaeG9iaWswYk85SFhHcVA2blRXMV9nTEdIU1p4TjlqYXJFZU1RbTBpWUpXcW9zZGkxYTZFNWljY2RRcW8yUjRjNtIBoAFBVV95cUxPbVBxZjVlcDFwQVI3SnpSUTNPS3pKZm9nR0llRXhVdndXX2t3NVB5ZlVWTlUwbEFYRTJBVUF5OGt5Z0dqUkk3ZVA4Y2VaRmNLUzVDYkZxOU5Qby1MTEY4V2tUZHFETEpwOFVhZVNuYmU4YldhUmZHckZfUXotbkFLS3hFb3ExTS1VaXNwMS15RjJvZGZKalNQMUZDcXV1Skpu?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOOVU1NmdxajhKeUVzdFRBWUt2QUIzeHFvZHBLRUkwTDdYSlpqM01aSUtmT2lqVE9teERqd19ZODlvVHFmR1IxcU5mSklaTXlpbW9EeEFDZ3ZtbFQ1WFJWWERfYm9qVmg3N2dybFJaaUJPd2t5X3BsZmdqT2FsbEpjSVRQUE1uWkE2VjlXdHduZXMxVF9xZ21BaVdfSjFhOFczVEtNUzVScGhGYXhGZkEzbEFWSGNOZw?oc=5"
   },
   {
    "tag": "IMAN",
@@ -2132,13 +2127,13 @@
   },
   {
    "tag": "ZAWYA",
-   "text": "UAE-Sierra Leone Comprehensive Economic Partnership Agreement enters into force",
-   "kind": "economy",
-   "date": "2027-01-01T12:11+04:00",
+   "text": "Arabic Language Academy in Sharjah marks its first decade with landmark scholarly projects and an international presence in 21 countries",
+   "kind": "projects",
+   "date": "2027-01-01T15:08+04:00",
    "via": null,
    "theme": null,
    "dev": null,
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPZURka0FreWdra3Q0NW5kc1RqTmM5WTQ3NDlGOF9MdzdocHNRWExTTzVIOGZUYWtoVFVkclg0Y1ZENTc3NEotR3pqVFVKMW5OYlpmTzJMRW00SGkyLWs4QXdOOHJjTG94VnB5eDh2QzRGS2dxQzhOYWlDNGNTY0tjMkRuNXJtdk9XNnJwVlY3VHFYRm1hODQtMFBfQ0s3d0drSFZYcS1heklMZnl0ZnhSb2Z0ajIyNlRKWEdMdkhUUnZBdFhVYjRGSGxiTklOdkNkRmVTOUNFLU1YQQ?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOR1laLVR4dnA4cE02UWVMWW95a1M2RzJVNnZSREU5WkdXckVGN3BvWndGTGhKN29NWDNfeE0zU3kyU1I2bHlpa2FMNUx4M2daR0tORkM5anFydkloTXJXWlZTd2JnNktjZVJvcDU3a2tfcFZ1UzRZSzZCRzVpYjdLSXFYR1JhQ1J6UTk4eTZGajFrdGhTSU9NMUlqTU9fSmNaQVVmQVU1YUJ3akRLRHB4Z1M4OEtFWElzZDFvSzhsRFA1UkNLS1Rjbi1VN2M0OGJMd3pCSXdORXhfQTlsX1hVRjJIZS1sQUtZSlVHWjV4STdxbF81OVFpVEczdXNtZlBPRDRXM3FYaGpPelpyVzBHYXBQUFRGSkdnN0hXVTJKYndSRVh0?oc=5"
   },
   {
    "tag": "TRAVELS DUBAI",
@@ -2263,14 +2258,14 @@
    "url": null
   },
   {
-   "tag": "REUTERS",
-   "text": "US Intelligence chiefs say Iran accelerating chemical-weapons development",
+   "tag": "AL JAZEERA",
+   "text": "Three reasons the US used the 'Mother of All Bombs' on Iran",
    "kind": "region",
-   "date": "2027-01-02T10:37+04:00",
+   "date": "2027-01-02T12:48+04:00",
    "via": null,
    "theme": null,
    "dev": null,
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPeUFlQlpHRGpUTmNsQ0otSW0xT2Z4R2g2TmxXLTlFbmNaS293Xzk2c1dXY2ZoNWN6UGZfSllsbmkzOUh2SC1tdVJkNkVOVVdNc3ItYlZkeFYwT1V0QkRsSWVkanJDNHpHMm9JanZsLUFjZFQ4c0VvNlg2TG1zUG12MWhmZWQyUnVSc0N4SlZpd0xpVVlFVnRFLTVVZnRYWmhiT1puZ1BVVVdEMVNJbUlVNm1iR2I0RldzQWN0M01ZdWhpOEdDanc?oc=5"
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/three-reasons-the-us-used-the-mother-of-all-bombs-on-iran?traffic_source=rss"
   },
   {
    "tag": "WBOC TV",
@@ -2283,14 +2278,14 @@
    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPa2pEcVpmLXVTc0R3TDAyUjJLT05DTnE1aHdsV3g2U0ZIVFpNYW5Oa2ZtNE51UG4wSHdKNTNHYXBlZmRNcHdDM1hEQXM0VDRUM1FmcXpFWVRYbGtKU2R2dHpIbUM3QlRMSWNIWll0YjVvWGZBWUR4cmMyLXVzQVNMM2U3RUU5OFU0R1dlVGFWNExnQ1NVMHJjNXdrZWptSS1LRTliY3dnQ3hEcGQwNDlhQmFINlZLT3dEV2lVLWN0ZE93UG5KM0FRYU1oNC0wNXdlOHJFS0EtYU4yLUJwQ2N4SEN3WlNnR0FucEtUd2NyNkVCdw?oc=5"
   },
   {
-   "tag": "GULF NEWS",
-   "text": "US-Israel-Iran war escalates: Full list of UAE flight cancellations, airport disruptions and travel warnings",
-   "kind": "travel",
-   "date": "2027-01-02T09:48+04:00",
+   "tag": "REUTERS",
+   "text": "Renewed attacks on Iran put fresh upward pressure on oil prices",
+   "kind": "oil",
+   "date": "2027-01-02T12:31+04:00",
    "via": null,
    "theme": null,
    "dev": null,
-   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOSllYX2NZRGU3UGFfZk9NUUZHRjJ1ZUFxZTNVTk4zQWU3cEJaQ2ZSMkZubDgxeXExSF9TRGNxQ24wTWlJenRhOXRwX1lpNElTYkFOdnFIODhRQlVaNi1HWU1PdVZZdi03OFBLWkR5RDh1LVV5MFJ1cEhDbDBWTkExanZybnJRZFNiWEhZWTlVZWpEb3hkdDhzcGdEVDJucmpBMmlHay1sREpLWERTczBDOUlCQ21kVlFxcVQxci01cXBIdDZzRGdaTlM0UmtrNmNHT1hHUEJMS2N3b1JwNDZadDMyMkFLNkc4cU43eUlB0gGAAkFVX3lxTE51VjFUUzY5eEdORkRtM0J4ZWRfV081Vmp4VnNXcV9iUW1sWl9EMXVvY2RKTjhmaTl1YkhncWpndm9melN0VW9zdlBBeGJRSl9nelZkQ0Q2emstSnQ0ZmU5dE1PZVowMkJkMzFWc3k0c1hONENybVBNN0ZsRnlGMktoaHNWSVhhNXZpUlQxYUpJZ3JrU3BWNG1sTmpjU1B4WGd2Tm5EeWhQS3hUT2I3N3l5bGRjTDlNWjlTTXphSmZ4REw1dnBfSkNSblVtQS1GaGJSVGFMOFB4YkpHdGFOUW5tcWhFTC1wOS03NjRBYlMyMjJKcHU5dlAtUEIzaXRpZ1k?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaGpXZmlheEV0VWFmZjBKR25fSTAxYTlmRmVpZFZnX3VxN1pQUTRMWjMzcV90ckRnZnY2djNjM1AzVG5uTVNOdVpoUVpUekpWT0dZdXd5UC05VHN6SFVWN2s4OG9TRjcxaU11UzFXNzduaVVQT1ZaTlNCdUlybVZCZHctbmcwWjc2LUJXX0dsR2ZLaWxnbHNDcnBwUHYzeGc2YmFtRERtcmRJUERUMlE?oc=5"
   },
   {
    "tag": "SAMANA",
@@ -2327,14 +2322,14 @@
    "url": null
   },
   {
-   "tag": "NDTV PROFIT",
-   "text": "US-Iran War: What The Renewed Conflict Means For Brent Crude, Petrol Prices, Indian Rupee And Inflation",
-   "kind": "oil",
-   "date": "2027-01-02T08:16+04:00",
+   "tag": "REUTERS",
+   "text": "US military suspends Hormuz transit support for shipping companies, Bloomberg News reports",
+   "kind": "shipping",
+   "date": "2027-01-02T12:22+04:00",
    "via": null,
    "theme": null,
    "dev": null,
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNaV96UUxtTjdyZnNOY1VXdDY4bG9DTjYwSG9GbnhXV1pRTWwtMERRZmJsM2toVEk3VXVlTEtFT2J5VWNXODdaREZhMTZiWDhmczRUNDB0QU1MVVlWOTQwRVctcVFIWkpKS1pHR2dnNmdsS0FXMU5ad3o2eFptRHNyTjRkNnZTZDBWWkZLeHFVOGFKb2piOUZ1ZkFUbkdLbU9iUlY5cFdSRnRBeFZiWnNISlN1QVNvWHZXbW5OSC1fQVVoeG03Ql9nb2E1SzRMT0VFcmtSRjM2T2laWEFh0gHkAUFVX3lxTE9uZ0RoQWlqalVISDNMSEczUUI1bE5OWmZvUVBkNXhrVVo0VjJiZXNQbFJqX01WN3NrMEI2dkZvWk1ERzluUm9JQmV1ZUdmSFA5Qmp0eHFKcFJQWEU1ZzlleUlaaWNkSHpMSUlpTVdPQXFlbmFRVzVCNkxWcktLVlRNZThCcXNCYWVLZFVSUTBzeHB1YTNLV0k0STJSQzlEX0ROS284T1kwZ3dUR0ZueG90Tkd3dk5oZjUyem9uNkwtU2JtX21DdW5vN3A3dTRLVkJqdmZyTWZHU0lMWWFOSTVhM2RFdw?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPU0lKbHh3clJYMEVROUx6alc4TTc2cW5jYTh5MUJNNnRkN0lSeG05SjFrS0x1WWQ5bTNCNzVGMFVhalRwRkxXT3NsaDViSUZTbUdXRlB6U2pOVUIwRExEanFNUmFFdVptUGc5LUpHY0RYTVZqMTVldnp2VnhObTAwMmNaZWpteklSWlljd3pnSk16Zmd6aDFyZHBsVkEyVEl1eHZoa1pMYkMySm9Tdm9nV2dEWGd0Um1EQlRQWm16ZDA4TkJsV2UxNUhNYw?oc=5"
   },
   {
    "tag": "KHALEEJ TIMES",
@@ -2347,27 +2342,27 @@
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQVNxRzY5OVp2ZFN5OEtsd2FXeWhSdV94dHBOeWd4RVZDaE5uSjRlVVpHY2JtVkc3UUFBQl8xSFMtVjRVSWZXZFkxaFBfMm83aFp2eVpxVzhJT0VidzZBNkx3N01EZmU5MTg3bEFjV3pIVUkxZm43d2dLOTJJby1iRmJmLVoxZUlDMHhTOGVxcHJkRFJtTndfdEJVZ9IBowFBVV95cUxNUzh6d0hySTd6TjY2NnBvMTUwNDNGSnhPVWZmV1h5WXl2RGFrVXpIV3FSVkZsVFVWN0xwc3pCR2JJT2Fid1Vvcnk0Rnhzd0NRQ1hnVnI5V2JSbmhIZWZ0aC04ZkJzaHZLeExjZFZybmRGVmRDdHEteUJ4ampkYVdtd3hON0pwblhNOXlKeE9xYVBjemVsR3d2OFdyN0lQbVlGYWVn?oc=5"
   },
   {
-   "tag": "AL JAZEERA",
-   "text": "Government accuses Houthis of shelling mosque in Yemen's Taiz",
-   "kind": "shipping",
-   "date": "2027-01-01T22:20+04:00",
+   "tag": "EMIRATES 24|7",
+   "text": "Emirates update: Airline resumes passenger check-in at Dubai International Airport",
+   "kind": "travel",
+   "date": "2027-01-02T11:14+04:00",
    "via": null,
    "theme": null,
    "dev": null,
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQS1JbXMydnhBWHhNSnM1a3l1X0FKRzg1X2lJRWRzVmdQeFl6NTFDVFJyRHJTQzB2Mmt1LU8xRUI2aVJxcjJIdmdNZVRPRzJGWkVNSktEblhqc2dnN0RwMi1uRXNEM3k3enc4N0VoR280SV9DMlZLa1FyU1VlTDZEYU1VMDVzOWtib01OM25FSXVOa0R5Z3l2OXFlemt2SGJPYWfSAacBQVVfeXFMTjFfaWZKRUJ2XzJweUM4TVlBQ29hRW5uLThVYTZvRVgzU2ROUS10R21XSE5TLVdWOGN4QjNVQTdZV2RCN2xGcV9qMlBwcC1kc2RXcTdMa2RqVnJYSlI3dVZnTWJvQmpaMlN6eTQ2VUN5ZXQ1amM4Y3lDbUxEMHlMS0dJZ19VdUU3QVpRLUpsQ1BIU1RsY0Zwc29JM3dEanBsc2hodFhzTzg?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPX29VTXpsUzRibzlxQ2FObElSdGU5V2lUUGluVldKdkNMdklDWEFlQ1B5SG5PbVVlQk5CV1pUc0xYa1h1c1BEMV9saDFuVWo5dGlaQ01pTUlvVG5SYmZLYjNCUUxhWDFQOVNHWFBmVk1FTzBVbWRzUXRqOFBhdGhta2tOTjNxNXdEaXNveVBJVlRaVlAwcUF0UVR6ZU5tb0ZCaGwtbDBQTEtkWDA5WlJPTGJxZlZ2LW5uSFHSAdQBQVVfeXFMUE1Va1FrTERjWkpXaFEwQklXck05dFdURFFZOFF3OUc0UTNXYnRRME5WbHZZSUpYdnlnOHRpUXhrLTVFSFdURFZzRmg4NVhNMnUwVU1hd1NlQi1QRW13aEVHT0ZLQS1RQ2tIekVZTndPQTdLVlNBRTJyTFg1NVdEdmVOSFpILVpSbTBtdExZSTNCbGtlNl9GMnlTODBrWTZDd0lyYXF0X2V5YURpQkZhSkFNTmNCRTdVdi1mcHRuX0FwdmhreWhpaFVUcHZXV0FTMFN6V0I?oc=5"
   },
   {
-   "tag": "AZIZI",
-   "text": "Azizi chairman refutes claims Dubai developer sought $900 million to complete projects",
+   "tag": "DAMAC",
+   "text": "55,000 Damac homes in 2027 pipeline as construction contracts top Dh15.8 billion in 2026",
    "kind": "developer",
-   "date": "2026-12-24T16:25+04:00",
-   "via": "google_news:Gulf News",
+   "date": "2026-12-24T18:26+04:00",
+   "via": "google_news:Khaleej Times",
    "theme": null,
-   "dev": "Azizi",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQSkVlZWhjR1dNTWpQdEROY2NhT0hKbEoyTkNIaW1GQm9GRG84WVdUdk9vYnFsQmtCcFJ4SU5WNlh1VHhpSzItMkhmY2JteHRQeFJ1TTFTWWhRV1U5UkhMVmJKeWVXcTZpcUI1Z3NXdHppRjFsTXdNazJyNjNwTnIwSTZGWVI5VDQ4NFhmeDVZQ0lUcjk2R3pSdFNXMFZEVmxIQXMwSkpQZVNhcG5oY1RsWjJiNlR2ZVpBNHFJNXlBMmJremRXRWpLM2UtVXJwbG1XUUHSAeQBQVVfeXFMTzdXNU51cFFyTlpkMXFscHNNZDB2djNIa2pXN2lyMWtQSE1pV0dQWFdsS1lMRTdweV92MXVHVUh4VVVKZEVWRWdvMEJYV2xXVkN3dFNibm9Od2JIbWEtOWJmZ1Ryd0JpbUtSaW90OFAyYzlSZWdGeEtQMENGcjNUaWtRSDQzanpZNHgzMDlaOU1FS1lqbjhBWEJpRlhCU2I2UVlvbVNJU25aUzZjSnpGWXhjLTlnU3RMWDFXVkJDa0x3Zlk3aV9OMHkyTGJsc2d1eWFYTG5SREhtclMwUXRjYWdCNGlY?oc=5",
+   "dev": "DAMAC",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOeHo2eEhOcjZvelNGYjhfNm9mMFhDSGdWZGFuTGFRMDY2eXczbnFPQURhX2pORWR1YW96dVNGb2ViWC1CZGk3MTV0TDBLN0JGazctTzRQdVo5amdRb3VCbGxXMUZpRkZrSFhOLWpseVE4am5rbDJ1YTl1X0ZuX3ExYXpLeEF1RkJmaDZ6czBTLXNuV2N2Rmh2b3hyZjNOZjZHVkRPRGhqVmN0aHV5WEFOSGJJQjFtbkY4aXfSAcIBQVVfeXFMTkNqTWtneUYtOFhiemFVdk5tQkRDTVVtZjRjaUhXdlFkdmVZOTdDMGFydDh1OWZIalozbE9uZ2k1WnExV0x1bHpxclh3QU5uRlBWZVQ2Qk05TlV5SEVKVS1jSFdOZ2d4YjlXeHRRWndJU2U2cmw1dnoxMlFaYkhrVndid1hFVi1GOFVKMmpZd003cnZoVWI5SzR3dlF2RmZYcnJ6aW9XM0RieE4zU3NiSGppUEFYSEFyd2VnTzFMeHl5c0E?oc=5",
    "logo": {
-    "file": "img/logos/azizi.png",
-    "ar": 1.67
+    "file": "img/logos/damac.png",
+    "ar": 4.27
    }
   },
   {
@@ -2421,17 +2416,17 @@
    "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxORHhhMmtHa2FOU1Nyek4wX25RWnJwM3pUaHYxb1d1cnc4R0Zyb1VnX01oUVdUa0JjeWxhMDJpMGZHWXBRU2NJZ3RMdW9taW42WThRRHFJTjA5NF9HZEMxYV93UU10VHFHX3doaE5GZHZxdU9CNlhuQTR1Tk03MkF3TEw5S3RTY0hsM1huUHRZYzlJNXFoRUgtaU9ZSGlXNmYtM1RXNE9OMGMxdllxUEsya29yanFsMk1KaWFRenhNenRac3Z6emROTUxjWlZJT1RRYURUc0dQWWhaUzhKajcyT214aEVvc2hKdHd3RTVpNktheWVaQXBKNU02a3YtblpwZ28zZGEzYm5CcnphZHp0SkZFVU5VNEJQcUQ0MjFoOA?oc=5"
   },
   {
-   "tag": "BINGHATTI",
-   "text": "Binghatti Titania – Project Update – November 2026",
+   "tag": "AZIZI",
+   "text": "Azizi chairman refutes claims Dubai developer sought $900 million to complete projects",
    "kind": "developer",
-   "date": "2026-12-23T11:28+04:00",
-   "via": "youtube",
+   "date": "2026-12-24T16:25+04:00",
+   "via": "google_news:Gulf News",
    "theme": null,
-   "dev": "Binghatti",
-   "url": "https://www.youtube.com/watch?v=Vbyo2ZLSQYo",
+   "dev": "Azizi",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQSkVlZWhjR1dNTWpQdEROY2NhT0hKbEoyTkNIaW1GQm9GRG84WVdUdk9vYnFsQmtCcFJ4SU5WNlh1VHhpSzItMkhmY2JteHRQeFJ1TTFTWWhRV1U5UkhMVmJKeWVXcTZpcUI1Z3NXdHppRjFsTXdNazJyNjNwTnIwSTZGWVI5VDQ4NFhmeDVZQ0lUcjk2R3pSdFNXMFZEVmxIQXMwSkpQZVNhcG5oY1RsWjJiNlR2ZVpBNHFJNXlBMmJremRXRWpLM2UtVXJwbG1XUUHSAeQBQVVfeXFMTzdXNU51cFFyTlpkMXFscHNNZDB2djNIa2pXN2lyMWtQSE1pV0dQWFdsS1lMRTdweV92MXVHVUh4VVVKZEVWRWdvMEJYV2xXVkN3dFNibm9Od2JIbWEtOWJmZ1Ryd0JpbUtSaW90OFAyYzlSZWdGeEtQMENGcjNUaWtRSDQzanpZNHgzMDlaOU1FS1lqbjhBWEJpRlhCU2I2UVlvbVNJU25aUzZjSnpGWXhjLTlnU3RMWDFXVkJDa0x3Zlk3aV9OMHkyTGJsc2d1eWFYTG5SREhtclMwUXRjYWdCNGlY?oc=5",
    "logo": {
-    "file": "img/logos/binghatti.png",
-    "ar": 5.43
+    "file": "img/logos/azizi.png",
+    "ar": 1.67
    }
   },
   {
@@ -2455,27 +2450,27 @@
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRERGX1U2UE5qZkpJWW0yQVRLTU93STBCcm9tcy0xQy1uMGhEa0JwT01yUVpfTWk4UlBISHNFWm1SakNiTTVjWTAybkNwcTVISHlVVGNRU1NCQVJORzhUU2dNXzB0SnRUNzFOa1hrcDhoOGY5V0RlMjdoMUx1ZjMxX3pEUndaZFIzczVidFh2Q3JlTmdsYy1CVEZZeFh0WWtwTmtWcnkxeWVUUQ?oc=5"
   },
   {
-   "tag": "MEED",
-   "text": "December 2026: Data drives regional projects",
-   "kind": "projects",
-   "date": "2026-12-30T07:22+04:00",
+   "tag": "ZAWYA",
+   "text": "UAE-Sierra Leone Comprehensive Economic Partnership Agreement enters into force",
+   "kind": "economy",
+   "date": "2027-01-01T12:11+04:00",
    "via": null,
    "theme": null,
    "dev": null,
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5YcVF3V0t0UU02RXBhQ25XR0pCdElJMHVLa1Rkd0UzTVdZekVyQVF0V0pzc3ljb250d3pDR2Q1SV9mWXpyZHg1T2dYSWpjcVVPWGlVNTVPWURScURLMjZTRFJwbEttTm8wdlRJZk1kb2Y3dw?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPZURka0FreWdra3Q0NW5kc1RqTmM5WTQ3NDlGOF9MdzdocHNRWExTTzVIOGZUYWtoVFVkclg0Y1ZENTc3NEotR3pqVFVKMW5OYlpmTzJMRW00SGkyLWs4QXdOOHJjTG94VnB5eDh2QzRGS2dxQzhOYWlDNGNTY0tjMkRuNXJtdk9XNnJwVlY3VHFYRm1hODQtMFBfQ0s3d0drSFZYcS1heklMZnl0ZnhSb2Z0ajIyNlRKWEdMdkhUUnZBdFhVYjRGSGxiTklOdkNkRmVTOUNFLU1YQQ?oc=5"
   },
   {
-   "tag": "EMAAR",
-   "text": "Emaar Polo Cup launches prestigious 8th edition with spectacular Burj Khalifa showcase live tournament draw",
-   "kind": "launch",
-   "date": "2026-12-22T20:28+04:00",
-   "via": "google_news:www.wam.ae",
+   "tag": "BINGHATTI",
+   "text": "Binghatti Titania – Project Update – November 2026",
+   "kind": "developer",
+   "date": "2026-12-23T11:28+04:00",
+   "via": "youtube",
    "theme": null,
-   "dev": "Emaar",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUFpmYTVYTTVFMEUzVTh5X21RdW9OUWNaWTFmdEpBQmNQMF9ESDY4cldTT3lMSWpMQ2EwWThfZWdLR2toWUhTdjVwc213RWNtMXVsQVRZOXVmWF9Qb3pHeWZjczd6VXJFVjBvM3JoMWRSS2o1bTlNa1hvNDBCd0sxeXoxa19qcUNMOC1GZmZ3?oc=5",
+   "dev": "Binghatti",
+   "url": "https://www.youtube.com/watch?v=Vbyo2ZLSQYo",
    "logo": {
-    "file": "img/logos/emaar.png",
-    "ar": 1.0
+    "file": "img/logos/binghatti.png",
+    "ar": 5.43
    }
   },
   {
@@ -2490,6 +2485,16 @@
   },
   {
    "tag": "MEED",
+   "text": "December 2026: Data drives regional projects",
+   "kind": "projects",
+   "date": "2026-12-30T07:22+04:00",
+   "via": null,
+   "theme": null,
+   "dev": null,
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5YcVF3V0t0UU02RXBhQ25XR0pCdElJMHVLa1Rkd0UzTVdZekVyQVF0V0pzc3ljb250d3pDR2Q1SV9mWXpyZHg1T2dYSWpjcVVPWGlVNTVPWURScURLMjZTRFJwbEttTm8wdlRJZk1kb2Y3dw?oc=5"
+  },
+  {
+   "tag": "MEED",
    "text": "Cooling Gulf cities does not always require big spending",
    "kind": "projects",
    "date": "2026-12-30T07:22+04:00",
@@ -2499,26 +2504,16 @@
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNanl5VzkzMVVyVFQxUkNWNGhybDVKeEt2RjJOQlZ0SXd4cUFLamZyRmFNYUtqaFR6dktLeWRhZG55b3hiY2VTTzJnal9hbEM4d2h3cHV4a2ItbWpZMldESmd0V21EXzI5bU1Yc2RTbWF2YmhPZHFKQmZJbzVxUl8xOThfSQ?oc=5"
   },
   {
-   "tag": "CBNME",
-   "text": "Ras Al Khaimah: From Market Ambition To Market Maturity",
-   "kind": "economy",
-   "date": "2026-12-29T16:12+04:00",
-   "via": null,
-   "theme": null,
-   "dev": null,
-   "url": "https://www.cbnme.com/expert-insight/ras-al-khaimah-from-market-ambition-to-market-maturity/"
-  },
-  {
-   "tag": "ALDAR",
-   "text": "Aldar Generates AED 5 5 Billion in Sales at Launch of The Grounds in Dubai",
+   "tag": "EMAAR",
+   "text": "Emaar Polo Cup launches prestigious 8th edition with spectacular Burj Khalifa showcase live tournament draw",
    "kind": "launch",
-   "date": "2026-12-22T12:00+04:00",
-   "via": "site",
+   "date": "2026-12-22T20:28+04:00",
+   "via": "google_news:www.wam.ae",
    "theme": null,
-   "dev": "Aldar",
-   "url": "https://www.aldar.com/en/news-and-media/aldar-generates-aed-5-5-billion-in-sales-at-launch-of-the-grounds-in-dubai",
+   "dev": "Emaar",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUFpmYTVYTTVFMEUzVTh5X21RdW9OUWNaWTFmdEpBQmNQMF9ESDY4cldTT3lMSWpMQ2EwWThfZWdLR2toWUhTdjVwc213RWNtMXVsQVRZOXVmWF9Qb3pHeWZjczd6VXJFVjBvM3JoMWRSS2o1bTlNa1hvNDBCd0sxeXoxa19qcUNMOC1GZmZ3?oc=5",
    "logo": {
-    "file": "img/logos/aurora-spv-1.png",
+    "file": "img/logos/emaar.png",
     "ar": 1.0
    }
   },
@@ -2537,48 +2532,48 @@
    }
   },
   {
-   "tag": "BLOOMBERG",
-   "text": "Indian Airlines Face Disruptions as Iran Conflict Flares Up",
+   "tag": "AL JAZEERA",
+   "text": "Alerts issued as Iran attacks Gulf nations in response to US-Israel strikes",
    "kind": "region",
-   "date": "2027-01-02T10:24+04:00",
+   "date": "2027-01-02T12:48+04:00",
    "via": null,
    "theme": null,
    "dev": null,
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeWVQSXVqZGJDa1FjYW1KU1A0QUN2Q2U2dkluZkcwdXY4RnFBRUFTRm1oTTdNSW1BSGxLOGxNeGY0cGo0UUZucVRkam95R2hPcUZVMVpfNi00eDhyMmw3T3M2STVYRjFHOXUwZG5LY2MzVzBoa0JBOWtRZkFLUjNXV2RPZTlKa0xQNlhfMzQ4RTBWdUE1dWF6NTI2b2k0eDdqLUI1RzA0R0NrTDE5eG1J?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRGlVaExWaWw0TXRhYmM0bGJuaFpDNkc0TmJtVXM3cTQ2YVlSSE9Qemt1d0p3NXZHWHV6YWRzeXlNcnFjOFhNVDRZSHp2cVUtMFB1cmtnd3l3X19pX0psekJCUFdDWERjZGVBMzA5ZkNtWndYRF8wOS1HN0JYaDNyaWJlUGdtNUdLSEZfNXkyTXhiRzhBTE1XU0JOQk5mRDJxSktyUXl6bTdtREpPY3ZUemNFdnlHd9IBuwFBVV95cUxObXNoRXhPSWxaQ21HOEk0RWd3THlQX01fdm0zLW5iVzVpbDBYQmZFMUhJZFUzckhLaHZqc1gtSlFxbDhPbWFaeTVvTWo4SjVXMGFLZWtFMnBIMENPZzdHcVYzMEtMRVJsVE92ZHZGOXhubEIxeHBCYl9PbGhRNVFsYkppUXZPT3VrNmNqRERsWVpYVnNyaUtDT2hzQTlUTXRhSEUyZGxaUTg3V1NoUUxvYWJkVEsxS1hIaTBN?oc=5"
   },
   {
-   "tag": "THE NATIONAL",
-   "text": "Oil prices expected to surge further after latest strikes on Iran",
-   "kind": "oil",
-   "date": "2027-01-02T08:57+04:00",
+   "tag": "BLOOMBERG",
+   "text": "US Suspends Hormuz Transit Support as Iran Conflict Reignites",
+   "kind": "shipping",
+   "date": "2027-01-02T11:44+04:00",
    "via": null,
    "theme": null,
    "dev": null,
-   "url": "https://www.thenationalnews.com/business/energy/2027/01/02/oil-prices-expected-to-surge-further-after-latest-strikes-on-iran/"
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdFBnVVNVSERGRDNka1hva3pBYlZhQkVSR0NjUjRRekg3R3B0SmZxRXZ0VjdxRzdfZks5YUtZY0pWV2J4X0dYYzBUbFlGRER3VEtobWNoTzRUdFBTc2l1UnhkUDhsbERZTmk2RnFvOXN2N0kxMUw5VWU4bGk5aERweTRRaTJqRmFOcmt2eGFvalU1SHMzWWgteWZ6UXlFMVhIUU9RM09iZU14Z2YwNzJYci1n?oc=5"
   },
   {
-   "tag": "EXPO CITY",
-   "text": "VFS Global Launch Strategic Partnership",
+   "tag": "ALDAR",
+   "text": "Aldar Generates AED 5 5 Billion in Sales at Launch of The Grounds in Dubai",
    "kind": "launch",
-   "date": "2026-12-21T14:56+04:00",
-   "via": "youtube",
+   "date": "2026-12-22T12:00+04:00",
+   "via": "site",
    "theme": null,
-   "dev": "Expo City Dubai",
-   "url": "https://www.youtube.com/watch?v=ZbHeLtMlyWs",
+   "dev": "Aldar",
+   "url": "https://www.aldar.com/en/news-and-media/aldar-generates-aed-5-5-billion-in-sales-at-launch-of-the-grounds-in-dubai",
    "logo": {
-    "file": "img/logos/expo-city-dubai.png",
-    "ar": 2.11
+    "file": "img/logos/aurora-spv-1.png",
+    "ar": 1.0
    }
   },
   {
-   "tag": "REUTERS",
-   "text": "Dubai airport says some flights are delayed or cancelled",
+   "tag": "GULF BUSINESS",
+   "text": "Dubai travel alert: Airspace restrictions disrupt Emirates, flydubai and international carriers",
    "kind": "travel",
-   "date": "2027-01-02T08:54+04:00",
+   "date": "2027-01-02T08:08+04:00",
    "via": null,
    "theme": null,
    "dev": null,
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNR1VEVXhYQ0pFa1E2aDVfa3FCVHVobUZzZl9LMjRYLXYzcXFvcHJtV2RpakZDYW9CR1ZtWUl5X0xaelAwY084UndGMktQQjZ0U3hONm84amI3bGI2Q1ZmXy1tQUxTSExYSDktUmJEdFRHWE1ZczRSaFhMdXBwMjI4OFVUSUZkN01BWlJaaDlhRUpBb2tJRUtNQlZLNlBHNjZRNzliYkdEV0FtdExTMHk0?oc=5"
+   "url": "https://gulfbusiness.com/en/2027/aviation/dubai-flight-disruptions-emirates-suspends-check-ins-flydubai-cancels-multiple-flights-amid-missile-threat/"
   },
   {
    "tag": "THE NATIONAL",
@@ -2713,17 +2708,17 @@
   },
   {
    "label": "BITCOIN",
-   "value": "$46,932",
-   "change": -4.8,
+   "value": "$46,959",
+   "change": -4.7,
    "unit": "%",
    "kind": "market",
    "tier": 3,
    "symbol": "BTC-USD",
-   "last": 46931.92,
+   "last": 46959.43,
    "week_ago": 49297.64,
-   "as_of": "2027-01-02T11:20+04:00",
+   "as_of": "2027-01-02T13:20+04:00",
    "repeat": true,
-   "day_change": -0.9
+   "day_change": -0.8
   },
   {
    "label": "RENTS · MUHAISANAH FOURTH",
@@ -2854,16 +2849,16 @@
   },
   {
    "label": "ETHER",
-   "value": "$1,527",
+   "value": "$1,526",
    "change": -3.3,
    "unit": "%",
    "kind": "market",
    "tier": 3,
    "symbol": "ETH-USD",
-   "last": 1526.62,
+   "last": 1525.74,
    "week_ago": 1578.08,
-   "as_of": "2027-01-02T11:20+04:00",
-   "day_change": -1.4
+   "as_of": "2027-01-02T13:20+04:00",
+   "day_change": -1.5
   },
   {
    "label": "RENTS · INTERNATIONAL CITY",
@@ -3218,17 +3213,17 @@
   },
   {
    "label": "BITCOIN",
-   "value": "$46,932",
-   "change": -4.8,
+   "value": "$46,959",
+   "change": -4.7,
    "unit": "%",
    "kind": "market",
    "tier": 3,
    "symbol": "BTC-USD",
-   "last": 46931.92,
+   "last": 46959.43,
    "week_ago": 49297.64,
-   "as_of": "2027-01-02T11:20+04:00",
+   "as_of": "2027-01-02T13:20+04:00",
    "repeat": true,
-   "day_change": -0.9
+   "day_change": -0.8
   },
   {
    "label": "OFF-PLAN · INTERNATIONAL CITY 2",
@@ -3267,9 +3262,9 @@
    "day_change": -0.19
   },
   {
-   "label": "RENTS · AL BARSHA FIRST",
+   "label": "RENTS · MIRDIF",
    "value": null,
-   "change": 2.1,
+   "change": 3.8,
    "unit": "%",
    "tier": 1,
    "kind": "rent"
@@ -3310,9 +3305,9 @@
    "repeat": true
   },
   {
-   "label": "RENTS · MIRDIF",
+   "label": "RENTS · AL BARSHA FIRST",
    "value": null,
-   "change": 3.8,
+   "change": 2.1,
    "unit": "%",
    "tier": 1,
    "kind": "rent"
@@ -3394,9 +3389,9 @@
    "day_change": -1.9
   },
   {
-   "label": "RENTS · PRODUCTION CITY",
+   "label": "RENTS · DUBAILAND RESIDENCE COMPLEX",
    "value": null,
-   "change": -0.0,
+   "change": -0.9,
    "unit": "%",
    "tier": 1,
    "kind": "rent"
@@ -3436,9 +3431,9 @@
    "day_change": 1.4
   },
   {
-   "label": "RENTS · DUBAILAND RESIDENCE COMPLEX",
+   "label": "RENTS · PRODUCTION CITY",
    "value": null,
-   "change": -0.9,
+   "change": -0.0,
    "unit": "%",
    "tier": 1,
    "kind": "rent"
@@ -3659,51 +3654,51 @@
  "status": {
   "markets": {
    "ok": true,
-   "seconds": 0.7,
+   "seconds": 1.1,
    "error": null,
    "from_previous": false,
-   "updated_at": "2027-01-02T11:21+04:00"
+   "updated_at": "2027-01-02T13:20+04:00"
   },
   "news": {
    "ok": true,
-   "seconds": 1.5,
+   "seconds": 2.0,
    "error": null,
    "from_previous": false,
-   "updated_at": "2027-01-02T11:21+04:00"
-  },
-  "property": {
-   "ok": true,
-   "seconds": 6.1,
-   "error": null,
-   "from_previous": false,
-   "updated_at": "2027-01-02T11:21+04:00"
+   "updated_at": "2027-01-02T13:20+04:00"
   },
   "lifestyle": {
    "ok": true,
-   "seconds": 9.9,
+   "seconds": 4.5,
    "error": null,
    "from_previous": false,
-   "updated_at": "2027-01-02T11:21+04:00"
+   "updated_at": "2027-01-02T13:20+04:00"
+  },
+  "property": {
+   "ok": true,
+   "seconds": 6.6,
+   "error": null,
+   "from_previous": false,
+   "updated_at": "2027-01-02T13:20+04:00"
   },
   "developers": {
    "ok": true,
-   "seconds": 21.2,
+   "seconds": 22.5,
    "error": null,
    "from_previous": false,
-   "updated_at": "2027-01-02T11:21+04:00"
+   "updated_at": "2027-01-02T13:20+04:00"
   },
   "top": {
    "ok": true,
    "error": null,
    "stories": 11,
-   "updated_at": "2027-01-02T11:21+04:00"
+   "updated_at": "2027-01-02T13:20+04:00"
   }
  },
  "youtube_scan": {
   "channels": 44,
   "answered": 44,
-  "by_backup": 44,
+  "by_backup": 0,
   "missing": []
  },
- "build_seconds": 21.5
+ "build_seconds": 22.8
 }
