@@ -18,11 +18,11 @@
   "life-71b03c4f4e",
   "surge-majan-2026-12-30",
   "news-1b0e0c63e9",
+  "news-d2e891f741",
   "surge-jvt-2026-12-30",
   "news-f8ab262ed0",
   "life-25863ad289",
   "dev-8d845ae861",
-  "citywide-dubai-day-2026-12-30",
   "lead-binghatti-spectre-jaddaf-waterfront-2026-12-30",
   "lead-binghatti-spectre-jaddaf-waterfront-2026-12-30",
   "lead-binghatti-spectre-jaddaf-waterfront-2026-12-30",
@@ -41,7 +41,7 @@
   "surge-the-pulse-c-al-rowaiyah-2026-12-30",
   "life-71b03c4f4e",
   "surge-majan-2026-12-30",
-  "news-1b0e0c63e9",
+  "news-d2e891f741",
   "surge-jvt-2026-12-30",
   "news-f8ab262ed0",
   "life-25863ad289",
@@ -116,7 +116,7 @@
    "icon": "d-buildings",
    "area": null,
    "photo_topic": "skyline",
-   "score": 83.0,
+   "score": 82.1,
    "summary": "",
    "own_text": true,
    "photo": {
@@ -175,7 +175,7 @@
    "icon": "d-sun-horizon",
    "area": null,
    "photo_topic": "skyline",
-   "score": 64.0,
+   "score": 63.9,
    "summary": "Sheikh Zayed Festival topped trending topics on X in the UAE, reaching first place in several Arab and European countries following its spectacular New…",
    "youtube": null,
    "developer": "Khaleej Times",
@@ -217,28 +217,33 @@
    "date": "2026-12-30",
    "photo": null
   },
-  "news-1b0e0c63e9": {
-   "id": "news-1b0e0c63e9",
+  "news-d2e891f741": {
+   "id": "news-d2e891f741",
    "kind": "news",
-   "topic": "shipping",
+   "topic": "oil",
    "group": "energy",
-   "headline": "US military suspends Hormuz transit support for shipping companies, Bloomberg News reports",
-   "source": "Reuters",
-   "published": "2027-01-02T12:22+04:00",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPU0lKbHh3clJYMEVROUx6alc4TTc2cW5jYTh5MUJNNnRkN0lSeG05SjFrS0x1WWQ5bTNCNzVGMFVhalRwRkxXT3NsaDViSUZTbUdXRlB6U2pOVUIwRExEanFNUmFFdVptUGc5LUpHY0RYTVZqMTVldnp2VnhObTAwMmNaZWpteklSWlljd3pnSk16Zmd6aDFyZHBsVkEyVEl1eHZoa1pMYkMySm9Tdm9nV2dEWGd0Um1EQlRQWm16ZDA4TkJsV2UxNUhNYw?oc=5",
-   "dek": "Jan 2 (Reuters) - The US military told shipping companies on Saturday that it had suspended security support for vessels seeking to cross the Strait of Hormuz after Washington launched fresh…",
-   "figs": [],
-   "place_title": "Gulf shipping",
-   "place_sub": "SHIPPING NEWS",
+   "headline": "Oil prices could top $100 again, analysts say, amid fresh U.S. strikes on Iran",
+   "source": "CNBC",
+   "published": "2027-01-02T14:28+04:00",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTFd0bjRDbE5feVZUeGVXSDVjeW9uckFEZkdweFVTN05XRHRUd3pta3NOVENCVkRVTGNsc2tqSjJwN0hFb195U1FRZTZ0NnBXR3EtSXdMcEJLSngxT1pFTTBOOWp0X0J2eEtDVjZMNnQwMThUUldCRXRGNEM3S240TUx3ZjdncGtGUHV5Z3RaUjdGbjlKNGxWelVaMnczRW9JdTlFZdIBqgFBVV95cUxNSWcxczBTV0ItWWppMzVZMDUxN1BhTzkxSzhFMURvT0dma1lJeVZFN0lSUWc5bVpGRDJWYk5mOGpGTGNJUG1lVzFUWGgxUXJ2ZjB0b3pJam5JbE9VZWJGVnlWQTlzMWV2dWVtWG5xTDE5VUFRZmZRM2hqTjgyMkQ0STBTa3ZGM3o4a0dnQ0EySzJOTHBsb1pXUHV5WE5tZWp3VmR5cm1uNkNsdw?oc=5",
+   "dek": "Oil prices jumped on Thursday, after The New York Times reported President Donald Trump was considering a fresh wave of major strikes on Iran.",
+   "figs": [
+    {
+     "value": "$100",
+     "label": "Oil, a barrel"
+    }
+   ],
+   "place_title": "Oil prices",
+   "place_sub": "OIL NEWS",
    "icon": "d-drop",
    "area": null,
-   "photo_topic": "port",
-   "score": 77.6,
-   "summary": "Jan 2 (Reuters) - The US military told shipping companies on Saturday that it had suspended security support for vessels seeking to cross the Strait of Hormuz after Washington launched fresh…",
+   "photo_topic": "oil",
+   "score": 73.6,
+   "summary": "Oil prices jumped on Thursday, after The New York Times reported President Donald Trump was considering a fresh wave of major strikes on Iran.",
    "own_text": true,
    "photo": {
-    "file": "img/topics/port.jpg",
-    "credit": "Photo: Shabeer Hydrod via Google Maps"
+    "file": "img/topics/oil.jpg",
+    "credit": "Photo: Nour Elmasry via Google Maps"
    }
   },
   "surge-jvt-2026-12-30": {
@@ -305,7 +310,7 @@
    "icon": "d-bank",
    "area": null,
    "photo_topic": "rates",
-   "score": 74.5,
+   "score": 73.6,
    "summary": "By Bharath Rajeswaran Jan 1 (Reuters) - Indian shares ended subdued on the first day of 2027 as oil prices surged to more than $90 after US President Donald Trump's top security officials met to…",
    "own_text": true,
    "photo": {
@@ -329,7 +334,7 @@
    "icon": "d-sun-horizon",
    "area": null,
    "photo_topic": "skyline",
-   "score": 58.6,
+   "score": 58.5,
    "summary": "The Dubai International Financial Centre (DIFC) on Tuesday announced its intention of becoming the world’s first AI-Native financial centre.",
    "youtube": null,
    "developer": "WBOC TV",
@@ -364,7 +369,7 @@
    "icon": "d-crane",
    "area": null,
    "photo_topic": "construction",
-   "score": 58.4,
+   "score": 58.2,
    "summary": "Morning walks through green spaces, afternoons outdoors and room to explore with your pets by your side. Island living has a place for every member of the family.",
    "youtube": "https://www.youtube.com/watch?v=6VQzXK_bL0s",
    "developer": "DAMAC",
@@ -444,6 +449,30 @@
    "photo": {
     "file": "img/topics/skyline.jpg",
     "credit": "Photo: Qsync via Google Maps"
+   }
+  },
+  "news-1b0e0c63e9": {
+   "id": "news-1b0e0c63e9",
+   "kind": "news",
+   "topic": "shipping",
+   "group": "energy",
+   "headline": "US military suspends Hormuz transit support for shipping companies, Bloomberg News reports",
+   "source": "Reuters",
+   "published": "2027-01-02T12:22+04:00",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPU0lKbHh3clJYMEVROUx6alc4TTc2cW5jYTh5MUJNNnRkN0lSeG05SjFrS0x1WWQ5bTNCNzVGMFVhalRwRkxXT3NsaDViSUZTbUdXRlB6U2pOVUIwRExEanFNUmFFdVptUGc5LUpHY0RYTVZqMTVldnp2VnhObTAwMmNaZWpteklSWlljd3pnSk16Zmd6aDFyZHBsVkEyVEl1eHZoa1pMYkMySm9Tdm9nV2dEWGd0Um1EQlRQWm16ZDA4TkJsV2UxNUhNYw?oc=5",
+   "dek": "Jan 2 (Reuters) - The US military told shipping companies on Saturday that it had suspended security support for vessels seeking to cross the Strait of Hormuz after Washington launched fresh…",
+   "figs": [],
+   "place_title": "Gulf shipping",
+   "place_sub": "SHIPPING NEWS",
+   "icon": "d-drop",
+   "area": null,
+   "photo_topic": "port",
+   "score": 77.6,
+   "summary": "Jan 2 (Reuters) - The US military told shipping companies on Saturday that it had suspended security support for vessels seeking to cross the Strait of Hormuz after Washington launched fresh…",
+   "own_text": true,
+   "photo": {
+    "file": "img/topics/port.jpg",
+    "credit": "Photo: Shabeer Hydrod via Google Maps"
    }
   }
  }
